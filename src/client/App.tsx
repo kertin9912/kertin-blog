@@ -1,0 +1,69 @@
+import { useEffect } from 'react';
+import SiteFooter from './components/SiteFooter';
+import SiteHeader from './components/SiteHeader';
+import { findEssay } from './content';
+import { getCopy } from './lib/i18n';
+import { rememberLocale } from './lib/locale';
+import { parseRoute } from './lib/routes';
+import AboutPage from './pages/AboutPage';
+import EssayPage from './pages/EssayPage';
+import HomePage from './pages/HomePage';
+import NotFoundPage from './pages/NotFoundPage';
+
+function setMeta(selector: string, content: string) {
+	let element = document.head.querySelector<HTMLMetaElement>(selector);
+	if (!element) {
+		element = document.createElement('meta');
+		if (selector.includes('property=')) {
+			const property = selector.match(/property="([^"]+)"/)?.[1];
+			if (property) element.setAttribute('property', property);
+		} else if (selector.includes('name=')) {
+			const name = selector.match(/name="([^"]+)"/)?.[1];
+			if (name) element.setAttribute('name', name);
+		}
+		document.head.appendChild(element);
+	}
+	element.setAttribute('content', content);
+}
+
+export default function App() {
+	const route = parseRoute(window.location.pathname);
+	const { locale } = route;
+	const c = getCopy(locale);
+	const essay = route.page === 'essay' && route.slug ? findEssay(route.slug) : undefined;
+
+	useEffect(() => {
+		document.documentElement.lang = c.htmlLang;
+		document.title = essay
+			? `${essay.title[locale]} — ${c.brand}`
+			: route.page === 'about'
+				? `${c.nav.about} — ${c.brand}`
+				: route.page === 'not-found'
+					? `404 — ${c.brand}`
+					: c.brand;
+		const description = essay?.summary[locale]
+			?? (route.page === 'about' ? c.about.paragraphs[0] : route.page === 'not-found' ? c.notFound.body : c.hero.lede);
+		setMeta('meta[name="description"]', description);
+		setMeta('meta[property="og:title"]', document.title);
+		setMeta('meta[property="og:description"]', description);
+		setMeta('meta[property="og:locale"]', locale === 'zh' ? 'zh_CN' : 'en_US');
+		rememberLocale(locale);
+	}, [locale, route.page, essay, c]);
+
+	const page = route.page === 'home'
+		? <HomePage locale={locale} />
+		: route.page === 'about'
+			? <AboutPage locale={locale} />
+			: essay
+				? <EssayPage locale={locale} slug={essay.slug} />
+				: <NotFoundPage locale={locale} />;
+
+	return (
+		<div className="site-shell">
+			<a className="skip-link" href="#main">{locale === 'zh' ? '跳到正文' : 'Skip to content'}</a>
+			<SiteHeader locale={locale} route={route} />
+			{page}
+			<SiteFooter locale={locale} />
+		</div>
+	);
+}

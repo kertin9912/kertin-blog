@@ -1,0 +1,70 @@
+[
+	{
+		"slug": "before-the-storm",
+		"date": "2022-01-25",
+		"order": 1,
+		"title": {
+			"zh": "山雨欲来风满楼",
+			"en": "Before the Storm"
+		},
+		"summary": {
+			"zh": "美联储还在放水，通胀已经失控。为什么这一次的市场不像 2018 年 12 月。",
+			"en": "The Fed was still adding liquidity while inflation ran hot. Why this market was not December 2018."
+		},
+		"tags": {
+			"zh": ["美联储", "美股", "A 股"],
+			"en": ["Federal Reserve", "US equities", "China"]
+		}
+	},
+	{
+		"slug": "fed-put-and-the-fsdc-put",
+		"date": "2022-03-17",
+		"order": 2,
+		"title": {
+			"zh": "Fed Put 与“金委会看跌期权”保护",
+			"en": "The Fed Put and the FSDC Put"
+		},
+		"summary": {
+			"zh": "从 2020 年的无限量 QE，到 2022 年 3 月来自北京的“看跌期权”——两种截然不同的托底。",
+			"en": "From QE infinity in 2020 to a policy put from Beijing in March 2022: two very different backstops."
+		},
+		"tags": {
+			"zh": ["美联储", "政策底", "中国市场"],
+			"en": ["Federal Reserve", "Policy put", "China"]
+		}
+	},
+	{
+		"slug": "the-keyword-is-wti",
+		"date": "2022-06-01",
+		"order": 3,
+		"title": {
+			"zh": "关键词是 WTI",
+			"en": "The Keyword Is WTI"
+		},
+		"summary": {
+			"zh": "如果衰退真的到来，油价会先说话。三条路径，三种纳斯达克目标位。",
+			"en": "If the recession arrives, oil will speak first. Three paths, three Nasdaq targets."
+		},
+		"tags": {
+			"zh": ["油价", "衰退", "预测"],
+			"en": ["Oil", "Recession", "Forecast"]
+		}
+	},
+	{
+		"slug": "maybe-the-top-of-a-bmr",
+		"date": "2022-08-12",
+		"order": 4,
+		"title": {
+			"zh": "也许，这只是熊市反弹的顶部",
+			"en": "Maybe the Top of a BMR"
+		},
+		"summary": {
+			"zh": "通胀见顶的欢呼声中，纳斯达克已从低点反弹逾 20%。但流动性最紧的时刻，还没有到。",
+			"en": "As the market celebrated peak inflation, the Nasdaq was already up more than 20% from its low. The tightest liquidity was still ahead."
+		},
+		"tags": {
+			"zh": ["熊市反弹", "宏观", "油价"],
+			"en": ["Bear market rally", "Macro", "Oil"]
+		}
+	}
+]
