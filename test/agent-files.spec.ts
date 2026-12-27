@@ -9,9 +9,10 @@ describe('agent-friendly site files', () => {
 		const llms = read('llms.txt');
 		expect(llms).toContain("# Kertin's blog");
 		expect(llms).toContain('Default language: English');
-		expect(llms).toContain('`ai` (AI / AI, 0 essays)');
+		expect(llms).toContain('`ai` (AI / AI, 1 essay)');
 		expect(llms).toContain('?year=2024');
 		expect(llms).toContain('?tag=investment');
+		expect(llms).toContain('sort=desc');
 
 		for (const essay of essays) {
 			expect(llms).toContain(`/essays/${essay.slug}.md`);
@@ -43,11 +44,12 @@ describe('agent-friendly site files', () => {
 			{ code: 'en', htmlLang: 'en', home: 'https://kertin-blog.kkertin1214.workers.dev/' },
 			{ code: 'zh', htmlLang: 'zh-CN', home: 'https://kertin-blog.kkertin1214.workers.dev/zh' },
 		]);
-		expect(index.essays).toHaveLength(15);
+		expect(index.essays).toHaveLength(17);
 		expect(index.archive.topics).toEqual([
-			{ id: 'investment', label: { en: 'Investment', zh: '投资' }, count: 15 },
-			{ id: 'ai', label: { en: 'AI', zh: 'AI' }, count: 0 },
+			{ id: 'investment', label: { en: 'Investment', zh: '投资' }, count: 16 },
+			{ id: 'ai', label: { en: 'AI', zh: 'AI' }, count: 1 },
 		]);
+		expect(index.archive.filters.sort).toEqual({ parameter: 'sort', values: ['asc', 'desc'], default: 'asc' });
 		const first = index.essays[0];
 		expect(first.urls.en).toBe('https://kertin-blog.kkertin1214.workers.dev/essays/before-the-storm');
 		expect(first.urls.zh).toBe('https://kertin-blog.kkertin1214.workers.dev/zh/essays/before-the-storm');
@@ -62,7 +64,7 @@ describe('agent-friendly site files', () => {
 			expect(sitemap).toContain(`<loc>https://kertin-blog.kkertin1214.workers.dev/essays/${essay.slug}</loc>`);
 			expect(sitemap).toContain(`<loc>https://kertin-blog.kkertin1214.workers.dev/zh/essays/${essay.slug}</loc>`);
 		}
-		expect(sitemap.match(/<url>/g)).toHaveLength(32);
+		expect(sitemap.match(/<url>/g)).toHaveLength(36);
 		expect(sitemap).not.toContain('hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/en');
 		expect(read('robots.txt')).toContain('Sitemap: https://kertin-blog.kkertin1214.workers.dev/sitemap.xml');
 		expect(read('robots.txt')).toContain('/llms.txt');

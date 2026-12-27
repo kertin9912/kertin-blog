@@ -2,14 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://kertin-blog.kkertin1214.workers.dev/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/" />
   </url>
   <url>
     <loc>https://kertin-blog.kkertin1214.workers.dev/zh</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/" />
@@ -223,5 +223,33 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/tenfold-maybe-twenty" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/tenfold-maybe-twenty" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/tenfold-maybe-twenty" />
+  </url>
+  <url>
+    <loc>https://kertin-blog.kkertin1214.workers.dev/essays/ai-milestones-2026</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/ai-milestones-2026" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/ai-milestones-2026" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/ai-milestones-2026" />
+  </url>
+  <url>
+    <loc>https://kertin-blog.kkertin1214.workers.dev/zh/essays/ai-milestones-2026</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/ai-milestones-2026" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/ai-milestones-2026" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/ai-milestones-2026" />
+  </url>
+  <url>
+    <loc>https://kertin-blog.kkertin1214.workers.dev/essays/nasdaq-2026-recap</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/nasdaq-2026-recap" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/nasdaq-2026-recap" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/nasdaq-2026-recap" />
+  </url>
+  <url>
+    <loc>https://kertin-blog.kkertin1214.workers.dev/zh/essays/nasdaq-2026-recap</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/nasdaq-2026-recap" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/nasdaq-2026-recap" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/nasdaq-2026-recap" />
   </url>
 </urlset>

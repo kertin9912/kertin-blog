@@ -268,5 +268,41 @@
 			"en": ["US equities", "Volatility", "Market psychology"]
 		},
 		"topics": ["investment"]
+	},
+	{
+		"slug": "ai-milestones-2026",
+		"date": "2026-12-27",
+		"order": 16,
+		"title": {
+			"zh": "2026 年值得纪念的 AI 里程碑",
+			"en": "AI Milestones Worth Remembering From 2026"
+		},
+		"summary": {
+			"zh": "从 Claude Opus 4.6、GPT-6 Astra 到 AI 数学家证明黎曼猜想：一份 2026 年的 AI 里程碑时间线，以及贯穿全年的三条主线。",
+			"en": "From Claude Opus 4.6 and GPT-6 Astra to an AI-assisted Riemann hypothesis proof: the milestones that defined AI in 2026."
+		},
+		"tags": {
+			"zh": ["AI", "大模型", "2026 回顾"],
+			"en": ["AI", "Frontier models", "2026 in review"]
+		},
+		"topics": ["ai"]
+	},
+	{
+		"slug": "nasdaq-2026-recap",
+		"date": "2026-12-31",
+		"order": 17,
+		"title": {
+			"zh": "纳斯达克 2026 Recap",
+			"en": "Nasdaq 2026 Recap"
+		},
+		"summary": {
+			"zh": "这一年，纳斯达克经历了战争、通胀、加息与 AI 信仰危机：Q1 漫长消耗，Q2 越过忧虑之墙，Q3 最后狂欢，Q4 估值坍缩。",
+			"en": "War, inflation, rate hikes and an AI crisis of faith: Nasdaq's year in four quarters — the long grind, the melt-up, the last dance and the nightmare."
+		},
+		"tags": {
+			"zh": ["纳斯达克", "AI", "2026 年度回顾"],
+			"en": ["Nasdaq", "AI", "2026 review"]
+		},
+		"topics": ["investment"]
 	}
 ]

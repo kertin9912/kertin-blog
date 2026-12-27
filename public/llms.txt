@@ -25,9 +25,10 @@ URLs are canonical and query parameters compose:
 - By tag: `https://kertin-blog.kkertin1214.workers.dev/?tag=investment` · Chinese: `https://kertin-blog.kkertin1214.workers.dev/zh?tag=investment`
 - Combined: `https://kertin-blog.kkertin1214.workers.dev/?year=2026&tag=investment`
 - All years: `https://kertin-blog.kkertin1214.workers.dev/?year=all`
+- Newest first: add `sort=desc` to any year or tag URL; omit it for the default oldest-first order.
 
-Topics: `investment` (Investment / 投资, 15 essays); `ai` (AI / AI, 0 essays).
-A tag without a `year` parameter lists all years. The `ai` topic exists but currently has no posts.
+Topics: `investment` (Investment / 投资, 16 essays); `ai` (AI / AI, 1 essay).
+A tag without a `year` parameter lists all years.
 
 ## Essays
 
@@ -35,6 +36,10 @@ Listed newest first. The second link is the Chinese translation.
 
 ### 2026
 
+- [Nasdaq 2026 Recap](https://kertin-blog.kkertin1214.workers.dev/essays/nasdaq-2026-recap.md) · [纳斯达克 2026 Recap](https://kertin-blog.kkertin1214.workers.dev/zh/essays/nasdaq-2026-recap.md) — 2026-12-31 · investment
+  War, inflation, rate hikes and an AI crisis of faith: Nasdaq's year in four quarters — the long grind, the melt-up, the last dance and the nightmare.
+- [AI Milestones Worth Remembering From 2026](https://kertin-blog.kkertin1214.workers.dev/essays/ai-milestones-2026.md) · [2026 年值得纪念的 AI 里程碑](https://kertin-blog.kkertin1214.workers.dev/zh/essays/ai-milestones-2026.md) — 2026-12-27 · ai
+  From Claude Opus 4.6 and GPT-6 Astra to an AI-assisted Riemann hypothesis proof: the milestones that defined AI in 2026.
 - [Tenfold, Maybe Twenty](https://kertin-blog.kkertin1214.workers.dev/essays/tenfold-maybe-twenty.md) · [10 倍，或者 20 倍](https://kertin-blog.kkertin1214.workers.dev/zh/essays/tenfold-maybe-twenty.md) — 2026-11-22 · investment
   Falls and rallies travel together. I said the same last April — and this time, any long position placed here could return 10x, maybe 20x, in a year.
 - [The AI Bear Case](https://kertin-blog.kkertin1214.workers.dev/essays/the-ai-bear-case.md) · [AI 的看空理由](https://kertin-blog.kkertin1214.workers.dev/zh/essays/the-ai-bear-case.md) — 2026-11-21 · investment

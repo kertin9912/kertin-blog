@@ -24,13 +24,14 @@ Run `npm run check` after code changes, then review desktop and 390px layouts in
 - `/en` is a legacy alias for English and should stay readable; canonical English URLs never use it.
 - Language is encoded in the path. There is no localStorage locale redirect: opening `/` must stay English.
 - `src/client/lib/routes.ts` owns `parseRoute`, `routePath` and `localizedRoute`. Use `localizedRoute` when making language links, and preserve the query string on home links.
+- The language switch is ordered `EN / 中文` (English first). Keep that order when editing `LanguageSwitch`.
 
 ## Content
 
 - Metadata: `content/essays.json` — `slug`, `date`, `order`, localized `title`/`summary`/`tags`, and `topics`.
 - Bodies: `content/essays/<slug>.en.md` and `<slug>.zh.md`.
 - Images: `public/charts/`.
-- Archive topics are `investment` (15 posts) and `ai` (intentionally empty for now: keep its filter/label, but do not assign posts to it unless the owner asks).
+- Archive topics are `investment` (markets, macro and strategy) and `ai` (dedicated AI coverage, starting with `ai-milestones-2026`). Keep both filters working; do not move market recaps into `ai`.
 - When adding a post, add both Markdown bodies and a JSON entry; keep `order` chronological and add any new year automatically through `archiveYears`.
 - A new topic also requires a label in `src/client/lib/i18n.ts` and an entry in `ESSAY_TOPICS` in `src/client/content/index.ts`.
 
@@ -50,6 +51,7 @@ Run `npm run check` after code changes, then review desktop and 390px layouts in
 - Apple-style system typography, white / `#F5F5F7` surfaces, `#0071E3` blue, 44px controls, 980px container, 28px cards, no gradients or shadows.
 - Keep the blue-background K logo (`public/icon.png`) in the header/favicon; brand text is **Kertin's blog** (capital K).
 - Archive has two rows of localized pill filters: year (`All`/`全部` + years) and tag (`All`/`全部`, `Investment`/`投资`, `AI`). Year/tag selections compose; a tag without a year lists all years.
+- Sorting is encoded as `?sort=desc`; absence means chronological ascending. The sort toggle sits to the right of the filters on desktop and below them on small screens. It must preserve the active year/tag, and filter links must preserve the sort direction.
 - When `year` is null (all years), cards must show the four-digit year alongside month/day.
 
 ## Boundaries

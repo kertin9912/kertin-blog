@@ -13,7 +13,7 @@ npm run check
 npm run deploy
 ```
 
-English is the default at `/`, with articles at `/essays/:slug`. Chinese pages live at `/zh` and `/zh/essays/:slug`. Old `/en` links remain readable as aliases, but canonical English URLs have no prefix. The archive is selected with `?year=2024` or `?tag=investment` (for example `/zh?year=2024`); points without a year parameter list every year.
+English is the default at `/`, with articles at `/essays/:slug`. Chinese pages live at `/zh` and `/zh/essays/:slug`. Old `/en` links remain readable as aliases, but canonical English URLs have no prefix. The archive is selected with `?year=2024` or `?tag=investment` (for example `/zh?year=2024`); points without a year parameter list every year. Sorting is chronological ascending by default; add `?sort=desc` for newest first. The language switch is ordered `EN / 中文`.
 
 ## Agent-friendly access
 

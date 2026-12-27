@@ -7,19 +7,26 @@ describe('year archive', () => {
 		expect(latestArchiveYear()).toBe(2026);
 	});
 
-	it('defaults to the latest year without filters', () => {
-		expect(resolveArchiveState('', 2026)).toEqual({ year: 2026, tag: null });
-		expect(resolveArchiveState('?year=2024', 2026)).toEqual({ year: 2024, tag: null });
-		expect(resolveArchiveState('?year=1999', 2026)).toEqual({ year: 2026, tag: null });
-		expect(resolveArchiveState('?year=hello', 2026)).toEqual({ year: 2026, tag: null });
+	it('defaults to the latest year and ascending order without filters', () => {
+		expect(resolveArchiveState('', 2026)).toEqual({ year: 2026, tag: null, sort: 'asc' });
+		expect(resolveArchiveState('?year=2024', 2026)).toEqual({ year: 2024, tag: null, sort: 'asc' });
+		expect(resolveArchiveState('?year=1999', 2026)).toEqual({ year: 2026, tag: null, sort: 'asc' });
+		expect(resolveArchiveState('?year=hello', 2026)).toEqual({ year: 2026, tag: null, sort: 'asc' });
 	});
 
 	it('lets a tag select every year, then combines with a chosen year', () => {
-		expect(resolveArchiveState('?tag=ai', 2026)).toEqual({ year: null, tag: 'ai' });
-		expect(resolveArchiveState('?tag=investment&year=2024', 2026)).toEqual({ year: 2024, tag: 'investment' });
-		expect(resolveArchiveState('?year=all', 2026)).toEqual({ year: null, tag: null });
-		expect(resolveArchiveState('?tag=nope', 2026)).toEqual({ year: 2026, tag: null });
-		expect(resolveArchiveState('?tag=ai&year=oops', 2026)).toEqual({ year: null, tag: 'ai' });
+		expect(resolveArchiveState('?tag=ai', 2026)).toEqual({ year: null, tag: 'ai', sort: 'asc' });
+		expect(resolveArchiveState('?tag=investment&year=2024', 2026)).toEqual({ year: 2024, tag: 'investment', sort: 'asc' });
+		expect(resolveArchiveState('?year=all', 2026)).toEqual({ year: null, tag: null, sort: 'asc' });
+		expect(resolveArchiveState('?tag=nope', 2026)).toEqual({ year: 2026, tag: null, sort: 'asc' });
+		expect(resolveArchiveState('?tag=ai&year=oops', 2026)).toEqual({ year: null, tag: 'ai', sort: 'asc' });
+	});
+
+	it('reads the sort direction and keeps it across filters', () => {
+		expect(resolveArchiveState('?sort=desc', 2026)).toEqual({ year: 2026, tag: null, sort: 'desc' });
+		expect(resolveArchiveState('?tag=investment&year=2024&sort=desc', 2026)).toEqual({ year: 2024, tag: 'investment', sort: 'desc' });
+		expect(resolveArchiveState('?year=all&sort=desc', 2026)).toEqual({ year: null, tag: null, sort: 'desc' });
+		expect(resolveArchiveState('?year=2026&sort=sideways', 2026)).toEqual({ year: 2026, tag: null, sort: 'asc' });
 	});
 
 	it('groups the posts into their published years', () => {
@@ -27,25 +34,46 @@ describe('year archive', () => {
 		expect(essaysInYear(2023)).toHaveLength(1);
 		expect(essaysInYear(2024)).toHaveLength(3);
 		expect(essaysInYear(2025)).toHaveLength(2);
-		expect(essaysInYear(2026)).toHaveLength(5);
+		expect(essaysInYear(2026)).toHaveLength(7);
 	});
 
 	it('filters by topic with and without a year', () => {
-		expect(archivePosts(null, null)).toHaveLength(15);
-		expect(archivePosts(null, 'investment')).toHaveLength(15);
-		expect(archivePosts(null, 'ai')).toHaveLength(0);
+		expect(archivePosts(null, null)).toHaveLength(17);
+		expect(archivePosts(null, 'investment')).toHaveLength(16);
+		expect(archivePosts(null, 'ai')).toHaveLength(1);
 		expect(archivePosts(2024, 'investment')).toHaveLength(3);
 		expect(archivePosts(2024, 'ai')).toHaveLength(0);
-		expect(archivePosts(2026, 'ai')).toHaveLength(0);
+		expect(archivePosts(2026, 'ai')).toHaveLength(1);
 	});
 
-	it('builds year and tag links that preserve the other filter', () => {
+	it('sorts by date ascending or descending after filtering', () => {
+		const ascending = archivePosts(null, null, 'asc');
+		expect(ascending[0]?.slug).toBe('before-the-storm');
+		expect(ascending.at(-1)?.slug).toBe('nasdaq-2026-recap');
+
+		const descending = archivePosts(null, null, 'desc');
+		expect(descending[0]?.slug).toBe('nasdaq-2026-recap');
+		expect(descending.at(-1)?.slug).toBe('before-the-storm');
+		expect(descending.map((essay) => essay.slug)).toEqual([...ascending].reverse().map((essay) => essay.slug));
+
+		const ascending2026 = archivePosts(2026, null, 'asc').map((essay) => essay.date);
+		const descending2026 = archivePosts(2026, null, 'desc').map((essay) => essay.date);
+		expect(ascending2026).toEqual([...ascending2026].sort());
+		expect(descending2026).toEqual([...ascending2026].reverse());
+
+		expect(archivePosts(null, 'investment', 'desc')[0]?.slug).toBe('nasdaq-2026-recap');
+	});
+
+	it('builds year and tag links that preserve the other filters', () => {
 		expect(yearHref('en', 2022)).toBe('/?year=2022');
 		expect(yearHref('zh', 2022)).toBe('/zh?year=2022');
 		expect(yearHref('en', null)).toBe('/?year=all');
 		expect(yearHref('zh', null, 'ai')).toBe('/zh?tag=ai');
 		expect(yearHref('en', 2024, 'investment')).toBe('/?year=2024&tag=investment');
+		expect(yearHref('en', 2024, 'investment', 'desc')).toBe('/?year=2024&tag=investment&sort=desc');
+		expect(yearHref('zh', null, 'ai', 'desc')).toBe('/zh?tag=ai&sort=desc');
 		expect(tagHref('zh', 'ai')).toBe('/zh?tag=ai');
-		expect(tagHref('en', null)).toBe('/?year=all');
+		expect(tagHref('en', 'ai', 'desc')).toBe('/?tag=ai&sort=desc');
+		expect(tagHref('en', null, 'desc')).toBe('/?year=all&sort=desc');
 	});
 });

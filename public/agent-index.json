@@ -38,7 +38,7 @@
     "years": [
       {
         "year": "2026",
-        "count": 5
+        "count": 7
       },
       {
         "year": "2025",
@@ -64,7 +64,7 @@
           "en": "Investment",
           "zh": "投资"
         },
-        "count": 15
+        "count": 16
       },
       {
         "id": "ai",
@@ -72,13 +72,21 @@
           "en": "AI",
           "zh": "AI"
         },
-        "count": 0
+        "count": 1
       }
     ],
     "filters": {
       "year": "?year=YYYY",
       "tag": "?tag=<topic-id>",
       "allYears": "?year=all",
+      "sort": {
+        "parameter": "sort",
+        "values": [
+          "asc",
+          "desc"
+        ],
+        "default": "asc"
+      },
       "note": "A tag without a year parameter lists all years; year and tag may be combined."
     }
   },
@@ -636,6 +644,80 @@
       "markdown": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/tenfold-maybe-twenty.md",
         "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/tenfold-maybe-twenty.md"
+      }
+    },
+    {
+      "slug": "ai-milestones-2026",
+      "date": "2026-12-27",
+      "year": 2026,
+      "order": 16,
+      "topics": [
+        "ai"
+      ],
+      "title": {
+        "zh": "2026 年值得纪念的 AI 里程碑",
+        "en": "AI Milestones Worth Remembering From 2026"
+      },
+      "summary": {
+        "zh": "从 Claude Opus 4.6、GPT-6 Astra 到 AI 数学家证明黎曼猜想：一份 2026 年的 AI 里程碑时间线，以及贯穿全年的三条主线。",
+        "en": "From Claude Opus 4.6 and GPT-6 Astra to an AI-assisted Riemann hypothesis proof: the milestones that defined AI in 2026."
+      },
+      "tags": {
+        "zh": [
+          "AI",
+          "大模型",
+          "2026 回顾"
+        ],
+        "en": [
+          "AI",
+          "Frontier models",
+          "2026 in review"
+        ]
+      },
+      "urls": {
+        "en": "https://kertin-blog.kkertin1214.workers.dev/essays/ai-milestones-2026",
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/ai-milestones-2026"
+      },
+      "markdown": {
+        "en": "https://kertin-blog.kkertin1214.workers.dev/essays/ai-milestones-2026.md",
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/ai-milestones-2026.md"
+      }
+    },
+    {
+      "slug": "nasdaq-2026-recap",
+      "date": "2026-12-31",
+      "year": 2026,
+      "order": 17,
+      "topics": [
+        "investment"
+      ],
+      "title": {
+        "zh": "纳斯达克 2026 Recap",
+        "en": "Nasdaq 2026 Recap"
+      },
+      "summary": {
+        "zh": "这一年，纳斯达克经历了战争、通胀、加息与 AI 信仰危机：Q1 漫长消耗，Q2 越过忧虑之墙，Q3 最后狂欢，Q4 估值坍缩。",
+        "en": "War, inflation, rate hikes and an AI crisis of faith: Nasdaq's year in four quarters — the long grind, the melt-up, the last dance and the nightmare."
+      },
+      "tags": {
+        "zh": [
+          "纳斯达克",
+          "AI",
+          "2026 年度回顾"
+        ],
+        "en": [
+          "Nasdaq",
+          "AI",
+          "2026 review"
+        ]
+      },
+      "urls": {
+        "en": "https://kertin-blog.kkertin1214.workers.dev/essays/nasdaq-2026-recap",
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/nasdaq-2026-recap"
+      },
+      "markdown": {
+        "en": "https://kertin-blog.kkertin1214.workers.dev/essays/nasdaq-2026-recap.md",
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/nasdaq-2026-recap.md"
       }
     }
   ]

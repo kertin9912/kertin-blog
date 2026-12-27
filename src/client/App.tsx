@@ -84,7 +84,7 @@ export default function App() {
 	const c = getCopy(locale);
 	const essay = route.page === 'essay' && route.slug ? findEssay(route.slug) : undefined;
 	const search = route.page === 'home' ? window.location.search : '';
-	const archive = route.page === 'home' ? resolveArchiveState(search) : { year: null, tag: null };
+	const archive = route.page === 'home' ? resolveArchiveState(search) : { year: null, tag: null, sort: 'asc' as const };
 
 	useEffect(() => {
 		document.documentElement.lang = c.htmlLang;
@@ -110,7 +110,7 @@ export default function App() {
 	}, [locale, route.page, essay, c]);
 
 	const page = route.page === 'home'
-		? <HomePage locale={locale} year={archive.year} tag={archive.tag} />
+		? <HomePage locale={locale} year={archive.year} tag={archive.tag} sort={archive.sort} />
 		: essay
 			? <EssayPage locale={locale} slug={essay.slug} />
 			: <NotFoundPage locale={locale} />;

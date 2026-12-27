@@ -1,5 +1,6 @@
 import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, expect, it } from 'vitest';
+import LanguageSwitch from '../src/client/components/LanguageSwitch';
 import SiteFooter from '../src/client/components/SiteFooter';
 import SiteHeader from '../src/client/components/SiteHeader';
 import EssayPage from '../src/client/pages/EssayPage';
@@ -10,7 +11,7 @@ describe("Kertin's blog pages", () => {
 		const html = renderToStaticMarkup(<HomePage locale="zh" year={2022} />);
 		expect(html).toContain('<h1 class="sr-only">文章</h1>');
 		expect(html).not.toContain('archive-header');
-		expect(html).not.toContain('15 篇');
+		expect(html).not.toContain('17 篇');
 		expect(html).toContain('4 篇');
 		expect(html).toContain('aria-current="page"');
 		expect(html).toContain('山雨欲来风满楼');
@@ -25,7 +26,7 @@ describe("Kertin's blog pages", () => {
 	it('renders the English archive and routes to every year', () => {
 		const html = renderToStaticMarkup(<HomePage locale="en" year={2022} />);
 		expect(html).toContain('<h1 class="sr-only">Writing</h1>');
-		expect(html).not.toContain('15 posts');
+		expect(html).not.toContain('17 posts');
 		expect(html).toContain('The Keyword Is WTI');
 		expect(html).toContain('href="/?year=2022"');
 		expect(html).toContain('href="/essays/before-the-storm"');
@@ -54,32 +55,54 @@ describe("Kertin's blog pages", () => {
 		expect(html).toContain('史诗级抛售之后');
 	});
 
-	it('renders the five 2026 posts as the newest year', () => {
+	it('renders the seven 2026 posts as the newest year', () => {
 		const html = renderToStaticMarkup(<HomePage locale="en" year={2026} />);
 		expect(html).toContain('<h2 id="year-heading">2026</h2>');
-		expect(html).toContain('5 posts');
+		expect(html).toContain('7 posts');
 		expect(html).toContain('My Two Baseline Investment Principles');
 		expect(html).toContain('November 5, 2026 — The Great AI Stock Massacre');
 		expect(html).toContain('The AI Bear Case');
 		expect(html).toContain('Tenfold, Maybe Twenty');
+		expect(html).toContain('AI Milestones Worth Remembering From 2026');
+		expect(html).toContain('Nasdaq 2026 Recap');
 	});
 
 	it('filters by tag across every year and keeps the year filter combinable', () => {
 		const ai = renderToStaticMarkup(<HomePage locale="en" year={null} tag="ai" />);
 		expect(ai).toContain('<h2 id="year-heading">AI</h2>');
-		expect(ai).toContain('0 posts');
-		expect(ai).toContain('Nothing here yet.');
+		expect(ai).toContain('1 post');
+		expect(ai).toContain('AI Milestones Worth Remembering From 2026');
+		expect(ai).not.toContain('Nothing here yet.');
 		expect(ai).not.toContain('The AI Bear Case');
 		expect(ai).toContain('href="/?tag=investment"');
 
 		const investment = renderToStaticMarkup(<HomePage locale="zh" year={null} tag="investment" />);
 		expect(investment).toContain('<h2 id="year-heading">投资</h2>');
-		expect(investment).toContain('15 篇');
+		expect(investment).toContain('16 篇');
 		expect(investment).toContain('美国大型 ETF 发行商研究');
 		expect(investment).toContain('AI 的看空理由');
 
 		const combined = renderToStaticMarkup(<HomePage locale="en" year={2024} tag="ai" />);
 		expect(combined).toContain('Nothing here yet.');
+	});
+
+	it('toggles chronological order while preserving the current filters', () => {
+		const ascending = renderToStaticMarkup(<HomePage locale="en" year={2026} tag="investment" sort="asc" />);
+		expect(ascending).toContain('Sort: Oldest first');
+		expect(ascending).toContain('year=2026&amp;tag=investment&amp;sort=desc');
+		expect(ascending.indexOf('My Two Baseline Investment Principles')).toBeLessThan(ascending.indexOf('Nasdaq 2026 Recap'));
+
+		const descending = renderToStaticMarkup(<HomePage locale="en" year={2026} tag="investment" sort="desc" />);
+		expect(descending).toContain('Sort: Newest first');
+		expect(descending.indexOf('Nasdaq 2026 Recap')).toBeLessThan(descending.indexOf('My Two Baseline Investment Principles'));
+		expect(descending).not.toContain('sort=asc');
+	});
+
+	it('shows English before Chinese in the language switch', () => {
+		const html = renderToStaticMarkup(<LanguageSwitch locale="en" route={{ locale: 'en', page: 'home' }} search="?sort=desc" />);
+		expect(html.indexOf('>EN</a>')).toBeLessThan(html.indexOf('>中文</a>'));
+		expect(html).toContain('href="/?sort=desc"');
+		expect(html).toContain('href="/zh?sort=desc"');
 	});
 
 	it('shows the year on cards when all years are selected', () => {

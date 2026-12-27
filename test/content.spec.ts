@@ -2,16 +2,18 @@ import { describe, expect, it } from 'vitest';
 import { ESSAY_TOPICS, essayNeighbours, essays, findEssay } from '../src/client/content';
 
 describe("Kertin's blog content", () => {
-	it('publishes all fifteen posts in chronological order', () => {
+	it('publishes all seventeen posts in chronological order', () => {
 		expect(essays.map((essay) => essay.slug)).toEqual([
 			'before-the-storm', 'fed-put-and-the-fsdc-put', 'the-keyword-is-wti', 'maybe-the-top-of-a-bmr',
 			'2023-market-review', 'this-is-not-2000', 'us-etf-issuers', '2024-market-review', '2022-bear-market-review', 'after-the-capitulation',
 			'two-investment-principles', 'the-great-ai-stock-massacre', 'either-everyone-is-wrong', 'the-ai-bear-case', 'tenfold-maybe-twenty',
+			'ai-milestones-2026', 'nasdaq-2026-recap',
 		]);
 		expect(essays.map((essay) => essay.date)).toEqual([
 			'2022-01-25', '2022-03-17', '2022-06-01', '2022-08-12',
 			'2023-12-31', '2024-08-15', '2024-08-20', '2024-12-31', '2025-02-23', '2025-04-06',
 			'2026-01-08', '2026-11-07', '2026-11-11', '2026-11-21', '2026-11-22',
+			'2026-12-27', '2026-12-31',
 		]);
 	});
 
@@ -42,9 +44,9 @@ describe("Kertin's blog content", () => {
 		expect(etf?.content.en).toContain('## State Street · SPDR');
 	});
 
-	it('files every post under investment and leaves AI empty for now', () => {
+	it('files every post under exactly one archive topic', () => {
 		const counts = Object.fromEntries(ESSAY_TOPICS.map((topic) => [topic, essays.filter((essay) => essay.topics.includes(topic)).length]));
-		expect(counts).toEqual({ investment: 15, ai: 0 });
+		expect(counts).toEqual({ investment: 16, ai: 1 });
 		expect(essays.every((essay) => essay.topics.length === 1)).toBe(true);
 	});
 
