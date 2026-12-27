@@ -40,12 +40,12 @@ describe('year archive', () => {
 	});
 
 	it('builds year and tag links that preserve the other filter', () => {
-		expect(yearHref('zh', 2022)).toBe('/?year=2022');
-		expect(yearHref('en', 2022)).toBe('/en?year=2022');
-		expect(yearHref('zh', null)).toBe('/?year=all');
-		expect(yearHref('en', null, 'ai')).toBe('/en?tag=ai');
-		expect(yearHref('zh', 2024, 'investment')).toBe('/?year=2024&tag=investment');
-		expect(tagHref('en', 'ai')).toBe('/en?tag=ai');
-		expect(tagHref('zh', null)).toBe('/?year=all');
+		expect(yearHref('en', 2022)).toBe('/?year=2022');
+		expect(yearHref('zh', 2022)).toBe('/zh?year=2022');
+		expect(yearHref('en', null)).toBe('/?year=all');
+		expect(yearHref('zh', null, 'ai')).toBe('/zh?tag=ai');
+		expect(yearHref('en', 2024, 'investment')).toBe('/?year=2024&tag=investment');
+		expect(tagHref('zh', 'ai')).toBe('/zh?tag=ai');
+		expect(tagHref('en', null)).toBe('/?year=all');
 	});
 });

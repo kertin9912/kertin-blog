@@ -4,8 +4,8 @@ import SiteHeader from './components/SiteHeader';
 import { findEssay } from './content';
 import { resolveArchiveState } from './lib/archive';
 import { getCopy } from './lib/i18n';
-import { rememberLocale } from './lib/locale';
-import { parseRoute } from './lib/routes';
+import { articleMarkdownUrl, articleStructuredData, SITE_URL } from './lib/metadata';
+import { localizedRoute, parseRoute } from './lib/routes';
 import EssayPage from './pages/EssayPage';
 import HomePage from './pages/HomePage';
 import NotFoundPage from './pages/NotFoundPage';
@@ -24,6 +24,58 @@ function setMeta(selector: string, content: string) {
 		document.head.appendChild(element);
 	}
 	element.setAttribute('content', content);
+}
+
+function setCanonical(href: string) {
+	let link = document.head.querySelector<HTMLLinkElement>('link[rel="canonical"]');
+	if (!link) {
+		link = document.createElement('link');
+		link.rel = 'canonical';
+		document.head.appendChild(link);
+	}
+	link.href = href;
+}
+
+function setHreflang(language: string, href: string) {
+	let link = document.head.querySelector<HTMLLinkElement>(`link[rel="alternate"][hreflang="${language}"]`);
+	if (!link) {
+		link = document.createElement('link');
+		link.rel = 'alternate';
+		link.hreflang = language;
+		document.head.appendChild(link);
+	}
+	link.href = href;
+}
+
+function setArticleMarkdownLink(href: string | null) {
+	let link = document.head.querySelector<HTMLLinkElement>('link[rel="alternate"][title="Article Markdown"]');
+	if (!href) {
+		link?.remove();
+		return;
+	}
+	if (!link) {
+		link = document.createElement('link');
+		link.rel = 'alternate';
+		link.type = 'text/markdown';
+		link.title = 'Article Markdown';
+		document.head.appendChild(link);
+	}
+	link.href = href;
+}
+
+function setArticleStructuredData(data: object | null) {
+	let script = document.getElementById('article-structured-data') as HTMLScriptElement | null;
+	if (!data) {
+		script?.remove();
+		return;
+	}
+	if (!script) {
+		script = document.createElement('script');
+		script.id = 'article-structured-data';
+		script.type = 'application/ld+json';
+		document.head.appendChild(script);
+	}
+	script.textContent = JSON.stringify(data);
 }
 
 export default function App() {
@@ -46,7 +98,15 @@ export default function App() {
 		setMeta('meta[property="og:title"]', document.title);
 		setMeta('meta[property="og:description"]', description);
 		setMeta('meta[property="og:locale"]', locale === 'zh' ? 'zh_CN' : 'en_US');
-		rememberLocale(locale);
+		setMeta('meta[property="og:type"]', essay ? 'article' : 'website');
+		const canonical = `${SITE_URL}${localizedRoute(route, locale)}`;
+		setMeta('meta[property="og:url"]', canonical);
+		setCanonical(canonical);
+		setHreflang('en', `${SITE_URL}${localizedRoute(route, 'en')}`);
+		setHreflang('zh-CN', `${SITE_URL}${localizedRoute(route, 'zh')}`);
+		setHreflang('x-default', `${SITE_URL}${localizedRoute(route, 'en')}`);
+		setArticleMarkdownLink(essay ? articleMarkdownUrl(essay.slug, locale) : null);
+		setArticleStructuredData(essay ? articleStructuredData(essay, locale) : null);
 	}, [locale, route.page, essay, c]);
 
 	const page = route.page === 'home'

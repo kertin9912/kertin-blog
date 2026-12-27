@@ -1,6 +1,6 @@
 # Kertin's blog
 
-A small bilingual blog with a year-based archive, built with Vite + React + Stitches and deployed on Cloudflare Workers.
+A small bilingual blog with a tag/year archive, built with Vite + React + Stitches and deployed on Cloudflare Workers.
 
 Live: <https://kertin-blog.kkertin1214.workers.dev>
 
@@ -13,7 +13,19 @@ npm run check
 npm run deploy
 ```
 
-Chinese pages live at `/`; English pages at `/en`. Articles are at `/essays/:slug` and `/en/essays/:slug`. The archive is selected by year with `?year=2022` (or `/en?year=2022`).
+English is the default at `/`, with articles at `/essays/:slug`. Chinese pages live at `/zh` and `/zh/essays/:slug`. Old `/en` links remain readable as aliases, but canonical English URLs have no prefix. The archive is selected with `?year=2024` or `?tag=investment` (for example `/zh?year=2024`); points without a year parameter list every year.
+
+## Agent-friendly access
+
+The site publishes a stable machine-readable layer next to the HTML pages:
+
+- `/llms.txt` — compact site map, filtering conventions and links to every essay as Markdown (English and Chinese);
+- `/llms-full.txt` and `/llms-full-zh.txt` — complete text in English and Chinese;
+- `/agent-index.json` — structured metadata for languages, filters, canonical URLs and all essays;
+- `/essays/:slug.md` and `/zh/essays/:slug.md` — Markdown mirrors with YAML front matter;
+- `/sitemap.xml` and `/robots.txt` — canonical URLs and discovery hints.
+
+These files are generated from `content/essays.json` and the essay Markdown by `scripts/generate-agent-files.mjs`. Run `npm run agent:generate` after editing content; `predev`, `pretest` and `prebuild` also run it automatically. Do not hand-edit the generated files under `public/`.
 
 ## Content
 
@@ -41,10 +53,13 @@ The interface follows the Apple design reference at `~/Desktop/apple.DESIGN.md`:
 
 ## Structure
 
-- `src/client/pages/HomePage.tsx` — title, year switcher and post cards.
+- `src/client/pages/HomePage.tsx` — title, year/tag switchers and post cards.
 - `src/client/pages/EssayPage.tsx` — article reading page.
-- `src/client/lib/archive.ts` — year selection logic.
+- `src/client/lib/archive.ts` — year + topic selection logic.
+- `src/client/lib/metadata.ts` — canonical Markdown URLs and BlogPosting JSON-LD.
+- `src/client/lib/routes.ts` — English-default, `/zh`-prefixed routes.
 - `src/client/lib/i18n.ts` — small bilingual interface dictionary.
+- `scripts/generate-agent-files.mjs` — LLM text, Markdown mirrors, JSON index, sitemap and robots generator.
 - `src/client/styles/` — theme tokens and global Stitches styles.
 - `src/server/index.ts` — Hono health route; static assets are served by Cloudflare.
 

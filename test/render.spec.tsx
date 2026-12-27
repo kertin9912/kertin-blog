@@ -25,8 +25,8 @@ describe("Kertin's blog pages", () => {
 		const html = renderToStaticMarkup(<HomePage locale="en" year={2022} />);
 		expect(html).toContain('<h1>Writing</h1>');
 		expect(html).toContain('The Keyword Is WTI');
-		expect(html).toContain('href="/en?year=2022"');
-		expect(html).toContain('href="/en/essays/before-the-storm"');
+		expect(html).toContain('href="/?year=2022"');
+		expect(html).toContain('href="/essays/before-the-storm"');
 	});
 
 	it('shows a quiet empty state for a year without posts', () => {
@@ -68,7 +68,7 @@ describe("Kertin's blog pages", () => {
 		expect(ai).toContain('0 posts');
 		expect(ai).toContain('Nothing here yet.');
 		expect(ai).not.toContain('The AI Bear Case');
-		expect(ai).toContain('href="/en?tag=investment"');
+		expect(ai).toContain('href="/?tag=investment"');
 
 		const investment = renderToStaticMarkup(<HomePage locale="zh" year={null} tag="investment" />);
 		expect(investment).toContain('<h2 id="year-heading">投资</h2>');
@@ -100,7 +100,7 @@ describe("Kertin's blog pages", () => {
 		expect(html).toContain('/charts/vgt-2022-01-25.png');
 		expect(html).toContain('Vanguard Information Technology Index Fund ETF · 2005–2022');
 		expect(html).toContain('下一篇');
-		expect(html).toContain('/essays/fed-put-and-the-fsdc-put');
+		expect(html).toContain('/zh/essays/fed-put-and-the-fsdc-put');
 		expect(html).not.toContain('rail-list');
 	});
 
@@ -108,7 +108,7 @@ describe("Kertin's blog pages", () => {
 		const html = renderToStaticMarkup(<SiteHeader locale="en" route={{ locale: 'en', page: 'home' }} search="?year=2022" />);
 		expect(html).toContain('src="/icon.png"');
 		expect(html).toContain('s blog</span>');
-		expect(html).toContain('href="/en?year=2022"');
+		expect(html).toContain('href="/zh?year=2022"');
 		expect(html).toContain('href="/?year=2022"');
 	});
 

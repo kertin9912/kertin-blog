@@ -1,2 +1,6 @@
 User-agent: *
 Allow: /
+
+# LLM index: https://kertin-blog.kkertin1214.workers.dev/llms.txt
+# Agent index: https://kertin-blog.kkertin1214.workers.dev/agent-index.json
+Sitemap: https://kertin-blog.kkertin1214.workers.dev/sitemap.xml

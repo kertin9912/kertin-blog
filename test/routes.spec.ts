@@ -1,28 +1,28 @@
 import { describe, expect, it } from 'vitest';
-import { localizedRoute, parseRoute, pathWithStoredLocale, routePath } from '../src/client/lib/routes';
+import { localizedRoute, parseRoute, routePath } from '../src/client/lib/routes';
 
 describe("Kertin's blog routes", () => {
-	it('keeps Chinese and English pages under their own URLs', () => {
-		expect(parseRoute('/')).toEqual({ locale: 'zh', page: 'home' });
+	it('defaults to English and puts Chinese under /zh', () => {
+		expect(parseRoute('/')).toEqual({ locale: 'en', page: 'home' });
+		expect(parseRoute('/zh')).toEqual({ locale: 'zh', page: 'home' });
+		expect(parseRoute('/essays/before-the-storm')).toEqual({ locale: 'en', page: 'essay', slug: 'before-the-storm' });
+		expect(parseRoute('/zh/essays/before-the-storm/')).toEqual({ locale: 'zh', page: 'essay', slug: 'before-the-storm' });
+		expect(parseRoute('/about')).toEqual({ locale: 'en', page: 'not-found' });
+		expect(parseRoute('/zh/about')).toEqual({ locale: 'zh', page: 'not-found' });
+	});
+
+	it('keeps old /en URLs readable as an English alias', () => {
 		expect(parseRoute('/en')).toEqual({ locale: 'en', page: 'home' });
-		expect(parseRoute('/essays/before-the-storm')).toEqual({ locale: 'zh', page: 'essay', slug: 'before-the-storm' });
-		expect(parseRoute('/en/essays/before-the-storm/')).toEqual({ locale: 'en', page: 'essay', slug: 'before-the-storm' });
-		expect(parseRoute('/en/about')).toEqual({ locale: 'en', page: 'not-found' });
+		expect(parseRoute('/en/essays/before-the-storm')).toEqual({ locale: 'en', page: 'essay', slug: 'before-the-storm' });
 		expect(parseRoute('/en/whatever')).toEqual({ locale: 'en', page: 'not-found' });
 	});
 
-	it('builds matching URLs for a language toggle', () => {
-		expect(routePath('zh', 'home')).toBe('/');
-		expect(routePath('en', 'home')).toBe('/en');
-		expect(routePath('zh', 'essay', 'before-the-storm')).toBe('/essays/before-the-storm');
-		expect(routePath('en', 'essay', 'before-the-storm')).toBe('/en/essays/before-the-storm');
-		expect(localizedRoute({ locale: 'zh', page: 'essay', slug: 'before-the-storm' }, 'en')).toBe('/en/essays/before-the-storm');
-	});
-
-	it('only sends the root path to English when that was the saved preference', () => {
-		expect(pathWithStoredLocale('/', 'en')).toBe('/en');
-		expect(pathWithStoredLocale('/', 'zh')).toBe('/');
-		expect(pathWithStoredLocale('/about', 'en')).toBe('/about');
-		expect(pathWithStoredLocale('/essays/before-the-storm', 'en')).toBe('/essays/before-the-storm');
+	it('builds canonical URLs for a language toggle', () => {
+		expect(routePath('en', 'home')).toBe('/');
+		expect(routePath('zh', 'home')).toBe('/zh');
+		expect(routePath('en', 'essay', 'before-the-storm')).toBe('/essays/before-the-storm');
+		expect(routePath('zh', 'essay', 'before-the-storm')).toBe('/zh/essays/before-the-storm');
+		expect(localizedRoute({ locale: 'en', page: 'essay', slug: 'before-the-storm' }, 'zh')).toBe('/zh/essays/before-the-storm');
+		expect(localizedRoute({ locale: 'zh', page: 'essay', slug: 'before-the-storm' }, 'en')).toBe('/essays/before-the-storm');
 	});
 });

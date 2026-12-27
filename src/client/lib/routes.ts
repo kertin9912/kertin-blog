@@ -1,5 +1,6 @@
 import type { Locale } from './locale';
 
+export const DEFAULT_LOCALE: Locale = 'en';
 export type PageName = 'home' | 'essay' | 'not-found';
 
 export type Route = {
@@ -10,9 +11,12 @@ export type Route = {
 
 export function parseRoute(pathname: string): Route {
 	const parts = pathname.split('/').filter(Boolean);
-	let locale: Locale = 'zh';
-	if (parts[0] === 'en') {
-		locale = 'en';
+	let locale: Locale = DEFAULT_LOCALE;
+	if (parts[0] === 'zh') {
+		locale = 'zh';
+		parts.shift();
+	} else if (parts[0] === 'en') {
+		// Legacy English URLs stay readable; canonical English URLs have no prefix.
 		parts.shift();
 	}
 	if (parts.length === 0) return { locale, page: 'home' };
@@ -29,7 +33,7 @@ export function parseRoute(pathname: string): Route {
 }
 
 export function routePath(locale: Locale, page: PageName, slug?: string): string {
-	const prefix = locale === 'en' ? '/en' : '';
+	const prefix = locale === 'zh' ? '/zh' : '';
 	if (page === 'home') return prefix || '/';
 	if (page === 'essay' && slug) return `${prefix}/essays/${encodeURIComponent(slug)}`;
 	return `${prefix}/404`;
@@ -37,9 +41,4 @@ export function routePath(locale: Locale, page: PageName, slug?: string): string
 
 export function localizedRoute(route: Route, locale: Locale): string {
 	return routePath(locale, route.page, route.slug);
-}
-
-export function pathWithStoredLocale(pathname: string, stored: Locale | null): string {
-	if (stored === 'en' && pathname === '/') return '/en';
-	return pathname;
 }

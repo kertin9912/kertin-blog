@@ -1,14 +1,7 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import App from './App';
-import { readStoredLocale } from './lib/locale';
-import { pathWithStoredLocale } from './lib/routes';
 import { injectGlobalStyles } from './styles/global';
-
-const preferredPath = pathWithStoredLocale(window.location.pathname, readStoredLocale());
-if (preferredPath !== window.location.pathname) {
-	window.history.replaceState(null, '', `${preferredPath}${window.location.search}${window.location.hash}`);
-}
 
 injectGlobalStyles();
 

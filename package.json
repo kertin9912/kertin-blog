@@ -4,9 +4,13 @@
 	"private": true,
 	"type": "module",
 	"scripts": {
+		"agent:generate": "node scripts/generate-agent-files.mjs",
+		"predev": "npm run agent:generate",
 		"dev": "vite",
+		"prebuild": "npm run agent:generate",
 		"build": "vite build",
 		"deploy": "npm run build && wrangler deploy",
+		"pretest": "npm run agent:generate",
 		"test": "vitest run",
 		"typecheck": "tsc --noEmit",
 		"check": "npm run typecheck && npm test && npm run build"

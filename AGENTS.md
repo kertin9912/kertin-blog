@@ -1,0 +1,59 @@
+# Kertin's blog — agent notes
+
+## Project
+
+A bilingual writing archive built with React + Vite + Stitches, served as static assets by a Cloudflare Worker (Hono only handles the small JSON API). Live site: <https://kertin-blog.kkertin1214.workers.dev>. Source: <https://github.com/kertin9912/kertin-blog>.
+
+## Commands
+
+| Command | Purpose |
+|---|---|
+| `npm run dev` | Vite preview on <http://127.0.0.1:5173> |
+| `npm test` | Vitest suite (generates agent files first) |
+| `npm run typecheck` | `tsc --noEmit` |
+| `npm run check` | typecheck + tests + production build |
+| `npm run agent:generate` | Regenerate LLM / Markdown / JSON / sitemap files |
+| `npm run deploy` | Build and deploy the `kertin-blog` Worker |
+
+Run `npm run check` after code changes, then review desktop and 390px layouts in both light and dark themes.
+
+## Language and routing
+
+- English is the default: `/` and `/essays/:slug`.
+- Chinese lives under `/zh` and `/zh/essays/:slug`.
+- `/en` is a legacy alias for English and should stay readable; canonical English URLs never use it.
+- Language is encoded in the path. There is no localStorage locale redirect: opening `/` must stay English.
+- `src/client/lib/routes.ts` owns `parseRoute`, `routePath` and `localizedRoute`. Use `localizedRoute` when making language links, and preserve the query string on home links.
+
+## Content
+
+- Metadata: `content/essays.json` — `slug`, `date`, `order`, localized `title`/`summary`/`tags`, and `topics`.
+- Bodies: `content/essays/<slug>.en.md` and `<slug>.zh.md`.
+- Images: `public/charts/`.
+- Archive topics are `investment` (15 posts) and `ai` (intentionally empty for now: keep its filter/label, but do not assign posts to it unless the owner asks).
+- When adding a post, add both Markdown bodies and a JSON entry; keep `order` chronological and add any new year automatically through `archiveYears`.
+- A new topic also requires a label in `src/client/lib/i18n.ts` and an entry in `ESSAY_TOPICS` in `src/client/content/index.ts`.
+
+## Agent-friendly web surface
+
+`scripts/generate-agent-files.mjs` derives everything from the essay JSON and Markdown. Do not hand-edit generated files under `public/`.
+
+- `public/llms.txt`, `public/llms-full.txt`, `public/llms-full-zh.txt`
+- `public/agent-index.json`
+- `public/essays/<slug>.md`, `public/zh/essays/<slug>.md`
+- `public/sitemap.xml`, `public/robots.txt`
+
+`predev`, `pretest` and `prebuild` run the generator. The spec in `test/agent-files.spec.ts` checks that the outputs match the source content. When changing routes or site defaults, also check `index.html`, `src/client/App.tsx` and `src/client/lib/metadata.ts` for canonical URLs, hreflang, Markdown alternates and JSON-LD.
+
+## Design
+
+- Apple-style system typography, white / `#F5F5F7` surfaces, `#0071E3` blue, 44px controls, 980px container, 28px cards, no gradients or shadows.
+- Keep the blue-background K logo (`public/icon.png`) in the header/favicon; brand text is **Kertin's blog** (capital K).
+- Archive has two rows of localized pill filters: year (`All`/`全部` + years) and tag (`All`/`全部`, `Investment`/`投资`, `AI`). Year/tag selections compose; a tag without a year lists all years.
+- When `year` is null (all years), cards must show the four-digit year alongside month/day.
+
+## Boundaries
+
+- Browser code stays under `src/client/`; the Worker stays in `src/server/`; they do not import each other.
+- No secrets in the repo. `.dev.vars`, `.wrangler`, `dist` and `node_modules` are ignored.
+- The live deployment is via Wrangler using the local authenticated profile; do not add credentials to files.

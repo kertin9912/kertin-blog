@@ -1,0 +1,574 @@
+# Kertin's blog — Full text (English)
+
+> Complete English text of Kertin's blog. Each article keeps its Markdown structure, publication date, topics and canonical links.
+
+Default language: English (https://kertin-blog.kkertin1214.workers.dev/). 中文首页: https://kertin-blog.kkertin1214.workers.dev/zh.
+Machine-readable index: https://kertin-blog.kkertin1214.workers.dev/agent-index.json
+Chinese full text: https://kertin-blog.kkertin1214.workers.dev/llms-full-zh.txt
+
+---
+
+# Before the Storm
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/essays/before-the-storm
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/essays/before-the-storm.md
+- Published: 2022-01-25
+- Topics: investment
+- Summary: The Fed was still adding liquidity while inflation ran hot. Why this market was not December 2018.
+
+*Written before the January 2022 FOMC meeting*
+
+## A particular moment
+
+In late January 2022, US unemployment for December 2021 stood at 3.9%, and inflation was 7.0%. The Federal Reserve had begun tapering in November and doubled the pace in December, but that was still modest against the highest inflation in more than thirty years. Markets were pricing a March rate hike and the start of a balance-sheet run-off before the end of the year.
+
+The five-year TIPS yield had edged higher. The ten-year Treasury yield had risen more.
+
+US equities had been losing momentum since a late-November 2021 high. In early January, the Fed’s December minutes turned hawkish. Within the first dozen trading sessions of the year, US stocks had fallen more than 10%. Last night they closed higher, but the Nasdaq was down as much as 4.9% intraday.
+
+This week Microsoft and Apple report earnings, while the Fed and the Bank of Canada meet. Asia-Pacific markets are broadly lower today, and A-shares already feel like a full-blown bear market.
+
+## My view
+
+### US Market
+
+January 2022 is the closest US equities have looked to a turn from bull to bear since the March 2020 crash and its violent rebound. The action resembles December 2018. The macro backdrop could hardly be more different. Then the Fed had already raised rates to 2.5% and was still running QT: its magazine was full. Today the policy rate is zero, the Fed is still tapering, and apart from cancelling the taper there is no tool left in the box. With inflation this high, another round of QE is plainly a zero-probability event.
+
+The Fed is still adding liquidity. QE is not over. But the process of ending it has begun, and officials are already discussing rate hikes and QT. If equities keep falling, what is left to rescue the market?
+
+In January, with QE unfinished, the Fed has done nothing but speak hawkishly, and US stocks are already down more than 10%. Powell’s remarks at the January meeting will be critical. He must answer public and White House pressure to contain inflation while trying not to disturb markets too much.
+
+“The wind is rising before the storm” is the best caption I can find for this market. If Powell is as hawkish as expected, the pullback is bound to continue. In fact, from where we sit, it is almost impossible for him to say anything two days from now that will satisfy the market.
+
+US equities have had a thirteen-year bull run since 2009. On P/E and P/S, there is plainly a sizeable bubble. I think a drawdown of more than 30% this year is quite possible; rate hikes plus QT could be devastating for valuations.
+
+![Vanguard Information Technology Index Fund ETF, 2005–2022](/charts/vgt-2022-01-25.png "Vanguard Information Technology Index Fund ETF · 2005–2022")
+
+My preferred outcome is this: a steep US sell-off drags the rest of the world lower, inflation and oil collapse, and the Fed is forced to pause tightening and return to QE at zero rates.
+
+### China Market
+
+The valuations of the so-called quality growth stocks are still high. Their decline is entirely normal.
+
+Compared with US companies, the quality of A-share companies is remarkably poor:
+
+1. Earnings-growth expectations for the so-called white horses are still not high;
+2. There is essentially no core technology;
+3. Employees and investors are treated poorly;
+4. Most listed companies are playing their own game, with executives dreaming of cashing out after the IPO and buying a mansion.
+
+Share buybacks to support prices are rare in the A-share market. Ping An and Midea do buy back stock, but their shares remain sluggish.
+
+Why is Moutai so resilient? It is the best-quality company in the A-share market: extremely high gross margins, stable growth expectations, and, as a Guizhou state-owned enterprise, no existential risk in its fundamentals.
+
+Only two sectors in the entire A-share market deserve attention: healthcare and consumer. They are the only two secular bull markets, and within consumer, baijiu is the backbone.
+
+![CSI Liquor Index (399997.SZ)](/charts/csi-liquor-2022-01-25.png "CSI Liquor Index (399997.SZ) · 2015–2022")
+
+![CSI Health Care Index (399933.SZ)](/charts/csi-healthcare-2022-01-25.png "CSI Health Care Index (399933.SZ) · 2009–2022")
+
+### Watch list
+
+| Index | Year to date |
+| :--- | ---: |
+| NDX · Nasdaq 100 | −11.09% |
+| 399997.SZ · CSI Liquor | −8.81% |
+| 399933.SZ · CSI Health Care | −12.29% |
+
+*Note: the CSI Health Care and CSI Medical indices are constructed differently; [CSI Medical is more focused on healthcare services](https://finance.sina.com.cn/money/fund/jjxylc/2019-12-30/doc-iihnzhfz9196077.shtml).*
+
+---
+
+# The Fed Put and the FSDC Put
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/essays/fed-put-and-the-fsdc-put
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/essays/fed-put-and-the-fsdc-put.md
+- Published: 2022-03-17
+- Topics: investment
+- Summary: From QE infinity in 2020 to a policy put from Beijing in March 2022: two very different backstops.
+
+## March 2020
+
+What broke the market: COVID-19 became a pandemic in the United States, and US stocks hit circuit breakers four times.
+
+### FED Put: QE infinity
+
+- **March 3** — The Fed cut rates by 50bp to 1.00–1.25%.
+- **March 12** — The New York Fed announced at least $1.22 trillion of asset purchases.
+- **March 15** — The Fed made another emergency cut, taking rates to 0–0.25%, and launched a $700 billion quantitative-easing programme.
+- **March 20** — The Fed, together with the Bank of Canada, the Bank of England, the Bank of Japan, the ECB and the Swiss National Bank, announced coordinated action to strengthen swap lines and add liquidity.
+- **March 23** — The Fed announced open-ended QE: open-ended asset purchases of $75 billion of Treasuries and $50 billion of agency mortgage-backed securities every day that week, a larger money-market liquidity facility, two new facilities for corporate credit, and the forthcoming Main Street Lending Program for small and medium-sized businesses. To support market functioning and the transmission of monetary policy, it would buy Treasuries and agency MBS in unlimited amounts as needed.
+
+→ **The market bottomed on March 23, 2020.**
+
+## March 2022
+
+What broke the Chinese market:
+
+- **Delisting risk for China ADRs** — regulatory uncertainty inside and outside China intensified. The US Securities and Exchange Commission, for example, put five Chinese companies on its provisional list under the Holding Foreign Companies Accountable Act.
+- **Weak economic data** — China’s economy was already soft, and Omicron lockdowns shut down major mainland cities.
+- **Russia and Ukraine** — the war kept escalating, feeding risk aversion and stagflation fears.
+- **Forced selling by emerging-market funds** — some funds may have sold relatively liquid Chinese assets after Russian holdings became impossible to trade.
+- **The Hong Kong outbreak** — the outbreak weighed on activity and sentiment; a low vaccination rate was also producing a high mortality rate.
+
+### The “Financial Affairs Committee put”
+
+> **March 16, 2022, 13:25 — Liu He chairs a State Council Financial Stability and Development Committee meeting on the current situation**
+>
+> On the macroeconomy: implement the decisions of the Central Committee, genuinely revive the economy in the first quarter, let monetary policy respond proactively, and keep growth in new loans appropriate.
+>
+> On property developers: promptly study and propose effective measures to prevent and resolve risks, and put forward supporting measures for the transition to a new development model.
+>
+> On China ADRs: regulators in China and the United States have maintained good communication, made positive progress, and are working towards a concrete cooperation plan. The Chinese government continues to support all kinds of enterprises listing overseas.
+>
+> On platform-economy governance: departments should improve the existing plans in a market-oriented, law-based and international manner, seek progress while maintaining stability, and complete the rectification of large platform companies properly and expeditiously through rules that are transparent and predictable. Both red lights and green lights must be set, to promote the sound and healthy development of the platform economy and improve its international competitiveness.
+>
+> On the stability of Hong Kong’s financial market: regulators in the mainland and Hong Kong should strengthen communication and coordination.
+
+→ The market rallied sharply on the news. Major indices surged and China ADRs soared.
+
+---
+
+# The Keyword Is WTI
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/essays/the-keyword-is-wti
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/essays/the-keyword-is-wti.md
+- Published: 2022-06-01
+- Topics: investment
+- Summary: If the recession arrives, oil will speak first. Three paths, three Nasdaq targets.
+
+## What happens if the recession I expect does arrive?
+
+The Fed has turned dovish and the market has scaled back expectations for a September hike; the ECB, meanwhile, is expected to lift rates in July. The bottom for A-shares stands at April 27, the liquor index bottomed on March 28, and the US equity low was on May 20. My read is that US equities are still in the second rally of a bear market. The real question: what happens when a recession that I expect does arrive?
+
+Demand falls sharply. Commodity prices collapse, oil in particular.
+
+The market currently expects 50bp hikes at both the June 15 and July 27 FOMC meetings. That would put the federal funds rate at 1.75–2% by August 2022, alongside accelerating QT — which starts today.
+
+The Fed has so far raised rates by only 75bp. Over the same period the S&P 500 has fallen about 20% and the Nasdaq roughly 30% — yet oil is still \$117 a barrel and Bitcoin is $32K. The bubble is far from broken.
+
+Liquidity is being withdrawn; real rates are rising. The market will feel the pain.
+
+There are many cross-currents. The war in Ukraine and the sanctions that followed are pushing oil higher. The euro area, the UK, the US, Canada and New Zealand are all stuck with inflation; emerging economies such as Sri Lanka are sliding into debt crises because the Fed is raising rates. In China, lockdowns have produced a deep growth scare, on top of the property-sector restrictions introduced last year. The government is trying to stimulate but I do not think it is doing enough — and with the West tightening, the PBOC has little ammunition left. Fiscal policy has to do the work.
+
+## Prediction
+
+1. **Scenario 1 (most likely, in my view)** — oil and US equities crash in August–September; the Fed does not hike in September, stops QT before December, and restarts QE in 2023. → Nasdaq 100 target: 8,000.
+2. **Scenario 2** — inflation in Europe and the US stays hot; the Fed is forced to keep hiking in September until demand is destroyed. → Nasdaq 100 target: 6,000.
+3. **Scenario 3 (least likely, in my view)** — a soft landing. US equities stop falling, inflation grinds lower, and the Fed stops hiking in September while maintaining the pace of QT.
+
+## When is the buying opportunity?
+
+It is hard to say. The one thing I am fairly sure of is that, from today’s levels, the lowest point will not arrive before June or July. If forced to guess a date, I would say around September, or between December and March next year.
+
+---
+
+# Maybe the Top of a BMR
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/essays/maybe-the-top-of-a-bmr
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/essays/maybe-the-top-of-a-bmr.md
+- Published: 2022-08-12
+- Topics: investment
+- Summary: As the market celebrated peak inflation, the Nasdaq was already up more than 20% from its low. The tightest liquidity was still ahead.
+
+*BMR — Bear Market Rally*
+
+## Equities
+
+In China, the market bottomed on April 27 and rallied to a high on July 5: the CSI 300 fell to 3,757.09 on April 27 and reached 4,530.32 on July 5, **+20.58%**.
+
+In the US, the Nasdaq has bounced more than 20% from its June 16 low: the Nasdaq 100 fell to 11,037.24 on June 16 and reached 13,555.02 on August 11, **+22.81%**.
+
+US stocks surged after the August 10 inflation print came in at 8.5% against 8.7% expected. The idea that inflation had peaked became the market’s mainstream view.
+
+## Commodities
+
+WTI crude peaked at $123.68 on June 14 and fell to $87.01 by August 5: **−29.65%**.
+
+## Around the world
+
+| Central bank | Policy rate |
+| :--- | ---: |
+| Fed | 2.33% |
+| ECB | 0.5% |
+| BOE | 1.75% |
+
+## United States
+
+Effective Federal Funds Rate: **2.33%**.
+
+![FedWatch meeting probabilities, August 12, 2022](/charts/fed-probabilities-2022-08-12.png "FedWatch · implied probabilities for the federal funds target rate after each FOMC meeting · August 12, 2022")
+
+On current market pricing, the Fed’s hiking cycle peaks in December at 3.5–3.75%. Under the Fed’s balance-sheet plan, the pace of runoff reaches its maximum from September.
+
+## Euro area
+
+“The Euro zone is going into recession.” Yet the market expects the ECB’s September 8 meeting to raise rates by 25bp to 0.75%.
+
+## United Kingdom
+
+According to new BOE projections, CPI inflation is expected to rise to 13.3% in October, and to remain at very elevated levels throughout much of 2023, before falling to the 2% target two years ahead. Looking at growth, the United Kingdom is now projected to enter a recession in the fourth quarter which would last for five quarters.
+
+## My view
+
+Let the bullets fly a little longer. We are still some way from the tightest point in global liquidity. I think the rallies in both A-shares and US equities in recent months are bear-market rallies.
+
+---
+
+# 2023 Market Review
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/essays/2023-market-review
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/essays/2023-market-review.md
+- Published: 2023-12-31
+- Topics: investment
+- Summary: The 2023 consensus was interrupted by Silicon Valley Bank: no US recession, no Chinese recovery. Where I stand on US equities and Chinese property for 2024.
+
+## The 2023 script ended in March
+
+At the end of 2022, the consensus for 2023 was a Chinese recovery and a US recession. That script ended abruptly in March, after Silicon Valley Bank: the Fed stepped in quickly and extinguished the recession; the US economy kept growing strongly, while China’s property market stayed weak and China fell into what is effectively a deflationary recession. The CSI 300 fell for the first time in three consecutive years. US equities, meanwhile, had an excellent year on strong earnings and the AI theme.
+
+## US equities in 2024
+
+If unemployment still does not rise and earnings remain strong after ON RRP and the so-called excess savings are exhausted, US equities can keep their upward trend and make new highs. If unemployment starts to rise persistently instead, the Treasury yield curve will exit its inversion and we enter a recession.
+
+## China in 2024
+
+The government still does not take the property downturn seriously enough. I expect real estate to fall another 10% in 2024. Small rate cuts and relaxed purchase limits in second-tier cities are “adding oil” tactics; they cannot reverse the trend. Policies such as “recognise the house, not the loan” and lower down payments simply hope households will take on more leverage and carry the market. Judging by the experience of exiting zero-COVID, the habit is to turn completely once the data can no longer hold the line. When GDP and other macro data stop supporting the economy, expect large rate cuts, a sweeping relaxation of purchase limits in first-tier cities, and a large Pledged Supplementary Lending (PSL) programme. For A-shares, however, I cannot make a call.
+
+## The biggest lesson
+
+I was completely wrong about US equities. I was right about the A-share bear market, but A-shares are simply too hard to make money in: the market makers, large shareholders and the exchange are three sickles. Trading a pile of junk companies, even at a very low entry point, you can still get buried. US equities are the light of humanity.
+
+In the future, US equities should be the base position — S&P healthcare, US consumer and Nasdaq products.
+
+---
+
+# This Is Not 2000
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/essays/this-is-not-2000
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/essays/this-is-not-2000.md
+- Published: 2024-08-15
+- Topics: investment
+- Summary: QE, buybacks and a resilient economy: why today’s tech rally is not the dot-com bubble.
+
+What explains the long US equity bull market since 2009 — and the birth of Bitcoin? In my view, it is the Fed’s QE, which gave the central bank an unprecedented ability to support the economy. The cost was the credibility of the dollar.
+
+And what explains the bull market in US equities — especially technology — since 2020, or more precisely since 2022?
+
+- The Fed’s unlimited QE in response to COVID-19 in 2020;
+- Aggressive buybacks by US companies;
+- A resilient US economy, growing steadily with low household leverage.
+
+The collapse of the 2000 tech bubble is not comparable to today. In my view, technology stocks would need to rise several tens of percent more before their froth matches 2000.
+
+---
+
+# The Giants of US ETF Issuers
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/essays/us-etf-issuers
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/essays/us-etf-issuers.md
+- Published: 2024-08-20
+- Topics: investment
+- Summary: BlackRock, Vanguard, State Street, Schwab, Invesco and Fidelity — the issuers behind America’s largest ETFs, and the products that define them.
+
+The notes below are grouped by issuer. Fees and assets are the figures recorded in the original; a dash means the figure was not given. iShares is BlackRock’s ETF brand, and SPDR belongs to State Street.
+
+## BlackRock · iShares
+
+| Ticker | Exposure | Fee | Assets |
+| :--- | :--- | ---: | ---: |
+| IVV | S&P 500 | 0.03% | $508.9bn |
+| IWM | Russell 2000 | 0.19% | — |
+| IYH | Health Care | 0.40% | — |
+| TLT | Long-term Treasuries | — | — |
+
+## Vanguard
+
+| Ticker | Exposure | Fee | Assets |
+| :--- | :--- | ---: | ---: |
+| VOO | S&P 500 | 0.03% | $496.6bn |
+| VTI | Total US stock market | — | $421.0bn |
+| VUG | Growth | 0.04% | — |
+| VTV | Value | 0.04% | — |
+| VGT | Information Technology | 0.10% | — |
+
+## State Street · SPDR
+
+SPDR splits the S&P 500 into eleven sector ETFs. The best-known include:
+
+| Ticker | Exposure | Fee | Assets |
+| :--- | :--- | ---: | ---: |
+| SPY | S&P 500 | 0.09% | $560.0bn |
+| GLD | Gold | — | — |
+| XLK | Technology | 0.09% | — |
+| XLC | Communication Services | — | — |
+| XLY | Consumer Discretionary | — | — |
+| XLP | Consumer Staples | — | — |
+| XLV | Health Care | — | — |
+
+## Charles Schwab
+
+| Ticker | Exposure | Fee | Assets |
+| :--- | :--- | ---: | ---: |
+| SCHD | Dividend equity | 0.06% | — |
+
+## Invesco
+
+| Ticker | Exposure | Fee | Assets |
+| :--- | :--- | ---: | ---: |
+| QQQ | Nasdaq | 0.20% | $285.6bn |
+
+## Fidelity
+
+| Ticker | Exposure | Fee | Assets |
+| :--- | :--- | ---: | ---: |
+| FTEC | Information Technology | — | — |
+
+---
+
+# 2024 Market Review
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/essays/2024-market-review
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/essays/2024-market-review.md
+- Published: 2024-12-31
+- Topics: investment
+- Summary: Two A-share crashes, a forceful policy response, and a US bull market that would not quit. My 2024 review and 2025 targets.
+
+## 2024 in review
+
+One-line summary: after two crashes, policy set the A-share market alight; the US bull market carried on.
+
+Year-end levels: CSI Free Float Index 5,042.39 (+7.69%); S&P 500 5,881.62 (+23.31%).
+
+A-shares suffered a broad crash in early February. Mass purchases by the national team and a change of leadership at the CSRC lifted the market into March, after which it ground lower until September. In late September, a window of large policy support triggered an epic melt-up — and a trap for late buyers. The market staggered through the rest of 2024.
+
+The defining feature of US markets in 2024 was that the economy stood rock-solid and the bull market kept going. Bitcoin crossed $100,000. Nvidia briefly became the most valuable company. After Trump’s election win, Tesla became the flagship MAGA stock and surged. The Nasdaq crossed 20,000, the Dow touched 45,000, and the S&P 500 briefly rose above 6,000.
+
+On my own trading: after cutting A-share losses in March, I rotated into US equities. I am now all-in on the US. That move rescued my net worth, and I will never again touch anything China-related.
+
+## 2025 outlook
+
+China is in deep trouble: property keeps sliding, exports are under extreme pressure, and the RMB is drifting toward 7.5. The US economy should keep growing steadily and US equities should keep rising.
+
+My guesses for 2025 year-end levels: CSI Free Float Index 4,200; S&P 500 7,000.
+
+---
+
+# 2022 Bear Market Review
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/essays/2022-bear-market-review
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/essays/2022-bear-market-review.md
+- Published: 2025-02-23
+- Topics: investment
+- Summary: What the 2022 bear market taught me: companies with animal spirits come back from the rubble — and next time I plan to meet them with leveraged ETFs.
+
+> Never miss a bear market!
+>
+> ETFs save the world!
+
+The 2022 bear market arrived with the inflation wave that began in late 2021; at bottom, it was a pandemic shock. Supply-chain disruption plus the helicopter money from developed-market central banks in 2020–2021 produced the worst inflation in 40 years. In the first quarter of 2022, the US economy unexpectedly weakened and Russia invaded Ukraine; the stagflation narrative took hold.
+
+I thought then that this was the first year of the US equity bubble deflating. I never imagined that US equities would rebound strongly the very next year — or that the rebound would be so breathtaking. Even the Silicon Valley Bank crisis in March 2023 was quickly extinguished by the Fed.
+
+## Animal spirits
+
+There are companies that embody the animal spirits of US equities. The word for them is resilient: even when their share prices make them look close to bankruptcy, they will come back strongly and prove the doubters wrong.
+
+There are also national-cornerstone companies I have not listed, including JPM, GS, WMT, COST and MCD.
+
+During the 2022 bear market, the two companies I understood least were META and NFLX. One ran an old-fashioned social app and looked like it was being destroyed by TikTok. The other sold streaming subscriptions around the world and did not look particularly profitable. Yet those are exactly the two that embarrassed me most. They, too, are “animal spirits” stocks certified by a bear market.
+
+As a partial industry insider, I should have gone all-in on NVDA the day ChatGPT launched. At the time, I simply did not have that understanding.
+
+What should one buy during the next US bear market? **Leveraged long ETFs** — TQQQ, NVDL, TSLL, FBL and the like.
+
+## Companies certified by the bear market
+
+TSLA, NVDA, NFLX, META, BRK.A, AVGO — you need to look at these great companies on a log chart:
+
+- 2013–2015 and 2019–2021 were TSLA’s main advance;
+- NVDA and NFLX have been on a tear since 2013; 2022 was the one good mid-course entry point;
+- META offered only two crisis entry points: its IPO and 2022;
+- AVGO has had no major setback since listing — it has simply gone straight up.
+
+I believe that, as technology develops, new giants like TSLA and NVDA will emerge and join the MEGA ranks. Those opportunities need to be seized. Before 2024 I had no US brokerage account; in the A-share mire there was no hope. Now I believe I can capture them.
+
+## Stock notes
+
+- **Wide moat, global-market cornerstone, rarely falls hard**: AAPL, MSFT
+- **AI stars, backbone of the AI era**: NVDA, AVGO
+- **Advertising toll roads**: GOOGL, META
+- **Beyond traditional P/E, fond of a good story**: AMZN, TSLA
+- **Weight-loss drugs**: LLY, NVO
+- **US cornerstones**: BRK.A, JPM, GS, WMT, MCD, KO
+
+---
+
+# After the Capitulation
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/essays/after-the-capitulation
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/essays/after-the-capitulation.md
+- Published: 2025-04-06
+- Topics: investment
+- Summary: Another capitulation for the history books, after 1987, 2008 and 2020. After a fall this violent, at least one sharp rally should follow.
+
+April 3–4 was a historic capitulation. The last three comparable episodes were October 1987, November 2008 and March 2020.
+
+Big falls and big rallies travel together. I expect at least one violent rally day next week after a sell-off of this scale: the market cannot keep falling at a 90-degree angle.
+
+---
+
+# My Two Baseline Investment Principles
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/essays/two-investment-principles
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/essays/two-investment-principles.md
+- Published: 2026-01-08
+- Topics: investment
+- Summary: Buy mean reversion in a panic, back animal spirits in adversity: the two ideas I measure every trade against — and the companies that qualify.
+
+## Theory I / Panic Mean Reversion
+
+*Even the fiercest storms eventually pass.*
+
+Extreme panic can drive high-quality assets below intrinsic value. Forced liquidation, indiscriminate selling and excessive pessimism may create opportunities for contrarian investors. A surge in volatility, collapsing sentiment and oversold indicators can signal a temporary dislocation. The objective is to capture the asymmetric upside of an eventual recovery through qualifying long-dated Nasdaq index calls. Recovery is never assured, and option premiums can be lost in full.
+
+## Theory II / Animal Spirits
+
+*Never underestimate the relentless ambition of great businesses.*
+
+Great companies strive to innovate, expand earnings and create shareholder value. When durable competitive advantages remain intact, adversity and valuation compression may offer opportunities to acquire exceptional businesses at distressed prices. Innovation, earnings growth and compounding can create wealth over time, although neither a recovery nor continued advantage is guaranteed.
+
+## Approved companies
+
+| Ticker | Company |
+| :--- | :--- |
+| NVDA | NVIDIA |
+| GOOG | Alphabet |
+| AMZN | Amazon |
+| MSFT | Microsoft |
+| META | Meta Platforms |
+| AAPL | Apple |
+| LLY | Eli Lilly |
+| BRK.B | Berkshire Hathaway |
+| AVGO | Broadcom |
+| TSM | Taiwan Semiconductor Manufacturing |
+| AMD | Advanced Micro Devices |
+
+---
+
+# November 5, 2026 — The Great AI Stock Massacre
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/essays/the-great-ai-stock-massacre
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/essays/the-great-ai-stock-massacre.md
+- Published: 2026-11-07
+- Topics: investment
+- Summary: The Nasdaq fell more than 5%, the SOX lost 12.2%, and roughly $2 trillion of market value evaporated in a day. Why the AI trade suddenly cracked.
+
+On November 5, 2026, Wall Street suffered one of the most devastating single-day selloffs in technology stocks since the COVID-19 crash of March 2020. Panic selling swept across AI, semiconductor and mega-cap technology stocks.
+
+## The damage
+
+| Asset | Move |
+| :--- | ---: |
+| Nasdaq Composite | −5.52% |
+| Nasdaq-100 | −6.4% |
+| S&P 500 | −4.36% |
+| Dow Jones | −3.44% |
+| Philadelphia Semiconductor Index (SOX) | −12.2% |
+| Nvidia | −9.3% |
+| AMD | −17.3% |
+| Micron | −17.5% |
+
+## What triggered the crash
+
+Democrats’ sweeping midterm election victories raised fears of tighter restrictions on AI data-center expansion. Disappointing semiconductor earnings intensified concerns about the sustainability of the AI investment boom.
+
+## Why the selloff was so violent
+
+Crowded AI positioning, stretched valuations, aggressive institutional selling and widespread risk reduction amplified the collapse. As heavily owned semiconductor stocks plunged, selling pressure spread across the broader market and triggered a massive liquidation of technology exposure.
+
+The Nasdaq entered correction territory, and roughly $2 trillion of market value vanished in a single session. Semiconductor stocks suffered their second-largest daily percentage decline on record.
+
+> November 5, 2026 — the day the AI trade cracked, the selling became relentless, and fear took control of Wall Street.
+>
+> The music stopped. The party ended. The bulls were slaughtered.
+
+---
+
+# Either Everyone Is Wrong, or This Is the Buy
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/essays/either-everyone-is-wrong
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/essays/either-everyone-is-wrong.md
+- Published: 2026-11-11
+- Topics: investment
+- Summary: Nvidia is trading as if it goes bankrupt tomorrow. Either the entire AI industry and its governments are wrong — or this is the buy of the cycle.
+
+Nvidia — the greatest company in human history — is trading as if it will go bankrupt tomorrow.
+
+It really is that simple.
+
+Either Google, Microsoft, Amazon, Meta, Nvidia and the entire semiconductor industry are catastrophically wrong about AI, and the governments of the United States, South Korea, Taiwan and Japan have all completely lost their minds...
+
+Or this is one of the greatest buying opportunities in the entire secular AI bull market — much bigger than the April 2025 Liberation Day lows.
+
+---
+
+# The AI Bear Case
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/essays/the-ai-bear-case
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/essays/the-ai-bear-case.md
+- Published: 2026-11-21
+- Topics: investment
+- Summary: From geopolitics and the memory supercycle to Jensen Huang’s resignation: eight reasons the AI trade came under siege between October 6 and November 21.
+
+*October 6 – November 21, 2026*
+
+### 1. Geopolitical shock — $CRWV
+
+Prolonged Iran conflict → elevated oil prices → sticky inflation → hawkish Fed → higher financing costs → neocloud valuation compression.
+
+### 2. Memory supercycle under threat — $MU, $SNDK, SK Hynix, Samsung
+
+China’s CXMT breakthroughs → intensifying competition → oversupply fears → pricing pressure → margin compression → memory stocks sell off.
+
+### 3. Earnings disappointments — $GOOG, $INTC
+
+Earnings misses → negative revisions → weakening AI confidence → multiple compression → second wave of selling.
+
+### 4. Democratic midterm sweep — AI sector
+
+Democratic gains → potential AI restrictions and data-center moratoriums → regulatory uncertainty → infrastructure spending at risk → sector-wide derating.
+
+### 5. Nvidia national security scandal — $NVDA
+
+Alleged foreign intelligence operation targeting Jensen Huang → independent board investigation → export-control scrutiny → national security concerns → governance risk premium.
+
+### 6. AI capex and ROI concerns — $MSFT, $GOOG, $AMZN, $META
+
+Record AI spending → uncertain monetization → free-cash-flow pressure → potential capex slowdown → AI supply-chain repricing.
+
+### 7. Forced deleveraging — $QQQ, $SOXX, $TQQQ
+
+Crowded AI longs → volatility spike → CTA and vol-control selling → negative-gamma hedging → forced liquidation → self-reinforcing selloff.
+
+### 8. Jensen Huang’s resignation — the entire AI ecosystem
+
+Founder-CEO departure → leadership vacuum → succession uncertainty → strategic execution risk → potential disruption to the AI investment cycle → systemic confidence shock across the entire AI ecosystem.
+
+---
+
+# Tenfold, Maybe Twenty
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/essays/tenfold-maybe-twenty
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/essays/tenfold-maybe-twenty.md
+- Published: 2026-11-22
+- Topics: investment
+- Summary: Falls and rallies travel together. I said the same last April — and this time, any long position placed here could return 10x, maybe 20x, in a year.
+
+Big falls and big rallies travel together. I expect at least one violent rally day next week after this epic decline: the market cannot keep falling at a 90-degree angle.
+
+(I said the same thing last April, on Liberation Day. It is the first of my two laws of US equities.)
+
+Call me crazy, but I do think any long position put on here could easily return 10x — or even 20x — in a year.
+
+---
