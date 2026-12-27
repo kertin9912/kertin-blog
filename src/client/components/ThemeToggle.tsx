@@ -3,7 +3,7 @@ import { useState } from 'react';
 import { getCopy } from '../lib/i18n';
 import type { Locale } from '../lib/locale';
 
-const THEME_KEY = 'kertin-notes:theme';
+const THEME_KEY = 'kertin-blog:theme';
 
 type Theme = 'light' | 'dark';
 

@@ -1,7 +1,7 @@
 export type Locale = 'en' | 'zh';
 
 export const HTML_LANG: Record<Locale, string> = { en: 'en', zh: 'zh-CN' };
-export const LOCALE_STORAGE_KEY = 'kertin-notes:locale';
+export const LOCALE_STORAGE_KEY = 'kertin-blog:locale';
 
 export function otherLocale(locale: Locale): Locale {
 	return locale === 'en' ? 'zh' : 'en';

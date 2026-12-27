@@ -1,6 +1,6 @@
 import type { Locale } from './locale';
 
-export type PageName = 'home' | 'essay' | 'about' | 'not-found';
+export type PageName = 'home' | 'essay' | 'not-found';
 
 export type Route = {
 	locale: Locale;
@@ -16,7 +16,6 @@ export function parseRoute(pathname: string): Route {
 		parts.shift();
 	}
 	if (parts.length === 0) return { locale, page: 'home' };
-	if (parts.length === 1 && parts[0] === 'about') return { locale, page: 'about' };
 	if (parts.length === 2 && parts[0] === 'essays' && parts[1]) {
 		let slug = parts[1];
 		try {
@@ -32,7 +31,6 @@ export function parseRoute(pathname: string): Route {
 export function routePath(locale: Locale, page: PageName, slug?: string): string {
 	const prefix = locale === 'en' ? '/en' : '';
 	if (page === 'home') return prefix || '/';
-	if (page === 'about') return `${prefix}/about`;
 	if (page === 'essay' && slug) return `${prefix}/essays/${encodeURIComponent(slug)}`;
 	return `${prefix}/404`;
 }
@@ -44,8 +42,4 @@ export function localizedRoute(route: Route, locale: Locale): string {
 export function pathWithStoredLocale(pathname: string, stored: Locale | null): string {
 	if (stored === 'en' && pathname === '/') return '/en';
 	return pathname;
-}
-
-export function sectionHref(locale: Locale, section: 'letters' | 'series'): string {
-	return `${routePath(locale, 'home')}#${section}`;
 }

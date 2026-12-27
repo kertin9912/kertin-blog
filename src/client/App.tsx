@@ -2,10 +2,10 @@ import { useEffect } from 'react';
 import SiteFooter from './components/SiteFooter';
 import SiteHeader from './components/SiteHeader';
 import { findEssay } from './content';
+import { latestArchiveYear, selectedArchiveYear } from './lib/archive';
 import { getCopy } from './lib/i18n';
 import { rememberLocale } from './lib/locale';
 import { parseRoute } from './lib/routes';
-import AboutPage from './pages/AboutPage';
 import EssayPage from './pages/EssayPage';
 import HomePage from './pages/HomePage';
 import NotFoundPage from './pages/NotFoundPage';
@@ -31,18 +31,17 @@ export default function App() {
 	const { locale } = route;
 	const c = getCopy(locale);
 	const essay = route.page === 'essay' && route.slug ? findEssay(route.slug) : undefined;
+	const search = route.page === 'home' ? window.location.search : '';
+	const year = route.page === 'home' ? selectedArchiveYear(search) : latestArchiveYear();
 
 	useEffect(() => {
 		document.documentElement.lang = c.htmlLang;
 		document.title = essay
 			? `${essay.title[locale]} — ${c.brand}`
-			: route.page === 'about'
-				? `${c.nav.about} — ${c.brand}`
-				: route.page === 'not-found'
-					? `404 — ${c.brand}`
-					: c.brand;
-		const description = essay?.summary[locale]
-			?? (route.page === 'about' ? c.about.paragraphs[0] : route.page === 'not-found' ? c.notFound.body : c.hero.lede);
+			: route.page === 'not-found'
+				? `404 — ${c.brand}`
+				: c.brand;
+		const description = essay?.summary[locale] ?? (route.page === 'not-found' ? c.notFound.body : c.archive.description);
 		setMeta('meta[name="description"]', description);
 		setMeta('meta[property="og:title"]', document.title);
 		setMeta('meta[property="og:description"]', description);
@@ -51,17 +50,15 @@ export default function App() {
 	}, [locale, route.page, essay, c]);
 
 	const page = route.page === 'home'
-		? <HomePage locale={locale} />
-		: route.page === 'about'
-			? <AboutPage locale={locale} />
-			: essay
-				? <EssayPage locale={locale} slug={essay.slug} />
-				: <NotFoundPage locale={locale} />;
+		? <HomePage locale={locale} year={year} />
+		: essay
+			? <EssayPage locale={locale} slug={essay.slug} />
+			: <NotFoundPage locale={locale} />;
 
 	return (
 		<div className="site-shell">
 			<a className="skip-link" href="#main">{locale === 'zh' ? '跳到正文' : 'Skip to content'}</a>
-			<SiteHeader locale={locale} route={route} />
+			<SiteHeader locale={locale} route={route} search={search} />
 			{page}
 			<SiteFooter locale={locale} />
 		</div>

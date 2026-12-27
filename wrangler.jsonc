@@ -1,6 +1,6 @@
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
-	"name": "kertin-investment-notes",
+	"name": "kertin-blog",
 	"main": "src/server/index.ts",
 	"compatibility_date": "2026-08-18",
 	"assets": {

@@ -35,3 +35,8 @@ export function dateParts(isoDate: string, locale: Locale) {
 export function readingLabel(minutes: number, locale: Locale) {
 	return locale === 'zh' ? `${minutes} 分钟` : `${minutes} min read`;
 }
+
+export function postCountLabel(count: number, locale: Locale) {
+	if (locale === 'zh') return `${count} 篇`;
+	return `${count} ${count === 1 ? 'post' : 'posts'}`;
+}

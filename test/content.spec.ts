@@ -1,12 +1,10 @@
 import { describe, expect, it } from 'vitest';
-import { essayNeighbours, essays, findEssay, series } from '../src/client/content';
+import { essayNeighbours, essays, findEssay } from '../src/client/content';
 
-describe('Long View content', () => {
+describe("kertin's blog content", () => {
 	it('publishes the four 2022 letters in chronological order', () => {
 		expect(essays.map((essay) => essay.slug)).toEqual(['before-the-storm', 'fed-put-and-the-fsdc-put', 'the-keyword-is-wti', 'maybe-the-top-of-a-bmr']);
 		expect(essays.map((essay) => essay.date)).toEqual(['2022-01-25', '2022-03-17', '2022-06-01', '2022-08-12']);
-		expect(series.title.zh).toBe('2022 · 熊市来信');
-		expect(series.number).toBe('01');
 	});
 
 	it('has complete, non-empty copy in both languages', () => {

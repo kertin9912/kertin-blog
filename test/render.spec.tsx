@@ -1,46 +1,61 @@
 import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, expect, it } from 'vitest';
-import AboutPage from '../src/client/pages/AboutPage';
+import SiteHeader from '../src/client/components/SiteHeader';
 import EssayPage from '../src/client/pages/EssayPage';
 import HomePage from '../src/client/pages/HomePage';
 
-describe('Long View pages', () => {
-	it('renders the Chinese home page with the series and every letter', () => {
-		const html = renderToStaticMarkup(<HomePage locale="zh" />);
-		expect(html).toContain('把判断，');
-		expect(html).toContain('写在结果之前。');
-		expect(html).toContain('2022 · 熊市来信');
+describe("kertin's blog pages", () => {
+	it('renders a bare year archive instead of a marketing hero', () => {
+		const html = renderToStaticMarkup(<HomePage locale="zh" year={2022} />);
+		expect(html).toContain('<h1>文章</h1>');
+		expect(html).toContain('4 篇');
+		expect(html).toContain('aria-current="page"');
 		expect(html).toContain('山雨欲来风满楼');
 		expect(html).toContain('Fed Put 与“金委会看跌期权”保护');
 		expect(html).toContain('关键词是 WTI');
 		expect(html).toContain('也许，这只是熊市反弹的顶部');
 		expect(html).toContain('/essays/before-the-storm');
+		expect(html).not.toContain('把判断');
+		expect(html).not.toContain('投资观点');
 	});
 
-	it('renders the English home page with matching links', () => {
-		const html = renderToStaticMarkup(<HomePage locale="en" />);
-		expect(html).toContain('Write the call,');
-		expect(html).toContain('The 2022 Bear Market Letters');
+	it('renders the English archive and routes to every year', () => {
+		const html = renderToStaticMarkup(<HomePage locale="en" year={2022} />);
+		expect(html).toContain('<h1>Writing</h1>');
 		expect(html).toContain('The Keyword Is WTI');
+		expect(html).toContain('href="/en?year=2022"');
 		expect(html).toContain('href="/en/essays/before-the-storm"');
 	});
 
-	it('renders an article with its chart, rail and next letter', () => {
+	it('shows a quiet empty state for a year without posts', () => {
+		const html = renderToStaticMarkup(<HomePage locale="en" year={2023} />);
+		expect(html).toContain('Nothing here yet.');
+		expect(html).toContain('Choose another year to keep browsing.');
+		expect(html).not.toContain('Before the Storm');
+	});
+
+	it('renders the requested year rather than the default', () => {
+		const html = renderToStaticMarkup(<HomePage locale="en" year={2024} />);
+		expect(html).toContain('<h2 id="year-heading">2024</h2>');
+		expect(html).toContain('0 posts');
+	});
+
+	it('renders an article with its chart, caption and next post', () => {
 		const html = renderToStaticMarkup(<EssayPage locale="zh" slug="before-the-storm" />);
-		expect(html).toContain('第 01 封');
+		expect(html).toContain('山雨欲来风满楼');
+		expect(html).toContain('2022年1月25日');
 		expect(html).toContain('class="article-figure"');
 		expect(html).toContain('/charts/vgt-2022-01-25.png');
 		expect(html).toContain('Vanguard Information Technology Index Fund ETF · 2005–2022');
-		expect(html).toContain('aria-current="page"');
-		expect(html).toContain('下一封');
+		expect(html).toContain('下一篇');
 		expect(html).toContain('/essays/fed-put-and-the-fsdc-put');
+		expect(html).not.toContain('rail-list');
 	});
 
-	it('renders the about page with three principles', () => {
-		const html = renderToStaticMarkup(<AboutPage locale="en" />);
-		expect(html).toContain('Writing is how I refuse to quietly revise the record.');
-		expect(html).toContain('Write before the outcome');
-		expect(html).toContain('Liquidity leads narrative');
-		expect(html).toContain('Let the record show error');
+	it("renders the site chrome with the new brand name", () => {
+		const html = renderToStaticMarkup(<SiteHeader locale="en" route={{ locale: 'en', page: 'home' }} search="?year=2022" />);
+		expect(html).toContain('s blog</a>');
+		expect(html).toContain('href="/en?year=2022"');
+		expect(html).toContain('href="/?year=2022"');
 	});
 });

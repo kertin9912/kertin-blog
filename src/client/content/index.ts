@@ -1,5 +1,4 @@
 import essaysJson from '../../../content/essays.json';
-import seriesJson from '../../../content/series.json';
 import type { Locale } from '../lib/locale';
 import { readingMinutes } from '../lib/reading';
 
@@ -19,17 +18,6 @@ export type Essay = Omit<EssayMeta, 'tags'> & {
 	content: Localized<string>;
 	readingMinutes: Localized<number>;
 };
-
-export type Series = {
-	id: string;
-	number: string;
-	title: Localized<string>;
-	shortTitle: Localized<string>;
-	period: Localized<string>;
-	description: Localized<string>;
-};
-
-export const series = seriesJson as Series;
 
 const bodies = import.meta.glob('../../../content/essays/*.md', {
 	query: '?raw',

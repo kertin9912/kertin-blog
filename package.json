@@ -1,5 +1,5 @@
 {
-	"name": "kertin-investment-notes",
+	"name": "kertin-blog",
 	"version": "1.0.0",
 	"private": true,
 	"type": "module",
@@ -12,17 +12,12 @@
 		"check": "npm run typecheck && npm test && npm run build"
 	},
 	"dependencies": {
-		"@fontsource-variable/geist": "^5.3.0",
-		"@fontsource-variable/newsreader": "^6.0.0",
-		"@fontsource-variable/noto-serif-sc": "^6.0.0",
 		"@stitches/react": "^1.2.8",
 		"hono": "^4.13.2",
 		"lucide-react": "^1.31.0",
 		"react": "^18.3.1",
 		"react-dom": "^18.3.1",
 		"react-markdown": "^10.1.0",
-		"rehype-raw": "^7.0.0",
-		"rehype-sanitize": "^6.0.0",
 		"remark-gfm": "^4.0.1"
 	},
 	"devDependencies": {
