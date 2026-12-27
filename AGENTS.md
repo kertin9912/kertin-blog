@@ -36,7 +36,7 @@ Run `npm run check` after code changes, then review desktop and 390px layouts in
 - When adding a post, add all four Markdown bodies and a JSON entry with all four title/summary/tags sets; keep `order` chronological and sequential (currently 1–18), and add any new year automatically through `archiveYears`.
 - A new topic also requires a label in `src/client/lib/i18n.ts` and an entry in `ESSAY_TOPICS` in `src/client/content/index.ts`.
 - Article Markdown runs `rehypeStockSymbols` (`src/client/lib/stockSymbols.ts`): dollar-prefixed tickers (`$CRWV`, `$MU`, `$SNDK`, `$BRK.B`, …) become `span.stock-symbol` and use the site blue `--accent`; do not highlight inside links, code or preformatted blocks.
-- Do not add a public owner login/publishing system. There is no admin route, auth API, QR enrollment, D1/R2 binding or `.dev.vars` requirement in this project.
+- Do not add a public owner login/publishing system: no admin route, auth API or QR enrollment. The only D1/R2 resources are for Aside-synced articles; the only mutating API is the shared-secret `POST /api/sync/ramblings`. Local dev uses `.dev.vars` with `ASIDE_SYNC_SECRET` only for that API; never commit it.
 - The agent generator also emits four-locale Markdown mirrors, `llms-full-fr.txt`/`llms-full-ja.txt`, four-language `agent-index.json` data, and 76 sitemap URLs (4 home pages + 18 posts × 4 locales). It carries each essay's optional `verdict` into front matter, `llms.txt`, the full-text files and the JSON index. Update generator topic labels alongside i18n labels.
 
 ## Agent-friendly web surface
@@ -49,6 +49,16 @@ Run `npm run check` after code changes, then review desktop and 390px layouts in
 - `public/sitemap.xml`, `public/robots.txt`
 
 `predev`, `pretest` and `prebuild` run the generator. The spec in `test/agent-files.spec.ts` checks that the outputs match the source content. When changing routes or site defaults, also check `index.html`, `src/client/App.tsx` and `src/client/lib/metadata.ts` for canonical URLs, hreflang, Markdown alternates and JSON-LD.
+
+## Aside sync
+
+- Worker bindings: `DB` = D1 `kertin-blog-posts` (migration `0001_synced_ramblings.sql`) and `MEDIA` = R2 `kertin-blog-media`. Required secret: `ASIDE_SYNC_SECRET`, matching Aside's `BLOG_SYNC_SECRET`. The DeepSeek key lives on Aside, never here or in the browser.
+- `POST /api/sync/ramblings` is the only write endpoint and requires a constant-time Bearer token check. It accepts prepared four-language articles (not raw Ramblings) plus base64 image attachments; `src/server/syncedPosts.ts` validates lengths, topics, tags, ISO dates, base64 image signatures, max 20 images, 8 MB each, 30 MB total and 45 MB request body. Never log payloads or the token.
+- Idempotency key is `sourcePostId`: a new source gets a slug from the English title; later syncs preserve the slug and replace body/images. D1 writes happen before old R2 image deletion; a failed DB write deletes newly uploaded objects. Keep these ordering and cleanup rules.
+- Public reads: `GET /api/posts` (no-store, returns static-compatible `Essay[]` DTOs with gallery and readingMinutes) and `GET /media/ramblings/...` (only `ramblings/` prefix, immutable cache, ETag/304). Never expose any other R2 prefix.
+- Client: `useSyncedPosts` fetches only `/api/posts`; `mergeEssayLists` in `src/client/content/index.ts` deduplicates and sorts static + synced posts. Pass `allEssays` into HomePage/EssayPage so filters, infinite scroll, neighbours and pagination include them. Direct dynamic essay URLs show the localized loading state until the API resolves; failures leave the 18 static essays usable.
+- Synced posts use the existing footer/article-record disclosure and `ArticleGallery` for images; they are intentionally absent from static Markdown mirrors and sitemap. `/llms.txt` and `/agent-index.json` link `/api/posts` as their discovery path.
+- Tests: `test/synced-posts.spec.ts` covers validation/date/slug/DTO; `test/render.spec.tsx` and `test/content.spec.ts` cover dynamic merge and gallery rendering. After changing `wrangler.jsonc`, rerun `wrangler types`.
 
 ## Design
 

@@ -1,19 +1,20 @@
 import { ArrowLeft, ArrowRight } from 'lucide-react';
+import ArticleGallery from '../components/ArticleGallery';
 import ArticleMarkdown from '../components/ArticleMarkdown';
 import ReadingProgress from '../components/ReadingProgress';
 import VerdictNote from '../components/VerdictNote';
-import { essayNeighbours, findEssay } from '../content';
+import { essayNeighbours, essays, findEssay, type Essay } from '../content';
 import { formatDate, readingLabel } from '../lib/format';
 import { getCopy } from '../lib/i18n';
 import type { Locale } from '../lib/locale';
 import { routePath } from '../lib/routes';
 import NotFoundPage from './NotFoundPage';
 
-export default function EssayPage({ locale, slug }: { locale: Locale; slug: string }) {
-	const essay = findEssay(slug);
+export default function EssayPage({ locale, slug, allEssays = essays }: { locale: Locale; slug: string; allEssays?: Essay[] }) {
+	const essay = findEssay(slug, allEssays);
 	if (!essay) return <NotFoundPage locale={locale} />;
 	const c = getCopy(locale);
-	const { previous, next } = essayNeighbours(essay);
+	const { previous, next } = essayNeighbours(essay, allEssays);
 
 	return (
 		<>
@@ -32,6 +33,7 @@ export default function EssayPage({ locale, slug }: { locale: Locale; slug: stri
 
 						<div className="article-content">
 							<ArticleMarkdown locale={locale}>{essay.content[locale]}</ArticleMarkdown>
+							<ArticleGallery images={essay.gallery ?? []} locale={locale} title={essay.title[locale]} />
 							<p className="article-record">{c.article.record}</p>
 
 							<nav className="post-nav" aria-label={c.article.morePosts}>

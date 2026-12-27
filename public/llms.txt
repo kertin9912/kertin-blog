@@ -6,7 +6,7 @@ This is an agent-friendly website. Prefer the Markdown files below for reading a
 All posts are coauthored by AI and are personal records, not investment advice.
 
 Default language: English (`/`). Chinese: `/zh`. French: `/fr`. Japanese: `/ja`.
-Every essay has a Markdown mirror at its canonical URL with `.md` appended.
+Every static essay has a Markdown mirror at its canonical URL with `.md` appended. Synced Ramblings and their edits are listed at /api/posts.
 
 ## Agent resources
 
@@ -15,6 +15,7 @@ Every essay has a Markdown mirror at its canonical URL with `.md` appended.
 - [Site (Français)](https://kertin-blog.kkertin1214.workers.dev/fr)
 - [Site (日本語)](https://kertin-blog.kkertin1214.workers.dev/ja)
 - [Agent index (JSON)](https://kertin-blog.kkertin1214.workers.dev/agent-index.json)
+- [Synced posts (JSON)](https://kertin-blog.kkertin1214.workers.dev/api/posts)
 - [Full text — English](https://kertin-blog.kkertin1214.workers.dev/llms-full.txt)
 - [Full text — 中文](https://kertin-blog.kkertin1214.workers.dev/llms-full-zh.txt)
 - [Full text — Français](https://kertin-blog.kkertin1214.workers.dev/llms-full-fr.txt)

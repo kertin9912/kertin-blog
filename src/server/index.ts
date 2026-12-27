@@ -1,8 +1,75 @@
 import { Hono } from 'hono';
+import { listSyncedPosts, parseSyncPost, SyncedPostError, upsertSyncedPost } from './syncedPosts';
 
-const app = new Hono();
+const app = new Hono<{ Bindings: Env }>();
+const MAX_SYNC_REQUEST_BYTES = 45_000_000;
 
-app.get('/api/health', (c) => c.json({ ok: true, service: 'long-view' }));
-app.notFound((c) => c.json({ error: 'Not found' }, 404));
+async function validSyncToken(request: Request, expected: string | undefined) {
+	const value = request.headers.get('Authorization') ?? '';
+	if (!expected || !value.startsWith('Bearer ')) return false;
+	const supplied = value.slice('Bearer '.length).trim();
+	if (supplied.length !== expected.length) return false;
+	let difference = 0;
+	for (let index = 0; index < supplied.length; index += 1) difference |= supplied.charCodeAt(index) ^ expected.charCodeAt(index);
+	return difference === 0;
+}
+
+app.get('/api/health', (c) => c.json({ ok: true, service: 'kertin-blog' }));
+
+app.get('/api/posts', async (c) => {
+	c.header('Cache-Control', 'no-store');
+	try {
+		return c.json({ posts: await listSyncedPosts(c.env.DB) });
+	} catch (error) {
+		console.error(JSON.stringify({ event: 'synced_posts_list_failed', error: String(error) }));
+		return c.json({ error: 'Could not load synced posts.', posts: [] }, 500);
+	}
+});
+
+app.post('/api/sync/ramblings', async (c) => {
+	if (!(await validSyncToken(c.req.raw, c.env.ASIDE_SYNC_SECRET))) return c.json({ error: 'Unauthorized.' }, 401);
+	const length = Number(c.req.header('Content-Length') ?? 0);
+	if (length > MAX_SYNC_REQUEST_BYTES) return c.json({ error: 'This sync request is too large.' }, 413);
+	const raw = await c.req.text();
+	if (raw.length > MAX_SYNC_REQUEST_BYTES) return c.json({ error: 'This sync request is too large.' }, 413);
+	let body: unknown;
+	try {
+		body = JSON.parse(raw);
+	} catch {
+		return c.json({ error: 'The sync request must be valid JSON.' }, 400);
+	}
+	try {
+		const input = parseSyncPost(body);
+		const result = await upsertSyncedPost(c.env, input);
+		const origin = new URL(c.req.url).origin;
+		return c.json({ post: result.post, created: result.created, url: `${origin}/essays/${encodeURIComponent(result.post.slug)}` }, result.created ? 201 : 200);
+	} catch (error) {
+		if (error instanceof SyncedPostError) return c.json({ error: error.message }, error.status);
+		console.error(JSON.stringify({ event: 'rambling_blog_sync_failed', error: String(error) }));
+		return c.json({ error: 'Could not publish this post to the blog.' }, 500);
+	}
+});
+
+app.get('/media/:key{.+}', async (c) => {
+	let key: string;
+	try {
+		key = decodeURIComponent(c.req.param('key'));
+	} catch {
+		return c.json({ error: 'Not found.' }, 404);
+	}
+	if (!key.startsWith('ramblings/')) return c.json({ error: 'Not found.' }, 404);
+	const object = await c.env.MEDIA.get(key);
+	if (!object) return c.json({ error: 'Not found.' }, 404);
+	const headers = new Headers();
+	object.writeHttpMetadata(headers);
+	headers.set('ETag', object.httpEtag);
+	headers.set('Cache-Control', 'public, max-age=31536000, immutable');
+	headers.set('X-Content-Type-Options', 'nosniff');
+	headers.set('Content-Length', String(object.size));
+	if (c.req.header('If-None-Match') === object.httpEtag) return new Response(null, { status: 304, headers });
+	return new Response(object.body, { headers });
+});
+
+app.notFound((c) => c.json({ error: 'Not found.' }, 404));
 
 export default app;

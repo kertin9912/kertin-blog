@@ -4,6 +4,7 @@ import LanguageSwitch from '../src/client/components/LanguageSwitch';
 import SiteFooter from '../src/client/components/SiteFooter';
 import SiteHeader from '../src/client/components/SiteHeader';
 import VerdictNote from '../src/client/components/VerdictNote';
+import { essays, type Essay } from '../src/client/content';
 import EssayPage from '../src/client/pages/EssayPage';
 import HomePage from '../src/client/pages/HomePage';
 
@@ -193,6 +194,29 @@ describe("Kertin's blog pages", () => {
 		const correct = renderToStaticMarkup(<VerdictNote locale="en" verdict="correct" />);
 		expect(correct).toContain('verdict-note verdict-correct');
 		expect(correct).toContain('proven right');
+	});
+
+	it('renders a synced article with its gallery in the archive and on its own page', () => {
+		const remote: Essay = {
+			...essays[0],
+			slug: 'synced-remote-test',
+			date: '2027-01-02',
+			order: 2_000_000_000,
+			title: { en: 'Synced from Aside', zh: '来自 Aside 的同步文章', fr: 'Synchronisé depuis Aside', ja: 'Aside から同期した記事' },
+			gallery: [{ url: '/media/ramblings/test/pixel.png', alt: { en: 'A chart', zh: '图表', fr: 'Un graphique', ja: 'チャート' } }],
+		};
+		const archive = renderToStaticMarkup(<HomePage locale="en" year={2027} allEssays={[...essays, remote]} />);
+		expect(archive).toContain('Synced from Aside');
+		expect(archive).toContain('1 post');
+		expect(archive).toContain('/essays/synced-remote-test');
+
+		const article = renderToStaticMarkup(<EssayPage locale="fr" slug={remote.slug} allEssays={[remote]} />);
+		expect(article).toContain('Synchronisé depuis Aside');
+		expect(article).toContain('class="article-gallery article-gallery-single"');
+		expect(article).toContain('href="/media/ramblings/test/pixel.png"');
+		expect(article).toContain('alt="Un graphique"');
+		expect(article).toContain('aria-label="Galerie d’images"');
+		expect(article).toContain('Voir l’image 1: Un graphique');
 	});
 
 	it("renders the site chrome with the new brand name", () => {

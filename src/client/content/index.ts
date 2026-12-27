@@ -7,6 +7,7 @@ type Localized<T> = Record<Locale, T>;
 export const ESSAY_TOPICS = ['investment', 'ai'] as const;
 export type EssayTopic = (typeof ESSAY_TOPICS)[number];
 export type EssayVerdict = 'correct' | 'wrong';
+export type EssayGalleryImage = { url: string; alt: Localized<string> };
 
 export type EssayMeta = {
 	slug: string;
@@ -23,6 +24,7 @@ export type Essay = Omit<EssayMeta, 'tags'> & {
 	tags: Localized<string[]>;
 	content: Localized<string>;
 	readingMinutes: Localized<number>;
+	gallery?: EssayGalleryImage[];
 };
 
 const bodies = import.meta.glob('../../../content/essays/*.md', {
@@ -50,15 +52,27 @@ export const essays: Essay[] = [...metadata]
 		};
 	});
 
-export function findEssay(slug: string) {
-	return essays.find((essay) => essay.slug === slug);
+export function mergeEssayLists(remote: Essay[] = []): Essay[] {
+	const seen = new Set<string>();
+	return [...essays, ...remote]
+		.filter((essay) => {
+			if (seen.has(essay.slug)) return false;
+			seen.add(essay.slug);
+			return true;
+		})
+		.sort((left, right) => left.date.localeCompare(right.date) || left.order - right.order);
 }
 
-export function essayNeighbours(essay: Essay) {
-	const index = essays.findIndex((entry) => entry.slug === essay.slug);
+export function findEssay(slug: string, source: Essay[] = essays) {
+	return source.find((essay) => essay.slug === slug);
+}
+
+export function essayNeighbours(essay: Essay, source: Essay[] = essays) {
+	const ordered = [...source].sort((left, right) => left.date.localeCompare(right.date) || left.order - right.order);
+	const index = ordered.findIndex((entry) => entry.slug === essay.slug);
 	return {
-		previous: index > 0 ? essays[index - 1] : null,
-		next: index >= 0 && index < essays.length - 1 ? essays[index + 1] : null,
+		previous: index > 0 ? ordered[index - 1] : null,
+		next: index >= 0 && index < ordered.length - 1 ? ordered[index + 1] : null,
 		index,
 	};
 }

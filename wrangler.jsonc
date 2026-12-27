@@ -7,7 +7,24 @@
 		"directory": "./dist/client",
 		"binding": "ASSETS",
 		"not_found_handling": "single-page-application",
-		"run_worker_first": ["/api/*"]
+		"run_worker_first": ["/api/*", "/media/*"]
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "kertin-blog-posts",
+			"database_id": "ceea6554-7b51-4749-a745-fea1350d2470",
+			"migrations_dir": "migrations"
+		}
+	],
+	"r2_buckets": [
+		{
+			"binding": "MEDIA",
+			"bucket_name": "kertin-blog-media"
+		}
+	],
+	"secrets": {
+		"required": ["ASIDE_SYNC_SECRET"]
 	},
 	"observability": {
 		"enabled": true

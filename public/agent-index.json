@@ -45,6 +45,7 @@
       "fr": "https://kertin-blog.kkertin1214.workers.dev/llms-full-fr.txt",
       "ja": "https://kertin-blog.kkertin1214.workers.dev/llms-full-ja.txt"
     },
+    "syncedPosts": "https://kertin-blog.kkertin1214.workers.dev/api/posts",
     "sitemap": "https://kertin-blog.kkertin1214.workers.dev/sitemap.xml"
   },
   "archive": {

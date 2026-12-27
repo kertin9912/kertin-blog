@@ -103,12 +103,13 @@ const llms = [
 	'All posts are coauthored by AI and are personal records, not investment advice.',
 	'',
 	'Default language: English (`/`). Chinese: `/zh`. French: `/fr`. Japanese: `/ja`.',
-	'Every essay has a Markdown mirror at its canonical URL with `.md` appended.',
+	'Every static essay has a Markdown mirror at its canonical URL with `.md` appended. Synced Ramblings and their edits are listed at /api/posts.',
 	'',
 	'## Agent resources',
 	'',
 	...localeCodes.map((code) => `- [Site (${locales[code].label})](${homeUrl(code)})`),
 	`- [Agent index (JSON)](${siteUrl}/agent-index.json)`,
+	`- [Synced posts (JSON)](${siteUrl}/api/posts)`,
 	...localeCodes.map((code) => `- [Full text — ${locales[code].label}](${siteUrl}/${fullTextFiles[code]})`),
 	`- [Sitemap](${siteUrl}/sitemap.xml)`,
 	'- [Source repository](https://github.com/kertin9912/kertin-blog)',
@@ -197,6 +198,7 @@ const agentIndex = {
 	resources: {
 		llms: `${siteUrl}/llms.txt`,
 		fullText: Object.fromEntries(localeCodes.map((code) => [code, `${siteUrl}/${fullTextFiles[code]}`])),
+		syncedPosts: `${siteUrl}/api/posts`,
 		sitemap: `${siteUrl}/sitemap.xml`,
 	},
 	archive: {

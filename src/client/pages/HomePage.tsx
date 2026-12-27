@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { ArrowDown, ArrowUp, ArrowUpRight } from 'lucide-react';
-import { ESSAY_TOPICS, type EssayTopic } from '../content';
+import { ESSAY_TOPICS, essays, type Essay, type EssayTopic } from '../content';
 import VerdictNote from '../components/VerdictNote';
 import { ARCHIVE_PAGE_SIZE, archivePosts, archiveYears, nextArchiveCount, tagHref, yearHref, type SortOrder } from '../lib/archive';
 import { dateParts, postCountLabel, readingLabel } from '../lib/format';
@@ -8,9 +8,9 @@ import { getCopy } from '../lib/i18n';
 import type { Locale } from '../lib/locale';
 import { routePath } from '../lib/routes';
 
-export default function HomePage({ locale, year, tag = null, sort = 'asc' }: { locale: Locale; year: number | null; tag?: EssayTopic | null; sort?: SortOrder }) {
+export default function HomePage({ locale, year, tag = null, sort = 'asc', allEssays = essays }: { locale: Locale; year: number | null; tag?: EssayTopic | null; sort?: SortOrder; allEssays?: Essay[] }) {
 	const c = getCopy(locale);
-	const posts = archivePosts(year, tag, sort);
+	const posts = archivePosts(year, tag, sort, allEssays);
 	const [visibleCount, setVisibleCount] = useState(ARCHIVE_PAGE_SIZE);
 	const loadingRef = useRef(false);
 	const visiblePosts = posts.slice(0, visibleCount);
@@ -36,7 +36,7 @@ export default function HomePage({ locale, year, tag = null, sort = 'asc' }: { l
 		return () => window.removeEventListener('scroll', onScroll);
 	}, [hasMore, posts.length, visibleCount]);
 
-	const years = archiveYears();
+	const years = archiveYears(undefined, allEssays);
 	const heading = year === null ? (tag ? c.archive.tags[tag] : c.archive.allYears) : year;
 	const showYear = year === null;
 	const sortLabel = sort === 'asc' ? c.archive.oldestFirst : c.archive.newestFirst;

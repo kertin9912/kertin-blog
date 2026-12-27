@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { ESSAY_TOPICS, essayNeighbours, essays, findEssay } from '../src/client/content';
+import { ESSAY_TOPICS, essayNeighbours, essays, findEssay, mergeEssayLists, type Essay } from '../src/client/content';
 import { LOCALES } from '../src/client/lib/locale';
 
 describe("Kertin's blog content", () => {
@@ -77,5 +77,24 @@ describe("Kertin's blog content", () => {
 			expect(essay?.content[locale]).toContain('/charts/fed-reverse-repo-2023-11-26.png');
 			expect(essay?.content[locale]).toContain('/charts/excess-savings-2023-11-26.png');
 		}
+	});
+
+	it('merges synced posts without dupes and places them between static neighbours', () => {
+		const remote: Essay = {
+			...essays[0],
+			slug: 'synced-remote-test',
+			date: '2027-01-02',
+			order: 2_000_000_000,
+			title: { ...essays[0].title, en: 'Synced from Aside' },
+			gallery: [{ url: '/media/ramblings/test/pixel.png', alt: { ...essays[0].title } }],
+		};
+		const merged = mergeEssayLists([remote, essays[0], remote]);
+		expect(merged).toHaveLength(19);
+		expect(findEssay('synced-remote-test', merged)).toBe(remote);
+		expect(findEssay('synced-remote-test')).toBeUndefined();
+		expect(merged.some((essay) => essay.slug === 'before-the-storm')).toBe(true);
+		const neighbours = essayNeighbours(remote, merged);
+		expect(neighbours.previous?.slug).toBe('nasdaq-2026-recap');
+		expect(neighbours.next).toBeNull();
 	});
 });

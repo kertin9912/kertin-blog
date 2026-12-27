@@ -27,9 +27,26 @@ Every footer also carries a visible localized **“This is an agent-friendly sit
 - `/llms-full.txt`, `/llms-full-zh.txt`, `/llms-full-fr.txt`, `/llms-full-ja.txt` — complete text in each language;
 - `/agent-index.json` — structured metadata for languages, filters, canonical URLs and all essays;
 - `/essays/:slug.md`, `/zh/essays/:slug.md`, `/fr/essays/:slug.md`, `/ja/essays/:slug.md` — Markdown mirrors with YAML front matter;
+- `/api/posts` — live JSON list of static-compatible articles synced from Aside (including their images and all four locales);
 - `/sitemap.xml` and `/robots.txt` — canonical URLs and discovery hints.
 
 These files are generated from `content/essays.json` and the essay Markdown by `scripts/generate-agent-files.mjs`. Run `npm run agent:generate` after editing content; `predev`, `pretest` and `prebuild` also run it automatically. Do not hand-edit the generated files under `public/`.
+
+## Aside sync
+
+The **Publish to blog** action in the private Aside project calls `POST /api/sync/ramblings` with `Authorization: Bearer $ASIDE_SYNC_SECRET`. Aside has already used DeepSeek to polish/expand the Rambling in its source language and translate it into all four locales; the blog validates the payload and stores the published article in D1 `kertin-blog-posts` (`DB`) with images in R2 `kertin-blog-media` (`MEDIA`). Re-syncing the same `sourcePostId` updates the same slug; old image objects are removed. Only image attachments are copied — PDFs never leave Aside.
+
+The public site reads `GET /api/posts` and merges those articles with the bundled archive in `App.tsx`, so synced posts participate in year/tag filters, sorting, pagination, neighbours, all four language routes and gallery rendering. Their images are served at `/media/ramblings/...`. Synced posts are not added to the static Markdown mirrors or sitemap; the visible footer and `/llms.txt` point agents to `/api/posts`. The original Rambling, tags, mood, reactions, bookmarks and styling stay private in Aside.
+
+Deployment resources and secret:
+
+```sh
+npx wrangler secret put ASIDE_SYNC_SECRET
+npx wrangler d1 migrations apply kertin-blog-posts --remote
+npm run deploy
+```
+
+Set `ASIDE_SYNC_SECRET` to the same value as Aside's `BLOG_SYNC_SECRET`. There is still no login/admin UI: the only mutating API is the shared-secret server-to-server sync endpoint.
 
 ## Content
 
@@ -76,8 +93,11 @@ The interface follows the Apple design reference at `~/Desktop/apple.DESIGN.md`:
 - `src/client/lib/locale.ts` — locale list (en/zh/fr/ja), HTML lang, OG locale and URL prefixes.
 - `src/client/lib/stockSymbols.ts` — `$TICKER` detection and `.stock-symbol` transformation.
 - `src/client/lib/i18n.ts` — four-language interface dictionary and disclosure copy.
+- `src/client/lib/useSyncedPosts.ts` — fetches `/api/posts`; failures leave the static archive usable.
+- `src/client/components/ArticleGallery.tsx` — synced Rambling image gallery.
 - `scripts/generate-agent-files.mjs` — LLM text, Markdown mirrors, JSON index, sitemap and robots generator.
 - `src/client/styles/` — theme tokens and global Stitches styles.
-- `src/server/index.ts` — Hono health route; static assets are served by Cloudflare.
+- `src/server/index.ts` — Hono health, `/api/posts`, shared-secret rambling sync and `/media` routes; static assets are served by Cloudflare.
+- `src/server/syncedPosts.ts` — sync payload validation, slug generation, D1/R2 persistence and public DTOs.
 
 `npm run check` runs typecheck, tests and production build.

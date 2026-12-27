@@ -1,12 +1,13 @@
-import { useEffect } from 'react';
+import { useEffect, useMemo } from 'react';
 import SiteFooter from './components/SiteFooter';
 import SiteHeader from './components/SiteHeader';
-import { findEssay } from './content';
+import { findEssay, mergeEssayLists } from './content';
 import { resolveArchiveState } from './lib/archive';
 import { getCopy } from './lib/i18n';
 import { articleMarkdownUrl, articleStructuredData, SITE_URL } from './lib/metadata';
 import { HTML_LANG, LOCALES, OG_LOCALE, type Locale } from './lib/locale';
 import { localizedRoute, parseRoute } from './lib/routes';
+import { useSyncedPosts } from './lib/useSyncedPosts';
 import EssayPage from './pages/EssayPage';
 import HomePage from './pages/HomePage';
 import NotFoundPage from './pages/NotFoundPage';
@@ -94,9 +95,13 @@ export default function App() {
 	const route = parseRoute(window.location.pathname);
 	const { locale } = route;
 	const c = getCopy(locale);
-	const essay = route.page === 'essay' && route.slug ? findEssay(route.slug) : undefined;
+	const { posts: syncedPosts, loaded: syncedLoaded } = useSyncedPosts();
+	const allEssays = useMemo(() => mergeEssayLists(syncedPosts), [syncedPosts]);
+	const essay = route.page === 'essay' && route.slug ? findEssay(route.slug, allEssays) : undefined;
+	const staticEssay = route.page === 'essay' && route.slug ? findEssay(route.slug) : undefined;
+	const pendingEssay = route.page === 'essay' && Boolean(route.slug) && !essay && !syncedLoaded;
 	const search = route.page === 'home' ? window.location.search : '';
-	const archive = route.page === 'home' ? resolveArchiveState(search) : { year: null, tag: null, sort: 'asc' as const };
+	const archive = route.page === 'home' ? resolveArchiveState(search, new Date().getFullYear(), allEssays) : { year: null, tag: null, sort: 'asc' as const };
 
 	useEffect(() => {
 		document.documentElement.lang = c.htmlLang;
@@ -112,19 +117,32 @@ export default function App() {
 		setMeta('meta[property="og:locale"]', OG_LOCALE[locale]);
 		setOgLocaleAlternates(locale);
 		setMeta('meta[property="og:type"]', essay ? 'article' : 'website');
+		const shareImage = essay?.gallery?.[0]?.url ? `${SITE_URL}${essay.gallery[0].url}` : `${SITE_URL}/og-image.png`;
+		setMeta('meta[property="og:image"]', shareImage);
+		setMeta('meta[name="twitter:image"]', shareImage);
 		const canonical = `${SITE_URL}${localizedRoute(route, locale)}`;
 		setMeta('meta[property="og:url"]', canonical);
 		setCanonical(canonical);
 		for (const code of LOCALES) setHreflang(HTML_LANG[code], `${SITE_URL}${localizedRoute(route, code)}`);
 		setHreflang('x-default', `${SITE_URL}${localizedRoute(route, 'en')}`);
-		setArticleMarkdownLink(essay ? articleMarkdownUrl(essay.slug, locale) : null);
+		setArticleMarkdownLink(staticEssay ? articleMarkdownUrl(staticEssay.slug, locale) : null);
 		setArticleStructuredData(essay ? articleStructuredData(essay, locale) : null);
-	}, [locale, route.page, essay, c]);
+	}, [locale, route.page, essay, staticEssay, pendingEssay, c]);
 
 	const page = route.page === 'home'
-		? <HomePage locale={locale} year={archive.year} tag={archive.tag} sort={archive.sort} />
+		? <HomePage locale={locale} year={archive.year} tag={archive.tag} sort={archive.sort} allEssays={allEssays} />
 		: essay
-			? <EssayPage locale={locale} slug={essay.slug} />
+			? <EssayPage locale={locale} slug={essay.slug} allEssays={allEssays} />
+			: pendingEssay
+				? (
+					<main id="main" className="archive-page">
+						<div className="container">
+							<div className="empty-year">
+								<p className="empty-title">{c.article.loading}</p>
+							</div>
+						</div>
+					</main>
+				)
 			: <NotFoundPage locale={locale} />;
 
 	return (

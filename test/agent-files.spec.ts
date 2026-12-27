@@ -18,6 +18,7 @@ describe('agent-friendly site files', () => {
 		expect(llms).toContain('sort=desc');
 		expect(llms).toContain('/fr');
 		expect(llms).toContain('/ja');
+		expect(llms).toContain('/api/posts');
 
 		for (const essay of essays) {
 			for (const locale of LOCALES) {
@@ -50,6 +51,7 @@ describe('agent-friendly site files', () => {
 		const index = JSON.parse(read('agent-index.json'));
 		const llms = read('llms.txt');
 		expect(index.defaultLanguage).toBe('en');
+		expect(index.resources.syncedPosts).toBe('https://kertin-blog.kkertin1214.workers.dev/api/posts');
 		expect(index.languages).toEqual([
 			{ code: 'en', htmlLang: 'en', home: 'https://kertin-blog.kkertin1214.workers.dev/' },
 			{ code: 'zh', htmlLang: 'zh-CN', home: 'https://kertin-blog.kkertin1214.workers.dev/zh' },
