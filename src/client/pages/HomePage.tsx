@@ -11,6 +11,7 @@ export default function HomePage({ locale, year, tag = null }: { locale: Locale;
 	const posts = archivePosts(year, tag);
 	const years = archiveYears();
 	const heading = year === null ? (tag ? c.archive.tags[tag] : c.archive.allYears) : year;
+	const showYear = year === null;
 
 	return (
 		<main id="main" className="archive-page">
@@ -77,6 +78,7 @@ export default function HomePage({ locale, year, tag = null }: { locale: Locale;
 											<time className="post-date" dateTime={essay.date}>
 												<span className="post-month">{date.month}</span>
 												<span className="post-day">{date.day}</span>
+												{showYear ? <span className="post-year">{essay.date.slice(0, 4)}</span> : null}
 											</time>
 											<div className="post-copy">
 												<h3 className="post-title">{essay.title[locale]}</h3>

@@ -32,11 +32,11 @@ describe('year archive', () => {
 
 	it('filters by topic with and without a year', () => {
 		expect(archivePosts(null, null)).toHaveLength(15);
-		expect(archivePosts(null, 'investment')).toHaveLength(11);
-		expect(archivePosts(null, 'ai')).toHaveLength(4);
+		expect(archivePosts(null, 'investment')).toHaveLength(15);
+		expect(archivePosts(null, 'ai')).toHaveLength(0);
 		expect(archivePosts(2024, 'investment')).toHaveLength(3);
 		expect(archivePosts(2024, 'ai')).toHaveLength(0);
-		expect(archivePosts(2026, 'ai')).toHaveLength(4);
+		expect(archivePosts(2026, 'ai')).toHaveLength(0);
 	});
 
 	it('builds year and tag links that preserve the other filter', () => {

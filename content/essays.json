@@ -213,7 +213,7 @@
 			"zh": ["AI", "美股", "暴跌"],
 			"en": ["AI", "US equities", "Selloff"]
 		},
-		"topics": ["ai"]
+		"topics": ["investment"]
 	},
 	{
 		"slug": "either-everyone-is-wrong",
@@ -231,7 +231,7 @@
 			"zh": ["英伟达", "AI", "美股"],
 			"en": ["Nvidia", "AI", "US equities"]
 		},
-		"topics": ["ai"]
+		"topics": ["investment"]
 	},
 	{
 		"slug": "the-ai-bear-case",
@@ -249,7 +249,7 @@
 			"zh": ["AI", "美股", "看空"],
 			"en": ["AI", "US equities", "Bear case"]
 		},
-		"topics": ["ai"]
+		"topics": ["investment"]
 	},
 	{
 		"slug": "tenfold-maybe-twenty",
@@ -267,6 +267,6 @@
 			"zh": ["美股", "波动率", "市场情绪"],
 			"en": ["US equities", "Volatility", "Market psychology"]
 		},
-		"topics": ["ai"]
+		"topics": ["investment"]
 	}
 ]

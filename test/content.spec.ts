@@ -42,9 +42,9 @@ describe("Kertin's blog content", () => {
 		expect(etf?.content.en).toContain('## State Street · SPDR');
 	});
 
-	it('gives every post one of the two archive topics', () => {
+	it('files every post under investment and leaves AI empty for now', () => {
 		const counts = Object.fromEntries(ESSAY_TOPICS.map((topic) => [topic, essays.filter((essay) => essay.topics.includes(topic)).length]));
-		expect(counts).toEqual({ investment: 11, ai: 4 });
+		expect(counts).toEqual({ investment: 15, ai: 0 });
 		expect(essays.every((essay) => essay.topics.length === 1)).toBe(true);
 	});
 

@@ -65,19 +65,31 @@ describe("Kertin's blog pages", () => {
 	it('filters by tag across every year and keeps the year filter combinable', () => {
 		const ai = renderToStaticMarkup(<HomePage locale="en" year={null} tag="ai" />);
 		expect(ai).toContain('<h2 id="year-heading">AI</h2>');
-		expect(ai).toContain('4 posts');
-		expect(ai).toContain('The AI Bear Case');
-		expect(ai).not.toContain('Before the Storm');
+		expect(ai).toContain('0 posts');
+		expect(ai).toContain('Nothing here yet.');
+		expect(ai).not.toContain('The AI Bear Case');
 		expect(ai).toContain('href="/en?tag=investment"');
 
 		const investment = renderToStaticMarkup(<HomePage locale="zh" year={null} tag="investment" />);
 		expect(investment).toContain('<h2 id="year-heading">投资</h2>');
-		expect(investment).toContain('11 篇');
+		expect(investment).toContain('15 篇');
 		expect(investment).toContain('美国大型 ETF 发行商研究');
-		expect(investment).not.toContain('AI 的看空理由');
+		expect(investment).toContain('AI 的看空理由');
 
 		const combined = renderToStaticMarkup(<HomePage locale="en" year={2024} tag="ai" />);
 		expect(combined).toContain('Nothing here yet.');
+	});
+
+	it('shows the year on cards when all years are selected', () => {
+		const allYears = renderToStaticMarkup(<HomePage locale="en" year={null} />);
+		expect(allYears).toContain('<span class="post-year">2022</span>');
+		expect(allYears).toContain('<span class="post-year">2026</span>');
+
+		const tagged = renderToStaticMarkup(<HomePage locale="en" year={null} tag="investment" />);
+		expect(tagged).toContain('<span class="post-year">2022</span>');
+
+		const oneYear = renderToStaticMarkup(<HomePage locale="en" year={2026} />);
+		expect(oneYear).not.toContain('post-year');
 	});
 
 	it('renders an article with its chart, caption and next post', () => {

@@ -143,6 +143,7 @@ export const injectGlobalStyles = globalCss({
 	'.post-date': { display: 'flex', flexDirection: 'column', alignItems: 'flex-start', alignSelf: 'start', color: 'var(--text)', fontVariantNumeric: 'tabular-nums' },
 	'.post-month': { color: 'var(--muted)', fontSize: '14px', fontWeight: 600, lineHeight: '1.29', letterSpacing: '-.22px', textTransform: 'uppercase' },
 	'.post-day': { color: 'var(--text)', fontSize: '40px', fontWeight: 600, lineHeight: '1.1', letterSpacing: '-.14px' },
+	'.post-year': { color: 'var(--muted)', fontSize: '14px', fontWeight: 600, lineHeight: '1.29', letterSpacing: '-.22px', fontVariantNumeric: 'tabular-nums' },
 	'.post-copy': { minWidth: 0 },
 	'.post-title': { margin: '0 0 8px', color: 'var(--text)', fontSize: '28px', fontWeight: 600, lineHeight: '1.14', letterSpacing: '.2px', transition: 'color .2s ease', textWrap: 'balance' },
 	'.post-summary': { margin: '0 0 14px', color: 'var(--body)', fontSize: '17px', lineHeight: '1.47', letterSpacing: '-.37px' },
