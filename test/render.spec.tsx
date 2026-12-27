@@ -8,8 +8,9 @@ import HomePage from '../src/client/pages/HomePage';
 describe("Kertin's blog pages", () => {
 	it('renders a bare year archive instead of a marketing hero', () => {
 		const html = renderToStaticMarkup(<HomePage locale="zh" year={2022} />);
-		expect(html).toContain('<h1>文章</h1>');
-		expect(html).toContain('15 篇');
+		expect(html).toContain('<h1 class="sr-only">文章</h1>');
+		expect(html).not.toContain('archive-header');
+		expect(html).not.toContain('15 篇');
 		expect(html).toContain('4 篇');
 		expect(html).toContain('aria-current="page"');
 		expect(html).toContain('山雨欲来风满楼');
@@ -23,7 +24,8 @@ describe("Kertin's blog pages", () => {
 
 	it('renders the English archive and routes to every year', () => {
 		const html = renderToStaticMarkup(<HomePage locale="en" year={2022} />);
-		expect(html).toContain('<h1>Writing</h1>');
+		expect(html).toContain('<h1 class="sr-only">Writing</h1>');
+		expect(html).not.toContain('15 posts');
 		expect(html).toContain('The Keyword Is WTI');
 		expect(html).toContain('href="/?year=2022"');
 		expect(html).toContain('href="/essays/before-the-storm"');

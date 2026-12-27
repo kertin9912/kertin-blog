@@ -97,10 +97,8 @@ export const injectGlobalStyles = globalCss({
 
 	/* Year archive */
 	'.archive-page': { flex: '1 0 auto', padding: '56px 0 80px' },
-	'.archive-header': { display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', gap: '16px' },
-	'.archive-header h1': { margin: 0, color: 'var(--text)', fontSize: '56px', fontWeight: 600, letterSpacing: '-.28px', lineHeight: '1.07', textWrap: 'balance' },
-	'.archive-header p': { margin: 0, color: 'var(--muted)', fontSize: '17px', lineHeight: '1.47' },
-	'.archive-filters': { display: 'flex', flexDirection: 'column', gap: '12px', marginTop: '32px' },
+	'.sr-only': { position: 'absolute', width: '1px', height: '1px', padding: 0, margin: '-1px', overflow: 'hidden', clip: 'rect(0, 0, 0, 0)', whiteSpace: 'nowrap', border: 0 },
+	'.archive-filters': { display: 'flex', flexDirection: 'column', gap: '12px' },
 	'.filter-row': { display: 'flex', alignItems: 'center', flexWrap: 'wrap', gap: '12px' },
 	'.filter-label': { flex: 'none', minWidth: '42px', color: 'var(--muted)', fontSize: '14px', fontWeight: 600, lineHeight: '1.29', letterSpacing: '-.22px' },
 	'.filter-pills': { display: 'flex', flexWrap: 'wrap', gap: '8px' },
@@ -226,9 +224,7 @@ export const injectGlobalStyles = globalCss({
 	/* Responsive — Apple's measured steps */
 	'@media (max-width: 768px)': {
 		'.archive-page': { padding: '40px 0 64px' },
-		'.archive-header h1': { fontSize: '40px', letterSpacing: '0' },
-		'.archive-header p': { fontSize: '14px' },
-		'.archive-filters': { gap: '10px', marginTop: '24px' },
+		'.archive-filters': { gap: '10px' },
 		'.filter-row': { gap: '10px' },
 		'.filter-pills': { gap: '6px' },
 		'.filter-label': { minWidth: '34px', fontSize: '12px' },

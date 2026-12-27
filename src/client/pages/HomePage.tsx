@@ -1,5 +1,5 @@
 import { ArrowUpRight } from 'lucide-react';
-import { ESSAY_TOPICS, essays, type EssayTopic } from '../content';
+import { ESSAY_TOPICS, type EssayTopic } from '../content';
 import { archivePosts, archiveYears, tagHref, yearHref } from '../lib/archive';
 import { dateParts, postCountLabel, readingLabel } from '../lib/format';
 import { getCopy } from '../lib/i18n';
@@ -16,10 +16,7 @@ export default function HomePage({ locale, year, tag = null }: { locale: Locale;
 	return (
 		<main id="main" className="archive-page">
 			<div className="container">
-				<header className="archive-header">
-					<h1>{c.archive.title}</h1>
-					<p>{postCountLabel(essays.length, locale)}</p>
-				</header>
+				<h1 className="sr-only">{c.archive.title}</h1>
 
 				<div className="archive-filters">
 					<div className="filter-row">

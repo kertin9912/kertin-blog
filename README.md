@@ -53,7 +53,7 @@ The interface follows the Apple design reference at `~/Desktop/apple.DESIGN.md`:
 
 ## Structure
 
-- `src/client/pages/HomePage.tsx` — title, year/tag switchers and post cards.
+- `src/client/pages/HomePage.tsx` — year/tag switchers and post cards; the page title is an accessible visually hidden `<h1>` (no visible title/count header).
 - `src/client/pages/EssayPage.tsx` — article reading page.
 - `src/client/lib/archive.ts` — year + topic selection logic.
 - `src/client/lib/metadata.ts` — canonical Markdown URLs and BlogPosting JSON-LD.
