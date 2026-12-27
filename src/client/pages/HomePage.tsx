@@ -3,7 +3,7 @@ import { ArrowDown, ArrowUp, ArrowUpRight } from 'lucide-react';
 import { ESSAY_TOPICS, essays, type Essay, type EssayTopic } from '../content';
 import VerdictNote from '../components/VerdictNote';
 import { ARCHIVE_PAGE_SIZE, archivePosts, archiveYears, nextArchiveCount, tagHref, yearHref, type SortOrder } from '../lib/archive';
-import { dateParts, postCountLabel, readingLabel } from '../lib/format';
+import { formatListDate, postCountLabel, readingLabel } from '../lib/format';
 import { getCopy } from '../lib/i18n';
 import type { Locale } from '../lib/locale';
 import { routePath } from '../lib/routes';
@@ -38,7 +38,6 @@ export default function HomePage({ locale, year, tag = null, sort = 'asc', allEs
 
 	const years = archiveYears(undefined, allEssays);
 	const heading = year === null ? (tag ? c.archive.tags[tag] : c.archive.allYears) : year;
-	const showYear = year === null;
 	const sortLabel = sort === 'asc' ? c.archive.oldestFirst : c.archive.newestFirst;
 	const nextSort: SortOrder = sort === 'asc' ? 'desc' : 'asc';
 
@@ -103,15 +102,10 @@ export default function HomePage({ locale, year, tag = null, sort = 'asc', allEs
 					{posts.length > 0 ? (
 						<ol className="post-list">
 							{visiblePosts.map((essay) => {
-								const date = dateParts(essay.date, locale);
 								return (
 									<li key={essay.slug}>
 										<a className="post-card" href={routePath(locale, 'essay', essay.slug)}>
-											<time className="post-date" dateTime={essay.date}>
-												<span className="post-month">{date.month}</span>
-												<span className="post-day">{date.day}</span>
-												{showYear ? <span className="post-year">{essay.date.slice(0, 4)}</span> : null}
-											</time>
+											<time className="post-date" dateTime={essay.date}>{formatListDate(essay.date, locale)}</time>
 											<div className="post-copy">
 												<h3 className="post-title">{essay.title[locale]}</h3>
 												<p className="post-summary">{essay.summary[locale]}</p>

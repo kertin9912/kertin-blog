@@ -42,6 +42,7 @@ describe("Kertin's blog pages", () => {
 		expect(french).toContain('Thèmes');
 		expect(french).toContain('Plus anciens d’abord');
 		expect(french).toContain('/fr/essays/before-the-storm');
+		expect(french).toContain('<time class="post-date" dateTime="2022-01-25">25 janv. 2022</time>');
 
 		const japanese = renderToStaticMarkup(<HomePage locale="ja" year={2022} />);
 		expect(japanese).toContain('<h1 class="sr-only">記事</h1>');
@@ -50,6 +51,7 @@ describe("Kertin's blog pages", () => {
 		expect(japanese).toContain('タグ');
 		expect(japanese).toContain('古い順');
 		expect(japanese).toContain('/ja/essays/before-the-storm');
+		expect(japanese).toContain('<time class="post-date" dateTime="2022-01-25">2022年1月25日</time>');
 	});
 
 	it('shows a quiet empty state for a year without posts', () => {
@@ -130,17 +132,20 @@ describe("Kertin's blog pages", () => {
 		expect(html).toContain('href="/ja?sort=desc"');
 	});
 
-	it('shows the year on cards when all years are selected', () => {
+	it('shows one complete date with the year on each card instead of a large day number', () => {
 		const allYears = renderToStaticMarkup(<HomePage locale="en" year={null} />);
-		expect(allYears).toContain('<span class="post-year">2022</span>');
-		expect(allYears).toContain('<span class="post-year">2025</span>');
-		expect(allYears).not.toContain('<span class="post-year">2026</span>');
+		expect(allYears).toContain('<time class="post-date" dateTime="2022-01-25">Jan 25 2022</time>');
+		expect(allYears).toContain('<time class="post-date" dateTime="2025-02-23">Feb 23 2025</time>');
+		expect(allYears).not.toContain('class="post-month"');
+		expect(allYears).not.toContain('class="post-day"');
+		expect(allYears).not.toContain('class="post-year"');
 
 		const tagged = renderToStaticMarkup(<HomePage locale="en" year={null} tag="ai" />);
-		expect(tagged).toContain('<span class="post-year">2026</span>');
+		expect(tagged).toContain('<time class="post-date" dateTime="2026-12-27">Dec 27 2026</time>');
 
 		const oneYear = renderToStaticMarkup(<HomePage locale="en" year={2026} />);
-		expect(oneYear).not.toContain('post-year');
+		expect(oneYear).toContain('<time class="post-date" dateTime="2026-12-31">Dec 31 2026</time>');
+		expect(oneYear).not.toContain('class="post-day"');
 	});
 
 	it('renders at most the first ten posts until the reader scrolls to the bottom', () => {

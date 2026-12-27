@@ -80,6 +80,7 @@ The interface follows the Apple design reference at `~/Desktop/apple.DESIGN.md`:
 - white canvas / `#F5F5F7` surfaces, `#0071E3` primary blue, hairline borders, no gradients or shadows;
 - 44px navigation and pill controls, 980px content width, 28px surface cards;
 - light and dark themes with the reference's dark palette;
+- archive cards show one quiet, complete localized date in the left column — e.g. `Dec 31 2026`, `31 déc. 2026`, `2026年12月31日` — all parts the same 15px/500 muted style; there is no oversized day number. Below 480px the date sits above the title;
 - no marketing hero, no series narrative — just the blog archive by year.
 
 ## Structure

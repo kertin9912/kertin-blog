@@ -9,6 +9,18 @@ export function formatDate(isoDate: string, locale: Locale) {
 	}).format(new Date(`${isoDate}T00:00:00Z`));
 }
 
+export function formatListDate(isoDate: string, locale: Locale) {
+	const date = new Date(`${isoDate}T00:00:00Z`);
+	const intlLocale = locale === 'en' ? 'en-US' : locale === 'fr' ? 'fr-FR' : HTML_LANG[locale];
+	const formatted = new Intl.DateTimeFormat(intlLocale, {
+		year: 'numeric',
+		month: locale === 'en' || locale === 'fr' ? 'short' : 'long',
+		day: 'numeric',
+		timeZone: 'UTC',
+	}).format(date);
+	return locale === 'en' ? formatted.replace(',', '') : formatted;
+}
+
 export function formatMonthDay(isoDate: string, locale: Locale) {
 	return new Intl.DateTimeFormat(HTML_LANG[locale], {
 		month: locale === 'zh' || locale === 'ja' ? 'numeric' : 'short',
@@ -19,17 +31,6 @@ export function formatMonthDay(isoDate: string, locale: Locale) {
 
 export function formatNumber(value: number, minimumIntegerDigits = 2) {
 	return String(value).padStart(minimumIntegerDigits, '0');
-}
-
-export function dateParts(isoDate: string, locale: Locale) {
-	const date = new Date(`${isoDate}T00:00:00Z`);
-	return {
-		day: String(date.getUTCDate()).padStart(2, '0'),
-		month: new Intl.DateTimeFormat(HTML_LANG[locale], { month: 'short', timeZone: 'UTC' })
-			.format(date)
-			.replace('.', '')
-			.toUpperCase(),
-	};
 }
 
 export function readingLabel(minutes: number, locale: Locale) {
