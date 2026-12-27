@@ -96,9 +96,34 @@
 		"topics": ["investment"]
 	},
 	{
+		"slug": "when-will-the-us-enter-a-recession",
+		"date": "2023-11-26",
+		"order": 5,
+		"title": {
+			"zh": "美国何时陷入衰退？",
+			"en": "When Will the US Enter a Recession?",
+			"fr": "Quand les États-Unis entreront-ils en récession ?",
+			"ja": "米国はいつ景気後退に入るのか？"
+		},
+		"summary": {
+			"zh": "2022 年最大的误判是以为 2023 年美国会衰退。超额储蓄和逆回购余额即将耗尽——我预计美国经济将在 2024 年底前陷入衰退。",
+			"en": "The biggest misjudgment of 2022 was expecting a US recession in 2023. With excess savings and the reverse repo balance running out, I expected the US economy to fall into recession before the end of 2024.",
+			"fr": "La plus grande erreur d’appréciation de 2022 a été de prévoir une récession américaine en 2023. Avec l’épuisement de l’épargne excédentaire et du solde des reverse repos, je m’attendais à une récession américaine avant la fin de 2024.",
+			"ja": "2022年の最大の誤算は、2023年に米国が景気後退に陥ると見ていたことだった。超過貯蓄と逆リポ残高が尽きるとして、私は2024年末までに米国経済が景気後退に入ると予想した。"
+		},
+		"tags": {
+			"zh": ["美国经济", "衰退", "美联储"],
+			"en": ["US economy", "Recession", "Federal Reserve"],
+			"fr": ["Économie américaine", "Récession", "Réserve fédérale"],
+			"ja": ["米国経済", "景気後退", "FRB"]
+		},
+		"topics": ["investment"],
+		"verdict": "wrong"
+	},
+	{
 		"slug": "2023-market-review",
 		"date": "2023-12-31",
-		"order": 5,
+		"order": 6,
 		"title": {
 			"zh": "2023 年度市场总结",
 			"en": "2023 Market Review",
@@ -122,7 +147,7 @@
 	{
 		"slug": "this-is-not-2000",
 		"date": "2024-08-15",
-		"order": 6,
+		"order": 7,
 		"title": {
 			"zh": "这次不是 2000 年",
 			"en": "This Is Not 2000",
@@ -146,7 +171,7 @@
 	{
 		"slug": "us-etf-issuers",
 		"date": "2024-08-20",
-		"order": 7,
+		"order": 8,
 		"title": {
 			"zh": "美国大型 ETF 发行商研究",
 			"en": "The Giants of US ETF Issuers",
@@ -170,7 +195,7 @@
 	{
 		"slug": "2024-market-review",
 		"date": "2024-12-31",
-		"order": 8,
+		"order": 9,
 		"title": {
 			"zh": "2024 年度市场总结",
 			"en": "2024 Market Review",
@@ -194,7 +219,7 @@
 	{
 		"slug": "2022-bear-market-review",
 		"date": "2025-02-23",
-		"order": 9,
+		"order": 10,
 		"title": {
 			"zh": "2022 熊市复盘",
 			"en": "2022 Bear Market Review",
@@ -218,7 +243,7 @@
 	{
 		"slug": "after-the-capitulation",
 		"date": "2025-04-06",
-		"order": 10,
+		"order": 11,
 		"title": {
 			"zh": "史诗级抛售之后",
 			"en": "After the Capitulation",
@@ -242,7 +267,7 @@
 	{
 		"slug": "two-investment-principles",
 		"date": "2026-01-08",
-		"order": 11,
+		"order": 12,
 		"title": {
 			"zh": "我的两大基准投资理念",
 			"en": "My Two Baseline Investment Principles",
@@ -266,7 +291,7 @@
 	{
 		"slug": "the-great-ai-stock-massacre",
 		"date": "2026-11-07",
-		"order": 12,
+		"order": 13,
 		"title": {
 			"zh": "AI 股大屠杀：2026 年 11 月 5 日",
 			"en": "November 5, 2026 — The Great AI Stock Massacre",
@@ -290,7 +315,7 @@
 	{
 		"slug": "either-everyone-is-wrong",
 		"date": "2026-11-11",
-		"order": 13,
+		"order": 14,
 		"title": {
 			"zh": "要么全错了，要么这是 AI 牛市最大的买点",
 			"en": "Either Everyone Is Wrong, or This Is the Buy",
@@ -314,7 +339,7 @@
 	{
 		"slug": "the-ai-bear-case",
 		"date": "2026-11-21",
-		"order": 14,
+		"order": 15,
 		"title": {
 			"zh": "AI 的看空理由",
 			"en": "The AI Bear Case",
@@ -338,7 +363,7 @@
 	{
 		"slug": "tenfold-maybe-twenty",
 		"date": "2026-11-22",
-		"order": 15,
+		"order": 16,
 		"title": {
 			"zh": "10 倍，或者 20 倍",
 			"en": "Tenfold, Maybe Twenty",
@@ -362,7 +387,7 @@
 	{
 		"slug": "ai-milestones-2026",
 		"date": "2026-12-27",
-		"order": 16,
+		"order": 17,
 		"title": {
 			"zh": "2026 年值得纪念的 AI 里程碑",
 			"en": "AI Milestones Worth Remembering From 2026",
@@ -386,7 +411,7 @@
 	{
 		"slug": "nasdaq-2026-recap",
 		"date": "2026-12-31",
-		"order": 17,
+		"order": 18,
 		"title": {
 			"zh": "纳斯达克 2026 Recap",
 			"en": "Nasdaq 2026 Recap",

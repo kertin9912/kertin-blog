@@ -6,6 +6,7 @@ type Localized<T> = Record<Locale, T>;
 
 export const ESSAY_TOPICS = ['investment', 'ai'] as const;
 export type EssayTopic = (typeof ESSAY_TOPICS)[number];
+export type EssayVerdict = 'correct' | 'wrong';
 
 export type EssayMeta = {
 	slug: string;
@@ -15,6 +16,7 @@ export type EssayMeta = {
 	title: Localized<string>;
 	summary: Localized<string>;
 	tags: Localized<string[]>;
+	verdict?: EssayVerdict;
 };
 
 export type Essay = Omit<EssayMeta, 'tags'> & {

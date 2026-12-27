@@ -3,15 +3,17 @@ import { ESSAY_TOPICS, essayNeighbours, essays, findEssay } from '../src/client/
 import { LOCALES } from '../src/client/lib/locale';
 
 describe("Kertin's blog content", () => {
-	it('publishes all seventeen posts in chronological order', () => {
+	it('publishes all eighteen posts in chronological order', () => {
 		expect(essays.map((essay) => essay.slug)).toEqual([
 			'before-the-storm', 'fed-put-and-the-fsdc-put', 'the-keyword-is-wti', 'maybe-the-top-of-a-bmr',
+			'when-will-the-us-enter-a-recession',
 			'2023-market-review', 'this-is-not-2000', 'us-etf-issuers', '2024-market-review', '2022-bear-market-review', 'after-the-capitulation',
 			'two-investment-principles', 'the-great-ai-stock-massacre', 'either-everyone-is-wrong', 'the-ai-bear-case', 'tenfold-maybe-twenty',
 			'ai-milestones-2026', 'nasdaq-2026-recap',
 		]);
 		expect(essays.map((essay) => essay.date)).toEqual([
 			'2022-01-25', '2022-03-17', '2022-06-01', '2022-08-12',
+			'2023-11-26',
 			'2023-12-31', '2024-08-15', '2024-08-20', '2024-12-31', '2025-02-23', '2025-04-06',
 			'2026-01-08', '2026-11-07', '2026-11-11', '2026-11-21', '2026-11-22',
 			'2026-12-27', '2026-12-31',
@@ -49,7 +51,7 @@ describe("Kertin's blog content", () => {
 
 	it('files every post under exactly one archive topic', () => {
 		const counts = Object.fromEntries(ESSAY_TOPICS.map((topic) => [topic, essays.filter((essay) => essay.topics.includes(topic)).length]));
-		expect(counts).toEqual({ investment: 16, ai: 1 });
+		expect(counts).toEqual({ investment: 17, ai: 1 });
 		expect(essays.every((essay) => essay.topics.length === 1)).toBe(true);
 	});
 
@@ -60,5 +62,20 @@ describe("Kertin's blog content", () => {
 		const last = essays[essays.length - 1]!;
 		expect(essayNeighbours(last).next).toBeNull();
 		expect(findEssay('missing')).toBeUndefined();
+	});
+
+	it('keeps the new 2023-11-26 revision in sequence and marks its verdict as wrong', () => {
+		const essay = findEssay('when-will-the-us-enter-a-recession');
+		expect(essay?.date).toBe('2023-11-26');
+		expect(essay?.order).toBe(5);
+		expect(essay?.verdict).toBe('wrong');
+		expect(essayNeighbours(essay!).previous?.slug).toBe('maybe-the-top-of-a-bmr');
+		expect(essayNeighbours(essay!).next?.slug).toBe('2023-market-review');
+		expect(essays.filter((entry) => entry.verdict).map((entry) => entry.slug)).toEqual(['when-will-the-us-enter-a-recession']);
+		for (const locale of LOCALES) {
+			expect(essay?.content[locale]).toContain('/charts/us-yield-curve-2023-11-26.png');
+			expect(essay?.content[locale]).toContain('/charts/fed-reverse-repo-2023-11-26.png');
+			expect(essay?.content[locale]).toContain('/charts/excess-savings-2023-11-26.png');
+		}
 	});
 });

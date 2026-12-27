@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest';
 import LanguageSwitch from '../src/client/components/LanguageSwitch';
 import SiteFooter from '../src/client/components/SiteFooter';
 import SiteHeader from '../src/client/components/SiteHeader';
+import VerdictNote from '../src/client/components/VerdictNote';
 import EssayPage from '../src/client/pages/EssayPage';
 import HomePage from '../src/client/pages/HomePage';
 
@@ -11,7 +12,7 @@ describe("Kertin's blog pages", () => {
 		const html = renderToStaticMarkup(<HomePage locale="zh" year={2022} />);
 		expect(html).toContain('<h1 class="sr-only">文章</h1>');
 		expect(html).not.toContain('archive-header');
-		expect(html).not.toContain('17 篇');
+		expect(html).not.toContain('18 篇');
 		expect(html).toContain('4 篇');
 		expect(html).toContain('aria-current="page"');
 		expect(html).toContain('山雨欲来风满楼');
@@ -26,7 +27,7 @@ describe("Kertin's blog pages", () => {
 	it('renders the English archive and routes to every year', () => {
 		const html = renderToStaticMarkup(<HomePage locale="en" year={2022} />);
 		expect(html).toContain('<h1 class="sr-only">Writing</h1>');
-		expect(html).not.toContain('17 posts');
+		expect(html).not.toContain('18 posts');
 		expect(html).toContain('The Keyword Is WTI');
 		expect(html).toContain('href="/?year=2022"');
 		expect(html).toContain('href="/essays/before-the-storm"');
@@ -96,9 +97,10 @@ describe("Kertin's blog pages", () => {
 
 		const investment = renderToStaticMarkup(<HomePage locale="zh" year={null} tag="investment" />);
 		expect(investment).toContain('<h2 id="year-heading">投资</h2>');
-		expect(investment).toContain('16 篇');
+		expect(investment).toContain('17 篇');
+		expect(investment).toContain('已显示 10 / 17 篇');
 		expect(investment).toContain('美国大型 ETF 发行商研究');
-		expect(investment).toContain('AI 的看空理由');
+		expect(investment).not.toContain('AI 的看空理由');
 
 		const combined = renderToStaticMarkup(<HomePage locale="en" year={2024} tag="ai" />);
 		expect(combined).toContain('Nothing here yet.');
@@ -130,13 +132,34 @@ describe("Kertin's blog pages", () => {
 	it('shows the year on cards when all years are selected', () => {
 		const allYears = renderToStaticMarkup(<HomePage locale="en" year={null} />);
 		expect(allYears).toContain('<span class="post-year">2022</span>');
-		expect(allYears).toContain('<span class="post-year">2026</span>');
+		expect(allYears).toContain('<span class="post-year">2025</span>');
+		expect(allYears).not.toContain('<span class="post-year">2026</span>');
 
-		const tagged = renderToStaticMarkup(<HomePage locale="en" year={null} tag="investment" />);
-		expect(tagged).toContain('<span class="post-year">2022</span>');
+		const tagged = renderToStaticMarkup(<HomePage locale="en" year={null} tag="ai" />);
+		expect(tagged).toContain('<span class="post-year">2026</span>');
 
 		const oneYear = renderToStaticMarkup(<HomePage locale="en" year={2026} />);
 		expect(oneYear).not.toContain('post-year');
+	});
+
+	it('renders at most the first ten posts until the reader scrolls to the bottom', () => {
+		const allYears = renderToStaticMarkup(<HomePage locale="en" year={null} />);
+		expect(allYears.match(/class="post-card"/g)).toHaveLength(10);
+		expect(allYears).toContain('Showing 10 of 18');
+		expect(allYears).toContain('Before the Storm');
+		expect(allYears).toContain('2022 Bear Market Review');
+		expect(allYears).not.toContain('After the Capitulation');
+		expect(allYears).not.toContain('Nasdaq 2026 Recap');
+		expect(allYears).toContain('class="load-status" role="status" aria-live="polite"');
+
+		const newest = renderToStaticMarkup(<HomePage locale="en" year={null} sort="desc" />);
+		expect(newest.match(/class="post-card"/g)).toHaveLength(10);
+		expect(newest).toContain('Nasdaq 2026 Recap');
+		expect(newest).not.toContain('Before the Storm');
+
+		const shortList = renderToStaticMarkup(<HomePage locale="en" year={2026} />);
+		expect(shortList.match(/class="post-card"/g)).toHaveLength(7);
+		expect(shortList).not.toContain('class="load-status"');
 	});
 
 	it('renders an article with its chart, caption and next post', () => {
@@ -149,6 +172,27 @@ describe("Kertin's blog pages", () => {
 		expect(html).toContain('下一篇');
 		expect(html).toContain('/zh/essays/fed-put-and-the-fsdc-put');
 		expect(html).not.toContain('rail-list');
+	});
+
+	it('shows the red-dot author note on the 2023-11-26 recession call and supports correct verdicts', () => {
+		const year2023 = renderToStaticMarkup(<HomePage locale="en" year={2023} />);
+		expect(year2023).toContain('When Will the US Enter a Recession?');
+		expect(year2023).toContain('verdict-note verdict-wrong post-verdict');
+		expect(year2023).toContain('Author’s note: this article’s view was later proven wrong.');
+
+		const article = renderToStaticMarkup(<EssayPage locale="zh" slug="when-will-the-us-enter-a-recession" />);
+		expect(article).toContain('<h1 class="article-title">美国何时陷入衰退？</h1>');
+		expect(article).toContain('作者注：本文观点后来被证实为错误。');
+		expect(article).toContain('class="verdict-note verdict-wrong article-verdict"');
+		expect(article).toContain('class="verdict-dot" aria-hidden="true"');
+		expect(article).toContain('/charts/us-yield-curve-2023-11-26.png');
+		expect(article).toContain('/charts/fed-reverse-repo-2023-11-26.png');
+		expect(article).toContain('/charts/excess-savings-2023-11-26.png');
+		expect(article).toContain('class="article-figure-caption"');
+
+		const correct = renderToStaticMarkup(<VerdictNote locale="en" verdict="correct" />);
+		expect(correct).toContain('verdict-note verdict-correct');
+		expect(correct).toContain('proven right');
 	});
 
 	it("renders the site chrome with the new brand name", () => {
@@ -182,5 +226,15 @@ describe("Kertin's blog pages", () => {
 		const article = renderToStaticMarkup(<EssayPage locale="en" slug="before-the-storm" />);
 		expect(article).toContain('Coauthored by AI.');
 		expect(article).toContain('Personal record, not investment advice.');
+	});
+
+	it('labels the site as agent-friendly and links the agent resources', () => {
+		const english = renderToStaticMarkup(<SiteFooter locale="en" />);
+		expect(english).toContain('This is an agent-friendly site.');
+		expect(english).toContain('href="/llms.txt"');
+		expect(english).toContain('href="/agent-index.json"');
+		expect(renderToStaticMarkup(<SiteFooter locale="zh" />)).toContain('这是一个 agent-friendly 站点。');
+		expect(renderToStaticMarkup(<SiteFooter locale="fr" />)).toContain('Ce site est agent-friendly.');
+		expect(renderToStaticMarkup(<SiteFooter locale="ja" />)).toContain('このサイトは agent-friendly です。');
 	});
 });

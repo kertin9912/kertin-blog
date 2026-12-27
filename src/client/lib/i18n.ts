@@ -6,6 +6,7 @@ export const copy = {
 		brand: "Kertin's blog",
 		skipToContent: 'Skip to content',
 		disclosure: 'All posts are coauthored by AI. This is not investment advice, just a personal record.',
+		agentFriendly: { title: 'This is an agent-friendly site.', body: 'LLMs and agents can read the plain-text guide or the machine-readable index:' },
 		language: { label: 'Language', zh: '中文', en: 'EN', fr: 'FR', ja: '日本語' },
 		theme: { toDark: 'Switch to dark mode', toLight: 'Switch to light mode' },
 		archive: {
@@ -21,6 +22,8 @@ export const copy = {
 			tags: { investment: 'Investment', ai: 'AI' },
 			emptyTitle: 'Nothing here yet.',
 			emptyBody: 'Try another year or tag to keep browsing.',
+			showing: 'Showing {shown} of {total}',
+			allShown: 'All {total} posts shown',
 		},
 		article: {
 			allPosts: 'All posts',
@@ -28,6 +31,7 @@ export const copy = {
 			next: 'Next',
 			morePosts: 'More posts',
 			record: 'Coauthored by AI. Kept as written on the date shown. Personal record, not investment advice.',
+			verdict: { wrong: 'Author’s note: this article’s view was later proven wrong.', correct: 'Author’s note: this article’s view was later proven right.' },
 		},
 		notFound: {
 			title: 'Page not found',
@@ -40,6 +44,7 @@ export const copy = {
 		brand: "Kertin's blog",
 		skipToContent: '跳到正文',
 		disclosure: '这里的所有文章均由 AI 共同撰写。这不是投资建议，只是个人记录。',
+		agentFriendly: { title: '这是一个 agent-friendly 站点。', body: 'LLM 与 Agent 可以从这里读取纯文本指南或机器可读索引：' },
 		language: { label: '语言', zh: '中文', en: 'EN', fr: 'FR', ja: '日本語' },
 		theme: { toDark: '切换到深色模式', toLight: '切换到浅色模式' },
 		archive: {
@@ -55,6 +60,8 @@ export const copy = {
 			tags: { investment: '投资', ai: 'AI' },
 			emptyTitle: '这一年还没有文章。',
 			emptyBody: '换一个年份或标签看看。',
+			showing: '已显示 {shown} / {total} 篇',
+			allShown: '已显示全部 {total} 篇',
 		},
 		article: {
 			allPosts: '全部文章',
@@ -62,6 +69,7 @@ export const copy = {
 			next: '下一篇',
 			morePosts: '更多文章',
 			record: '本文由 AI 共同撰写。按原文日期保留。仅为个人记录，不构成投资建议。',
+			verdict: { wrong: '作者注：本文观点后来被证实为错误。', correct: '作者注：本文观点后来被证实为正确。' },
 		},
 		notFound: {
 			title: '页面不存在',
@@ -74,6 +82,7 @@ export const copy = {
 		brand: "Kertin's blog",
 		skipToContent: 'Aller au contenu',
 		disclosure: 'Tous les articles sont co-écrits avec l’IA. Il ne s’agit pas de conseils d’investissement, mais simplement de notes personnelles.',
+		agentFriendly: { title: 'Ce site est agent-friendly.', body: 'Les LLM et les agents peuvent lire le guide en texte brut ou l’index lisible par machine :' },
 		language: { label: 'Langue', zh: '中文', en: 'EN', fr: 'FR', ja: '日本語' },
 		theme: { toDark: 'Passer en mode sombre', toLight: 'Passer en mode clair' },
 		archive: {
@@ -89,6 +98,8 @@ export const copy = {
 			tags: { investment: 'Investissement', ai: 'IA' },
 			emptyTitle: 'Rien ici pour le moment.',
 			emptyBody: 'Essayez une autre année ou un autre thème.',
+			showing: 'Affichage de {shown} sur {total}',
+			allShown: 'Tous les {total} articles sont affichés',
 		},
 		article: {
 			allPosts: 'Tous les articles',
@@ -96,6 +107,7 @@ export const copy = {
 			next: 'Suivant',
 			morePosts: 'Plus d’articles',
 			record: 'Co-écrit avec l’IA. Conservé tel qu’écrit à la date indiquée. Notes personnelles, pas de conseil en investissement.',
+			verdict: { wrong: 'Note de l’auteur : le point de vue de cet article s’est avéré faux par la suite.', correct: 'Note de l’auteur : le point de vue de cet article s’est avéré juste par la suite.' },
 		},
 		notFound: {
 			title: 'Page introuvable',
@@ -108,6 +120,7 @@ export const copy = {
 		brand: "Kertin's blog",
 		skipToContent: '本文へスキップ',
 		disclosure: 'このブログの記事はすべてAIとの共同執筆です。投資助言ではなく、個人的な記録です。',
+		agentFriendly: { title: 'このサイトは agent-friendly です。', body: 'LLM やエージェントはプレーンテキストのガイドや機械可読なインデックスを読めます：' },
 		language: { label: '言語', zh: '中文', en: 'EN', fr: 'FR', ja: '日本語' },
 		theme: { toDark: 'ダークモードに切り替え', toLight: 'ライトモードに切り替え' },
 		archive: {
@@ -123,6 +136,8 @@ export const copy = {
 			tags: { investment: '投資', ai: 'AI' },
 			emptyTitle: 'まだ記事がありません。',
 			emptyBody: '別の年やタグを選んでみてください。',
+			showing: '{total} 記事中 {shown} 記事を表示',
+			allShown: '全 {total} 記事を表示しました',
 		},
 		article: {
 			allPosts: 'すべての記事',
@@ -130,6 +145,7 @@ export const copy = {
 			next: '次の記事',
 			morePosts: 'ほかの記事',
 			record: 'AIとの共同執筆です。掲載時の原文のままです。個人の記録であり、投資助言ではありません。',
+			verdict: { wrong: '著者注：この記事の見解は後に誤りだったと判明しました。', correct: '著者注：この記事の見解は後に正しかったと判明しました。' },
 		},
 		notFound: {
 			title: 'ページが見つかりません',

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { archivePosts, archiveYears, essaysInYear, latestArchiveYear, resolveArchiveState, tagHref, yearHref } from '../src/client/lib/archive';
+import { ARCHIVE_PAGE_SIZE, archivePosts, archiveYears, essaysInYear, latestArchiveYear, nextArchiveCount, resolveArchiveState, tagHref, yearHref } from '../src/client/lib/archive';
 
 describe('year archive', () => {
 	it('offers every year from the earliest post through the current year', () => {
@@ -31,15 +31,15 @@ describe('year archive', () => {
 
 	it('groups the posts into their published years', () => {
 		expect(essaysInYear(2022)).toHaveLength(4);
-		expect(essaysInYear(2023)).toHaveLength(1);
+		expect(essaysInYear(2023)).toHaveLength(2);
 		expect(essaysInYear(2024)).toHaveLength(3);
 		expect(essaysInYear(2025)).toHaveLength(2);
 		expect(essaysInYear(2026)).toHaveLength(7);
 	});
 
 	it('filters by topic with and without a year', () => {
-		expect(archivePosts(null, null)).toHaveLength(17);
-		expect(archivePosts(null, 'investment')).toHaveLength(16);
+		expect(archivePosts(null, null)).toHaveLength(18);
+		expect(archivePosts(null, 'investment')).toHaveLength(17);
 		expect(archivePosts(null, 'ai')).toHaveLength(1);
 		expect(archivePosts(2024, 'investment')).toHaveLength(3);
 		expect(archivePosts(2024, 'ai')).toHaveLength(0);
@@ -62,6 +62,7 @@ describe('year archive', () => {
 		expect(descending2026).toEqual([...ascending2026].reverse());
 
 		expect(archivePosts(null, 'investment', 'desc')[0]?.slug).toBe('nasdaq-2026-recap');
+		expect(archivePosts(2023, null, 'asc').map((essay) => essay.slug)).toEqual(['when-will-the-us-enter-a-recession', '2023-market-review']);
 	});
 
 	it('builds year and tag links that preserve the other filters', () => {
@@ -79,5 +80,13 @@ describe('year archive', () => {
 		expect(tagHref('ja', 'ai')).toBe('/ja?tag=ai');
 		expect(tagHref('en', 'ai', 'desc')).toBe('/?tag=ai&sort=desc');
 		expect(tagHref('en', null, 'desc')).toBe('/?year=all&sort=desc');
+	});
+
+	it('advances the archive ten posts at a time and never past the end', () => {
+		expect(ARCHIVE_PAGE_SIZE).toBe(10);
+		expect(nextArchiveCount(10, 18)).toBe(18);
+		expect(nextArchiveCount(10, 27)).toBe(20);
+		expect(nextArchiveCount(20, 27)).toBe(27);
+		expect(nextArchiveCount(27, 27)).toBe(27);
 	});
 });

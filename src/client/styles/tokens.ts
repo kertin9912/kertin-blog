@@ -14,6 +14,8 @@ export const lightTheme = {
 	'--accent-fg': '#FFFFFF',
 	'--focus': '#0071E3',
 	'--badge': '#B64400',
+	'--verdict-wrong': '#D70015',
+	'--verdict-correct': '#248A3D',
 };
 
 export const darkTheme = {
@@ -32,4 +34,6 @@ export const darkTheme = {
 	'--accent-fg': '#0B0B0C',
 	'--focus': '#0071E3',
 	'--badge': '#B64400',
+	'--verdict-wrong': '#FF453A',
+	'--verdict-correct': '#30D158',
 };

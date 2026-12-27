@@ -1,6 +1,7 @@
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import ArticleMarkdown from '../components/ArticleMarkdown';
 import ReadingProgress from '../components/ReadingProgress';
+import VerdictNote from '../components/VerdictNote';
 import { essayNeighbours, findEssay } from '../content';
 import { formatDate, readingLabel } from '../lib/format';
 import { getCopy } from '../lib/i18n';
@@ -26,6 +27,7 @@ export default function EssayPage({ locale, slug }: { locale: Locale; slug: stri
 							<h1 className="article-title">{essay.title[locale]}</h1>
 							<p className="article-summary">{essay.summary[locale]}</p>
 							<p className="article-meta">{readingLabel(essay.readingMinutes[locale], locale)}</p>
+							{essay.verdict ? <VerdictNote locale={locale} verdict={essay.verdict} className="article-verdict" /> : null}
 						</header>
 
 						<div className="article-content">

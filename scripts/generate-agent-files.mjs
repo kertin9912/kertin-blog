@@ -71,6 +71,7 @@ for (const locale of localeCodes) {
 			`date: ${JSON.stringify(essay.date)}`,
 			`language: ${JSON.stringify(locales[locale].htmlLang)}`,
 			`topics: [${essay.topics.join(', ')}]`,
+			...(essay.verdict ? [`verdict: ${JSON.stringify(essay.verdict)}`] : []),
 			`canonical: ${JSON.stringify(pageUrl(locale, essay.slug))}`,
 			`summary: ${JSON.stringify(essay.summary[locale])}`,
 			'---',
@@ -128,14 +129,14 @@ const llms = [
 	'',
 	'## Essays',
 	'',
-	'Listed newest first. Links: English · 中文 · Français · 日本語. The summary is in English.',
+	'Listed newest first. Links: English · 中文 · Français · 日本語. The summary is in English. `verdict: wrong` or `verdict: correct` marks an author note added later.',
 	'',
 ];
 for (const year of [...new Set(newestFirst.map((essay) => essay.date.slice(0, 4)))]) {
 	llms.push(`### ${year}`, '');
 	for (const essay of newestFirst.filter((entry) => entry.date.startsWith(`${year}-`))) {
 		const links = localeCodes.map((code) => `[${linkText(essay.title[code])}](${markdownUrl(code, essay.slug)})`).join(' · ');
-		llms.push(`- ${links} — ${essay.date} · ${essay.topics.join(', ')}`);
+		llms.push(`- ${links} — ${essay.date} · ${essay.topics.join(', ')}${essay.verdict ? ` · verdict: ${essay.verdict}` : ''}`);
 		llms.push(`  ${essay.summary.en}`);
 	}
 	llms.push('');
@@ -172,6 +173,7 @@ for (const locale of localeCodes) {
 			`- Markdown file: ${markdownUrl(locale, essay.slug)}`,
 			`- Published: ${essay.date}`,
 			`- Topics: ${essay.topics.join(', ')}`,
+			...(essay.verdict ? [`- Verdict: ${essay.verdict}`] : []),
 			`- Summary: ${essay.summary[locale]}`,
 			'',
 			source.trim(),
@@ -218,6 +220,7 @@ const agentIndex = {
 		title: essay.title,
 		summary: essay.summary,
 		tags: essay.tags,
+		verdict: essay.verdict ?? null,
 		urls: Object.fromEntries(localeCodes.map((code) => [code, pageUrl(code, essay.slug)])),
 		markdown: Object.fromEntries(localeCodes.map((code) => [code, markdownUrl(code, essay.slug)])),
 	})),

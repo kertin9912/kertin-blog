@@ -9,6 +9,14 @@ export default function SiteFooter({ locale }: { locale: Locale }) {
 				<span>© {new Date().getFullYear()} {c.brand.replace(/^k/, 'K')}</span>
 				<span className="site-footer-disclosure">{c.disclosure}</span>
 			</div>
+			<div className="container site-footer-agent">
+				<p>
+					<strong>{c.agentFriendly.title}</strong> {c.agentFriendly.body}{' '}
+					<a href="/llms.txt">llms.txt</a>
+					<span className="site-agent-separator" aria-hidden="true">·</span>
+					<a href="/agent-index.json">agent-index.json</a>
+				</p>
+			</div>
 		</footer>
 	);
 }

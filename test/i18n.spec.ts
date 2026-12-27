@@ -8,6 +8,8 @@ describe('multilingual interface copy', () => {
 			expect(Object.keys(copy[locale])).toEqual(Object.keys(copy.en));
 			expect(Object.keys(copy[locale].archive)).toEqual(Object.keys(copy.en.archive));
 			expect(Object.keys(copy[locale].article)).toEqual(Object.keys(copy.en.article));
+			expect(Object.keys(copy[locale].article.verdict)).toEqual(['wrong', 'correct']);
+			expect(Object.keys(copy[locale].agentFriendly)).toEqual(['title', 'body']);
 			expect(Object.keys(copy[locale].language).sort()).toEqual(['en', 'fr', 'ja', 'label', 'zh']);
 			expect(copy[locale].disclosure.trim().length).toBeGreaterThan(30);
 		}

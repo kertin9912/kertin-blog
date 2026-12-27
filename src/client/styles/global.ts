@@ -167,6 +167,12 @@ export const injectGlobalStyles = globalCss({
 	'.post-title': { margin: '0 0 8px', color: 'var(--text)', fontSize: '28px', fontWeight: 600, lineHeight: '1.14', letterSpacing: '.2px', transition: 'color .2s ease', textWrap: 'balance' },
 	'.post-summary': { margin: '0 0 14px', color: 'var(--body)', fontSize: '17px', lineHeight: '1.47', letterSpacing: '-.37px' },
 	'.post-meta': { margin: 0, color: 'var(--muted)', fontSize: '14px', lineHeight: '1.29', letterSpacing: '-.22px' },
+	'.verdict-note': { display: 'flex', alignItems: 'flex-start', gap: '8px', margin: 0, color: 'var(--muted)', fontSize: '13px', lineHeight: '1.45', letterSpacing: '-.12px' },
+	'.verdict-dot': { flex: 'none', width: '7px', height: '7px', marginTop: '.46em', borderRadius: '50%', backgroundColor: 'var(--muted)' },
+	'.verdict-wrong .verdict-dot': { backgroundColor: 'var(--verdict-wrong)' },
+	'.verdict-correct .verdict-dot': { backgroundColor: 'var(--verdict-correct)' },
+	'.post-verdict': { marginTop: '8px' },
+	'.load-status': { margin: '24px 0 0', color: 'var(--muted)', fontSize: '13px', lineHeight: '1.4', textAlign: 'center' },
 	'.post-arrow': { display: 'grid', placeItems: 'center', width: '44px', height: '44px', borderRadius: '9999px', backgroundColor: 'var(--bg)', color: 'var(--accent)', transition: 'transform .2s ease' },
 	'.post-card:hover .post-title': { color: 'var(--accent)' },
 	'.post-card:hover .post-arrow': { transform: 'translate(2px, -2px)' },
@@ -177,6 +183,10 @@ export const injectGlobalStyles = globalCss({
 	/* Footer */
 	'.site-footer': { marginTop: 'auto', backgroundColor: 'var(--surface)' },
 	'.site-footer-inner': { display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', columnGap: '16px', rowGap: '4px', minHeight: '56px', padding: '16px 0', color: 'var(--muted)', fontSize: '12px', lineHeight: '1.33', letterSpacing: '-.12px' },
+	'.site-footer-agent': { padding: '14px 0 18px', borderTop: '1px solid var(--border)', color: 'var(--muted)', fontSize: '12px', lineHeight: '1.6', letterSpacing: '-.12px' },
+	'.site-footer-agent p': { margin: 0 },
+	'.site-footer-agent strong': { color: 'var(--body)', fontWeight: 600 },
+	'.site-agent-separator': { margin: '0 6px', color: 'var(--faint)' },
 
 	/* Article */
 	'.reading-progress': { position: 'fixed', zIndex: 30, top: 0, right: 0, left: 0, height: '2px', pointerEvents: 'none' },
@@ -188,7 +198,8 @@ export const injectGlobalStyles = globalCss({
 	'.article-title': { margin: '0 0 20px', color: 'var(--text)', fontSize: '64px', fontWeight: 600, letterSpacing: '-.58px', lineHeight: '1.06', textWrap: 'balance' },
 	'.article-summary': { maxWidth: '700px', margin: '0 0 18px', color: 'var(--body)', fontSize: '24px', fontWeight: 400, letterSpacing: '.22px', lineHeight: '1.17', textWrap: 'pretty' },
 	'.article-meta': { margin: 0, color: 'var(--muted)', fontSize: '14px', lineHeight: '1.29', letterSpacing: '-.22px' },
-	'.article-content': { maxWidth: '720px', margin: '40px auto 0' },
+	'.article-verdict': { marginTop: '12px' },
+	'.article-content': { maxWidth: '720px', margin: '40px auto 0', counterReset: 'figure' },
 	'.prose': {
 		color: 'var(--body)',
 		fontFamily: 'var(--font-sans)',

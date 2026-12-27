@@ -64,7 +64,7 @@
       },
       {
         "year": "2023",
-        "count": 1
+        "count": 2
       },
       {
         "year": "2022",
@@ -80,7 +80,7 @@
           "fr": "Investissement",
           "ja": "投資"
         },
-        "count": 16
+        "count": 17
       },
       {
         "id": "ai",
@@ -151,6 +151,7 @@
           "中国"
         ]
       },
+      "verdict": null,
       "urls": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/before-the-storm",
         "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/before-the-storm",
@@ -206,6 +207,7 @@
           "中国"
         ]
       },
+      "verdict": null,
       "urls": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/fed-put-and-the-fsdc-put",
         "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/fed-put-and-the-fsdc-put",
@@ -261,6 +263,7 @@
           "予測"
         ]
       },
+      "verdict": null,
       "urls": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/the-keyword-is-wti",
         "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/the-keyword-is-wti",
@@ -316,6 +319,7 @@
           "原油"
         ]
       },
+      "verdict": null,
       "urls": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/maybe-the-top-of-a-bmr",
         "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/maybe-the-top-of-a-bmr",
@@ -330,10 +334,66 @@
       }
     },
     {
+      "slug": "when-will-the-us-enter-a-recession",
+      "date": "2023-11-26",
+      "year": 2023,
+      "order": 5,
+      "topics": [
+        "investment"
+      ],
+      "title": {
+        "zh": "美国何时陷入衰退？",
+        "en": "When Will the US Enter a Recession?",
+        "fr": "Quand les États-Unis entreront-ils en récession ?",
+        "ja": "米国はいつ景気後退に入るのか？"
+      },
+      "summary": {
+        "zh": "2022 年最大的误判是以为 2023 年美国会衰退。超额储蓄和逆回购余额即将耗尽——我预计美国经济将在 2024 年底前陷入衰退。",
+        "en": "The biggest misjudgment of 2022 was expecting a US recession in 2023. With excess savings and the reverse repo balance running out, I expected the US economy to fall into recession before the end of 2024.",
+        "fr": "La plus grande erreur d’appréciation de 2022 a été de prévoir une récession américaine en 2023. Avec l’épuisement de l’épargne excédentaire et du solde des reverse repos, je m’attendais à une récession américaine avant la fin de 2024.",
+        "ja": "2022年の最大の誤算は、2023年に米国が景気後退に陥ると見ていたことだった。超過貯蓄と逆リポ残高が尽きるとして、私は2024年末までに米国経済が景気後退に入ると予想した。"
+      },
+      "tags": {
+        "zh": [
+          "美国经济",
+          "衰退",
+          "美联储"
+        ],
+        "en": [
+          "US economy",
+          "Recession",
+          "Federal Reserve"
+        ],
+        "fr": [
+          "Économie américaine",
+          "Récession",
+          "Réserve fédérale"
+        ],
+        "ja": [
+          "米国経済",
+          "景気後退",
+          "FRB"
+        ]
+      },
+      "verdict": "wrong",
+      "urls": {
+        "en": "https://kertin-blog.kkertin1214.workers.dev/essays/when-will-the-us-enter-a-recession",
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/when-will-the-us-enter-a-recession",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/when-will-the-us-enter-a-recession",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/when-will-the-us-enter-a-recession"
+      },
+      "markdown": {
+        "en": "https://kertin-blog.kkertin1214.workers.dev/essays/when-will-the-us-enter-a-recession.md",
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/when-will-the-us-enter-a-recession.md",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/when-will-the-us-enter-a-recession.md",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/when-will-the-us-enter-a-recession.md"
+      }
+    },
+    {
       "slug": "2023-market-review",
       "date": "2023-12-31",
       "year": 2023,
-      "order": 5,
+      "order": 6,
       "topics": [
         "investment"
       ],
@@ -371,6 +431,7 @@
           "中国"
         ]
       },
+      "verdict": null,
       "urls": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/2023-market-review",
         "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/2023-market-review",
@@ -388,7 +449,7 @@
       "slug": "this-is-not-2000",
       "date": "2024-08-15",
       "year": 2024,
-      "order": 6,
+      "order": 7,
       "topics": [
         "investment"
       ],
@@ -426,6 +487,7 @@
           "QE"
         ]
       },
+      "verdict": null,
       "urls": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/this-is-not-2000",
         "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/this-is-not-2000",
@@ -443,7 +505,7 @@
       "slug": "us-etf-issuers",
       "date": "2024-08-20",
       "year": 2024,
-      "order": 7,
+      "order": 8,
       "topics": [
         "investment"
       ],
@@ -481,6 +543,7 @@
           "資産運用会社"
         ]
       },
+      "verdict": null,
       "urls": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/us-etf-issuers",
         "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/us-etf-issuers",
@@ -498,7 +561,7 @@
       "slug": "2024-market-review",
       "date": "2024-12-31",
       "year": 2024,
-      "order": 8,
+      "order": 9,
       "topics": [
         "investment"
       ],
@@ -536,6 +599,7 @@
           "中国"
         ]
       },
+      "verdict": null,
       "urls": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/2024-market-review",
         "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/2024-market-review",
@@ -553,7 +617,7 @@
       "slug": "2022-bear-market-review",
       "date": "2025-02-23",
       "year": 2025,
-      "order": 9,
+      "order": 10,
       "topics": [
         "investment"
       ],
@@ -591,6 +655,7 @@
           "テクノロジー"
         ]
       },
+      "verdict": null,
       "urls": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/2022-bear-market-review",
         "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/2022-bear-market-review",
@@ -608,7 +673,7 @@
       "slug": "after-the-capitulation",
       "date": "2025-04-06",
       "year": 2025,
-      "order": 10,
+      "order": 11,
       "topics": [
         "investment"
       ],
@@ -646,6 +711,7 @@
           "市場心理"
         ]
       },
+      "verdict": null,
       "urls": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/after-the-capitulation",
         "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/after-the-capitulation",
@@ -663,7 +729,7 @@
       "slug": "two-investment-principles",
       "date": "2026-01-08",
       "year": 2026,
-      "order": 11,
+      "order": 12,
       "topics": [
         "investment"
       ],
@@ -701,6 +767,7 @@
           "ナスダック"
         ]
       },
+      "verdict": null,
       "urls": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/two-investment-principles",
         "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/two-investment-principles",
@@ -718,7 +785,7 @@
       "slug": "the-great-ai-stock-massacre",
       "date": "2026-11-07",
       "year": 2026,
-      "order": 12,
+      "order": 13,
       "topics": [
         "investment"
       ],
@@ -756,6 +823,7 @@
           "暴落"
         ]
       },
+      "verdict": null,
       "urls": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/the-great-ai-stock-massacre",
         "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/the-great-ai-stock-massacre",
@@ -773,7 +841,7 @@
       "slug": "either-everyone-is-wrong",
       "date": "2026-11-11",
       "year": 2026,
-      "order": 13,
+      "order": 14,
       "topics": [
         "investment"
       ],
@@ -811,6 +879,7 @@
           "米国株"
         ]
       },
+      "verdict": null,
       "urls": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/either-everyone-is-wrong",
         "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/either-everyone-is-wrong",
@@ -828,7 +897,7 @@
       "slug": "the-ai-bear-case",
       "date": "2026-11-21",
       "year": 2026,
-      "order": 14,
+      "order": 15,
       "topics": [
         "investment"
       ],
@@ -866,6 +935,7 @@
           "弱気シナリオ"
         ]
       },
+      "verdict": null,
       "urls": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/the-ai-bear-case",
         "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/the-ai-bear-case",
@@ -883,7 +953,7 @@
       "slug": "tenfold-maybe-twenty",
       "date": "2026-11-22",
       "year": 2026,
-      "order": 15,
+      "order": 16,
       "topics": [
         "investment"
       ],
@@ -921,6 +991,7 @@
           "市場心理"
         ]
       },
+      "verdict": null,
       "urls": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/tenfold-maybe-twenty",
         "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/tenfold-maybe-twenty",
@@ -938,7 +1009,7 @@
       "slug": "ai-milestones-2026",
       "date": "2026-12-27",
       "year": 2026,
-      "order": 16,
+      "order": 17,
       "topics": [
         "ai"
       ],
@@ -976,6 +1047,7 @@
           "2026年振り返り"
         ]
       },
+      "verdict": null,
       "urls": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/ai-milestones-2026",
         "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/ai-milestones-2026",
@@ -993,7 +1065,7 @@
       "slug": "nasdaq-2026-recap",
       "date": "2026-12-31",
       "year": 2026,
-      "order": 17,
+      "order": 18,
       "topics": [
         "investment"
       ],
@@ -1031,6 +1103,7 @@
           "2026年総括"
         ]
       },
+      "verdict": null,
       "urls": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/nasdaq-2026-recap",
         "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/nasdaq-2026-recap",

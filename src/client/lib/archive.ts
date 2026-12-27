@@ -6,6 +6,11 @@ import { routePath } from './routes';
 export const SORT_ORDERS = ['asc', 'desc'] as const;
 export type SortOrder = (typeof SORT_ORDERS)[number];
 export type ArchiveState = { year: number | null; tag: EssayTopic | null; sort: SortOrder };
+export const ARCHIVE_PAGE_SIZE = 10;
+
+export function nextArchiveCount(visible: number, total: number) {
+	return Math.min(visible + ARCHIVE_PAGE_SIZE, total);
+}
 
 export function essayYear(essay: Pick<Essay, 'date'>) {
 	return Number(essay.date.slice(0, 4));

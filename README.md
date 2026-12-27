@@ -15,9 +15,13 @@ npm run deploy
 
 English is the default at `/`, with articles at `/essays/:slug`. Chinese, French and Japanese live at `/zh`, `/fr` and `/ja` (articles at `/zh/essays/:slug`, `/fr/essays/:slug`, `/ja/essays/:slug`). Old `/en` links remain readable as aliases, but canonical English URLs have no prefix. The archive query string works in every locale, for example `/fr?year=2024`; the language switch is ordered **EN / 中文 / FR / 日本語**. Sorting is chronological ascending by default; add `?sort=desc` for newest first.
 
+The archive renders at most **10 posts initially**. When the reader reaches the bottom, the next 10 are added (then another 10, and so on); a status line reports `Showing 10 of 18` and `All 18 posts shown`. Short result sets render at once with no status line.
+
 ## Agent-friendly access
 
 The site publishes a stable machine-readable layer next to the HTML pages:
+
+Every footer also carries a visible localized **“This is an agent-friendly site.”** note linking to `/llms.txt` and `/agent-index.json`.
 
 - `/llms.txt` — compact site map, filtering conventions and links to every essay as Markdown in all four languages;
 - `/llms-full.txt`, `/llms-full-zh.txt`, `/llms-full-fr.txt`, `/llms-full-ja.txt` — complete text in each language;
@@ -29,7 +33,7 @@ These files are generated from `content/essays.json` and the essay Markdown by `
 
 ## Content
 
-- `content/essays.json` — order, slug, date, four-language title/summary/tags, and `topics` for archive filters (`investment`, `ai`).
+- `content/essays.json` — order, slug, date, four-language title/summary/tags, `topics` for archive filters (`investment`, `ai`), and an optional `verdict`.
 - `content/essays/<slug>.en.md`, `<slug>.zh.md`, `<slug>.fr.md`, `<slug>.ja.md` — article bodies.
 - `public/charts/` — chart images used by the letters.
 
@@ -42,6 +46,10 @@ To add a post, add an entry to `content/essays.json` and its four Markdown files
 The four seed letters were edited from source notes in `~/Documents/investment-views-content`: date order, OCR noise and obvious typos were cleaned up; claims and predictions were kept as written.
 
 Article Markdown highlights dollar-prefixed tickers such as `$CRWV`, `$MU`, `$SNDK` and `$BRK.B` with the site blue (`--accent`). Recognition runs through `src/client/lib/stockSymbols.ts` and skips links, inline code and code blocks.
+
+### Author notes
+
+An essay may carry `verdict: "wrong"` or `verdict: "correct"`. The homepage card and article header then show a red or green dot with a localized **Author’s note** that the view was later proven wrong or right. The current wrong call is `when-will-the-us-enter-a-recession` (2023-11-26). Keep the verdicts in `content/essays.json`; colors live in `--verdict-wrong` / `--verdict-correct` and the shared UI is `src/client/components/VerdictNote.tsx`. Add a verdict only when the owner supplies an assessment.
 
 ## Disclosure
 
@@ -59,9 +67,10 @@ The interface follows the Apple design reference at `~/Desktop/apple.DESIGN.md`:
 
 ## Structure
 
-- `src/client/pages/HomePage.tsx` — year/tag switchers and post cards; the page title is an accessible visually hidden `<h1>` (no visible title/count header).
-- `src/client/pages/EssayPage.tsx` — article reading page.
-- `src/client/lib/archive.ts` — year + topic selection logic.
+- `src/client/pages/HomePage.tsx` — year/tag switchers, post cards and scroll-triggered batches of 10; the page title is an accessible visually hidden `<h1>` (no visible title/count header).
+- `src/client/pages/EssayPage.tsx` — article reading page, including the optional verdict note.
+- `src/client/components/VerdictNote.tsx` — red/green dot plus localized author note.
+- `src/client/lib/archive.ts` — year + topic selection logic and `nextArchiveCount`.
 - `src/client/lib/metadata.ts` — canonical Markdown URLs and BlogPosting JSON-LD.
 - `src/client/lib/routes.ts` — English-default routes with `/zh`, `/fr`, `/ja` prefixes.
 - `src/client/lib/locale.ts` — locale list (en/zh/fr/ja), HTML lang, OG locale and URL prefixes.

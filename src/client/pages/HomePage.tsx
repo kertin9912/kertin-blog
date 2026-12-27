@@ -1,6 +1,8 @@
+import { useEffect, useRef, useState } from 'react';
 import { ArrowDown, ArrowUp, ArrowUpRight } from 'lucide-react';
 import { ESSAY_TOPICS, type EssayTopic } from '../content';
-import { archivePosts, archiveYears, tagHref, yearHref, type SortOrder } from '../lib/archive';
+import VerdictNote from '../components/VerdictNote';
+import { ARCHIVE_PAGE_SIZE, archivePosts, archiveYears, nextArchiveCount, tagHref, yearHref, type SortOrder } from '../lib/archive';
 import { dateParts, postCountLabel, readingLabel } from '../lib/format';
 import { getCopy } from '../lib/i18n';
 import type { Locale } from '../lib/locale';
@@ -9,6 +11,31 @@ import { routePath } from '../lib/routes';
 export default function HomePage({ locale, year, tag = null, sort = 'asc' }: { locale: Locale; year: number | null; tag?: EssayTopic | null; sort?: SortOrder }) {
 	const c = getCopy(locale);
 	const posts = archivePosts(year, tag, sort);
+	const [visibleCount, setVisibleCount] = useState(ARCHIVE_PAGE_SIZE);
+	const loadingRef = useRef(false);
+	const visiblePosts = posts.slice(0, visibleCount);
+	const hasMore = visiblePosts.length < posts.length;
+
+	useEffect(() => {
+		setVisibleCount(ARCHIVE_PAGE_SIZE);
+		loadingRef.current = false;
+	}, [locale, year, tag, sort]);
+
+	useEffect(() => {
+		loadingRef.current = false;
+		if (!hasMore) return;
+		const onScroll = () => {
+			if (loadingRef.current) return;
+			const root = document.documentElement;
+			if (window.innerHeight + window.scrollY >= root.scrollHeight - 2) {
+				loadingRef.current = true;
+				setVisibleCount((count) => nextArchiveCount(count, posts.length));
+			}
+		};
+		window.addEventListener('scroll', onScroll, { passive: true });
+		return () => window.removeEventListener('scroll', onScroll);
+	}, [hasMore, posts.length, visibleCount]);
+
 	const years = archiveYears();
 	const heading = year === null ? (tag ? c.archive.tags[tag] : c.archive.allYears) : year;
 	const showYear = year === null;
@@ -75,7 +102,7 @@ export default function HomePage({ locale, year, tag = null, sort = 'asc' }: { l
 
 					{posts.length > 0 ? (
 						<ol className="post-list">
-							{posts.map((essay) => {
+							{visiblePosts.map((essay) => {
 								const date = dateParts(essay.date, locale);
 								return (
 									<li key={essay.slug}>
@@ -89,6 +116,7 @@ export default function HomePage({ locale, year, tag = null, sort = 'asc' }: { l
 												<h3 className="post-title">{essay.title[locale]}</h3>
 												<p className="post-summary">{essay.summary[locale]}</p>
 												<p className="post-meta">{readingLabel(essay.readingMinutes[locale], locale)}</p>
+												{essay.verdict ? <VerdictNote locale={locale} verdict={essay.verdict} className="post-verdict" /> : null}
 											</div>
 											<span className="post-arrow" aria-hidden="true"><ArrowUpRight size={20} /></span>
 										</a>
@@ -102,6 +130,11 @@ export default function HomePage({ locale, year, tag = null, sort = 'asc' }: { l
 							<p>{c.archive.emptyBody}</p>
 						</div>
 					)}
+					{posts.length > ARCHIVE_PAGE_SIZE ? (
+						<p className="load-status" role="status" aria-live="polite">
+							{(hasMore ? c.archive.showing : c.archive.allShown).replace('{shown}', String(visiblePosts.length)).replace('{total}', String(posts.length))}
+						</p>
+					) : null}
 				</section>
 			</div>
 		</main>
