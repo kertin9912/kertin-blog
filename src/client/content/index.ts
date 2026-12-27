@@ -4,10 +4,14 @@ import { readingMinutes } from '../lib/reading';
 
 type Localized<T> = Record<Locale, T>;
 
+export const ESSAY_TOPICS = ['investment', 'ai'] as const;
+export type EssayTopic = (typeof ESSAY_TOPICS)[number];
+
 export type EssayMeta = {
 	slug: string;
 	date: string;
 	order: number;
+	topics: EssayTopic[];
 	title: Localized<string>;
 	summary: Localized<string>;
 	tags: Localized<string[]>;

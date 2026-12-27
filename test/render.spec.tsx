@@ -5,7 +5,7 @@ import SiteHeader from '../src/client/components/SiteHeader';
 import EssayPage from '../src/client/pages/EssayPage';
 import HomePage from '../src/client/pages/HomePage';
 
-describe("kertin's blog pages", () => {
+describe("Kertin's blog pages", () => {
 	it('renders a bare year archive instead of a marketing hero', () => {
 		const html = renderToStaticMarkup(<HomePage locale="zh" year={2022} />);
 		expect(html).toContain('<h1>文章</h1>');
@@ -32,7 +32,7 @@ describe("kertin's blog pages", () => {
 	it('shows a quiet empty state for a year without posts', () => {
 		const html = renderToStaticMarkup(<HomePage locale="en" year={2021} />);
 		expect(html).toContain('Nothing here yet.');
-		expect(html).toContain('Choose another year to keep browsing.');
+		expect(html).toContain('Try another year or tag to keep browsing.');
 		expect(html).not.toContain('Before the Storm');
 	});
 
@@ -60,6 +60,24 @@ describe("kertin's blog pages", () => {
 		expect(html).toContain('November 5, 2026 — The Great AI Stock Massacre');
 		expect(html).toContain('The AI Bear Case');
 		expect(html).toContain('Tenfold, Maybe Twenty');
+	});
+
+	it('filters by tag across every year and keeps the year filter combinable', () => {
+		const ai = renderToStaticMarkup(<HomePage locale="en" year={null} tag="ai" />);
+		expect(ai).toContain('<h2 id="year-heading">AI</h2>');
+		expect(ai).toContain('4 posts');
+		expect(ai).toContain('The AI Bear Case');
+		expect(ai).not.toContain('Before the Storm');
+		expect(ai).toContain('href="/en?tag=investment"');
+
+		const investment = renderToStaticMarkup(<HomePage locale="zh" year={null} tag="investment" />);
+		expect(investment).toContain('<h2 id="year-heading">投资</h2>');
+		expect(investment).toContain('11 篇');
+		expect(investment).toContain('美国大型 ETF 发行商研究');
+		expect(investment).not.toContain('AI 的看空理由');
+
+		const combined = renderToStaticMarkup(<HomePage locale="en" year={2024} tag="ai" />);
+		expect(combined).toContain('Nothing here yet.');
 	});
 
 	it('renders an article with its chart, caption and next post', () => {

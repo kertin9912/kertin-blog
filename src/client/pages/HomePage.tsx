@@ -1,15 +1,17 @@
 import { ArrowUpRight } from 'lucide-react';
-import { essays } from '../content';
-import { archiveYears, essaysInYear, yearHref } from '../lib/archive';
+import { ESSAY_TOPICS, essays, type EssayTopic } from '../content';
+import { archivePosts, archiveYears, tagHref, yearHref } from '../lib/archive';
 import { dateParts, postCountLabel, readingLabel } from '../lib/format';
 import { getCopy } from '../lib/i18n';
 import type { Locale } from '../lib/locale';
 import { routePath } from '../lib/routes';
 
-export default function HomePage({ locale, year }: { locale: Locale; year: number }) {
+export default function HomePage({ locale, year, tag = null }: { locale: Locale; year: number | null; tag?: EssayTopic | null }) {
 	const c = getCopy(locale);
-	const posts = essaysInYear(year);
+	const posts = archivePosts(year, tag);
 	const years = archiveYears();
+	const heading = year === null ? (tag ? c.archive.tags[tag] : c.archive.allYears) : year;
+
 	return (
 		<main id="main" className="archive-page">
 			<div className="container">
@@ -18,22 +20,50 @@ export default function HomePage({ locale, year }: { locale: Locale; year: numbe
 					<p>{postCountLabel(essays.length, locale)}</p>
 				</header>
 
-				<nav className="year-switcher" aria-label={c.archive.yearLabel}>
-					{years.map((option) => (
-						<a
-							key={option}
-							href={yearHref(locale, option)}
-							className="year-link"
-							aria-current={option === year ? 'page' : undefined}
-						>
-							{option}
-						</a>
-					))}
-				</nav>
+				<div className="archive-filters">
+					<div className="filter-row">
+						<span className="filter-label">{c.archive.yearLabel}</span>
+						<nav className="filter-pills year-switcher" aria-label={c.archive.yearLabel}>
+							<a className="year-link" href={yearHref(locale, null, tag)} aria-current={year === null ? 'page' : undefined}>{c.archive.all}</a>
+							{years.map((option) => (
+								<a
+									key={option}
+									href={yearHref(locale, option, tag)}
+									className="year-link"
+									aria-current={option === year ? 'page' : undefined}
+								>
+									{option}
+								</a>
+							))}
+						</nav>
+					</div>
+					<div className="filter-row">
+						<span className="filter-label">{c.archive.tagLabel}</span>
+						<nav className="filter-pills tag-switcher" aria-label={c.archive.tagLabel}>
+							<a
+								className="tag-link"
+								href={yearHref(locale, year, null)}
+								aria-current={tag === null ? 'page' : undefined}
+							>
+								{c.archive.all}
+							</a>
+							{ESSAY_TOPICS.map((topic) => (
+								<a
+									key={topic}
+									className="tag-link"
+									href={topic === tag ? yearHref(locale, year, tag) : tagHref(locale, topic)}
+									aria-current={tag === topic ? 'page' : undefined}
+								>
+									{c.archive.tags[topic]}
+								</a>
+							))}
+						</nav>
+					</div>
+				</div>
 
 				<section className="year-section" aria-labelledby="year-heading">
 					<div className="year-heading">
-						<h2 id="year-heading">{year}</h2>
+						<h2 id="year-heading">{heading}</h2>
 						<span>{postCountLabel(posts.length, locale)}</span>
 					</div>
 

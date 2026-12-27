@@ -9,7 +9,7 @@ describe('bilingual interface copy', () => {
 	});
 
 	it('uses the agreed Chinese brand name and has three working principles', () => {
-		expect(copy.zh.brand).toBe("kertin's blog");
-		expect(copy.en.brand).toBe("kertin's blog");
+		expect(copy.zh.brand).toBe("Kertin's blog");
+		expect(copy.en.brand).toBe("Kertin's blog");
 	});
 });

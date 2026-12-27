@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { localizedRoute, parseRoute, pathWithStoredLocale, routePath } from '../src/client/lib/routes';
 
-describe("kertin's blog routes", () => {
+describe("Kertin's blog routes", () => {
 	it('keeps Chinese and English pages under their own URLs', () => {
 		expect(parseRoute('/')).toEqual({ locale: 'zh', page: 'home' });
 		expect(parseRoute('/en')).toEqual({ locale: 'en', page: 'home' });

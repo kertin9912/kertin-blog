@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { essayNeighbours, essays, findEssay } from '../src/client/content';
+import { ESSAY_TOPICS, essayNeighbours, essays, findEssay } from '../src/client/content';
 
-describe("kertin's blog content", () => {
+describe("Kertin's blog content", () => {
 	it('publishes all fifteen posts in chronological order', () => {
 		expect(essays.map((essay) => essay.slug)).toEqual([
 			'before-the-storm', 'fed-put-and-the-fsdc-put', 'the-keyword-is-wti', 'maybe-the-top-of-a-bmr',
@@ -40,6 +40,12 @@ describe("kertin's blog content", () => {
 		expect(etf?.content.en).toContain('| IVV | S&P 500 | 0.03% | $508.9bn |');
 		expect(etf?.content.zh).toContain('## Vanguard');
 		expect(etf?.content.en).toContain('## State Street · SPDR');
+	});
+
+	it('gives every post one of the two archive topics', () => {
+		const counts = Object.fromEntries(ESSAY_TOPICS.map((topic) => [topic, essays.filter((essay) => essay.topics.includes(topic)).length]));
+		expect(counts).toEqual({ investment: 11, ai: 4 });
+		expect(essays.every((essay) => essay.topics.length === 1)).toBe(true);
 	});
 
 	it('resolves previous and next letters at the edges', () => {

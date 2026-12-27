@@ -1,4 +1,4 @@
-# kertin's blog
+# Kertin's blog
 
 A small bilingual blog with a year-based archive, built with Vite + React + Stitches and deployed on Cloudflare Workers.
 
@@ -17,11 +17,11 @@ Chinese pages live at `/`; English pages at `/en`. Articles are at `/essays/:slu
 
 ## Content
 
-- `content/essays.json` — order, slug, date, bilingual title/summary/tags.
+- `content/essays.json` — order, slug, date, bilingual title/summary/tags, and `topics` for archive filters (`investment`, `ai`).
 - `content/essays/<slug>.zh.md` and `<slug>.en.md` — article bodies.
 - `public/charts/` — chart images used by the letters.
 
-To add a post, add an entry to `content/essays.json` and its two Markdown files. Years with no posts show an empty state; the year selector automatically covers the earliest post through the current year. Use the Markdown image `title` attribute for captions:
+To add a post, add an entry to `content/essays.json` and its two Markdown files. `topics` controls the tag filter; adding a new topic also needs a label in `src/client/lib/i18n.ts` and an addition to `ESSAY_TOPICS`. Years with no posts show an empty state; the year selector automatically covers the earliest post through the current year. Use the Markdown image `title` attribute for captions:
 
 ```md
 ![Alt description](/charts/file.png "Caption text")

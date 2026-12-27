@@ -14,7 +14,8 @@
 		"tags": {
 			"zh": ["美联储", "美股", "A 股"],
 			"en": ["Federal Reserve", "US equities", "China"]
-		}
+		},
+		"topics": ["investment"]
 	},
 	{
 		"slug": "fed-put-and-the-fsdc-put",
@@ -31,7 +32,8 @@
 		"tags": {
 			"zh": ["美联储", "政策底", "中国市场"],
 			"en": ["Federal Reserve", "Policy put", "China"]
-		}
+		},
+		"topics": ["investment"]
 	},
 	{
 		"slug": "the-keyword-is-wti",
@@ -48,7 +50,8 @@
 		"tags": {
 			"zh": ["油价", "衰退", "预测"],
 			"en": ["Oil", "Recession", "Forecast"]
-		}
+		},
+		"topics": ["investment"]
 	},
 	{
 		"slug": "maybe-the-top-of-a-bmr",
@@ -65,7 +68,8 @@
 		"tags": {
 			"zh": ["熊市反弹", "宏观", "油价"],
 			"en": ["Bear market rally", "Macro", "Oil"]
-		}
+		},
+		"topics": ["investment"]
 	},
 	{
 		"slug": "2023-market-review",
@@ -82,7 +86,8 @@
 		"tags": {
 			"zh": ["年度总结", "美股", "中国经济"],
 			"en": ["Annual review", "US equities", "China"]
-		}
+		},
+		"topics": ["investment"]
 	},
 	{
 		"slug": "this-is-not-2000",
@@ -99,7 +104,8 @@
 		"tags": {
 			"zh": ["美股", "科技股", "QE"],
 			"en": ["US equities", "Technology", "QE"]
-		}
+		},
+		"topics": ["investment"]
 	},
 	{
 		"slug": "us-etf-issuers",
@@ -116,7 +122,8 @@
 		"tags": {
 			"zh": ["ETF", "美国市场", "基金公司"],
 			"en": ["ETFs", "US markets", "Asset managers"]
-		}
+		},
+		"topics": ["investment"]
 	},
 	{
 		"slug": "2024-market-review",
@@ -133,7 +140,8 @@
 		"tags": {
 			"zh": ["年度总结", "美股", "A 股"],
 			"en": ["Annual review", "US equities", "China"]
-		}
+		},
+		"topics": ["investment"]
 	},
 	{
 		"slug": "2022-bear-market-review",
@@ -150,7 +158,8 @@
 		"tags": {
 			"zh": ["熊市复盘", "美股", "科技股"],
 			"en": ["Bear market", "US equities", "Technology"]
-		}
+		},
+		"topics": ["investment"]
 	},
 	{
 		"slug": "after-the-capitulation",
@@ -167,7 +176,8 @@
 		"tags": {
 			"zh": ["美股", "波动率", "市场情绪"],
 			"en": ["US equities", "Volatility", "Market psychology"]
-		}
+		},
+		"topics": ["investment"]
 	},
 	{
 		"slug": "two-investment-principles",
@@ -184,7 +194,8 @@
 		"tags": {
 			"zh": ["投资理念", "美股", "纳斯达克"],
 			"en": ["Investment framework", "US equities", "Nasdaq"]
-		}
+		},
+		"topics": ["investment"]
 	},
 	{
 		"slug": "the-great-ai-stock-massacre",
@@ -201,7 +212,8 @@
 		"tags": {
 			"zh": ["AI", "美股", "暴跌"],
 			"en": ["AI", "US equities", "Selloff"]
-		}
+		},
+		"topics": ["ai"]
 	},
 	{
 		"slug": "either-everyone-is-wrong",
@@ -218,7 +230,8 @@
 		"tags": {
 			"zh": ["英伟达", "AI", "美股"],
 			"en": ["Nvidia", "AI", "US equities"]
-		}
+		},
+		"topics": ["ai"]
 	},
 	{
 		"slug": "the-ai-bear-case",
@@ -235,7 +248,8 @@
 		"tags": {
 			"zh": ["AI", "美股", "看空"],
 			"en": ["AI", "US equities", "Bear case"]
-		}
+		},
+		"topics": ["ai"]
 	},
 	{
 		"slug": "tenfold-maybe-twenty",
@@ -252,6 +266,7 @@
 		"tags": {
 			"zh": ["美股", "波动率", "市场情绪"],
 			"en": ["US equities", "Volatility", "Market psychology"]
-		}
+		},
+		"topics": ["ai"]
 	}
 ]

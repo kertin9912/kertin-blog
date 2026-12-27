@@ -2,7 +2,7 @@ import { useEffect } from 'react';
 import SiteFooter from './components/SiteFooter';
 import SiteHeader from './components/SiteHeader';
 import { findEssay } from './content';
-import { latestArchiveYear, selectedArchiveYear } from './lib/archive';
+import { resolveArchiveState } from './lib/archive';
 import { getCopy } from './lib/i18n';
 import { rememberLocale } from './lib/locale';
 import { parseRoute } from './lib/routes';
@@ -32,7 +32,7 @@ export default function App() {
 	const c = getCopy(locale);
 	const essay = route.page === 'essay' && route.slug ? findEssay(route.slug) : undefined;
 	const search = route.page === 'home' ? window.location.search : '';
-	const year = route.page === 'home' ? selectedArchiveYear(search) : latestArchiveYear();
+	const archive = route.page === 'home' ? resolveArchiveState(search) : { year: null, tag: null };
 
 	useEffect(() => {
 		document.documentElement.lang = c.htmlLang;
@@ -50,7 +50,7 @@ export default function App() {
 	}, [locale, route.page, essay, c]);
 
 	const page = route.page === 'home'
-		? <HomePage locale={locale} year={year} />
+		? <HomePage locale={locale} year={archive.year} tag={archive.tag} />
 		: essay
 			? <EssayPage locale={locale} slug={essay.slug} />
 			: <NotFoundPage locale={locale} />;
