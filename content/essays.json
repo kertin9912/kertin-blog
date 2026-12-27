@@ -168,5 +168,90 @@
 			"zh": ["美股", "波动率", "市场情绪"],
 			"en": ["US equities", "Volatility", "Market psychology"]
 		}
+	},
+	{
+		"slug": "two-investment-principles",
+		"date": "2026-01-08",
+		"order": 11,
+		"title": {
+			"zh": "我的两大基准投资理念",
+			"en": "My Two Baseline Investment Principles"
+		},
+		"summary": {
+			"zh": "恐慌时押注均值回归，逆境中相信动物精神：我的两条投资基准，以及截至今日的获准公司名单。",
+			"en": "Buy mean reversion in a panic, back animal spirits in adversity: the two ideas I measure every trade against — and the companies that qualify."
+		},
+		"tags": {
+			"zh": ["投资理念", "美股", "纳斯达克"],
+			"en": ["Investment framework", "US equities", "Nasdaq"]
+		}
+	},
+	{
+		"slug": "the-great-ai-stock-massacre",
+		"date": "2026-11-07",
+		"order": 12,
+		"title": {
+			"zh": "AI 股大屠杀：2026 年 11 月 5 日",
+			"en": "November 5, 2026 — The Great AI Stock Massacre"
+		},
+		"summary": {
+			"zh": "一天之内，纳指跌逾 5%，费城半导体指数重挫 12.2%，约 2 万亿美元市值蒸发。AI 交易为何突然崩塌？",
+			"en": "The Nasdaq fell more than 5%, the SOX lost 12.2%, and roughly $2 trillion of market value evaporated in a day. Why the AI trade suddenly cracked."
+		},
+		"tags": {
+			"zh": ["AI", "美股", "暴跌"],
+			"en": ["AI", "US equities", "Selloff"]
+		}
+	},
+	{
+		"slug": "either-everyone-is-wrong",
+		"date": "2026-11-11",
+		"order": 13,
+		"title": {
+			"zh": "要么全错了，要么这是 AI 牛市最大的买点",
+			"en": "Either Everyone Is Wrong, or This Is the Buy"
+		},
+		"summary": {
+			"zh": "英伟达像明天就要破产一样被交易。要么整个 AI 产业和政府都错了，要么这是 AI 牛市里最大的一次买点。",
+			"en": "Nvidia is trading as if it goes bankrupt tomorrow. Either the entire AI industry and its governments are wrong — or this is the buy of the cycle."
+		},
+		"tags": {
+			"zh": ["英伟达", "AI", "美股"],
+			"en": ["Nvidia", "AI", "US equities"]
+		}
+	},
+	{
+		"slug": "the-ai-bear-case",
+		"date": "2026-11-21",
+		"order": 14,
+		"title": {
+			"zh": "AI 的看空理由",
+			"en": "The AI Bear Case"
+		},
+		"summary": {
+			"zh": "从地缘政治、内存超级周期到黄仁勋辞职：10 月 6 日至 11 月 21 日，压垮 AI 板块的八个理由。",
+			"en": "From geopolitics and the memory supercycle to Jensen Huang’s resignation: eight reasons the AI trade came under siege between October 6 and November 21."
+		},
+		"tags": {
+			"zh": ["AI", "美股", "看空"],
+			"en": ["AI", "US equities", "Bear case"]
+		}
+	},
+	{
+		"slug": "tenfold-maybe-twenty",
+		"date": "2026-11-22",
+		"order": 15,
+		"title": {
+			"zh": "10 倍，或者 20 倍",
+			"en": "Tenfold, Maybe Twenty"
+		},
+		"summary": {
+			"zh": "大跌与大涨总是相互伴随。去年 4 月说过同样的话；这一次，现在的任何多头仓位都可能在一年内涨 10 倍，甚至 20 倍。",
+			"en": "Falls and rallies travel together. I said the same last April — and this time, any long position placed here could return 10x, maybe 20x, in a year."
+		},
+		"tags": {
+			"zh": ["美股", "波动率", "市场情绪"],
+			"en": ["US equities", "Volatility", "Market psychology"]
+		}
 	}
 ]

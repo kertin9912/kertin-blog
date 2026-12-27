@@ -2,14 +2,16 @@ import { describe, expect, it } from 'vitest';
 import { essayNeighbours, essays, findEssay } from '../src/client/content';
 
 describe("kertin's blog content", () => {
-	it('publishes all ten posts in chronological order', () => {
+	it('publishes all fifteen posts in chronological order', () => {
 		expect(essays.map((essay) => essay.slug)).toEqual([
 			'before-the-storm', 'fed-put-and-the-fsdc-put', 'the-keyword-is-wti', 'maybe-the-top-of-a-bmr',
 			'2023-market-review', 'this-is-not-2000', 'us-etf-issuers', '2024-market-review', '2022-bear-market-review', 'after-the-capitulation',
+			'two-investment-principles', 'the-great-ai-stock-massacre', 'either-everyone-is-wrong', 'the-ai-bear-case', 'tenfold-maybe-twenty',
 		]);
 		expect(essays.map((essay) => essay.date)).toEqual([
 			'2022-01-25', '2022-03-17', '2022-06-01', '2022-08-12',
 			'2023-12-31', '2024-08-15', '2024-08-20', '2024-12-31', '2025-02-23', '2025-04-06',
+			'2026-01-08', '2026-11-07', '2026-11-11', '2026-11-21', '2026-11-22',
 		]);
 	});
 
