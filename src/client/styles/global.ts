@@ -71,7 +71,8 @@ export const injectGlobalStyles = globalCss({
 		borderBottom: '1px solid var(--border)',
 	},
 	'.site-header-inner': { display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '16px', height: '44px' },
-	'.site-brand': { color: 'var(--text)', fontSize: '17px', fontWeight: 600, letterSpacing: '-.37px', lineHeight: '1.47', whiteSpace: 'nowrap' },
+	'.site-brand': { display: 'inline-flex', alignItems: 'center', gap: '10px', color: 'var(--text)', fontSize: '17px', fontWeight: 600, letterSpacing: '-.37px', lineHeight: '1.47', whiteSpace: 'nowrap' },
+	'.site-logo': { display: 'block', flex: 'none', width: '28px', height: '28px' },
 	'.site-brand:hover': { color: 'var(--text)', textDecoration: 'none' },
 	'.header-actions': { display: 'flex', alignItems: 'center', gap: '2px' },
 	'.language-switch': { display: 'flex', alignItems: 'center', height: '44px', color: 'var(--muted)', fontSize: '14px', lineHeight: '1.29', letterSpacing: '-.22px' },
@@ -268,6 +269,7 @@ export const injectGlobalStyles = globalCss({
 		'.article-summary': { fontSize: '17px' },
 		'.article-date': { marginBottom: '12px' },
 		'.site-brand': { fontSize: '15px' },
+		'.site-logo': { width: '24px', height: '24px' },
 	},
 	'@media (prefers-reduced-motion: reduce)': {
 		'html': { scrollBehavior: 'auto' },

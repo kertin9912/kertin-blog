@@ -1,5 +1,6 @@
 import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, expect, it } from 'vitest';
+import SiteFooter from '../src/client/components/SiteFooter';
 import SiteHeader from '../src/client/components/SiteHeader';
 import EssayPage from '../src/client/pages/EssayPage';
 import HomePage from '../src/client/pages/HomePage';
@@ -75,8 +76,15 @@ describe("kertin's blog pages", () => {
 
 	it("renders the site chrome with the new brand name", () => {
 		const html = renderToStaticMarkup(<SiteHeader locale="en" route={{ locale: 'en', page: 'home' }} search="?year=2022" />);
-		expect(html).toContain('s blog</a>');
+		expect(html).toContain('src="/icon.png"');
+		expect(html).toContain('s blog</span>');
 		expect(html).toContain('href="/en?year=2022"');
 		expect(html).toContain('href="/?year=2022"');
+	});
+
+	it("capitalizes Kertin in the footer copyright", () => {
+		const html = renderToStaticMarkup(<SiteFooter locale="en" />);
+		expect(html).toContain('Kertin');
+		expect(html).toContain('s blog');
 	});
 });
