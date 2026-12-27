@@ -142,4 +142,17 @@ describe("Kertin's blog pages", () => {
 		expect(html).toContain('Kertin');
 		expect(html).toContain('s blog');
 	});
+
+	it('marks posts as coauthored by AI and not investment advice', () => {
+		const footerEn = renderToStaticMarkup(<SiteFooter locale="en" />);
+		expect(footerEn).toContain('All posts are coauthored by AI.');
+		expect(footerEn).toContain('not investment advice');
+		const footerZh = renderToStaticMarkup(<SiteFooter locale="zh" />);
+		expect(footerZh).toContain('这里的所有文章均由 AI 共同撰写。');
+		expect(footerZh).toContain('这不是投资建议，只是个人记录。');
+
+		const article = renderToStaticMarkup(<EssayPage locale="en" slug="before-the-storm" />);
+		expect(article).toContain('Coauthored by AI.');
+		expect(article).toContain('Personal record, not investment advice.');
+	});
 });

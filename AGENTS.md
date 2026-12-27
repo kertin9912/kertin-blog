@@ -34,6 +34,8 @@ Run `npm run check` after code changes, then review desktop and 390px layouts in
 - Archive topics are `investment` (markets, macro and strategy) and `ai` (dedicated AI coverage, starting with `ai-milestones-2026`). Keep both filters working; do not move market recaps into `ai`.
 - When adding a post, add both Markdown bodies and a JSON entry; keep `order` chronological and add any new year automatically through `archiveYears`.
 - A new topic also requires a label in `src/client/lib/i18n.ts` and an entry in `ESSAY_TOPICS` in `src/client/content/index.ts`.
+- Article Markdown runs `rehypeStockSymbols` (`src/client/lib/stockSymbols.ts`): dollar-prefixed tickers (`$CRWV`, `$MU`, `$SNDK`, `$BRK.B`, …) become `span.stock-symbol` and use the site blue `--accent`; do not highlight inside links, code or preformatted blocks.
+- Do not add a public owner login/publishing system. There is no admin route, auth API, QR enrollment, D1/R2 binding or `.dev.vars` requirement in this project.
 
 ## Agent-friendly web surface
 
@@ -53,6 +55,7 @@ Run `npm run check` after code changes, then review desktop and 390px layouts in
 - Archive has two rows of localized pill filters: year (`All`/`全部` + years) and tag (`All`/`全部`, `Investment`/`投资`, `AI`). Year/tag selections compose; a tag without a year lists all years.
 - Sorting is encoded as `?sort=desc`; absence means chronological ascending. The sort toggle sits to the right of the filters on desktop and below them on small screens. It must preserve the active year/tag, and filter links must preserve the sort direction.
 - When `year` is null (all years), cards must show the four-digit year alongside month/day.
+- Required disclosure in both languages: every site footer and every article end must state that all posts are coauthored by AI, are not investment advice, and are personal records. Copy lives under `disclosure` and `article.record` in `src/client/lib/i18n.ts`.
 
 ## Boundaries
 

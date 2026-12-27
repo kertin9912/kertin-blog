@@ -4,6 +4,7 @@ export const copy = {
 	en: {
 		htmlLang: 'en',
 		brand: "Kertin's blog",
+		disclosure: 'All posts are coauthored by AI. This is not investment advice, just a personal record.',
 		language: { label: 'Language', zh: '中文', en: 'EN' },
 		theme: { toDark: 'Switch to dark mode', toLight: 'Switch to light mode' },
 		archive: {
@@ -24,7 +25,7 @@ export const copy = {
 			allPosts: 'All posts',
 			previous: 'Previous',
 			next: 'Next',
-			record: 'Kept as written on the date shown. Personal notes, not investment advice.',
+			record: 'Coauthored by AI. Kept as written on the date shown. Personal record, not investment advice.',
 		},
 		notFound: {
 			title: 'Page not found',
@@ -35,6 +36,7 @@ export const copy = {
 	zh: {
 		htmlLang: 'zh-CN',
 		brand: "Kertin's blog",
+		disclosure: '这里的所有文章均由 AI 共同撰写。这不是投资建议，只是个人记录。',
 		language: { label: '语言', zh: '中文', en: 'EN' },
 		theme: { toDark: '切换到深色模式', toLight: '切换到浅色模式' },
 		archive: {
@@ -55,7 +57,7 @@ export const copy = {
 			allPosts: '全部文章',
 			previous: '上一篇',
 			next: '下一篇',
-			record: '按原文日期保留。仅为个人记录，不构成投资建议。',
+			record: '本文由 AI 共同撰写。按原文日期保留。仅为个人记录，不构成投资建议。',
 		},
 		notFound: {
 			title: '页面不存在',

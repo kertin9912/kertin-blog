@@ -7,6 +7,7 @@ export default function SiteFooter({ locale }: { locale: Locale }) {
 		<footer className="site-footer">
 			<div className="container site-footer-inner">
 				<span>© {new Date().getFullYear()} {c.brand.replace(/^k/, 'K')}</span>
+				<span className="site-footer-disclosure">{c.disclosure}</span>
 			</div>
 		</footer>
 	);

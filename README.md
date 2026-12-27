@@ -41,6 +41,12 @@ To add a post, add an entry to `content/essays.json` and its two Markdown files.
 
 The four seed letters were edited from source notes in `~/Documents/investment-views-content`: date order, OCR noise and obvious typos were cleaned up; claims and predictions were kept as written.
 
+Article Markdown highlights dollar-prefixed tickers such as `$CRWV`, `$MU`, `$SNDK` and `$BRK.B` with the site blue (`--accent`). Recognition runs through `src/client/lib/stockSymbols.ts` and skips links, inline code and code blocks.
+
+## Disclosure
+
+**All posts are coauthored by AI. This is not investment advice, just a personal record.** The statement is shown in the site footer and at the end of every article, in both English and Chinese. Keep it visible whenever article chrome or footer copy changes.
+
 ## Design
 
 The interface follows the Apple design reference at `~/Desktop/apple.DESIGN.md`:
@@ -58,6 +64,7 @@ The interface follows the Apple design reference at `~/Desktop/apple.DESIGN.md`:
 - `src/client/lib/archive.ts` — year + topic selection logic.
 - `src/client/lib/metadata.ts` — canonical Markdown URLs and BlogPosting JSON-LD.
 - `src/client/lib/routes.ts` — English-default, `/zh`-prefixed routes.
+- `src/client/lib/stockSymbols.ts` — `$TICKER` detection and `.stock-symbol` transformation.
 - `src/client/lib/i18n.ts` — small bilingual interface dictionary.
 - `scripts/generate-agent-files.mjs` — LLM text, Markdown mirrors, JSON index, sitemap and robots generator.
 - `src/client/styles/` — theme tokens and global Stitches styles.

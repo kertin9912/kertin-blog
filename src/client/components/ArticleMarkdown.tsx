@@ -1,12 +1,14 @@
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import type { Locale } from '../lib/locale';
+import { rehypeStockSymbols } from '../lib/stockSymbols';
 
 export default function ArticleMarkdown({ children, locale }: { children: string; locale: Locale }) {
 	return (
 		<div className="prose" lang={locale === 'zh' ? 'zh-CN' : 'en'}>
 			<ReactMarkdown
 				remarkPlugins={[remarkGfm]}
+				rehypePlugins={[rehypeStockSymbols]}
 				components={{
 					a: ({ node: _node, ...props }) => <a {...props} target="_blank" rel="noopener noreferrer" />,
 					img: ({ node: _node, alt, title, ...props }) => (
