@@ -2,7 +2,7 @@
 
 ## Project
 
-A bilingual writing archive built with React + Vite + Stitches, served as static assets by a Cloudflare Worker (Hono only handles the small JSON API). Live site: <https://kertin-blog.kkertin1214.workers.dev>. Source: <https://github.com/kertin9912/kertin-blog>.
+A multilingual writing archive built with React + Vite + Stitches, served as static assets by a Cloudflare Worker (Hono only handles the small JSON API). Live site: <https://kertin-blog.kkertin1214.workers.dev>. Source: <https://github.com/kertin9912/kertin-blog>.
 
 ## Commands
 
@@ -20,22 +20,24 @@ Run `npm run check` after code changes, then review desktop and 390px layouts in
 ## Language and routing
 
 - English is the default: `/` and `/essays/:slug`.
-- Chinese lives under `/zh` and `/zh/essays/:slug`.
+- Chinese, French and Japanese live under `/zh`, `/fr`, `/ja` (for example `/fr/essays/:slug`).
 - `/en` is a legacy alias for English and should stay readable; canonical English URLs never use it.
 - Language is encoded in the path. There is no localStorage locale redirect: opening `/` must stay English.
 - `src/client/lib/routes.ts` owns `parseRoute`, `routePath` and `localizedRoute`. Use `localizedRoute` when making language links, and preserve the query string on home links.
-- The language switch is ordered `EN / 中文` (English first). Keep that order when editing `LanguageSwitch`.
+- The language switch is ordered `EN / 中文 / FR / 日本語` (English first). Keep that order by iterating `LOCALES` from `src/client/lib/locale.ts`.
+- Locale-specific HTML lang, Intl formatting, OG locale and URL prefix all come from `src/client/lib/locale.ts`; copy for every UI string lives in all four objects in `src/client/lib/i18n.ts`.
 
 ## Content
 
 - Metadata: `content/essays.json` — `slug`, `date`, `order`, localized `title`/`summary`/`tags`, and `topics`.
-- Bodies: `content/essays/<slug>.en.md` and `<slug>.zh.md`.
+- Bodies: `content/essays/<slug>.en.md`, `<slug>.zh.md`, `<slug>.fr.md` and `<slug>.ja.md`.
 - Images: `public/charts/`.
 - Archive topics are `investment` (markets, macro and strategy) and `ai` (dedicated AI coverage, starting with `ai-milestones-2026`). Keep both filters working; do not move market recaps into `ai`.
-- When adding a post, add both Markdown bodies and a JSON entry; keep `order` chronological and add any new year automatically through `archiveYears`.
+- When adding a post, add all four Markdown bodies and a JSON entry with all four title/summary/tags sets; keep `order` chronological and add any new year automatically through `archiveYears`.
 - A new topic also requires a label in `src/client/lib/i18n.ts` and an entry in `ESSAY_TOPICS` in `src/client/content/index.ts`.
 - Article Markdown runs `rehypeStockSymbols` (`src/client/lib/stockSymbols.ts`): dollar-prefixed tickers (`$CRWV`, `$MU`, `$SNDK`, `$BRK.B`, …) become `span.stock-symbol` and use the site blue `--accent`; do not highlight inside links, code or preformatted blocks.
 - Do not add a public owner login/publishing system. There is no admin route, auth API, QR enrollment, D1/R2 binding or `.dev.vars` requirement in this project.
+- The agent generator also emits four-locale Markdown mirrors, `llms-full-fr.txt`/`llms-full-ja.txt`, four-language `agent-index.json` data, and 72 sitemap URLs (4 home pages + 17 posts × 4 locales). Update generator topic labels alongside i18n labels.
 
 ## Agent-friendly web surface
 

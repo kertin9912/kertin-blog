@@ -1,10 +1,10 @@
 # Kertin's blog — 全文（中文）
 
-> Kertin 的双语博客完整中文文本。每篇文章保留 Markdown 结构、发布日期、主题与规范链接。
+> Kertin 的多语言博客完整中文文本。每篇文章保留 Markdown 结构、发布日期、主题与规范链接。
 
-Default language: English (https://kertin-blog.kkertin1214.workers.dev/). 中文首页: https://kertin-blog.kkertin1214.workers.dev/zh.
+默认语言：英文（https://kertin-blog.kkertin1214.workers.dev/）。中文首页：https://kertin-blog.kkertin1214.workers.dev/zh。
 Machine-readable index: https://kertin-blog.kkertin1214.workers.dev/agent-index.json
-English full text: https://kertin-blog.kkertin1214.workers.dev/llms-full.txt
+Full texts: English: https://kertin-blog.kkertin1214.workers.dev/llms-full.txt · 中文: https://kertin-blog.kkertin1214.workers.dev/llms-full-zh.txt · Français: https://kertin-blog.kkertin1214.workers.dev/llms-full-fr.txt · 日本語: https://kertin-blog.kkertin1214.workers.dev/llms-full-ja.txt
 
 ---
 

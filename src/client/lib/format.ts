@@ -1,7 +1,7 @@
-import type { Locale } from './locale';
+import { HTML_LANG, type Locale } from './locale';
 
 export function formatDate(isoDate: string, locale: Locale) {
-	return new Intl.DateTimeFormat(locale === 'zh' ? 'zh-CN' : 'en-US', {
+	return new Intl.DateTimeFormat(HTML_LANG[locale], {
 		year: 'numeric',
 		month: 'long',
 		day: 'numeric',
@@ -10,8 +10,8 @@ export function formatDate(isoDate: string, locale: Locale) {
 }
 
 export function formatMonthDay(isoDate: string, locale: Locale) {
-	return new Intl.DateTimeFormat(locale === 'zh' ? 'zh-CN' : 'en-US', {
-		month: locale === 'zh' ? 'numeric' : 'short',
+	return new Intl.DateTimeFormat(HTML_LANG[locale], {
+		month: locale === 'zh' || locale === 'ja' ? 'numeric' : 'short',
 		day: 'numeric',
 		timeZone: 'UTC',
 	}).format(new Date(`${isoDate}T00:00:00Z`));
@@ -25,7 +25,7 @@ export function dateParts(isoDate: string, locale: Locale) {
 	const date = new Date(`${isoDate}T00:00:00Z`);
 	return {
 		day: String(date.getUTCDate()).padStart(2, '0'),
-		month: new Intl.DateTimeFormat(locale === 'zh' ? 'zh-CN' : 'en-US', { month: 'short', timeZone: 'UTC' })
+		month: new Intl.DateTimeFormat(HTML_LANG[locale], { month: 'short', timeZone: 'UTC' })
 			.format(date)
 			.replace('.', '')
 			.toUpperCase(),
@@ -33,10 +33,15 @@ export function dateParts(isoDate: string, locale: Locale) {
 }
 
 export function readingLabel(minutes: number, locale: Locale) {
-	return locale === 'zh' ? `${minutes} 分钟` : `${minutes} min read`;
+	if (locale === 'zh') return `${minutes} 分钟`;
+	if (locale === 'fr') return `${minutes} min de lecture`;
+	if (locale === 'ja') return `${minutes} 分で読めます`;
+	return `${minutes} min read`;
 }
 
 export function postCountLabel(count: number, locale: Locale) {
 	if (locale === 'zh') return `${count} 篇`;
+	if (locale === 'fr') return `${count} ${count > 1 ? 'articles' : 'article'}`;
+	if (locale === 'ja') return `${count} 記事`;
 	return `${count} ${count === 1 ? 'post' : 'posts'}`;
 }

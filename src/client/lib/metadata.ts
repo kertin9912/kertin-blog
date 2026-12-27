@@ -1,5 +1,5 @@
 import type { Essay } from '../content';
-import type { Locale } from './locale';
+import { HTML_LANG, type Locale } from './locale';
 import { routePath } from './routes';
 
 export const SITE_URL = 'https://kertin-blog.kkertin1214.workers.dev';
@@ -17,7 +17,7 @@ export function articleStructuredData(essay: Essay, locale: Locale) {
 		description: essay.summary[locale],
 		datePublished: essay.date,
 		dateModified: essay.date,
-		inLanguage: locale === 'zh' ? 'zh-CN' : 'en',
+		inLanguage: HTML_LANG[locale],
 		url,
 		mainEntityOfPage: { '@type': 'WebPage', '@id': url },
 		image: `${SITE_URL}/og-image.png`,

@@ -1,5 +1,5 @@
 import essaysJson from '../../../content/essays.json';
-import type { Locale } from '../lib/locale';
+import { LOCALES, type Locale } from '../lib/locale';
 import { readingMinutes } from '../lib/reading';
 
 type Localized<T> = Record<Locale, T>;
@@ -40,14 +40,11 @@ const metadata = essaysJson as EssayMeta[];
 export const essays: Essay[] = [...metadata]
 	.sort((left, right) => left.order - right.order)
 	.map((essay) => {
-		const content = { zh: bodyFor(essay.slug, 'zh'), en: bodyFor(essay.slug, 'en') };
+		const content = Object.fromEntries(LOCALES.map((locale) => [locale, bodyFor(essay.slug, locale)])) as Localized<string>;
 		return {
 			...essay,
 			content,
-			readingMinutes: {
-				zh: readingMinutes(content.zh),
-				en: readingMinutes(content.en),
-			},
+			readingMinutes: Object.fromEntries(LOCALES.map((locale) => [locale, readingMinutes(content[locale])])) as Localized<number>,
 		};
 	});
 

@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { ESSAY_TOPICS, essayNeighbours, essays, findEssay } from '../src/client/content';
+import { LOCALES } from '../src/client/lib/locale';
 
 describe("Kertin's blog content", () => {
 	it('publishes all seventeen posts in chronological order', () => {
@@ -17,9 +18,11 @@ describe("Kertin's blog content", () => {
 		]);
 	});
 
-	it('has complete, non-empty copy in both languages', () => {
+	it('has complete, non-empty copy in all four languages', () => {
 		for (const essay of essays) {
-			for (const locale of ['zh', 'en'] as const) {
+			expect(Object.keys(essay.title).sort()).toEqual([...LOCALES].sort());
+			expect(Object.keys(essay.content).sort()).toEqual([...LOCALES].sort());
+			for (const locale of LOCALES) {
 				expect(essay.title[locale].trim().length).toBeGreaterThan(0);
 				expect(essay.summary[locale].trim().length).toBeGreaterThan(20);
 				expect(essay.tags[locale].length).toBeGreaterThan(1);

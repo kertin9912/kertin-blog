@@ -5,6 +5,7 @@ import { findEssay } from './content';
 import { resolveArchiveState } from './lib/archive';
 import { getCopy } from './lib/i18n';
 import { articleMarkdownUrl, articleStructuredData, SITE_URL } from './lib/metadata';
+import { HTML_LANG, LOCALES, OG_LOCALE, type Locale } from './lib/locale';
 import { localizedRoute, parseRoute } from './lib/routes';
 import EssayPage from './pages/EssayPage';
 import HomePage from './pages/HomePage';
@@ -45,6 +46,17 @@ function setHreflang(language: string, href: string) {
 		document.head.appendChild(link);
 	}
 	link.href = href;
+}
+
+function setOgLocaleAlternates(current: Locale) {
+	document.head.querySelectorAll('meta[property="og:locale:alternate"]').forEach((meta) => meta.remove());
+	for (const code of LOCALES) {
+		if (code === current) continue;
+		const meta = document.createElement('meta');
+		meta.setAttribute('property', 'og:locale:alternate');
+		meta.setAttribute('content', OG_LOCALE[code]);
+		document.head.appendChild(meta);
+	}
 }
 
 function setArticleMarkdownLink(href: string | null) {
@@ -97,13 +109,13 @@ export default function App() {
 		setMeta('meta[name="description"]', description);
 		setMeta('meta[property="og:title"]', document.title);
 		setMeta('meta[property="og:description"]', description);
-		setMeta('meta[property="og:locale"]', locale === 'zh' ? 'zh_CN' : 'en_US');
+		setMeta('meta[property="og:locale"]', OG_LOCALE[locale]);
+		setOgLocaleAlternates(locale);
 		setMeta('meta[property="og:type"]', essay ? 'article' : 'website');
 		const canonical = `${SITE_URL}${localizedRoute(route, locale)}`;
 		setMeta('meta[property="og:url"]', canonical);
 		setCanonical(canonical);
-		setHreflang('en', `${SITE_URL}${localizedRoute(route, 'en')}`);
-		setHreflang('zh-CN', `${SITE_URL}${localizedRoute(route, 'zh')}`);
+		for (const code of LOCALES) setHreflang(HTML_LANG[code], `${SITE_URL}${localizedRoute(route, code)}`);
 		setHreflang('x-default', `${SITE_URL}${localizedRoute(route, 'en')}`);
 		setArticleMarkdownLink(essay ? articleMarkdownUrl(essay.slug, locale) : null);
 		setArticleStructuredData(essay ? articleStructuredData(essay, locale) : null);
@@ -117,7 +129,7 @@ export default function App() {
 
 	return (
 		<div className="site-shell">
-			<a className="skip-link" href="#main">{locale === 'zh' ? '跳到正文' : 'Skip to content'}</a>
+			<a className="skip-link" href="#main">{c.skipToContent}</a>
 			<SiteHeader locale={locale} route={route} search={search} />
 			{page}
 			<SiteFooter locale={locale} />

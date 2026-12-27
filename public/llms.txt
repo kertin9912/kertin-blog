@@ -1,90 +1,96 @@
 # Kertin's blog
 
-> A bilingual personal blog by Kertin — notes on markets, AI and other ideas, arranged by year and tag.
+> A multilingual personal blog by Kertin — notes on markets, AI and other ideas, arranged by year and tag.
 
 This is an agent-friendly website. Prefer the Markdown files below for reading and citation.
+All posts are coauthored by AI and are personal records, not investment advice.
 
-Default language: English (`/`). Chinese: `/zh`.
+Default language: English (`/`). Chinese: `/zh`. French: `/fr`. Japanese: `/ja`.
 Every essay has a Markdown mirror at its canonical URL with `.md` appended.
 
 ## Agent resources
 
 - [Site (English)](https://kertin-blog.kkertin1214.workers.dev/)
 - [Site (中文)](https://kertin-blog.kkertin1214.workers.dev/zh)
+- [Site (Français)](https://kertin-blog.kkertin1214.workers.dev/fr)
+- [Site (日本語)](https://kertin-blog.kkertin1214.workers.dev/ja)
 - [Agent index (JSON)](https://kertin-blog.kkertin1214.workers.dev/agent-index.json)
 - [Full text — English](https://kertin-blog.kkertin1214.workers.dev/llms-full.txt)
 - [Full text — 中文](https://kertin-blog.kkertin1214.workers.dev/llms-full-zh.txt)
+- [Full text — Français](https://kertin-blog.kkertin1214.workers.dev/llms-full-fr.txt)
+- [Full text — 日本語](https://kertin-blog.kkertin1214.workers.dev/llms-full-ja.txt)
 - [Sitemap](https://kertin-blog.kkertin1214.workers.dev/sitemap.xml)
 - [Source repository](https://github.com/kertin9912/kertin-blog)
 
 ## Archive and filtering
 
-URLs are canonical and query parameters compose:
+URLs are canonical and query parameters compose. The same query parameters work after every language prefix:
 
 - By year: `https://kertin-blog.kkertin1214.workers.dev/?year=2024` · Chinese: `https://kertin-blog.kkertin1214.workers.dev/zh?year=2024`
 - By tag: `https://kertin-blog.kkertin1214.workers.dev/?tag=investment` · Chinese: `https://kertin-blog.kkertin1214.workers.dev/zh?tag=investment`
 - Combined: `https://kertin-blog.kkertin1214.workers.dev/?year=2026&tag=investment`
 - All years: `https://kertin-blog.kkertin1214.workers.dev/?year=all`
 - Newest first: add `sort=desc` to any year or tag URL; omit it for the default oldest-first order.
+- French and Japanese use the same paths: `/fr`, `/ja`.
 
-Topics: `investment` (Investment / 投资, 16 essays); `ai` (AI / AI, 1 essay).
+Topics: `investment` (Investment / 投资 / Investissement / 投資, 16 essays); `ai` (AI / AI / IA / AI, 1 essay).
 A tag without a `year` parameter lists all years.
 
 ## Essays
 
-Listed newest first. The second link is the Chinese translation.
+Listed newest first. Links: English · 中文 · Français · 日本語. The summary is in English.
 
 ### 2026
 
-- [Nasdaq 2026 Recap](https://kertin-blog.kkertin1214.workers.dev/essays/nasdaq-2026-recap.md) · [纳斯达克 2026 Recap](https://kertin-blog.kkertin1214.workers.dev/zh/essays/nasdaq-2026-recap.md) — 2026-12-31 · investment
+- [Nasdaq 2026 Recap](https://kertin-blog.kkertin1214.workers.dev/essays/nasdaq-2026-recap.md) · [纳斯达克 2026 Recap](https://kertin-blog.kkertin1214.workers.dev/zh/essays/nasdaq-2026-recap.md) · [Rétrospective Nasdaq 2026](https://kertin-blog.kkertin1214.workers.dev/fr/essays/nasdaq-2026-recap.md) · [ナスダック 2026年総括](https://kertin-blog.kkertin1214.workers.dev/ja/essays/nasdaq-2026-recap.md) — 2026-12-31 · investment
   War, inflation, rate hikes and an AI crisis of faith: Nasdaq's year in four quarters — the long grind, the melt-up, the last dance and the nightmare.
-- [AI Milestones Worth Remembering From 2026](https://kertin-blog.kkertin1214.workers.dev/essays/ai-milestones-2026.md) · [2026 年值得纪念的 AI 里程碑](https://kertin-blog.kkertin1214.workers.dev/zh/essays/ai-milestones-2026.md) — 2026-12-27 · ai
+- [AI Milestones Worth Remembering From 2026](https://kertin-blog.kkertin1214.workers.dev/essays/ai-milestones-2026.md) · [2026 年值得纪念的 AI 里程碑](https://kertin-blog.kkertin1214.workers.dev/zh/essays/ai-milestones-2026.md) · [Les jalons de l’IA à retenir de 2026](https://kertin-blog.kkertin1214.workers.dev/fr/essays/ai-milestones-2026.md) · [2026年に覚えておきたい AI マイルストーン](https://kertin-blog.kkertin1214.workers.dev/ja/essays/ai-milestones-2026.md) — 2026-12-27 · ai
   From Claude Opus 4.6 and GPT-6 Astra to an AI-assisted Riemann hypothesis proof: the milestones that defined AI in 2026.
-- [Tenfold, Maybe Twenty](https://kertin-blog.kkertin1214.workers.dev/essays/tenfold-maybe-twenty.md) · [10 倍，或者 20 倍](https://kertin-blog.kkertin1214.workers.dev/zh/essays/tenfold-maybe-twenty.md) — 2026-11-22 · investment
+- [Tenfold, Maybe Twenty](https://kertin-blog.kkertin1214.workers.dev/essays/tenfold-maybe-twenty.md) · [10 倍，或者 20 倍](https://kertin-blog.kkertin1214.workers.dev/zh/essays/tenfold-maybe-twenty.md) · [Dix fois, peut-être vingt fois](https://kertin-blog.kkertin1214.workers.dev/fr/essays/tenfold-maybe-twenty.md) · [10倍、あるいは20倍](https://kertin-blog.kkertin1214.workers.dev/ja/essays/tenfold-maybe-twenty.md) — 2026-11-22 · investment
   Falls and rallies travel together. I said the same last April — and this time, any long position placed here could return 10x, maybe 20x, in a year.
-- [The AI Bear Case](https://kertin-blog.kkertin1214.workers.dev/essays/the-ai-bear-case.md) · [AI 的看空理由](https://kertin-blog.kkertin1214.workers.dev/zh/essays/the-ai-bear-case.md) — 2026-11-21 · investment
+- [The AI Bear Case](https://kertin-blog.kkertin1214.workers.dev/essays/the-ai-bear-case.md) · [AI 的看空理由](https://kertin-blog.kkertin1214.workers.dev/zh/essays/the-ai-bear-case.md) · [La thèse baissière sur l'IA](https://kertin-blog.kkertin1214.workers.dev/fr/essays/the-ai-bear-case.md) · [AIの弱気シナリオ](https://kertin-blog.kkertin1214.workers.dev/ja/essays/the-ai-bear-case.md) — 2026-11-21 · investment
   From geopolitics and the memory supercycle to Jensen Huang’s resignation: eight reasons the AI trade came under siege between October 6 and November 21.
-- [Either Everyone Is Wrong, or This Is the Buy](https://kertin-blog.kkertin1214.workers.dev/essays/either-everyone-is-wrong.md) · [要么全错了，要么这是 AI 牛市最大的买点](https://kertin-blog.kkertin1214.workers.dev/zh/essays/either-everyone-is-wrong.md) — 2026-11-11 · investment
+- [Either Everyone Is Wrong, or This Is the Buy](https://kertin-blog.kkertin1214.workers.dev/essays/either-everyone-is-wrong.md) · [要么全错了，要么这是 AI 牛市最大的买点](https://kertin-blog.kkertin1214.workers.dev/zh/essays/either-everyone-is-wrong.md) · [Soit tout le monde se trompe, soit c’est le moment d’acheter](https://kertin-blog.kkertin1214.workers.dev/fr/essays/either-everyone-is-wrong.md) · [全員が間違っているか、それともこれが買い場か](https://kertin-blog.kkertin1214.workers.dev/ja/essays/either-everyone-is-wrong.md) — 2026-11-11 · investment
   Nvidia is trading as if it goes bankrupt tomorrow. Either the entire AI industry and its governments are wrong — or this is the buy of the cycle.
-- [November 5, 2026 — The Great AI Stock Massacre](https://kertin-blog.kkertin1214.workers.dev/essays/the-great-ai-stock-massacre.md) · [AI 股大屠杀：2026 年 11 月 5 日](https://kertin-blog.kkertin1214.workers.dev/zh/essays/the-great-ai-stock-massacre.md) — 2026-11-07 · investment
+- [November 5, 2026 — The Great AI Stock Massacre](https://kertin-blog.kkertin1214.workers.dev/essays/the-great-ai-stock-massacre.md) · [AI 股大屠杀：2026 年 11 月 5 日](https://kertin-blog.kkertin1214.workers.dev/zh/essays/the-great-ai-stock-massacre.md) · [5 novembre 2026 — Le grand massacre des valeurs de l’IA](https://kertin-blog.kkertin1214.workers.dev/fr/essays/the-great-ai-stock-massacre.md) · [2026年11月5日——AI 株の大虐殺](https://kertin-blog.kkertin1214.workers.dev/ja/essays/the-great-ai-stock-massacre.md) — 2026-11-07 · investment
   The Nasdaq fell more than 5%, the SOX lost 12.2%, and roughly $2 trillion of market value evaporated in a day. Why the AI trade suddenly cracked.
-- [My Two Baseline Investment Principles](https://kertin-blog.kkertin1214.workers.dev/essays/two-investment-principles.md) · [我的两大基准投资理念](https://kertin-blog.kkertin1214.workers.dev/zh/essays/two-investment-principles.md) — 2026-01-08 · investment
+- [My Two Baseline Investment Principles](https://kertin-blog.kkertin1214.workers.dev/essays/two-investment-principles.md) · [我的两大基准投资理念](https://kertin-blog.kkertin1214.workers.dev/zh/essays/two-investment-principles.md) · [Mes deux principes d’investissement de référence](https://kertin-blog.kkertin1214.workers.dev/fr/essays/two-investment-principles.md) · [私の投資における2つの基本原則](https://kertin-blog.kkertin1214.workers.dev/ja/essays/two-investment-principles.md) — 2026-01-08 · investment
   Buy mean reversion in a panic, back animal spirits in adversity: the two ideas I measure every trade against — and the companies that qualify.
 
 ### 2025
 
-- [After the Capitulation](https://kertin-blog.kkertin1214.workers.dev/essays/after-the-capitulation.md) · [史诗级抛售之后](https://kertin-blog.kkertin1214.workers.dev/zh/essays/after-the-capitulation.md) — 2025-04-06 · investment
+- [After the Capitulation](https://kertin-blog.kkertin1214.workers.dev/essays/after-the-capitulation.md) · [史诗级抛售之后](https://kertin-blog.kkertin1214.workers.dev/zh/essays/after-the-capitulation.md) · [Après la capitulation](https://kertin-blog.kkertin1214.workers.dev/fr/essays/after-the-capitulation.md) · [投げ売りの後で](https://kertin-blog.kkertin1214.workers.dev/ja/essays/after-the-capitulation.md) — 2025-04-06 · investment
   Another capitulation for the history books, after 1987, 2008 and 2020. After a fall this violent, at least one sharp rally should follow.
-- [2022 Bear Market Review](https://kertin-blog.kkertin1214.workers.dev/essays/2022-bear-market-review.md) · [2022 熊市复盘](https://kertin-blog.kkertin1214.workers.dev/zh/essays/2022-bear-market-review.md) — 2025-02-23 · investment
+- [2022 Bear Market Review](https://kertin-blog.kkertin1214.workers.dev/essays/2022-bear-market-review.md) · [2022 熊市复盘](https://kertin-blog.kkertin1214.workers.dev/zh/essays/2022-bear-market-review.md) · [Rétrospective du marché baissier de 2022](https://kertin-blog.kkertin1214.workers.dev/fr/essays/2022-bear-market-review.md) · [2022年弱気相場の振り返り](https://kertin-blog.kkertin1214.workers.dev/ja/essays/2022-bear-market-review.md) — 2025-02-23 · investment
   What the 2022 bear market taught me: companies with animal spirits come back from the rubble — and next time I plan to meet them with leveraged ETFs.
 
 ### 2024
 
-- [2024 Market Review](https://kertin-blog.kkertin1214.workers.dev/essays/2024-market-review.md) · [2024 年度市场总结](https://kertin-blog.kkertin1214.workers.dev/zh/essays/2024-market-review.md) — 2024-12-31 · investment
+- [2024 Market Review](https://kertin-blog.kkertin1214.workers.dev/essays/2024-market-review.md) · [2024 年度市场总结](https://kertin-blog.kkertin1214.workers.dev/zh/essays/2024-market-review.md) · [Rétrospective des marchés 2024](https://kertin-blog.kkertin1214.workers.dev/fr/essays/2024-market-review.md) · [2024年市場総括](https://kertin-blog.kkertin1214.workers.dev/ja/essays/2024-market-review.md) — 2024-12-31 · investment
   Two A-share crashes, a forceful policy response, and a US bull market that would not quit. My 2024 review and 2025 targets.
-- [The Giants of US ETF Issuers](https://kertin-blog.kkertin1214.workers.dev/essays/us-etf-issuers.md) · [美国大型 ETF 发行商研究](https://kertin-blog.kkertin1214.workers.dev/zh/essays/us-etf-issuers.md) — 2024-08-20 · investment
+- [The Giants of US ETF Issuers](https://kertin-blog.kkertin1214.workers.dev/essays/us-etf-issuers.md) · [美国大型 ETF 发行商研究](https://kertin-blog.kkertin1214.workers.dev/zh/essays/us-etf-issuers.md) · [Les géants des émetteurs d’ETF américains](https://kertin-blog.kkertin1214.workers.dev/fr/essays/us-etf-issuers.md) · [米国 ETF 発行会社の巨人たち](https://kertin-blog.kkertin1214.workers.dev/ja/essays/us-etf-issuers.md) — 2024-08-20 · investment
   BlackRock, Vanguard, State Street, Schwab, Invesco and Fidelity — the issuers behind America’s largest ETFs, and the products that define them.
-- [This Is Not 2000](https://kertin-blog.kkertin1214.workers.dev/essays/this-is-not-2000.md) · [这次不是 2000 年](https://kertin-blog.kkertin1214.workers.dev/zh/essays/this-is-not-2000.md) — 2024-08-15 · investment
+- [This Is Not 2000](https://kertin-blog.kkertin1214.workers.dev/essays/this-is-not-2000.md) · [这次不是 2000 年](https://kertin-blog.kkertin1214.workers.dev/zh/essays/this-is-not-2000.md) · [Ce n’est pas 2000](https://kertin-blog.kkertin1214.workers.dev/fr/essays/this-is-not-2000.md) · [今回は2000年ではない](https://kertin-blog.kkertin1214.workers.dev/ja/essays/this-is-not-2000.md) — 2024-08-15 · investment
   QE, buybacks and a resilient economy: why today’s tech rally is not the dot-com bubble.
 
 ### 2023
 
-- [2023 Market Review](https://kertin-blog.kkertin1214.workers.dev/essays/2023-market-review.md) · [2023 年度市场总结](https://kertin-blog.kkertin1214.workers.dev/zh/essays/2023-market-review.md) — 2023-12-31 · investment
+- [2023 Market Review](https://kertin-blog.kkertin1214.workers.dev/essays/2023-market-review.md) · [2023 年度市场总结](https://kertin-blog.kkertin1214.workers.dev/zh/essays/2023-market-review.md) · [Bilan des marchés 2023](https://kertin-blog.kkertin1214.workers.dev/fr/essays/2023-market-review.md) · [2023年の市場を振り返る](https://kertin-blog.kkertin1214.workers.dev/ja/essays/2023-market-review.md) — 2023-12-31 · investment
   The 2023 consensus was interrupted by Silicon Valley Bank: no US recession, no Chinese recovery. Where I stand on US equities and Chinese property for 2024.
 
 ### 2022
 
-- [Maybe the Top of a BMR](https://kertin-blog.kkertin1214.workers.dev/essays/maybe-the-top-of-a-bmr.md) · [也许，这只是熊市反弹的顶部](https://kertin-blog.kkertin1214.workers.dev/zh/essays/maybe-the-top-of-a-bmr.md) — 2022-08-12 · investment
+- [Maybe the Top of a BMR](https://kertin-blog.kkertin1214.workers.dev/essays/maybe-the-top-of-a-bmr.md) · [也许，这只是熊市反弹的顶部](https://kertin-blog.kkertin1214.workers.dev/zh/essays/maybe-the-top-of-a-bmr.md) · [Peut-être le sommet d'un BMR](https://kertin-blog.kkertin1214.workers.dev/fr/essays/maybe-the-top-of-a-bmr.md) · [もしかすると、弱気相場の反発はここが天井](https://kertin-blog.kkertin1214.workers.dev/ja/essays/maybe-the-top-of-a-bmr.md) — 2022-08-12 · investment
   As the market celebrated peak inflation, the Nasdaq was already up more than 20% from its low. The tightest liquidity was still ahead.
-- [The Keyword Is WTI](https://kertin-blog.kkertin1214.workers.dev/essays/the-keyword-is-wti.md) · [关键词是 WTI](https://kertin-blog.kkertin1214.workers.dev/zh/essays/the-keyword-is-wti.md) — 2022-06-01 · investment
+- [The Keyword Is WTI](https://kertin-blog.kkertin1214.workers.dev/essays/the-keyword-is-wti.md) · [关键词是 WTI](https://kertin-blog.kkertin1214.workers.dev/zh/essays/the-keyword-is-wti.md) · [Le mot-clé, c'est le WTI](https://kertin-blog.kkertin1214.workers.dev/fr/essays/the-keyword-is-wti.md) · [キーワードはWTI](https://kertin-blog.kkertin1214.workers.dev/ja/essays/the-keyword-is-wti.md) — 2022-06-01 · investment
   If the recession arrives, oil will speak first. Three paths, three Nasdaq targets.
-- [The Fed Put and the FSDC Put](https://kertin-blog.kkertin1214.workers.dev/essays/fed-put-and-the-fsdc-put.md) · [Fed Put 与“金委会看跌期权”保护](https://kertin-blog.kkertin1214.workers.dev/zh/essays/fed-put-and-the-fsdc-put.md) — 2022-03-17 · investment
+- [The Fed Put and the FSDC Put](https://kertin-blog.kkertin1214.workers.dev/essays/fed-put-and-the-fsdc-put.md) · [Fed Put 与“金委会看跌期权”保护](https://kertin-blog.kkertin1214.workers.dev/zh/essays/fed-put-and-the-fsdc-put.md) · [Le put de la Fed et le put du FSDC](https://kertin-blog.kkertin1214.workers.dev/fr/essays/fed-put-and-the-fsdc-put.md) · [FRBプットとFSDCプット](https://kertin-blog.kkertin1214.workers.dev/ja/essays/fed-put-and-the-fsdc-put.md) — 2022-03-17 · investment
   From QE infinity in 2020 to a policy put from Beijing in March 2022: two very different backstops.
-- [Before the Storm](https://kertin-blog.kkertin1214.workers.dev/essays/before-the-storm.md) · [山雨欲来风满楼](https://kertin-blog.kkertin1214.workers.dev/zh/essays/before-the-storm.md) — 2022-01-25 · investment
+- [Before the Storm](https://kertin-blog.kkertin1214.workers.dev/essays/before-the-storm.md) · [山雨欲来风满楼](https://kertin-blog.kkertin1214.workers.dev/zh/essays/before-the-storm.md) · [Avant la tempête](https://kertin-blog.kkertin1214.workers.dev/fr/essays/before-the-storm.md) · [嵐の前](https://kertin-blog.kkertin1214.workers.dev/ja/essays/before-the-storm.md) — 2022-01-25 · investment
   The Fed was still adding liquidity while inflation ran hot. Why this market was not December 2018.
 
 ## Usage notes
 
 Canonical HTML pages are linked inside the JSON index. Cite the essay title, publication date and canonical URL.
 Each Markdown file starts with YAML front matter (title, slug, date, language, topics, canonical, summary).
-Prefer `llms-full.txt` (English) or `llms-full-zh.txt` (Chinese) when you need every article in one request.
+Prefer `llms-full.txt` (English), `llms-full-zh.txt` (Chinese), `llms-full-fr.txt` (French), or `llms-full-ja.txt` (Japanese) when you need every article in one request.

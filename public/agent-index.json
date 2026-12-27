@@ -3,8 +3,10 @@
   "name": "Kertin's blog",
   "url": "https://kertin-blog.kkertin1214.workers.dev/",
   "description": {
-    "en": "A bilingual personal blog by Kertin — notes on markets, AI and other ideas, arranged by year and tag.",
-    "zh": "Kertin 的双语博客，收录市场、AI 与其他主题的笔记，按年份与标签浏览。"
+    "en": "A multilingual personal blog by Kertin — notes on markets, AI and other ideas, arranged by year and tag.",
+    "zh": "Kertin 的多语言博客，收录市场、AI 与其他主题的笔记，按年份与标签浏览。",
+    "fr": "Un blog personnel multilingue de Kertin — notes sur les marchés, l’IA et d’autres idées, classées par année et par thème.",
+    "ja": "Kertin による多言語の個人ブログ。市場、AI、その他のアイデアについてのノートを年別・タグ別に。"
   },
   "defaultLanguage": "en",
   "languages": [
@@ -17,6 +19,16 @@
       "code": "zh",
       "htmlLang": "zh-CN",
       "home": "https://kertin-blog.kkertin1214.workers.dev/zh"
+    },
+    {
+      "code": "fr",
+      "htmlLang": "fr",
+      "home": "https://kertin-blog.kkertin1214.workers.dev/fr"
+    },
+    {
+      "code": "ja",
+      "htmlLang": "ja",
+      "home": "https://kertin-blog.kkertin1214.workers.dev/ja"
     }
   ],
   "author": {
@@ -29,7 +41,9 @@
     "llms": "https://kertin-blog.kkertin1214.workers.dev/llms.txt",
     "fullText": {
       "en": "https://kertin-blog.kkertin1214.workers.dev/llms-full.txt",
-      "zh": "https://kertin-blog.kkertin1214.workers.dev/llms-full-zh.txt"
+      "zh": "https://kertin-blog.kkertin1214.workers.dev/llms-full-zh.txt",
+      "fr": "https://kertin-blog.kkertin1214.workers.dev/llms-full-fr.txt",
+      "ja": "https://kertin-blog.kkertin1214.workers.dev/llms-full-ja.txt"
     },
     "sitemap": "https://kertin-blog.kkertin1214.workers.dev/sitemap.xml"
   },
@@ -62,7 +76,9 @@
         "id": "investment",
         "label": {
           "en": "Investment",
-          "zh": "投资"
+          "zh": "投资",
+          "fr": "Investissement",
+          "ja": "投資"
         },
         "count": 16
       },
@@ -70,7 +86,9 @@
         "id": "ai",
         "label": {
           "en": "AI",
-          "zh": "AI"
+          "zh": "AI",
+          "fr": "IA",
+          "ja": "AI"
         },
         "count": 1
       }
@@ -101,11 +119,15 @@
       ],
       "title": {
         "zh": "山雨欲来风满楼",
-        "en": "Before the Storm"
+        "en": "Before the Storm",
+        "fr": "Avant la tempête",
+        "ja": "嵐の前"
       },
       "summary": {
         "zh": "美联储还在放水，通胀已经失控。为什么这一次的市场不像 2018 年 12 月。",
-        "en": "The Fed was still adding liquidity while inflation ran hot. Why this market was not December 2018."
+        "en": "The Fed was still adding liquidity while inflation ran hot. Why this market was not December 2018.",
+        "fr": "La Fed injectait encore des liquidités alors que l’inflation s’emballait. Pourquoi ce marché n’était pas celui de décembre 2018.",
+        "ja": "FRBはインフレが高進するなかでも流動性を供給し続けていた。この市場が2018年12月と異なっていた理由。"
       },
       "tags": {
         "zh": [
@@ -117,15 +139,29 @@
           "Federal Reserve",
           "US equities",
           "China"
+        ],
+        "fr": [
+          "Réserve fédérale",
+          "Actions américaines",
+          "Chine"
+        ],
+        "ja": [
+          "FRB",
+          "米国株",
+          "中国"
         ]
       },
       "urls": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/before-the-storm",
-        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/before-the-storm"
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/before-the-storm",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/before-the-storm",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/before-the-storm"
       },
       "markdown": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/before-the-storm.md",
-        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/before-the-storm.md"
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/before-the-storm.md",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/before-the-storm.md",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/before-the-storm.md"
       }
     },
     {
@@ -138,11 +174,15 @@
       ],
       "title": {
         "zh": "Fed Put 与“金委会看跌期权”保护",
-        "en": "The Fed Put and the FSDC Put"
+        "en": "The Fed Put and the FSDC Put",
+        "fr": "Le put de la Fed et le put du FSDC",
+        "ja": "FRBプットとFSDCプット"
       },
       "summary": {
         "zh": "从 2020 年的无限量 QE，到 2022 年 3 月来自北京的“看跌期权”——两种截然不同的托底。",
-        "en": "From QE infinity in 2020 to a policy put from Beijing in March 2022: two very different backstops."
+        "en": "From QE infinity in 2020 to a policy put from Beijing in March 2022: two very different backstops.",
+        "fr": "Du QE illimité de 2020 au put politique venu de Pékin en mars 2022 : deux filets de sécurité très différents.",
+        "ja": "2020年の無制限QEから、2022年3月に北京が示した政策プットまで——まったく異なる二つの下支え。"
       },
       "tags": {
         "zh": [
@@ -154,15 +194,29 @@
           "Federal Reserve",
           "Policy put",
           "China"
+        ],
+        "fr": [
+          "Réserve fédérale",
+          "Put politique",
+          "Chine"
+        ],
+        "ja": [
+          "FRB",
+          "政策プット",
+          "中国"
         ]
       },
       "urls": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/fed-put-and-the-fsdc-put",
-        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/fed-put-and-the-fsdc-put"
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/fed-put-and-the-fsdc-put",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/fed-put-and-the-fsdc-put",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/fed-put-and-the-fsdc-put"
       },
       "markdown": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/fed-put-and-the-fsdc-put.md",
-        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/fed-put-and-the-fsdc-put.md"
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/fed-put-and-the-fsdc-put.md",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/fed-put-and-the-fsdc-put.md",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/fed-put-and-the-fsdc-put.md"
       }
     },
     {
@@ -175,11 +229,15 @@
       ],
       "title": {
         "zh": "关键词是 WTI",
-        "en": "The Keyword Is WTI"
+        "en": "The Keyword Is WTI",
+        "fr": "Le mot-clé, c'est le WTI",
+        "ja": "キーワードはWTI"
       },
       "summary": {
         "zh": "如果衰退真的到来，油价会先说话。三条路径，三种纳斯达克目标位。",
-        "en": "If the recession arrives, oil will speak first. Three paths, three Nasdaq targets."
+        "en": "If the recession arrives, oil will speak first. Three paths, three Nasdaq targets.",
+        "fr": "Si la récession arrive, le pétrole parlera en premier. Trois trajectoires, trois objectifs pour le Nasdaq.",
+        "ja": "景気後退が到来すれば、最初に語り出すのは原油だ。三つの道筋、三つのナスダック目標値。"
       },
       "tags": {
         "zh": [
@@ -191,15 +249,29 @@
           "Oil",
           "Recession",
           "Forecast"
+        ],
+        "fr": [
+          "Pétrole",
+          "Récession",
+          "Prévision"
+        ],
+        "ja": [
+          "原油",
+          "景気後退",
+          "予測"
         ]
       },
       "urls": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/the-keyword-is-wti",
-        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/the-keyword-is-wti"
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/the-keyword-is-wti",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/the-keyword-is-wti",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/the-keyword-is-wti"
       },
       "markdown": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/the-keyword-is-wti.md",
-        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/the-keyword-is-wti.md"
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/the-keyword-is-wti.md",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/the-keyword-is-wti.md",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/the-keyword-is-wti.md"
       }
     },
     {
@@ -212,11 +284,15 @@
       ],
       "title": {
         "zh": "也许，这只是熊市反弹的顶部",
-        "en": "Maybe the Top of a BMR"
+        "en": "Maybe the Top of a BMR",
+        "fr": "Peut-être le sommet d'un BMR",
+        "ja": "もしかすると、弱気相場の反発はここが天井"
       },
       "summary": {
         "zh": "通胀见顶的欢呼声中，纳斯达克已从低点反弹逾 20%。但流动性最紧的时刻，还没有到。",
-        "en": "As the market celebrated peak inflation, the Nasdaq was already up more than 20% from its low. The tightest liquidity was still ahead."
+        "en": "As the market celebrated peak inflation, the Nasdaq was already up more than 20% from its low. The tightest liquidity was still ahead.",
+        "fr": "Alors que le marché célébrait le pic de l'inflation, le Nasdaq avait déjà rebondi de plus de 20 % depuis son point bas. Le point le plus tendu des liquidités restait à venir.",
+        "ja": "インフレがピークを打ったと市場が沸くなか、ナスダックはすでに安値から20%超上昇していた。だが、流動性が最も逼迫する時はまだ先だった。"
       },
       "tags": {
         "zh": [
@@ -228,15 +304,29 @@
           "Bear market rally",
           "Macro",
           "Oil"
+        ],
+        "fr": [
+          "Rebond de marché baissier",
+          "Macro",
+          "Pétrole"
+        ],
+        "ja": [
+          "弱気相場の反発",
+          "マクロ",
+          "原油"
         ]
       },
       "urls": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/maybe-the-top-of-a-bmr",
-        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/maybe-the-top-of-a-bmr"
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/maybe-the-top-of-a-bmr",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/maybe-the-top-of-a-bmr",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/maybe-the-top-of-a-bmr"
       },
       "markdown": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/maybe-the-top-of-a-bmr.md",
-        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/maybe-the-top-of-a-bmr.md"
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/maybe-the-top-of-a-bmr.md",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/maybe-the-top-of-a-bmr.md",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/maybe-the-top-of-a-bmr.md"
       }
     },
     {
@@ -249,11 +339,15 @@
       ],
       "title": {
         "zh": "2023 年度市场总结",
-        "en": "2023 Market Review"
+        "en": "2023 Market Review",
+        "fr": "Bilan des marchés 2023",
+        "ja": "2023年の市場を振り返る"
       },
       "summary": {
         "zh": "2023 年的共识被硅谷银行事件打断：美国没有衰退，中国没有复苏。对 2024 年的美股与地产，我分别押注什么。",
-        "en": "The 2023 consensus was interrupted by Silicon Valley Bank: no US recession, no Chinese recovery. Where I stand on US equities and Chinese property for 2024."
+        "en": "The 2023 consensus was interrupted by Silicon Valley Bank: no US recession, no Chinese recovery. Where I stand on US equities and Chinese property for 2024.",
+        "fr": "Le consensus de 2023 a été interrompu par Silicon Valley Bank : pas de récession américaine, pas de reprise chinoise. Ma position sur les actions américaines et l'immobilier chinois pour 2024.",
+        "ja": "2023年のコンセンサスはシリコンバレー銀行の破綻によって断ち切られた。米国に景気後退はなく、中国に回復はなかった。2024年の米国株と中国不動産についての私の見方。"
       },
       "tags": {
         "zh": [
@@ -265,15 +359,29 @@
           "Annual review",
           "US equities",
           "China"
+        ],
+        "fr": [
+          "Bilan annuel",
+          "Actions américaines",
+          "Chine"
+        ],
+        "ja": [
+          "年次総括",
+          "米国株",
+          "中国"
         ]
       },
       "urls": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/2023-market-review",
-        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/2023-market-review"
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/2023-market-review",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/2023-market-review",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/2023-market-review"
       },
       "markdown": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/2023-market-review.md",
-        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/2023-market-review.md"
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/2023-market-review.md",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/2023-market-review.md",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/2023-market-review.md"
       }
     },
     {
@@ -286,11 +394,15 @@
       ],
       "title": {
         "zh": "这次不是 2000 年",
-        "en": "This Is Not 2000"
+        "en": "This Is Not 2000",
+        "fr": "Ce n’est pas 2000",
+        "ja": "今回は2000年ではない"
       },
       "summary": {
         "zh": "QE、回购和有韧性的经济：为什么今天的科技股牛市，还不是 2000 年。",
-        "en": "QE, buybacks and a resilient economy: why today’s tech rally is not the dot-com bubble."
+        "en": "QE, buybacks and a resilient economy: why today’s tech rally is not the dot-com bubble.",
+        "fr": "Le QE, les rachats d’actions et une économie résiliente : pourquoi la hausse actuelle des valeurs technologiques n’est pas la bulle dot-com.",
+        "ja": "QE、自社株買い、そして底堅い経済：今日のテクノロジー株高がドットコム・バブルではない理由。"
       },
       "tags": {
         "zh": [
@@ -302,15 +414,29 @@
           "US equities",
           "Technology",
           "QE"
+        ],
+        "fr": [
+          "Actions américaines",
+          "Technologie",
+          "QE"
+        ],
+        "ja": [
+          "米国株",
+          "テクノロジー",
+          "QE"
         ]
       },
       "urls": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/this-is-not-2000",
-        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/this-is-not-2000"
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/this-is-not-2000",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/this-is-not-2000",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/this-is-not-2000"
       },
       "markdown": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/this-is-not-2000.md",
-        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/this-is-not-2000.md"
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/this-is-not-2000.md",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/this-is-not-2000.md",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/this-is-not-2000.md"
       }
     },
     {
@@ -323,11 +449,15 @@
       ],
       "title": {
         "zh": "美国大型 ETF 发行商研究",
-        "en": "The Giants of US ETF Issuers"
+        "en": "The Giants of US ETF Issuers",
+        "fr": "Les géants des émetteurs d’ETF américains",
+        "ja": "米国 ETF 発行会社の巨人たち"
       },
       "summary": {
         "zh": "BlackRock、Vanguard、State Street、Schwab、Invesco 与 Fidelity：美国 ETF 市场的几张重要面孔，以及它们最有代表性的产品。",
-        "en": "BlackRock, Vanguard, State Street, Schwab, Invesco and Fidelity — the issuers behind America’s largest ETFs, and the products that define them."
+        "en": "BlackRock, Vanguard, State Street, Schwab, Invesco and Fidelity — the issuers behind America’s largest ETFs, and the products that define them.",
+        "fr": "BlackRock, Vanguard, State Street, Schwab, Invesco et Fidelity — les émetteurs des plus grands ETF américains, et les produits qui les définissent.",
+        "ja": "BlackRock、Vanguard、State Street、Schwab、Invesco、Fidelity——米国最大級の ETF を支える発行会社と、その看板商品を紹介する。"
       },
       "tags": {
         "zh": [
@@ -339,15 +469,29 @@
           "ETFs",
           "US markets",
           "Asset managers"
+        ],
+        "fr": [
+          "ETF",
+          "Marchés américains",
+          "Gestion d’actifs"
+        ],
+        "ja": [
+          "ETF",
+          "米国市場",
+          "資産運用会社"
         ]
       },
       "urls": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/us-etf-issuers",
-        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/us-etf-issuers"
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/us-etf-issuers",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/us-etf-issuers",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/us-etf-issuers"
       },
       "markdown": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/us-etf-issuers.md",
-        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/us-etf-issuers.md"
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/us-etf-issuers.md",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/us-etf-issuers.md",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/us-etf-issuers.md"
       }
     },
     {
@@ -360,11 +504,15 @@
       ],
       "title": {
         "zh": "2024 年度市场总结",
-        "en": "2024 Market Review"
+        "en": "2024 Market Review",
+        "fr": "Rétrospective des marchés 2024",
+        "ja": "2024年市場総括"
       },
       "summary": {
         "zh": "A 股两次股灾后迎来政策强刺激，美股牛市仍在继续。我的 2024 复盘与 2025 点位预测。",
-        "en": "Two A-share crashes, a forceful policy response, and a US bull market that would not quit. My 2024 review and 2025 targets."
+        "en": "Two A-share crashes, a forceful policy response, and a US bull market that would not quit. My 2024 review and 2025 targets.",
+        "fr": "Deux krachs des actions A, une réponse politique vigoureuse et un marché haussier américain qui n’a rien lâché. Mon bilan 2024 et mes objectifs pour 2025.",
+        "ja": "A 株の2度の暴落、強力な政策対応、そして止まらなかった米国の強気相場。私の2024年総括と2025年の予想水準。"
       },
       "tags": {
         "zh": [
@@ -376,15 +524,29 @@
           "Annual review",
           "US equities",
           "China"
+        ],
+        "fr": [
+          "Bilan annuel",
+          "Actions américaines",
+          "Chine"
+        ],
+        "ja": [
+          "年次総括",
+          "米国株",
+          "中国"
         ]
       },
       "urls": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/2024-market-review",
-        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/2024-market-review"
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/2024-market-review",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/2024-market-review",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/2024-market-review"
       },
       "markdown": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/2024-market-review.md",
-        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/2024-market-review.md"
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/2024-market-review.md",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/2024-market-review.md",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/2024-market-review.md"
       }
     },
     {
@@ -397,11 +559,15 @@
       ],
       "title": {
         "zh": "2022 熊市复盘",
-        "en": "2022 Bear Market Review"
+        "en": "2022 Bear Market Review",
+        "fr": "Rétrospective du marché baissier de 2022",
+        "ja": "2022年弱気相場の振り返り"
       },
       "summary": {
         "zh": "2022 年的熊市教会我的事：真正有动物精神的公司，会在废墟里重新站起来；而下一次危机，我会用杠杆 ETF 接住它们。",
-        "en": "What the 2022 bear market taught me: companies with animal spirits come back from the rubble — and next time I plan to meet them with leveraged ETFs."
+        "en": "What the 2022 bear market taught me: companies with animal spirits come back from the rubble — and next time I plan to meet them with leveraged ETFs.",
+        "fr": "Ce que le marché baissier de 2022 m’a appris : les entreprises animées par les esprits animaux renaissent de leurs décombres — et la prochaine fois, je compte les retrouver avec des ETF à effet de levier.",
+        "ja": "2022年の弱気相場が教えてくれたこと。アニマルスピリッツを持つ企業は瓦礫の中から立ち上がる——そして次は、レバレッジETFで彼らを迎え撃つつもりだ。"
       },
       "tags": {
         "zh": [
@@ -413,15 +579,29 @@
           "Bear market",
           "US equities",
           "Technology"
+        ],
+        "fr": [
+          "Marché baissier",
+          "Actions américaines",
+          "Technologie"
+        ],
+        "ja": [
+          "弱気相場",
+          "米国株",
+          "テクノロジー"
         ]
       },
       "urls": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/2022-bear-market-review",
-        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/2022-bear-market-review"
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/2022-bear-market-review",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/2022-bear-market-review",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/2022-bear-market-review"
       },
       "markdown": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/2022-bear-market-review.md",
-        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/2022-bear-market-review.md"
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/2022-bear-market-review.md",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/2022-bear-market-review.md",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/2022-bear-market-review.md"
       }
     },
     {
@@ -434,11 +614,15 @@
       ],
       "title": {
         "zh": "史诗级抛售之后",
-        "en": "After the Capitulation"
+        "en": "After the Capitulation",
+        "fr": "Après la capitulation",
+        "ja": "投げ売りの後で"
       },
       "summary": {
         "zh": "1987、2008、2020 之后的又一次投降式抛售。大跌之后，至少会有一次暴涨。",
-        "en": "Another capitulation for the history books, after 1987, 2008 and 2020. After a fall this violent, at least one sharp rally should follow."
+        "en": "Another capitulation for the history books, after 1987, 2008 and 2020. After a fall this violent, at least one sharp rally should follow.",
+        "fr": "Une nouvelle capitulation à inscrire dans les livres d’histoire, après 1987, 2008 et 2020. Après une chute aussi violente, au moins un rebond vigoureux devrait suivre.",
+        "ja": "1987年、2008年、2020年に続く、歴史に残る投げ売り。これほど激しい下落の後には、少なくとも1回は急激な反発が訪れるはずだ。"
       },
       "tags": {
         "zh": [
@@ -450,15 +634,29 @@
           "US equities",
           "Volatility",
           "Market psychology"
+        ],
+        "fr": [
+          "Actions américaines",
+          "Volatilité",
+          "Psychologie des marchés"
+        ],
+        "ja": [
+          "米国株",
+          "ボラティリティ",
+          "市場心理"
         ]
       },
       "urls": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/after-the-capitulation",
-        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/after-the-capitulation"
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/after-the-capitulation",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/after-the-capitulation",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/after-the-capitulation"
       },
       "markdown": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/after-the-capitulation.md",
-        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/after-the-capitulation.md"
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/after-the-capitulation.md",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/after-the-capitulation.md",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/after-the-capitulation.md"
       }
     },
     {
@@ -471,11 +669,15 @@
       ],
       "title": {
         "zh": "我的两大基准投资理念",
-        "en": "My Two Baseline Investment Principles"
+        "en": "My Two Baseline Investment Principles",
+        "fr": "Mes deux principes d’investissement de référence",
+        "ja": "私の投資における2つの基本原則"
       },
       "summary": {
         "zh": "恐慌时押注均值回归，逆境中相信动物精神：我的两条投资基准，以及截至今日的获准公司名单。",
-        "en": "Buy mean reversion in a panic, back animal spirits in adversity: the two ideas I measure every trade against — and the companies that qualify."
+        "en": "Buy mean reversion in a panic, back animal spirits in adversity: the two ideas I measure every trade against — and the companies that qualify.",
+        "fr": "Jouer le retour à la moyenne dans la panique, parier sur les esprits animaux dans l’adversité : les deux idées auxquelles je mesure chaque opération — et les entreprises éligibles.",
+        "ja": "パニックでは平均回帰に賭け、逆境ではアニマル・スピリッツを信じる。すべての取引を測る2つの物差しと、基準を満たす企業。"
       },
       "tags": {
         "zh": [
@@ -487,15 +689,29 @@
           "Investment framework",
           "US equities",
           "Nasdaq"
+        ],
+        "fr": [
+          "Cadre d’investissement",
+          "Actions américaines",
+          "Nasdaq"
+        ],
+        "ja": [
+          "投資フレームワーク",
+          "米国株",
+          "ナスダック"
         ]
       },
       "urls": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/two-investment-principles",
-        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/two-investment-principles"
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/two-investment-principles",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/two-investment-principles",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/two-investment-principles"
       },
       "markdown": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/two-investment-principles.md",
-        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/two-investment-principles.md"
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/two-investment-principles.md",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/two-investment-principles.md",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/two-investment-principles.md"
       }
     },
     {
@@ -508,11 +724,15 @@
       ],
       "title": {
         "zh": "AI 股大屠杀：2026 年 11 月 5 日",
-        "en": "November 5, 2026 — The Great AI Stock Massacre"
+        "en": "November 5, 2026 — The Great AI Stock Massacre",
+        "fr": "5 novembre 2026 — Le grand massacre des valeurs de l’IA",
+        "ja": "2026年11月5日——AI 株の大虐殺"
       },
       "summary": {
         "zh": "一天之内，纳指跌逾 5%，费城半导体指数重挫 12.2%，约 2 万亿美元市值蒸发。AI 交易为何突然崩塌？",
-        "en": "The Nasdaq fell more than 5%, the SOX lost 12.2%, and roughly $2 trillion of market value evaporated in a day. Why the AI trade suddenly cracked."
+        "en": "The Nasdaq fell more than 5%, the SOX lost 12.2%, and roughly $2 trillion of market value evaporated in a day. Why the AI trade suddenly cracked.",
+        "fr": "Le Nasdaq a chuté de plus de 5 %, le SOX a perdu 12,2 %, et environ 2 000 milliards de dollars de capitalisation boursière se sont évaporés en une seule journée. Pourquoi le trade de l’IA a brusquement craqué.",
+        "ja": "ナスダックは5%超下落し、SOX は12.2%安、約2兆ドルの時価総額が1日で消え去った。AI トレードはなぜ突然ひび割れたのか。"
       },
       "tags": {
         "zh": [
@@ -524,15 +744,29 @@
           "AI",
           "US equities",
           "Selloff"
+        ],
+        "fr": [
+          "IA",
+          "Actions américaines",
+          "Vague de ventes"
+        ],
+        "ja": [
+          "AI",
+          "米国株",
+          "暴落"
         ]
       },
       "urls": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/the-great-ai-stock-massacre",
-        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/the-great-ai-stock-massacre"
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/the-great-ai-stock-massacre",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/the-great-ai-stock-massacre",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/the-great-ai-stock-massacre"
       },
       "markdown": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/the-great-ai-stock-massacre.md",
-        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/the-great-ai-stock-massacre.md"
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/the-great-ai-stock-massacre.md",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/the-great-ai-stock-massacre.md",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/the-great-ai-stock-massacre.md"
       }
     },
     {
@@ -545,11 +779,15 @@
       ],
       "title": {
         "zh": "要么全错了，要么这是 AI 牛市最大的买点",
-        "en": "Either Everyone Is Wrong, or This Is the Buy"
+        "en": "Either Everyone Is Wrong, or This Is the Buy",
+        "fr": "Soit tout le monde se trompe, soit c’est le moment d’acheter",
+        "ja": "全員が間違っているか、それともこれが買い場か"
       },
       "summary": {
         "zh": "英伟达像明天就要破产一样被交易。要么整个 AI 产业和政府都错了，要么这是 AI 牛市里最大的一次买点。",
-        "en": "Nvidia is trading as if it goes bankrupt tomorrow. Either the entire AI industry and its governments are wrong — or this is the buy of the cycle."
+        "en": "Nvidia is trading as if it goes bankrupt tomorrow. Either the entire AI industry and its governments are wrong — or this is the buy of the cycle.",
+        "fr": "Nvidia se négocie comme si elle devait faire faillite demain. Soit toute l’industrie de l’IA et ses gouvernements se trompent — soit c’est l’achat du cycle.",
+        "ja": "Nvidiaは明日にも倒産するかのように取引されている。AI業界全体と各国政府が誤っているのか、それともこれがこのサイクル最大の買い場なのか。"
       },
       "tags": {
         "zh": [
@@ -561,15 +799,29 @@
           "Nvidia",
           "AI",
           "US equities"
+        ],
+        "fr": [
+          "Nvidia",
+          "IA",
+          "Actions américaines"
+        ],
+        "ja": [
+          "Nvidia",
+          "AI",
+          "米国株"
         ]
       },
       "urls": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/either-everyone-is-wrong",
-        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/either-everyone-is-wrong"
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/either-everyone-is-wrong",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/either-everyone-is-wrong",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/either-everyone-is-wrong"
       },
       "markdown": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/either-everyone-is-wrong.md",
-        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/either-everyone-is-wrong.md"
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/either-everyone-is-wrong.md",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/either-everyone-is-wrong.md",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/either-everyone-is-wrong.md"
       }
     },
     {
@@ -582,11 +834,15 @@
       ],
       "title": {
         "zh": "AI 的看空理由",
-        "en": "The AI Bear Case"
+        "en": "The AI Bear Case",
+        "fr": "La thèse baissière sur l'IA",
+        "ja": "AIの弱気シナリオ"
       },
       "summary": {
         "zh": "从地缘政治、内存超级周期到黄仁勋辞职：10 月 6 日至 11 月 21 日，压垮 AI 板块的八个理由。",
-        "en": "From geopolitics and the memory supercycle to Jensen Huang’s resignation: eight reasons the AI trade came under siege between October 6 and November 21."
+        "en": "From geopolitics and the memory supercycle to Jensen Huang’s resignation: eight reasons the AI trade came under siege between October 6 and November 21.",
+        "fr": "De la géopolitique et du supercycle des mémoires à la démission de Jensen Huang : huit raisons qui ont ébranlé le pari sur l'IA entre le 6 octobre et le 21 novembre.",
+        "ja": "地政学、メモリーのスーパーサイクル、そしてジェンスン・フアンの辞任まで。10月6日から11月21日にかけて、AIトレードを襲った八つの理由。"
       },
       "tags": {
         "zh": [
@@ -598,15 +854,29 @@
           "AI",
           "US equities",
           "Bear case"
+        ],
+        "fr": [
+          "IA",
+          "Actions américaines",
+          "Thèse baissière"
+        ],
+        "ja": [
+          "AI",
+          "米国株",
+          "弱気シナリオ"
         ]
       },
       "urls": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/the-ai-bear-case",
-        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/the-ai-bear-case"
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/the-ai-bear-case",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/the-ai-bear-case",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/the-ai-bear-case"
       },
       "markdown": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/the-ai-bear-case.md",
-        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/the-ai-bear-case.md"
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/the-ai-bear-case.md",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/the-ai-bear-case.md",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/the-ai-bear-case.md"
       }
     },
     {
@@ -619,11 +889,15 @@
       ],
       "title": {
         "zh": "10 倍，或者 20 倍",
-        "en": "Tenfold, Maybe Twenty"
+        "en": "Tenfold, Maybe Twenty",
+        "fr": "Dix fois, peut-être vingt fois",
+        "ja": "10倍、あるいは20倍"
       },
       "summary": {
         "zh": "大跌与大涨总是相互伴随。去年 4 月说过同样的话；这一次，现在的任何多头仓位都可能在一年内涨 10 倍，甚至 20 倍。",
-        "en": "Falls and rallies travel together. I said the same last April — and this time, any long position placed here could return 10x, maybe 20x, in a year."
+        "en": "Falls and rallies travel together. I said the same last April — and this time, any long position placed here could return 10x, maybe 20x, in a year.",
+        "fr": "Les chutes et les rebonds vont de pair. Je disais la même chose en avril dernier — et cette fois, toute position longue prise ici pourrait rapporter 10 fois sa mise, peut-être 20 fois, en un an.",
+        "ja": "下落と上昇はいつも一緒にやってくる。去年の4月にも同じことを言った――そして今回は、ここで建てるどんなロングポジションも、1年で10倍、もしかすると20倍のリターンを上げるかもしれない。"
       },
       "tags": {
         "zh": [
@@ -635,15 +909,29 @@
           "US equities",
           "Volatility",
           "Market psychology"
+        ],
+        "fr": [
+          "Actions américaines",
+          "Volatilité",
+          "Psychologie des marchés"
+        ],
+        "ja": [
+          "米国株",
+          "ボラティリティ",
+          "市場心理"
         ]
       },
       "urls": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/tenfold-maybe-twenty",
-        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/tenfold-maybe-twenty"
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/tenfold-maybe-twenty",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/tenfold-maybe-twenty",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/tenfold-maybe-twenty"
       },
       "markdown": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/tenfold-maybe-twenty.md",
-        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/tenfold-maybe-twenty.md"
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/tenfold-maybe-twenty.md",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/tenfold-maybe-twenty.md",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/tenfold-maybe-twenty.md"
       }
     },
     {
@@ -656,11 +944,15 @@
       ],
       "title": {
         "zh": "2026 年值得纪念的 AI 里程碑",
-        "en": "AI Milestones Worth Remembering From 2026"
+        "en": "AI Milestones Worth Remembering From 2026",
+        "fr": "Les jalons de l’IA à retenir de 2026",
+        "ja": "2026年に覚えておきたい AI マイルストーン"
       },
       "summary": {
         "zh": "从 Claude Opus 4.6、GPT-6 Astra 到 AI 数学家证明黎曼猜想：一份 2026 年的 AI 里程碑时间线，以及贯穿全年的三条主线。",
-        "en": "From Claude Opus 4.6 and GPT-6 Astra to an AI-assisted Riemann hypothesis proof: the milestones that defined AI in 2026."
+        "en": "From Claude Opus 4.6 and GPT-6 Astra to an AI-assisted Riemann hypothesis proof: the milestones that defined AI in 2026.",
+        "fr": "De Claude Opus 4.6 et GPT-6 Astra à une preuve de l’hypothèse de Riemann assistée par l’IA : les jalons qui ont défini l’IA en 2026.",
+        "ja": "Claude Opus 4.6 や GPT-6 Astra から、AI が支援したリーマン予想の証明まで。2026年の AI を定義したマイルストーンを振り返る。"
       },
       "tags": {
         "zh": [
@@ -672,15 +964,29 @@
           "AI",
           "Frontier models",
           "2026 in review"
+        ],
+        "fr": [
+          "IA",
+          "Modèles d’avant-garde",
+          "Rétrospective 2026"
+        ],
+        "ja": [
+          "AI",
+          "フロンティアモデル",
+          "2026年振り返り"
         ]
       },
       "urls": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/ai-milestones-2026",
-        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/ai-milestones-2026"
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/ai-milestones-2026",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/ai-milestones-2026",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/ai-milestones-2026"
       },
       "markdown": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/ai-milestones-2026.md",
-        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/ai-milestones-2026.md"
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/ai-milestones-2026.md",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/ai-milestones-2026.md",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/ai-milestones-2026.md"
       }
     },
     {
@@ -693,11 +999,15 @@
       ],
       "title": {
         "zh": "纳斯达克 2026 Recap",
-        "en": "Nasdaq 2026 Recap"
+        "en": "Nasdaq 2026 Recap",
+        "fr": "Rétrospective Nasdaq 2026",
+        "ja": "ナスダック 2026年総括"
       },
       "summary": {
         "zh": "这一年，纳斯达克经历了战争、通胀、加息与 AI 信仰危机：Q1 漫长消耗，Q2 越过忧虑之墙，Q3 最后狂欢，Q4 估值坍缩。",
-        "en": "War, inflation, rate hikes and an AI crisis of faith: Nasdaq's year in four quarters — the long grind, the melt-up, the last dance and the nightmare."
+        "en": "War, inflation, rate hikes and an AI crisis of faith: Nasdaq's year in four quarters — the long grind, the melt-up, the last dance and the nightmare.",
+        "fr": "Guerre, inflation, hausses de taux et crise de foi dans l’IA : l’année du Nasdaq en quatre trimestres — la longue érosion, l’emballement, la dernière danse et le cauchemar.",
+        "ja": "戦争、インフレ、利上げ、そしてAIへの信仰の危機。ナスダックの一年を四つの四半期で辿る――長い消耗戦、大いなるメルトアップ、最後のダンス、終わりなき悪夢。"
       },
       "tags": {
         "zh": [
@@ -709,15 +1019,29 @@
           "Nasdaq",
           "AI",
           "2026 review"
+        ],
+        "fr": [
+          "Nasdaq",
+          "IA",
+          "Bilan 2026"
+        ],
+        "ja": [
+          "ナスダック",
+          "AI",
+          "2026年総括"
         ]
       },
       "urls": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/nasdaq-2026-recap",
-        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/nasdaq-2026-recap"
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/nasdaq-2026-recap",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/nasdaq-2026-recap",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/nasdaq-2026-recap"
       },
       "markdown": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/nasdaq-2026-recap.md",
-        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/nasdaq-2026-recap.md"
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/nasdaq-2026-recap.md",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/nasdaq-2026-recap.md",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/nasdaq-2026-recap.md"
       }
     }
   ]

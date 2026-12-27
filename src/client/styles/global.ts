@@ -75,8 +75,8 @@ export const injectGlobalStyles = globalCss({
 	'.site-logo': { display: 'block', flex: 'none', width: '28px', height: '28px' },
 	'.site-brand:hover': { color: 'var(--text)', textDecoration: 'none' },
 	'.header-actions': { display: 'flex', alignItems: 'center', gap: '2px' },
-	'.language-switch': { display: 'flex', alignItems: 'center', height: '44px', color: 'var(--muted)', fontSize: '14px', lineHeight: '1.29', letterSpacing: '-.22px' },
-	'.language-switch a': { display: 'inline-flex', alignItems: 'center', height: '44px', padding: '0 8px', color: 'var(--muted)' },
+	'.language-switch': { display: 'flex', flex: 'none', alignItems: 'center', height: '44px', color: 'var(--muted)', fontSize: '14px', lineHeight: '1.29', letterSpacing: '-.22px' },
+	'.language-switch a': { display: 'inline-flex', flex: 'none', alignItems: 'center', height: '44px', padding: '0 8px', color: 'var(--muted)', whiteSpace: 'nowrap' },
 	'.language-switch a:hover': { color: 'var(--accent)', textDecoration: 'none' },
 	'.language-switch a[aria-current="true"]': { color: 'var(--text)', fontWeight: 600 },
 	'.language-switch > span': { color: 'var(--faint)', fontSize: '14px' },
@@ -302,6 +302,15 @@ export const injectGlobalStyles = globalCss({
 		'.article-date': { marginBottom: '12px' },
 		'.site-brand': { fontSize: '15px' },
 		'.site-logo': { width: '24px', height: '24px' },
+	},
+	'@media (max-width: 380px)': {
+		'.site-header-inner': { gap: '6px' },
+		'.language-switch a': { padding: '0 4px' },
+	},
+	'@media (max-width: 351px)': {
+		'.site-header-inner': { flexWrap: 'wrap', height: 'auto', gap: '0' },
+		'.site-brand': { height: '44px' },
+		'.header-actions': { width: '100%', justifyContent: 'space-between' },
 	},
 	'@media (prefers-reduced-motion: reduce)': {
 		'html': { scrollBehavior: 'auto' },

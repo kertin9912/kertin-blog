@@ -32,7 +32,7 @@ export default function EssayPage({ locale, slug }: { locale: Locale; slug: stri
 							<ArticleMarkdown locale={locale}>{essay.content[locale]}</ArticleMarkdown>
 							<p className="article-record">{c.article.record}</p>
 
-							<nav className="post-nav" aria-label={locale === 'zh' ? '更多文章' : 'More posts'}>
+							<nav className="post-nav" aria-label={c.article.morePosts}>
 								{previous ? (
 									<a className="post-nav-link post-nav-previous" href={routePath(locale, 'essay', previous.slug)}>
 										<span className="post-nav-label"><ArrowLeft size={14} aria-hidden="true" />{c.article.previous}</span>

@@ -1,15 +1,19 @@
 import { describe, expect, it } from 'vitest';
 import { copy } from '../src/client/lib/i18n';
+import { LOCALES } from '../src/client/lib/locale';
 
-describe('bilingual interface copy', () => {
-	it('has the same structure in both languages', () => {
-		expect(Object.keys(copy.zh)).toEqual(Object.keys(copy.en));
-		expect(Object.keys(copy.zh.archive)).toEqual(Object.keys(copy.en.archive));
-		expect(Object.keys(copy.zh.article)).toEqual(Object.keys(copy.en.article));
+describe('multilingual interface copy', () => {
+	it('has the same structure and language labels in all four languages', () => {
+		for (const locale of LOCALES) {
+			expect(Object.keys(copy[locale])).toEqual(Object.keys(copy.en));
+			expect(Object.keys(copy[locale].archive)).toEqual(Object.keys(copy.en.archive));
+			expect(Object.keys(copy[locale].article)).toEqual(Object.keys(copy.en.article));
+			expect(Object.keys(copy[locale].language).sort()).toEqual(['en', 'fr', 'ja', 'label', 'zh']);
+			expect(copy[locale].disclosure.trim().length).toBeGreaterThan(30);
+		}
 	});
 
-	it('uses the agreed Chinese brand name and has three working principles', () => {
-		expect(copy.zh.brand).toBe("Kertin's blog");
-		expect(copy.en.brand).toBe("Kertin's blog");
+	it('uses the agreed brand name in every language', () => {
+		for (const locale of LOCALES) expect(copy[locale].brand).toBe("Kertin's blog");
 	});
 });

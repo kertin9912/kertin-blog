@@ -1,0 +1,944 @@
+# Kertin's blog — Texte intégral (français)
+
+> Texte intégral français du blog de Kertin. Chaque article conserve sa structure Markdown, sa date de publication, ses thèmes et ses liens canoniques.
+
+Langue par défaut : anglais (https://kertin-blog.kkertin1214.workers.dev/). Page française : https://kertin-blog.kkertin1214.workers.dev/fr.
+Machine-readable index: https://kertin-blog.kkertin1214.workers.dev/agent-index.json
+Full texts: English: https://kertin-blog.kkertin1214.workers.dev/llms-full.txt · 中文: https://kertin-blog.kkertin1214.workers.dev/llms-full-zh.txt · Français: https://kertin-blog.kkertin1214.workers.dev/llms-full-fr.txt · 日本語: https://kertin-blog.kkertin1214.workers.dev/llms-full-ja.txt
+
+---
+
+# Avant la tempête
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/fr/essays/before-the-storm
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/fr/essays/before-the-storm.md
+- Published: 2022-01-25
+- Topics: investment
+- Summary: La Fed injectait encore des liquidités alors que l’inflation s’emballait. Pourquoi ce marché n’était pas celui de décembre 2018.
+
+*Écrit avant la réunion du FOMC de janvier 2022*
+
+## Un moment particulier
+
+Fin janvier 2022, le taux de chômage américain de décembre 2021 s’établissait à 3,9 % et l’inflation à 7,0 %. La Réserve fédérale avait commencé à réduire ses achats d’actifs en novembre et doublé le rythme en décembre, mais cela restait modeste face à l’inflation la plus élevée depuis plus de trente ans. Les marchés anticipaient une hausse des taux en mars et le début d’une réduction du bilan avant la fin de l’année.
+
+Le rendement des TIPS à cinq ans s’était légèrement tendu. Celui des bons du Trésor à dix ans avait davantage augmenté.
+
+Les actions américaines perdaient de l’élan depuis un sommet fin novembre 2021. Début janvier, le compte rendu de la réunion de décembre de la Fed a viré faucon. Au cours des douze premières séances de bourse de l’année, les actions américaines avaient déjà chuté de plus de 10 %. Hier soir, elles ont clôturé en hausse, mais le Nasdaq a cédé jusqu’à 4,9 % en séance.
+
+Cette semaine, Microsoft et Apple publient leurs résultats, tandis que la Fed et la Banque du Canada se réunissent. Les marchés d’Asie-Pacifique sont globalement en baisse aujourd’hui, et les actions A chinoises donnent déjà l’impression d’un véritable marché baissier.
+
+## Mon point de vue
+
+### Marché américain
+
+Janvier 2022 est le moment où les actions américaines ont le plus ressemblé à un retournement du marché haussier vers le marché baissier depuis le krach de mars 2020 et son rebond violent. Le mouvement rappelle décembre 2018. Le contexte macroéconomique, lui, ne pourrait guère être plus différent. À l’époque, la Fed avait déjà relevé ses taux à 2,5 % et pratiquait encore le QT : son chargeur était plein. Aujourd’hui, le taux directeur est à zéro, la Fed réduit encore ses achats et, hormis l’annulation de cette réduction, il ne lui reste aucun outil dans sa boîte. Avec une inflation aussi élevée, un nouveau cycle de QE est de toute évidence un événement à probabilité nulle.
+
+La Fed injecte toujours des liquidités. Le QE n’est pas terminé. Mais le processus qui doit y mettre fin a commencé, et les responsables discutent déjà de hausses de taux et de QT. Si les actions continuent de baisser, que reste-t-il pour sauver le marché ?
+
+En janvier, avec un QE inachevé, la Fed n’a rien fait d’autre que tenir des propos faucons, et les actions américaines ont déjà perdu plus de 10 %. Les déclarations de Powell lors de la réunion de janvier seront décisives. Il doit répondre à la pression du public et de la Maison-Blanche, qui veulent contenir l’inflation, tout en essayant de ne pas trop perturber les marchés.
+
+« Le vent se lève avant la tempête » est la meilleure formule que je puisse trouver pour qualifier ce marché. Si Powell se montre aussi faucon que prévu, la correction se poursuivra forcément. En fait, dans la situation actuelle, il lui est presque impossible de prononcer après-demain des paroles qui satisferont le marché.
+
+Les actions américaines connaissent un marché haussier depuis treize ans, depuis 2009. Au regard du P/E et du P/S, la bulle est manifestement de belle taille. Je pense qu’une correction de plus de 30 % cette année est tout à fait possible ; les hausses de taux, combinées au QT, pourraient être dévastatrices pour les valorisations.
+
+![ETF Vanguard Information Technology Index Fund, 2005–2022](/charts/vgt-2022-01-25.png "ETF Vanguard Information Technology Index Fund · 2005–2022")
+
+Mon scénario privilégié est le suivant : une chute brutale des actions américaines entraîne le reste du monde à la baisse, l’inflation et le pétrole s’effondrent, et la Fed est contrainte de suspendre son resserrement et de revenir au QE avec des taux à zéro.
+
+### Marché chinois
+
+Les valorisations des actions de croissance dites de qualité restent élevées. Leur baisse est tout à fait normale.
+
+Comparées aux entreprises américaines, la qualité des sociétés du marché des actions A est remarquablement médiocre :
+
+1. Les attentes de croissance des bénéfices des fameux « chevaux blancs » restent peu élevées ;
+2. Il n’y a pour ainsi dire aucune technologie clé ;
+3. Les employés et les investisseurs sont maltraités ;
+4. La plupart des sociétés cotées jouent chacune leur propre partition, leurs dirigeants rêvant de monétiser leur participation après l’introduction en bourse et de s’acheter un manoir.
+
+Les rachats d’actions destinés à soutenir les cours sont rares sur le marché des actions A. Ping An et Midea rachètent bien des titres, mais leurs cours restent mous.
+
+Pourquoi Moutai est-elle si résiliente ? C’est la meilleure entreprise du marché des actions A en termes de qualité : des marges brutes extrêmement élevées, des perspectives de croissance stables et, en tant qu’entreprise d’État du Guizhou, aucun risque existentiel pour ses fondamentaux.
+
+Sur l’ensemble du marché des actions A, seuls deux secteurs méritent l’attention : la santé et la consommation. Ce sont les deux seuls marchés haussiers séculaires et, au sein de la consommation, le baijiu en est la colonne vertébrale.
+
+![Indice CSI Liquor (399997.SZ)](/charts/csi-liquor-2022-01-25.png "Indice CSI Liquor (399997.SZ) · 2015–2022")
+
+![Indice CSI Health Care (399933.SZ)](/charts/csi-healthcare-2022-01-25.png "Indice CSI Health Care (399933.SZ) · 2009–2022")
+
+### Liste de suivi
+
+| Indice | Depuis le début de l’année |
+| :--- | ---: |
+| NDX · Nasdaq 100 | −11,09 % |
+| 399997.SZ · CSI Liquor | −8,81 % |
+| 399933.SZ · CSI Health Care | −12,29 % |
+
+*Remarque : les indices CSI Health Care et CSI Medical ne sont pas construits de la même manière ; [le CSI Medical est davantage axé sur les services de santé](https://finance.sina.com.cn/money/fund/jjxylc/2019-12-30/doc-iihnzhfz9196077.shtml).*
+
+---
+
+# Le put de la Fed et le put du FSDC
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/fr/essays/fed-put-and-the-fsdc-put
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/fr/essays/fed-put-and-the-fsdc-put.md
+- Published: 2022-03-17
+- Topics: investment
+- Summary: Du QE illimité de 2020 au put politique venu de Pékin en mars 2022 : deux filets de sécurité très différents.
+
+## Mars 2020
+
+Ce qui a fait plonger le marché : la COVID-19 est devenue une pandémie aux États-Unis et les actions américaines ont déclenché quatre fois les coupe-circuits.
+
+### FED Put : QE à l’infini
+
+- **3 mars** — La Fed abaisse ses taux de 50 points de base, à 1,00–1,25 %.
+- **12 mars** — La Réserve fédérale de New York annonce au moins 1 220 milliards de dollars d’achats d’actifs.
+- **15 mars** — La Fed procède à une nouvelle baisse d’urgence, ramenant ses taux à 0–0,25 %, et lance un programme d’assouplissement quantitatif de 700 milliards de dollars.
+- **20 mars** — La Fed, avec la Banque du Canada, la Banque d’Angleterre, la Banque du Japon, la BCE et la Banque nationale suisse, annonce une action coordonnée pour renforcer les lignes de swap et ajouter des liquidités.
+- **23 mars** — La Fed annonce un QE sans échéance : des achats d’actifs en continu à hauteur de 75 milliards de dollars de bons du Trésor et de 50 milliards de dollars de titres adossés à des créances hypothécaires d’agences chaque jour de la semaine, un dispositif de liquidité élargi pour le marché monétaire, deux nouveaux dispositifs de crédit aux entreprises et le prochain programme de prêts Main Street pour les petites et moyennes entreprises. Pour soutenir le fonctionnement du marché et la transmission de la politique monétaire, elle achèterait des bons du Trésor et des MBS d’agences en quantités illimitées, selon les besoins.
+
+→ **Le marché a touché son point bas le 23 mars 2020.**
+
+## Mars 2022
+
+Ce qui a fait plonger le marché chinois :
+
+- **Risque de radiation des ADR chinois** — l’incertitude réglementaire s’est intensifiée en Chine comme à l’étranger. La Securities and Exchange Commission américaine, par exemple, a inscrit cinq entreprises chinoises sur sa liste provisoire au titre du Holding Foreign Companies Accountable Act.
+- **Des données économiques moroses** — l’économie chinoise était déjà atone, et les confinements liés à Omicron ont mis à l’arrêt les grandes villes du continent.
+- **La Russie et l’Ukraine** — la guerre n’a cessé de s’intensifier, alimentant l’aversion au risque et les craintes de stagflation.
+- **Des ventes forcées de la part des fonds de marchés émergents** — certains fonds ont peut-être vendu des actifs chinois relativement liquides après que les avoirs russes sont devenus impossibles à négocier.
+- **L’épidémie à Hong Kong** — l’épidémie a pesé sur l’activité et sur le sentiment ; un faible taux de vaccination entraînait aussi un taux de mortalité élevé.
+
+### Le « put du Comité des affaires financières »
+
+> **16 mars 2022, 13 h 25 — Liu He préside une réunion du Comité de la stabilité et du développement financiers du Conseil des affaires de l’État consacrée à la situation actuelle**
+>
+> S’agissant de la macroéconomie : mettre en œuvre les décisions du Comité central, redynamiser réellement l’économie au premier trimestre, faire en sorte que la politique monétaire réagisse de manière proactive et maintenir une croissance appropriée des nouveaux prêts.
+>
+> S’agissant des promoteurs immobiliers : étudier et proposer rapidement des mesures efficaces pour prévenir et résoudre les risques, et présenter des mesures d’accompagnement pour la transition vers un nouveau modèle de développement.
+>
+> S’agissant des ADR chinois : les régulateurs chinois et américains ont maintenu de bons échanges, réalisé des progrès positifs et s’emploient à élaborer un plan de coopération concret. Le gouvernement chinois continue de soutenir la cotation à l’étranger de toutes sortes d’entreprises.
+>
+> S’agissant de la gouvernance de l’économie de plateforme : les départements concernés doivent améliorer les plans existants dans une démarche de marché, conforme au droit et internationale, rechercher le progrès tout en préservant la stabilité, et achever comme il convient et rapidement la rectification des grandes entreprises de plateforme, au moyen de règles transparentes et prévisibles. Des feux rouges comme des feux verts doivent être installés, afin de promouvoir le développement sain et prospère de l’économie de plateforme et d’améliorer sa compétitivité internationale.
+>
+> S’agissant de la stabilité du marché financier de Hong Kong : les régulateurs du continent et de Hong Kong doivent renforcer la communication et la coordination.
+
+→ Le marché a vivement rebondi après cette annonce. Les grands indices ont bondi et les ADR chinois se sont envolés.
+
+---
+
+# Le mot-clé, c'est le WTI
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/fr/essays/the-keyword-is-wti
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/fr/essays/the-keyword-is-wti.md
+- Published: 2022-06-01
+- Topics: investment
+- Summary: Si la récession arrive, le pétrole parlera en premier. Trois trajectoires, trois objectifs pour le Nasdaq.
+
+## Que se passe-t-il si la récession que j'attends finit par arriver ?
+
+La Fed a adopté un ton plus accommodant et le marché a revu à la baisse ses attentes de hausse en septembre ; la BCE, elle, devrait relever ses taux en juillet. Le point bas des actions A chinoises date du 27 avril, l'indice des spiritueux a touché son plus bas le 28 mars, et celui des actions américaines le 20 mai. Mon interprétation est que les actions américaines sont toujours dans le deuxième rebond d'un marché baissier. La vraie question : que se passe-t-il quand la récession que j'attends finira par arriver ?
+
+La demande recule fortement. Les prix des matières premières s'effondrent, ceux du pétrole en particulier.
+
+Le marché anticipe actuellement des hausses de 50 points de base lors des deux réunions du FOMC, le 15 juin et le 27 juillet. Le taux des fonds fédéraux serait ainsi porté à 1,75–2 % en août 2022, dans un contexte d'accélération du QT — qui débute aujourd'hui.
+
+La Fed n'a relevé ses taux que de 75 points de base jusqu'à présent. Sur la même période, le S&P 500 a perdu environ 20 % et le Nasdaq quelque 30 % — et pourtant, le pétrole se négocie encore à 117 dollars le baril et le Bitcoin à 32 000 dollars. La bulle est loin d'avoir éclaté.
+
+Les liquidités sont retirées ; les taux réels augmentent. Le marché va le sentir passer.
+
+Les courants contraires sont nombreux. La guerre en Ukraine et les sanctions qui ont suivi poussent le pétrole à la hausse. La zone euro, le Royaume-Uni, les États-Unis, le Canada et la Nouvelle-Zélande sont tous aux prises avec l'inflation ; des économies émergentes comme le Sri Lanka basculent dans la crise de la dette parce que la Fed relève ses taux. En Chine, les confinements ont provoqué une profonde inquiétude pour la croissance, s'ajoutant aux restrictions touchant le secteur immobilier introduites l'année dernière. Le gouvernement tente de stimuler l'économie, mais je ne pense pas qu'il en fasse assez — et, alors que l'Occident resserre sa politique, la PBOC n'a plus guère de munitions. C'est à la politique budgétaire de faire le travail.
+
+## Prévision
+
+1. **Scénario 1 (le plus probable, selon moi)** — le pétrole et les actions américaines s'effondrent en août-septembre ; la Fed ne relève pas ses taux en septembre, met fin au QT avant décembre et relance le QE en 2023. → Objectif du Nasdaq 100 : 8 000.
+2. **Scénario 2** — l'inflation reste élevée en Europe et aux États-Unis ; la Fed est contrainte de continuer à relever ses taux en septembre jusqu'à ce que la demande soit anéantie. → Objectif du Nasdaq 100 : 6 000.
+3. **Scénario 3 (le moins probable, selon moi)** — un atterrissage en douceur. Les actions américaines cessent de baisser, l'inflation reflue lentement, et la Fed arrête ses hausses en septembre tout en maintenant le rythme du QT.
+
+## Quand est-ce le moment d'acheter ?
+
+C'est difficile à dire. La seule chose dont je sois à peu près sûr, c'est que, à partir des niveaux actuels, le point le plus bas n'arrivera pas avant juin ou juillet. S'il fallait absolument avancer une date, je dirais autour de septembre, ou entre décembre et mars de l'année prochaine.
+
+---
+
+# Peut-être le sommet d'un BMR
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/fr/essays/maybe-the-top-of-a-bmr
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/fr/essays/maybe-the-top-of-a-bmr.md
+- Published: 2022-08-12
+- Topics: investment
+- Summary: Alors que le marché célébrait le pic de l'inflation, le Nasdaq avait déjà rebondi de plus de 20 % depuis son point bas. Le point le plus tendu des liquidités restait à venir.
+
+*BMR — Bear Market Rally (rebond de marché baissier)*
+
+## Actions
+
+En Chine, le marché a touché son point bas le 27 avril et a rebondi jusqu'à un sommet le 5 juillet : le CSI 300 est tombé à 3 757,09 points le 27 avril et a atteint 4 530,32 points le 5 juillet, **+20,58 %**.
+
+Aux États-Unis, le Nasdaq a rebondi de plus de 20 % depuis son point bas du 16 juin : le Nasdaq 100 est descendu à 11 037,24 points le 16 juin et a atteint 13 555,02 points le 11 août, **+22,81 %**.
+
+Les actions américaines ont bondi après la publication, le 10 août, d'une inflation à 8,5 %, contre 8,7 % attendus. L'idée que l'inflation avait atteint son pic s'est imposée comme le point de vue dominant sur le marché.
+
+## Matières premières
+
+Le brut WTI a culminé à 123,68 dollars le 14 juin, avant de retomber à 87,01 dollars le 5 août : **−29,65 %**.
+
+## Aux quatre coins du monde
+
+| Banque centrale | Taux directeur |
+| :--- | ---: |
+| Fed | 2,33 % |
+| BCE | 0,5 % |
+| BoE | 1,75 % |
+
+## États-Unis
+
+Taux effectif des fonds fédéraux : **2,33 %**.
+
+![Probabilités par réunion selon FedWatch, 12 août 2022](/charts/fed-probabilities-2022-08-12.png "FedWatch · probabilités implicites pour le taux cible des fonds fédéraux après chaque réunion du FOMC · 12 août 2022")
+
+Selon les prix actuels du marché, le cycle de hausse de la Fed culmine en décembre à 3,5–3,75 %. Selon le plan de la Fed relatif à son bilan, le rythme de réduction atteint son maximum à partir de septembre.
+
+## Zone euro
+
+« La zone euro entre en récession. » Pourtant, le marché s'attend à ce que la réunion de la BCE du 8 septembre relève ses taux de 25 points de base, à 0,75 %.
+
+## Royaume-Uni
+
+Selon les nouvelles projections de la BoE, l'inflation IPC devrait monter à 13,3 % en octobre et rester à des niveaux très élevés pendant une grande partie de 2023, avant de retomber à la cible de 2 % deux ans plus tard. Côté croissance, le Royaume-Uni devrait désormais entrer en récession au quatrième trimestre, récession qui durerait cinq trimestres.
+
+## Mon point de vue
+
+Laissez les balles voler encore un peu. Nous sommes encore loin du point le plus tendu des liquidités mondiales. Je pense que les rebonds des actions A et des actions américaines de ces derniers mois sont des rebonds de marché baissier.
+
+---
+
+# Bilan des marchés 2023
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/fr/essays/2023-market-review
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/fr/essays/2023-market-review.md
+- Published: 2023-12-31
+- Topics: investment
+- Summary: Le consensus de 2023 a été interrompu par Silicon Valley Bank : pas de récession américaine, pas de reprise chinoise. Ma position sur les actions américaines et l'immobilier chinois pour 2024.
+
+## Le scénario de 2023 s'est arrêté en mars
+
+À la fin de 2022, le consensus pour 2023 était une reprise chinoise et une récession américaine. Ce scénario a brusquement pris fin en mars, après Silicon Valley Bank : la Fed est rapidement intervenue et a étouffé la récession dans l'œuf ; l'économie américaine a continué de croître à un rythme soutenu, tandis que le marché immobilier chinois est resté faible et que la Chine a basculé dans ce qui est en pratique une récession déflationniste. Le CSI 300 a enchaîné une troisième année consécutive de baisse, une première. Les actions américaines, elles, ont connu une excellente année, portées par de solides bénéfices et par le thème de l'IA.
+
+## Les actions américaines en 2024
+
+Si, une fois l'ON RRP et l'épargne dite excédentaire épuisés, le chômage ne remonte toujours pas et que les bénéfices restent solides, les actions américaines peuvent poursuivre leur tendance haussière et signer de nouveaux records. Si le chômage commence au contraire à augmenter de manière persistante, la courbe des rendements du Trésor américain sortira de son inversion et nous entrerons en récession.
+
+## La Chine en 2024
+
+Le gouvernement ne prend toujours pas suffisamment au sérieux le retournement du marché immobilier. Je m'attends à ce que l'immobilier recule encore de 10 % en 2024. Les petites baisses de taux et l'assouplissement des limites d'achat dans les villes de deuxième rang relèvent d'une tactique de renforcement au goutte-à-goutte : elles ne peuvent pas inverser la tendance. Des mesures comme « reconnaître le logement, pas le prêt » et la baisse des apports initiaux se contentent d'espérer que les ménages s'endetteront davantage et porteront le marché. À en juger par l'expérience de la sortie du zéro-COVID, le réflexe est de faire complètement volte-face dès que les chiffres ne permettent plus de tenir. Quand le PIB et les autres données macroéconomiques cesseront de soutenir l'économie, attendez-vous à de fortes baisses de taux, à un assouplissement général des limites d'achat dans les villes de premier rang et à un vaste programme de prêts complémentaires gagés (PSL, Pledged Supplementary Lending). Pour les actions A, en revanche, je ne peux pas me prononcer.
+
+## La plus grande leçon
+
+Je me suis complètement trompé sur les actions américaines. J'avais raison sur le marché baissier des actions A, mais il est tout simplement trop difficile d'y gagner de l'argent : les teneurs de marché, les grands actionnaires et la Bourse sont trois faucilles. En négociant un tas de sociétés pourries, même à un point d'entrée très bas, on peut encore se retrouver enterré. Les actions américaines sont la lumière de l'humanité.
+
+À l'avenir, les actions américaines devraient constituer la position de base — les produits S&P santé, consommation américaine et Nasdaq.
+
+---
+
+# Ce n’est pas 2000
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/fr/essays/this-is-not-2000
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/fr/essays/this-is-not-2000.md
+- Published: 2024-08-15
+- Topics: investment
+- Summary: Le QE, les rachats d’actions et une économie résiliente : pourquoi la hausse actuelle des valeurs technologiques n’est pas la bulle dot-com.
+
+Qu’est-ce qui explique le long marché haussier des actions américaines depuis 2009 — et la naissance du Bitcoin ? À mon sens, c’est le QE de la Fed, qui a donné à la banque centrale une capacité sans précédent à soutenir l’économie. Le prix à payer a été la crédibilité du dollar.
+
+Et qu’est-ce qui explique le marché haussier des actions américaines — en particulier celui des valeurs technologiques — depuis 2020, ou plus précisément depuis 2022 ?
+
+- Le QE illimité de la Fed en réponse au COVID-19 en 2020 ;
+- Les rachats d’actions agressifs des entreprises américaines ;
+- Une économie américaine résiliente, en croissance régulière avec un faible endettement des ménages.
+
+L’éclatement de la bulle technologique de 2000 n’est pas comparable à la situation actuelle. À mon sens, les valeurs technologiques devraient encore grimper de plusieurs dizaines de pour cent avant que leur effervescence n’atteigne celle de 2000.
+
+---
+
+# Les géants des émetteurs d’ETF américains
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/fr/essays/us-etf-issuers
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/fr/essays/us-etf-issuers.md
+- Published: 2024-08-20
+- Topics: investment
+- Summary: BlackRock, Vanguard, State Street, Schwab, Invesco et Fidelity — les émetteurs des plus grands ETF américains, et les produits qui les définissent.
+
+Les notes ci-dessous sont regroupées par émetteur. Les frais et les encours correspondent aux chiffres consignés dans l’original ; un tiret signifie que le chiffre n’a pas été indiqué. iShares est la marque d’ETF de BlackRock, et SPDR appartient à State Street.
+
+## BlackRock · iShares
+
+| Ticker | Exposition | Frais | Encours |
+| :--- | :--- | ---: | ---: |
+| IVV | S&P 500 | 0,03 % | 508,9 Md$ |
+| IWM | Russell 2000 | 0,19 % | — |
+| IYH | Santé | 0,40 % | — |
+| TLT | Obligations du Trésor à long terme | — | — |
+
+## Vanguard
+
+| Ticker | Exposition | Frais | Encours |
+| :--- | :--- | ---: | ---: |
+| VOO | S&P 500 | 0,03 % | 496,6 Md$ |
+| VTI | Ensemble du marché boursier américain | — | 421,0 Md$ |
+| VUG | Croissance | 0,04 % | — |
+| VTV | Valeur | 0,04 % | — |
+| VGT | Technologies de l’information | 0,10 % | — |
+
+## State Street · SPDR
+
+SPDR décompose le S&P 500 en onze ETF sectoriels. Parmi les plus connus :
+
+| Ticker | Exposition | Frais | Encours |
+| :--- | :--- | ---: | ---: |
+| SPY | S&P 500 | 0,09 % | 560,0 Md$ |
+| GLD | Or | — | — |
+| XLK | Technologie | 0,09 % | — |
+| XLC | Services de communication | — | — |
+| XLY | Consommation discrétionnaire | — | — |
+| XLP | Consommation de base | — | — |
+| XLV | Santé | — | — |
+
+## Charles Schwab
+
+| Ticker | Exposition | Frais | Encours |
+| :--- | :--- | ---: | ---: |
+| SCHD | Actions à dividendes | 0,06 % | — |
+
+## Invesco
+
+| Ticker | Exposition | Frais | Encours |
+| :--- | :--- | ---: | ---: |
+| QQQ | Nasdaq | 0,20 % | 285,6 Md$ |
+
+## Fidelity
+
+| Ticker | Exposition | Frais | Encours |
+| :--- | :--- | ---: | ---: |
+| FTEC | Technologies de l’information | — | — |
+
+---
+
+# Rétrospective des marchés 2024
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/fr/essays/2024-market-review
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/fr/essays/2024-market-review.md
+- Published: 2024-12-31
+- Topics: investment
+- Summary: Deux krachs des actions A, une réponse politique vigoureuse et un marché haussier américain qui n’a rien lâché. Mon bilan 2024 et mes objectifs pour 2025.
+
+## Rétrospective 2024
+
+Résumé en une phrase : après deux krachs, la politique a enflammé le marché des actions A ; le marché haussier américain a poursuivi sa course.
+
+Niveaux de fin d’année : CSI Free Float Index 5 042,39 (+7,69 %) ; S&P 500 5 881,62 (+23,31 %).
+
+Les actions A ont subi un krach généralisé début février. Les achats massifs de l’équipe nationale et un changement de direction à la CSRC ont fait remonter le marché jusqu’en mars ; il a ensuite glissé lentement jusqu’en septembre. Fin septembre, une fenêtre de mesures de soutien de grande ampleur a déclenché une flambée épique — et un piège pour les acheteurs tardifs. Le marché a traversé le reste de l’année 2024 en titubant.
+
+Le trait marquant des marchés américains en 2024 a été une économie d’une solidité à toute épreuve et un marché haussier qui a poursuivi son ascension. Le Bitcoin a franchi la barre des 100 000 dollars. Nvidia a brièvement été l’entreprise la plus valorisée. Après la victoire électorale de Trump, Tesla est devenue la valeur phare du camp MAGA et a bondi. Le Nasdaq a franchi les 20 000 points, le Dow Jones a touché les 45 000 points et le S&P 500 a brièvement dépassé les 6 000 points.
+
+Pour ce qui est de mes propres opérations : après avoir coupé mes pertes sur les actions A en mars, je me suis réorienté vers les actions américaines. Je suis désormais entièrement investi aux États-Unis. Cette décision a sauvé mon patrimoine net, et je ne toucherai plus jamais à quoi que ce soit lié à la Chine.
+
+## Perspectives 2025
+
+La Chine connaît de graves difficultés : l’immobilier continue de glisser, les exportations subissent une pression extrême et le RMB dérive vers 7,5. L’économie américaine devrait continuer de croître régulièrement et les actions américaines devraient poursuivre leur hausse.
+
+Mes pronostics pour les niveaux de fin d’année 2025 : CSI Free Float Index 4 200 ; S&P 500 7 000.
+
+---
+
+# Rétrospective du marché baissier de 2022
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/fr/essays/2022-bear-market-review
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/fr/essays/2022-bear-market-review.md
+- Published: 2025-02-23
+- Topics: investment
+- Summary: Ce que le marché baissier de 2022 m’a appris : les entreprises animées par les esprits animaux renaissent de leurs décombres — et la prochaine fois, je compte les retrouver avec des ETF à effet de levier.
+
+> Ne manquez jamais un marché baissier !
+>
+> Les ETF sauvent le monde !
+
+Le marché baissier de 2022 est survenu avec la vague d’inflation qui avait débuté fin 2021 ; au fond, c’était un choc pandémique. Les perturbations des chaînes d’approvisionnement, ajoutées à la monnaie hélicoptère des banques centrales des marchés développés en 2020–2021, ont produit la pire inflation depuis 40 ans. Au premier trimestre 2022, l’économie américaine s’est affaiblie de manière inattendue et la Russie a envahi l’Ukraine ; le récit de la stagflation s’est imposé.
+
+Je pensais alors qu’il s’agissait de la première année de dégonflement de la bulle des actions américaines. Je n’aurais jamais imaginé que les actions américaines rebondiraient vigoureusement dès l’année suivante — ni que ce rebond serait à couper le souffle. Même la crise de la Silicon Valley Bank, en mars 2023, a été rapidement circonscrite par la Fed.
+
+## Esprits animaux
+
+Il est des entreprises qui incarnent les esprits animaux des actions américaines. Le mot qui les définit est « résilientes » : même lorsque leur cours de bourse les fait paraître au bord de la faillite, elles reviennent en force et donnent tort aux sceptiques.
+
+Il y a aussi des entreprises qui sont des piliers de la nation et que je n’ai pas listées, notamment JPM, GS, WMT, COST et MCD.
+
+Pendant le marché baissier de 2022, les deux entreprises que je comprenais le moins étaient META et NFLX. L’une exploitait une application sociale à l’ancienne et semblait taillée en pièces par TikTok. L’autre vendait des abonnements de streaming dans le monde entier et ne paraissait pas particulièrement rentable. Ce sont pourtant précisément ces deux-là qui m’ont infligé les démentis les plus cuisants. Elles aussi sont des actions à « esprits animaux » certifiées par le marché baissier.
+
+En tant qu’initié partiel du secteur, j’aurais dû tout miser sur NVDA le jour même du lancement de ChatGPT. À l’époque, je n’avais tout simplement pas encore cette compréhension.
+
+Que faut-il acheter lors du prochain marché baissier américain ? **Des ETF long à effet de levier** — TQQQ, NVDL, TSLL, FBL et autres.
+
+## Les entreprises certifiées par le marché baissier
+
+TSLA, NVDA, NFLX, META, BRK.A, AVGO — il faut regarder ces grandes entreprises sur un graphique logarithmique :
+
+- 2013–2015 et 2019–2021 ont constitué les principales phases de hausse de TSLA ;
+- NVDA et NFLX sont en pleine ascension depuis 2013 ; 2022 a été l’unique bon point d’entrée en cours de route ;
+- META n’a offert que deux points d’entrée en période de crise : son introduction en bourse et 2022 ;
+- AVGO n’a connu aucun revers majeur depuis sa cotation — elle n’a fait que monter, tout droit.
+
+Je crois qu’à mesure que la technologie progressera, de nouveaux géants comme TSLA et NVDA émergeront et rejoindront les rangs des MEGA. Il faudra saisir ces occasions. Avant 2024, je n’avais pas de compte de courtage américain ; dans le bourbier des actions A, il n’y avait aucun espoir. Aujourd’hui, je crois pouvoir les saisir.
+
+## Fiches actions
+
+- **Large fossé concurrentiel, pierre angulaire des marchés mondiaux, rarement en forte baisse** : AAPL, MSFT
+- **Stars de l’IA, colonne vertébrale de l’ère de l’IA** : NVDA, AVGO
+- **Péages publicitaires** : GOOGL, META
+- **Au-delà du P/E traditionnel, amateurs de belles histoires** : AMZN, TSLA
+- **Médicaments amaigrissants** : LLY, NVO
+- **Piliers américains** : BRK.A, JPM, GS, WMT, MCD, KO
+
+---
+
+# Après la capitulation
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/fr/essays/after-the-capitulation
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/fr/essays/after-the-capitulation.md
+- Published: 2025-04-06
+- Topics: investment
+- Summary: Une nouvelle capitulation à inscrire dans les livres d’histoire, après 1987, 2008 et 2020. Après une chute aussi violente, au moins un rebond vigoureux devrait suivre.
+
+Les 3 et 4 avril ont été marqués par une capitulation historique. Les trois derniers épisodes comparables remontent à octobre 1987, novembre 2008 et mars 2020.
+
+Les grandes chutes et les grands rebonds vont de pair. Je m’attends à au moins une journée de rebond violent la semaine prochaine après une vague de ventes de cette ampleur : le marché ne peut pas continuer à chuter à un angle de 90 degrés.
+
+---
+
+# Mes deux principes d’investissement de référence
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/fr/essays/two-investment-principles
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/fr/essays/two-investment-principles.md
+- Published: 2026-01-08
+- Topics: investment
+- Summary: Jouer le retour à la moyenne dans la panique, parier sur les esprits animaux dans l’adversité : les deux idées auxquelles je mesure chaque opération — et les entreprises éligibles.
+
+## Théorie I / Retour à la moyenne dans la panique
+
+*Même les tempêtes les plus violentes finissent par passer.*
+
+Une panique extrême peut faire chuter des actifs de grande qualité sous leur valeur intrinsèque. Les liquidations forcées, les ventes indiscriminées et un pessimisme excessif peuvent créer des opportunités pour les investisseurs contrariens. Une flambée de la volatilité, un effondrement du sentiment de marché et des indicateurs de survente peuvent signaler une dislocation temporaire. L’objectif est de capter le potentiel de hausse asymétrique d’une reprise éventuelle au moyen d’options d’achat à échéance longue sur l’indice Nasdaq qui satisfont aux critères. La reprise n’est jamais garantie, et les primes d’option peuvent être perdues en totalité.
+
+## Théorie II / Esprits animaux
+
+*Ne sous-estimez jamais l’ambition sans relâche des grandes entreprises.*
+
+Les grandes entreprises s’efforcent d’innover, d’accroître leurs bénéfices et de créer de la valeur pour leurs actionnaires. Lorsque des avantages concurrentiels durables restent intacts, l’adversité et la compression des valorisations peuvent offrir des occasions d’acquérir des entreprises exceptionnelles à des prix de détresse. L’innovation, la croissance des bénéfices et l’effet composé peuvent créer de la richesse au fil du temps, mais ni une reprise ni le maintien de l’avantage ne sont garantis.
+
+## Entreprises éligibles
+
+| Ticker | Entreprise |
+| :--- | :--- |
+| NVDA | NVIDIA |
+| GOOG | Alphabet |
+| AMZN | Amazon |
+| MSFT | Microsoft |
+| META | Meta Platforms |
+| AAPL | Apple |
+| LLY | Eli Lilly |
+| BRK.B | Berkshire Hathaway |
+| AVGO | Broadcom |
+| TSM | Taiwan Semiconductor Manufacturing |
+| AMD | Advanced Micro Devices |
+
+---
+
+# 5 novembre 2026 — Le grand massacre des valeurs de l’IA
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/fr/essays/the-great-ai-stock-massacre
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/fr/essays/the-great-ai-stock-massacre.md
+- Published: 2026-11-07
+- Topics: investment
+- Summary: Le Nasdaq a chuté de plus de 5 %, le SOX a perdu 12,2 %, et environ 2 000 milliards de dollars de capitalisation boursière se sont évaporés en une seule journée. Pourquoi le trade de l’IA a brusquement craqué.
+
+Le 5 novembre 2026, Wall Street a connu l’une des séances de vente les plus dévastatrices sur les valeurs technologiques depuis le krach du Covid-19 de mars 2020. Une vague de ventes paniques a balayé les valeurs de l’IA et des semi-conducteurs, ainsi que les mégacapitalisations technologiques.
+
+## Les dégâts
+
+| Actif | Variation |
+| :--- | ---: |
+| Nasdaq Composite | −5,52 % |
+| Nasdaq-100 | −6,4 % |
+| S&P 500 | −4,36 % |
+| Dow Jones | −3,44 % |
+| Indice des semi-conducteurs de Philadelphie (SOX) | −12,2 % |
+| Nvidia | −9,3 % |
+| AMD | −17,3 % |
+| Micron | −17,5 % |
+
+## Ce qui a déclenché le krach
+
+Les victoires écrasantes des démocrates aux élections de mi-mandat ont fait craindre un durcissement des restrictions visant l’expansion des centres de données pour l’IA. Les résultats décevants des fabricants de semi-conducteurs ont accentué les inquiétudes quant à la pérennité du boom des investissements dans l’IA.
+
+## Pourquoi la vague de ventes a été si violente
+
+Un positionnement très encombré sur l’IA, des valorisations étirées, des ventes agressives de la part des investisseurs institutionnels et une réduction généralisée du risque ont amplifié l’effondrement. Alors que les valeurs des semi-conducteurs, très détenues, plongeaient, la pression vendeuse s’est propagée à l’ensemble du marché et a déclenché une liquidation massive des expositions technologiques.
+
+Le Nasdaq est entré en zone de correction, et environ 2 000 milliards de dollars de capitalisation boursière se sont évaporés en une seule séance. Les valeurs des semi-conducteurs ont subi leur deuxième plus forte baisse quotidienne en pourcentage jamais enregistrée.
+
+> 5 novembre 2026 — le jour où le trade de l’IA a craqué, où les ventes sont devenues implacables et où la peur a pris le contrôle de Wall Street.
+>
+> La musique s’est arrêtée. La fête est finie. Les taureaux ont été massacrés.
+
+---
+
+# Soit tout le monde se trompe, soit c’est le moment d’acheter
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/fr/essays/either-everyone-is-wrong
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/fr/essays/either-everyone-is-wrong.md
+- Published: 2026-11-11
+- Topics: investment
+- Summary: Nvidia se négocie comme si elle devait faire faillite demain. Soit toute l’industrie de l’IA et ses gouvernements se trompent — soit c’est l’achat du cycle.
+
+Nvidia — la plus grande entreprise de l’histoire de l’humanité — se négocie comme si elle allait faire faillite demain.
+
+C’est vraiment aussi simple que cela.
+
+Soit Google, Microsoft, Amazon, Meta, Nvidia et toute l’industrie des semi-conducteurs se trompent de façon catastrophique sur l’IA, et les gouvernements des États-Unis, de la Corée du Sud, de Taïwan et du Japon ont tous complètement perdu la tête…
+
+Ou bien c’est l’une des plus grandes opportunités d’achat de tout le marché haussier séculaire de l’IA — bien plus grande que les creux du « Liberation Day » d’avril 2025.
+
+---
+
+# La thèse baissière sur l'IA
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/fr/essays/the-ai-bear-case
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/fr/essays/the-ai-bear-case.md
+- Published: 2026-11-21
+- Topics: investment
+- Summary: De la géopolitique et du supercycle des mémoires à la démission de Jensen Huang : huit raisons qui ont ébranlé le pari sur l'IA entre le 6 octobre et le 21 novembre.
+
+*Du 6 octobre au 21 novembre 2026*
+
+### 1. Choc géopolitique — $CRWV
+
+Conflit prolongé avec l'Iran → pétrole cher → inflation tenace → Fed belliciste → coûts de financement plus élevés → compression des valorisations des néoclouds.
+
+### 2. Supercycle des mémoires menacé — $MU, $SNDK, SK Hynix, Samsung
+
+Percées de CXMT en Chine → concurrence exacerbée → craintes de surabondance → pression sur les prix → compression des marges → chute des valeurs mémoires.
+
+### 3. Déceptions sur les résultats — $GOOG, $INTC
+
+Résultats inférieurs aux attentes → révisions négatives → confiance dans l'IA fragilisée → compression des multiples → deuxième vague de ventes.
+
+### 4. Raz-de-marée démocrate aux élections de mi-mandat — secteur de l'IA
+
+Gains démocrates → restrictions potentielles sur l'IA et moratoires sur les centres de données → incertitude réglementaire → dépenses d'infrastructure menacées → dévalorisation généralisée du secteur.
+
+### 5. Scandale de sécurité nationale chez Nvidia — $NVDA
+
+Opération de renseignement étrangère présumée visant Jensen Huang → enquête indépendante du conseil d'administration → examen des contrôles à l'exportation → préoccupations de sécurité nationale → prime de risque de gouvernance.
+
+### 6. Craintes liées aux dépenses d'investissement et au retour sur investissement de l'IA — $MSFT, $GOOG, $AMZN, $META
+
+Dépenses d'IA record → monétisation incertaine → pression sur les flux de trésorerie disponibles → ralentissement potentiel des dépenses d'investissement → réévaluation de la chaîne d'approvisionnement de l'IA.
+
+### 7. Désendettement forcé — $QQQ, $SOXX, $TQQQ
+
+Positions longues sur l'IA saturées → flambée de la volatilité → ventes des fonds CTA et des stratégies de contrôle de la volatilité → couvertures en gamma négatif → liquidations forcées → vague de ventes auto-renforçante.
+
+### 8. La démission de Jensen Huang — tout l'écosystème de l'IA
+
+Départ du fondateur-CEO → vide de leadership → incertitude sur la succession → risque d'exécution stratégique → perturbation potentielle du cycle d'investissement dans l'IA → choc de confiance systémique sur l'ensemble de l'écosystème de l'IA.
+
+---
+
+# Dix fois, peut-être vingt fois
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/fr/essays/tenfold-maybe-twenty
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/fr/essays/tenfold-maybe-twenty.md
+- Published: 2026-11-22
+- Topics: investment
+- Summary: Les chutes et les rebonds vont de pair. Je disais la même chose en avril dernier — et cette fois, toute position longue prise ici pourrait rapporter 10 fois sa mise, peut-être 20 fois, en un an.
+
+Les grandes chutes et les grands rebonds vont de pair. Je m’attends à au moins une journée de rebond violent la semaine prochaine après cette baisse épique : le marché ne peut pas continuer à chuter à un angle de 90 degrés.
+
+(J’ai dit la même chose en avril dernier, lors du « Liberation Day ». C’est la première de mes deux lois sur les actions américaines.)
+
+Traitez-moi de fou, mais je pense sincèrement que n’importe quelle position longue prise ici pourrait facilement rapporter 10 fois sa mise — voire 20 fois — en un an.
+
+---
+
+# Les jalons de l’IA à retenir de 2026
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/fr/essays/ai-milestones-2026
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/fr/essays/ai-milestones-2026.md
+- Published: 2026-12-27
+- Topics: ai
+- Summary: De Claude Opus 4.6 et GPT-6 Astra à une preuve de l’hypothèse de Riemann assistée par l’IA : les jalons qui ont défini l’IA en 2026.
+
+En 2026, les progrès de l’IA ont été à la fois une liste de lancements de modèles et une carte de plus en plus claire de la direction prise par l’industrie.
+
+## Chronologie
+
+| Date | Jalon |
+| :--- | :--- |
+| 5 février | Anthropic lance Claude Opus 4.6 |
+| 8 avril | Meta lance Muse Spark, le premier modèle de la série Muse |
+| 9 juin | Anthropic lance Claude Fable 5 et Claude Mythos 5 |
+| 16 juillet | Moonshot AI lance Kimi K3 |
+| 24 juillet | Anthropic lance Claude Opus 5 |
+| 11 août | xAI lance Grok Bot en version bêta |
+| 3 septembre | OpenAI lance GPT-6 Astra |
+| 8 septembre | Meta lance l’agent d’IA personnel Muse ; OpenAI annonce que son modèle d’IA a proposé une solution au problème de Navier–Stokes |
+| 30 septembre | Google lance Gemini 4 Argon |
+| 9 novembre | Anthropic lance Claude Fable 5.2 et Claude Mythos 5.2 |
+| 19 novembre | Anthropic s’introduit en Bourse au Nasdaq sous le ticker ANT |
+| 20 novembre | Un mathématicien d’Anthropic affirme avoir démontré l’hypothèse de Riemann à l’aide de Claude |
+| 11 décembre | OpenAI lance GPT-6.3 Astra |
+| 14 décembre | OpenAI lance ChatGPT Skydive, un agent capable de piloter un ordinateur Mac |
+
+## Trois percées de 2026
+
+Avec le recul, trois percées se détachent dans le domaine de l’IA en 2026 :
+
+- Un bond rapide des capacités des modèles
+- L’émergence rapide des agents intelligents
+- Le déploiement des infrastructures de calcul — alors que la commercialisation de l’IA ne fait que commencer
+
+---
+
+# Rétrospective Nasdaq 2026
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/fr/essays/nasdaq-2026-recap
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/fr/essays/nasdaq-2026-recap.md
+- Published: 2026-12-31
+- Topics: investment
+- Summary: Guerre, inflation, hausses de taux et crise de foi dans l’IA : l’année du Nasdaq en quatre trimestres — la longue érosion, l’emballement, la dernière danse et le cauchemar.
+
+*L’année où l’IA est devenue tout, et où le marché a commencé à tout remettre en question.*
+
+S’il me fallait résumer l’année 2026 du Nasdaq en quatre mots, je choisirais :
+
+- **Q1 — The Long Grind :** Une érosion incessante, la guerre et l’ombre de la stagflation.
+- **Q2 — The Great Melt-Up :** Un miracle venu de nulle part, l’escalade d’un mur d’inquiétudes.
+- **Q3 — The Last Dance :** La dernière fête, que même les hausses de taux n’ont pas pu arrêter.
+- **Q4 — The Endless Nightmare :** Une crise de foi dans l’IA, des valorisations en effondrement et un cauchemar sans fin.
+
+Ce fut une année profondément fracturée.
+
+Le marché a traversé la guerre, une crise énergétique, des flambées d’inflation à répétition, un changement de politique monétaire et l’une des plus vastes vagues de dépenses d’investissement de l’histoire de l’industrie de l’IA.
+
+Il a été témoin à la fois de l’euphorie des valeurs technologiques et de l’effondrement collectif de la foi qu’elles suscitaient.
+
+Et la grande ironie de 2026 fut la suivante :
+
+**En avril, alors que le pétrole dépassait encore les 100 dollars, le Nasdaq a lancé un rallye incroyable.**
+
+**En septembre, la Fed a recommencé à relever ses taux, et le Nasdaq a continué d’inscrire des records historiques.**
+
+**En octobre, les géants de la tech affichaient encore une croissance bénéficiaire stupéfiante, et le marché a soudain commencé à s’effondrer.**
+
+Le marché semblait capable d’ignorer les mauvaises nouvelles pendant des mois, voire des trimestres.
+
+Puis, un jour, il n’a plus réussi à les ignorer.
+
+*Le marché peut ignorer les mauvaises nouvelles pendant des mois, jusqu’à ce que, soudain, il ne le puisse plus.*
+
+## I. Quatre trimestres, quatre humeurs de marché
+
+### Q1 — The Long Grind
+
+*La guerre, une crise énergétique et l’ombre de la stagflation*
+
+L’année a commencé dans un climat d’inquiétude.
+
+Les risques de guerre n’ont cessé de s’intensifier, les prix de l’énergie sont restés élevés, et les chaînes d’approvisionnement mondiales comme les anticipations d’inflation ont subi de nouvelles pressions. Le marché a commencé à réévaluer un scénario inconfortable : une croissance qui ralentit alors que l’inflation pourrait repartir à la hausse.
+
+Cela a réduit la marge de manœuvre de la Fed.
+
+Les investisseurs ne devaient pas seulement composer avec des résultats d’entreprises incertains ; ils devaient aussi repenser les contraintes de valorisation dans un environnement de taux plus élevés.
+
+Parallèlement, le marché a commencé à intégrer dans ses prix la perturbation que l’IA fait subir aux logiciels traditionnels.
+
+En janvier et février, les doutes sont devenus intenses quant aux modèles économiques de Microsoft et d’autres éditeurs de logiciels. Les investisseurs ont commencé à craindre que, à mesure que les capacités des agents IA évoluent rapidement, le pouvoir de fixation des prix, la fidélité des clients et les marges du SaaS traditionnel puissent subir une érosion structurelle.
+
+Il ne s’agissait pas d’une simple rotation supplémentaire au sein de la tech.
+
+Pour la première fois, le marché se demandait sérieusement si l’IA n’était pas seulement un nouveau moteur de croissance, mais aussi une menace systémique pour les modèles économiques existants.
+
+L’or et l’argent ont eux aussi connu des flambées historiques en début d’année, puis ont oscillé à la baisse pendant le reste de l’année jusqu’à entrer en marché baissier.
+
+Tout au long du Q1, le marché est resté las et prudent.
+
+Il n’y avait pas de direction claire, ni de conviction assez forte à laquelle s’accrocher.
+
+### Q2 — The Great Melt-Up
+
+*L’escalade d’un mur d’inquiétudes*
+
+Si le Q1 a été une lente digestion des risques macroéconomiques, le Q2 a été le moment où le marché a soudain décidé de ne plus attendre.
+
+La chose la plus incroyable s’est produite :
+
+Même avec un pétrole toujours au-dessus de 100 dollars, des risques de guerre toujours présents et des perspectives d’inflation et de taux toujours incertaines, le Nasdaq a lancé un rallye puissant.
+
+Le marché s’est de nouveau concentré sur l’IA.
+
+Les dépenses d’investissement des entreprises ne se sont pas arrêtées parce que le contexte macroéconomique se dégradait ; elles ont continué de croître. Les grandes entreprises technologiques ont relevé à plusieurs reprises leurs plans de dépenses d’infrastructure, et la demande n’a cessé d’augmenter pour les GPU, les équipements réseau, les puces mémoire et les chaînes d’approvisionnement des centres de données.
+
+Parallèlement, le marché a commencé à comprendre que le cycle d’investissement dans l’IA pourrait être bien plus vaste qu’il ne l’avait d’abord cru.
+
+Toutes les inquiétudes antérieures concernant l’énergie, la guerre, les taux et la récession ont semblé balayées par de solides anticipations de bénéfices.
+
+Ce fut un melt-up de manuel :
+
+La hausse des prix a commencé à engendrer de nouvelles hausses.
+
+Les vendeurs à découvert ont été contraints de racheter, les suiveurs de tendance ont continué à renforcer leurs positions, et les investisseurs sont passés du doute à la poursuite du mouvement.
+
+Le marché n’avait plus besoin d’un contexte macroéconomique parfait.
+
+Il lui suffisait de croire que la croissance de l’IA couvrirait tout le reste.
+
+### Q3 — The Last Dance
+
+*La dernière fête, que même les hausses de taux n’ont pas pu arrêter*
+
+Le Q3 a été la période la plus trompeuse de l’année.
+
+En septembre, la Fed est entrée de nouveau dans un cycle de hausse des taux.
+
+Selon la logique conventionnelle de valorisation des actifs, des taux sans risque plus élevés auraient dû peser directement sur les valeurs technologiques chèrement valorisées. Au lieu de cela, le Nasdaq a continué de grimper jusqu’à des sommets historiques.
+
+Cela montrait que le principal moteur du marché n’était plus la politique monétaire.
+
+Du moins à court terme, les anticipations de bénéfices liées à l’IA, les dépenses d’investissement et les entrées de capitaux avaient davantage de poids dans la formation des prix.
+
+Les puces mémoire sont devenues l’une des stars les plus brillantes de cette phase.
+
+Depuis les GPU, l’assemblage avancé et les réseaux haut débit jusqu’à la DRAM, la HBM et la NAND, la thèse d’investissement dans le matériel d’IA n’a cessé de s’élargir le long de la chaîne.
+
+L’industrie de la mémoire en particulier s’est distinguée.
+
+La demande d’IA en capacité, en bande passante et en débit de données a poussé la mémoire vers un essor sans précédent.
+
+Le marché a commencé à croire que l’IA avait peut-être entièrement transformé la logique de l’offre et de la demande du cycle traditionnel de la mémoire.
+
+Mais les risques n’ont cessé de s’accumuler tout au long de la fête.
+
+Les valorisations ont grimpé, la concentration du marché s’est accentuée, et les liens de financement et de dépenses d’investissement au sein de la chaîne d’approvisionnement de l’IA sont devenus plus étroits.
+
+Tout le monde a profité du rallye ; peu de gens se sont sérieusement demandé ce qui se passerait si les anticipations de croissance ne pouvaient plus dépasser des prix déjà extrêmement optimistes.
+
+Le Q3 s’est achevé comme une somptueuse représentation d’adieu.
+
+### Q4 — The Endless Nightmare
+
+*La crise de foi dans l’IA et l’effondrement des valorisations*
+
+Octobre a apporté un brusque retournement.
+
+L’ironie, c’est que les géants de la tech n’ont pas collectivement publié de mauvais résultats.
+
+Au contraire, la croissance des bénéfices est restée solide, les investissements dans les infrastructures d’IA ont continué de croître, et la demande du secteur n’a pas subi l’effondrement général que le marché redoutait.
+
+Mais la croissance seule ne satisfaisait plus le marché.
+
+Il a commencé à remettre en question la qualité de cette croissance, sa durabilité et la part qui se transformerait un jour en flux de trésorerie disponible.
+
+Les CAPEX liés à l’IA n’ont cessé de grossir, tandis que le délai de retour sur investissement devenait plus difficile à mesurer.
+
+Combien de nouveaux revenus cet investissement massif créera-t-il ? Comment faut-il calculer les cycles d’amortissement des GPU ? Qui assumerait les coûts énergétiques et de financement des centres de données ? Les liens commerciaux et financiers croissants entre les entreprises d’IA créaient-ils un nouveau canal de risque systémique ?
+
+Ces questions ont commencé à remplacer les anticipations de croissance au centre de la formation des prix.
+
+Puis le scandale impliquant Jensen Huang a pris de l’ampleur très rapidement.
+
+Après les élections de mi-mandat, l’affaire n’a cessé de s’étendre, suscitant des inquiétudes plus générales sur les relations de capital, les conflits d’intérêts et le risque réglementaire dans toute la chaîne d’approvisionnement de l’IA. Le Congrès a tenu plusieurs auditions, et les contrôles à l’exportation de semi-conducteurs se sont encore durcis.
+
+L’IA n’était plus seulement une histoire de technologie et d’entreprise.
+
+Elle devenait une question de politique, de réglementation, de finance et de sécurité nationale.
+
+L’attitude du marché envers l’IA a changé en profondeur.
+
+Auparavant, presque toute entreprise liée à l’IA pouvait bénéficier d’une prime de valorisation. Au Q4, presque toute entreprise liée aux CAPEX de l’IA, à des liens de financement ou à des investissements d’infrastructure pouvait figurer parmi les premières que les investisseurs vendaient.
+
+Parallèlement, la perturbation induite par l’IA s’est encore étendue.
+
+Elle avait commencé par les logiciels en début d’année ; à la fin de l’année, elle avait atteint la cybersécurité et même les actifs liés au bitcoin.
+
+L’IA passait d’une révolution de la productivité enthousiasmante à une force inquiétante de restructuration industrielle.
+
+Et le Nasdaq a fini par payer le prix de l’optimisme accumulé au cours des trimestres précédents.
+
+## II. Quatre trajectoires distinctes en 2026
+
+Au-delà de la trajectoire trimestrielle du Nasdaq lui-même, plusieurs histoires sectorielles et d’actifs méritent leur propre place dans les annales de l’année.
+
+### 1. L’or et l’argent : de la folie historique à un recul sur l’année
+
+En début d’année, l’or et l’argent se sont envolés violemment.
+
+Le risque géopolitique, les doutes sur la monnaie et le crédit, et l’incertitude entourant l’environnement macroéconomique mondial ont poussé ensemble les métaux précieux à la hausse.
+
+Mais le marché a ensuite commencé à réévaluer les taux, le dollar et les rendements réels.
+
+Certains récits macroéconomiques qui avaient porté le rallye ont commencé à changer, et l’or et l’argent sont passés de la frénésie du début d’année à une baisse prolongée.
+
+Ce fut l’une des rotations d’actifs emblématiques de 2026 : même le récit macroéconomique le plus solide ne peut garantir qu’un actif continuera d’évoluer dans une seule direction.
+
+### 2. Le supercycle de la mémoire : de « la mémoire est reine » à la valorisation de la fin du cycle
+
+2026 restera dans les annales de l’industrie de la mémoire.
+
+La demande d’IA pour la HBM, la DRAM et la NAND n’a cessé de croître, et la construction de centres de données a créé une demande bien supérieure à ce que le cycle traditionnel avait laissé envisager aux investisseurs.
+
+L’expansion de l’offre n’a pas pu suivre assez vite, et le pouvoir de fixation des prix comme les anticipations de bénéfices n’ont cessé de progresser le long de la chaîne d’approvisionnement.
+
+Les entreprises de mémoire sont passées du statut de valeurs cycliques classiques du secteur des semi-conducteurs à celui de bénéficiaires centraux des investissements dans les infrastructures d’IA.
+
+Mais les cours de Bourse précèdent souvent les fondamentaux.
+
+Une fois que les prix de la mémoire, les anticipations de bénéfices et les valorisations boursières ont tous atteint des niveaux extraordinaires, les investisseurs ont commencé à anticiper en Bourse la fin du supercycle.
+
+Passer de « la mémoire est reine » à l’inquiétude d’un sommet du cycle de la mémoire a pris très peu de temps.
+
+C’est l’une des leçons industrielles les plus claires de l’année :
+
+**Un secteur peut encore être en plein essor alors que ses actions ont déjà mis fin à leur marché haussier.**
+
+### 3. Les deux visages de l’IA : moteur de croissance et destructeur de secteurs
+
+En 2026, l’impact de l’IA sur les marchés a pris un caractère de plus en plus à double tranchant.
+
+En début d’année, les investisseurs craignaient que les agents IA n’érodent les avantages concurrentiels des éditeurs de logiciels traditionnels, et Microsoft et le secteur du SaaS ont subi des ventes massives.
+
+À la fin de l’année, la même logique s’était étendue à la cybersécurité. Le marché a commencé à craindre que l’IA ne modifie les modèles économiques des produits de sécurité et ne réduise la valeur de certains services traditionnels.
+
+Même les actifs liés au bitcoin ont subi la pression des risques de l’industrie de l’IA et d’une réallocation des capitaux.
+
+L’IA n’était plus seulement un secteur technologique indépendant.
+
+Elle devenait une variable qui façonnait le système de valorisation de l’ensemble du marché boursier.
+
+Pour les acteurs en place, l’IA pouvait accroître la productivité ou détruire leurs avantages concurrentiels existants.
+
+Pour les investisseurs, savoir si une entreprise pouvait bénéficier de l’IA ne suffisait plus.
+
+Les questions les plus importantes étaient les suivantes :
+
+Était-elle un fournisseur d’infrastructures de l’ère de l’IA, un bénéficiaire des gains de productivité, ou un modèle économique sur le point d’être refaçonné par l’IA ?
+
+### 4. Jensen Huang et Nvidia : de fournisseur de puces à fournisseur de liquidités de l’économie de l’IA
+
+S’il fallait désigner le phénomène financier le plus remarquable lié à l’IA en 2026, je citerais le changement de rôle de Nvidia.
+
+Par le passé, Nvidia tirait principalement ses revenus de la vente de GPU, en tant que fournisseur central d’infrastructures de calcul pour l’IA.
+
+Mais à mesure que la chaîne d’approvisionnement de l’IA s’est élargie, Nvidia a commencé à intervenir plus profondément dans l’écosystème de l’IA par des investissements, des partenariats stratégiques, un soutien financier et des relations capitalistiques le long de la chaîne.
+
+Cela a soulevé une question préoccupante :
+
+Les flux de capitaux au sein de la chaîne d’approvisionnement de l’IA devenaient plus complexes.
+
+Fournisseurs de puces, fournisseurs de cloud, entreprises de modèles, opérateurs de centres de données et sociétés d’investissement nouaient des liens financiers et commerciaux de plus en plus étroits.
+
+Cela m’a rappelé une métaphore :
+
+**Nvidia est en train de devenir la deuxième banque centrale de l’industrie de l’IA.**
+
+Bien sûr, ce n’est pas une banque centrale dotée du droit d’émettre de la monnaie. Mais elle assume, dans une certaine mesure, le rôle de fournisseur de liquidités de l’industrie.
+
+Elle ne fournit pas seulement de la puissance de calcul, mais aussi, par ses liens financiers et commerciaux, les moyens permettant aux autres participants de l’écosystème de continuer à se développer.
+
+Cela contribue à accélérer l’ensemble du secteur. Cela signifie aussi que les risques au sein de la chaîne d’approvisionnement ne sont peut-être plus indépendants les uns des autres.
+
+Lorsque le marché commence à douter du rendement des investissements dans l’IA, ces mêmes relations de capitaux qui soutenaient la croissance peuvent à leur tour devenir des canaux de transmission des risques.
+
+Le financement circulaire est ainsi devenu l’un des termes financiers liés à l’IA les plus importants du second semestre 2026.
+
+## III. La plus grande ligne de fracture de 2026 : macroéconomie et industrie, deux histoires entièrement différentes
+
+Avec le recul, mon observation la plus importante est la suivante :
+
+**Du point de vue macroéconomique comme du point de vue sectoriel, le trade sur l’IA a concerné deux marchés complètement différents.**
+
+### Le point de vue macroéconomique : un monde qui se resserre sans cesse
+
+Sur le plan macroéconomique, 2026 a été riche en mauvaises nouvelles bien connues.
+
+- La guerre et les conflits géopolitiques ont poussé les prix de l’énergie à la hausse.
+- Des prix du brut élevés ont ravivé les craintes d’un rebond de l’inflation.
+- Les principales banques centrales ont fait face à une pression accrue sur la politique monétaire, et certaines ont repris le relèvement de leurs taux.
+- Des taux plus élevés signifiaient des coûts du capital plus élevés et une actualisation plus stricte des flux de trésorerie à long terme.
+- Des CAPEX massifs dans l’IA ont rendu le marché encore plus sensible aux coûts de financement et au rendement des investissements.
+
+Selon le cadre macroéconomique traditionnel, ce n’était pas un environnement propice à la poursuite de la hausse des valeurs technologiques chèrement valorisées.
+
+Le Nasdaq aurait dû subir des pressions sur plusieurs fronts : taux, inflation et primes de risque.
+
+### Le point de vue sectoriel : un monde encore en expansion rapide
+
+Mais du point de vue sectoriel, 2026 a été une histoire complètement différente.
+
+- Les CAPEX de l’IA n’ont cessé d’augmenter, et les hyperscalers ont continué de construire des infrastructures.
+- La demande a continué de croître pour les GPU, les équipements réseau, la HBM, la DRAM et la NAND.
+- Les capacités des modèles d’IA se sont améliorées rapidement, et la demande d’inférence comme la consommation de puissance de calcul n’ont cessé de s’étendre.
+- Les investissements dans les infrastructures d’IA se sont élargis, passant de l’achat de puces isolées à des centres de données et des systèmes énergétiques entiers.
+- Nvidia et son écosystème ont approfondi leurs liens dans toute la chaîne d’approvisionnement par le capital, des partenariats commerciaux et des relations de fourniture.
+
+De ce point de vue, l’IA n’a pas cessé de se développer parce que le contexte macroéconomique s’est dégradé.
+
+La croissance du secteur a même surpassé les effets négatifs de la macroéconomie à certaines phases.
+
+Cela explique l’évolution boursière très contre-intuitive de 2026 :
+
+Avec un pétrole cher, le Nasdaq pouvait s’envoler ; avec la Fed qui relevait ses taux, le Nasdaq pouvait battre des records ; avec des géants de la tech dont les bénéfices croissaient, le Nasdaq pouvait soudain s’effondrer.
+
+Parce que le marché négociait différentes variables selon les phases.
+
+Au Q2 et au Q3, il négociait la croissance des bénéfices et l’expansion industrielle de l’IA.
+
+Au Q4, il négociait la durabilité des CAPEX de l’IA, le rendement des investissements, les structures de financement et le risque de valorisation.
+
+**Une même industrie de l’IA pouvait être à la fois la raison d’acheter et la raison de vendre selon le moment.**
+
+## IV. Conclusion : l’IA n’est pas terminée, mais le marché haussier de l’IA est désormais valorisé autrement
+
+Si 2023 a été l’histoire des GPU, 2024 celle des infrastructures réseau de l’IA et 2025 celle du décollage enfin amorcé de la demande de mémoire, alors 2026 a été l’année où l’IA est passée d’une pure révolution technologique à un événement systémique tissé de macroéconomie, d’industrie, de finance et de politique.
+
+Le marché est passé de la poursuite de la croissance de l’IA au doute sur les valorisations de l’IA, puis à la remise en question de toute la boucle de capitaux de l’IA.
+
+Mais je ne pense pas que cela signifie que le cycle industriel de l’IA soit terminé.
+
+Ce qu’il faut vraiment distinguer, c’est le cycle du secteur et le cycle boursier.
+
+Le secteur peut continuer de croître, les entreprises de continuer à dégager des bénéfices et la technologie de continuer à faire des percées.
+
+Mais les cours de Bourse ne dépendent pas uniquement de ces faits.
+
+Ils dépendent aussi de ce que les investisseurs sont prêts à payer pour l’avenir — et de la part d’optimisme déjà intégrée dans les cours.
+
+La réponse apportée par 2026 a été brutale :
+
+**Un grand secteur ne produit pas nécessairement d’excellents rendements boursiers, et une croissance stupéfiante des bénéfices ne signifie pas que les cours doivent monter.**
+
+L’IA restera peut-être l’une des révolutions industrielles les plus importantes de la prochaine décennie.
+
+Mais après 2026, croire simplement en l’IA ne suffit plus aux investisseurs.
+
+Vous devez comprendre les liens entre les CAPEX, le flux de trésorerie disponible, le financement de la chaîne d’approvisionnement, les cycles de l’offre et de la demande, la valorisation et la liquidité du marché.
+
+Parce que, dans un marché où tout le monde croit en l’avenir, ce qui détermine en dernier ressort les rendements n’est souvent pas celui qui y croit le plus.
+
+C’est celui qui peut survivre au cycle de valorisation avant que cet avenir n’arrive.
+
+**2026 : l’année où l’IA est devenue tout, et où le marché a commencé à tout remettre en question.**
+
+---

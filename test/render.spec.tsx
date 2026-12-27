@@ -32,6 +32,24 @@ describe("Kertin's blog pages", () => {
 		expect(html).toContain('href="/essays/before-the-storm"');
 	});
 
+	it('renders the French and Japanese archive chrome', () => {
+		const french = renderToStaticMarkup(<HomePage locale="fr" year={2022} />);
+		expect(french).toContain('<h1 class="sr-only">Articles</h1>');
+		expect(french).toContain('4 articles');
+		expect(french).toContain('Année');
+		expect(french).toContain('Thèmes');
+		expect(french).toContain('Plus anciens d’abord');
+		expect(french).toContain('/fr/essays/before-the-storm');
+
+		const japanese = renderToStaticMarkup(<HomePage locale="ja" year={2022} />);
+		expect(japanese).toContain('<h1 class="sr-only">記事</h1>');
+		expect(japanese).toContain('4 記事');
+		expect(japanese).toContain('年');
+		expect(japanese).toContain('タグ');
+		expect(japanese).toContain('古い順');
+		expect(japanese).toContain('/ja/essays/before-the-storm');
+	});
+
 	it('shows a quiet empty state for a year without posts', () => {
 		const html = renderToStaticMarkup(<HomePage locale="en" year={2021} />);
 		expect(html).toContain('Nothing here yet.');
@@ -98,11 +116,15 @@ describe("Kertin's blog pages", () => {
 		expect(descending).not.toContain('sort=asc');
 	});
 
-	it('shows English before Chinese in the language switch', () => {
+	it('shows all four languages in the agreed switch order', () => {
 		const html = renderToStaticMarkup(<LanguageSwitch locale="en" route={{ locale: 'en', page: 'home' }} search="?sort=desc" />);
 		expect(html.indexOf('>EN</a>')).toBeLessThan(html.indexOf('>中文</a>'));
+		expect(html.indexOf('>中文</a>')).toBeLessThan(html.indexOf('>FR</a>'));
+		expect(html.indexOf('>FR</a>')).toBeLessThan(html.indexOf('>日本語</a>'));
 		expect(html).toContain('href="/?sort=desc"');
 		expect(html).toContain('href="/zh?sort=desc"');
+		expect(html).toContain('href="/fr?sort=desc"');
+		expect(html).toContain('href="/ja?sort=desc"');
 	});
 
 	it('shows the year on cards when all years are selected', () => {
@@ -150,6 +172,12 @@ describe("Kertin's blog pages", () => {
 		const footerZh = renderToStaticMarkup(<SiteFooter locale="zh" />);
 		expect(footerZh).toContain('这里的所有文章均由 AI 共同撰写。');
 		expect(footerZh).toContain('这不是投资建议，只是个人记录。');
+		const footerFr = renderToStaticMarkup(<SiteFooter locale="fr" />);
+		expect(footerFr).toContain('co-écrits avec l’IA');
+		expect(footerFr).toContain('conseils d’investissement');
+		const footerJa = renderToStaticMarkup(<SiteFooter locale="ja" />);
+		expect(footerJa).toContain('AIとの共同執筆');
+		expect(footerJa).toContain('投資助言ではなく');
 
 		const article = renderToStaticMarkup(<EssayPage locale="en" slug="before-the-storm" />);
 		expect(article).toContain('Coauthored by AI.');

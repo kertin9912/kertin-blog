@@ -1,6 +1,6 @@
 # Kertin's blog
 
-A small bilingual blog with a tag/year archive, built with Vite + React + Stitches and deployed on Cloudflare Workers.
+A small multilingual blog with a tag/year archive, built with Vite + React + Stitches and deployed on Cloudflare Workers.
 
 Live: <https://kertin-blog.kkertin1214.workers.dev>
 
@@ -13,27 +13,27 @@ npm run check
 npm run deploy
 ```
 
-English is the default at `/`, with articles at `/essays/:slug`. Chinese pages live at `/zh` and `/zh/essays/:slug`. Old `/en` links remain readable as aliases, but canonical English URLs have no prefix. The archive is selected with `?year=2024` or `?tag=investment` (for example `/zh?year=2024`); points without a year parameter list every year. Sorting is chronological ascending by default; add `?sort=desc` for newest first. The language switch is ordered `EN / 中文`.
+English is the default at `/`, with articles at `/essays/:slug`. Chinese, French and Japanese live at `/zh`, `/fr` and `/ja` (articles at `/zh/essays/:slug`, `/fr/essays/:slug`, `/ja/essays/:slug`). Old `/en` links remain readable as aliases, but canonical English URLs have no prefix. The archive query string works in every locale, for example `/fr?year=2024`; the language switch is ordered **EN / 中文 / FR / 日本語**. Sorting is chronological ascending by default; add `?sort=desc` for newest first.
 
 ## Agent-friendly access
 
 The site publishes a stable machine-readable layer next to the HTML pages:
 
-- `/llms.txt` — compact site map, filtering conventions and links to every essay as Markdown (English and Chinese);
-- `/llms-full.txt` and `/llms-full-zh.txt` — complete text in English and Chinese;
+- `/llms.txt` — compact site map, filtering conventions and links to every essay as Markdown in all four languages;
+- `/llms-full.txt`, `/llms-full-zh.txt`, `/llms-full-fr.txt`, `/llms-full-ja.txt` — complete text in each language;
 - `/agent-index.json` — structured metadata for languages, filters, canonical URLs and all essays;
-- `/essays/:slug.md` and `/zh/essays/:slug.md` — Markdown mirrors with YAML front matter;
+- `/essays/:slug.md`, `/zh/essays/:slug.md`, `/fr/essays/:slug.md`, `/ja/essays/:slug.md` — Markdown mirrors with YAML front matter;
 - `/sitemap.xml` and `/robots.txt` — canonical URLs and discovery hints.
 
 These files are generated from `content/essays.json` and the essay Markdown by `scripts/generate-agent-files.mjs`. Run `npm run agent:generate` after editing content; `predev`, `pretest` and `prebuild` also run it automatically. Do not hand-edit the generated files under `public/`.
 
 ## Content
 
-- `content/essays.json` — order, slug, date, bilingual title/summary/tags, and `topics` for archive filters (`investment`, `ai`).
-- `content/essays/<slug>.zh.md` and `<slug>.en.md` — article bodies.
+- `content/essays.json` — order, slug, date, four-language title/summary/tags, and `topics` for archive filters (`investment`, `ai`).
+- `content/essays/<slug>.en.md`, `<slug>.zh.md`, `<slug>.fr.md`, `<slug>.ja.md` — article bodies.
 - `public/charts/` — chart images used by the letters.
 
-To add a post, add an entry to `content/essays.json` and its two Markdown files. `topics` controls the tag filter; adding a new topic also needs a label in `src/client/lib/i18n.ts` and an addition to `ESSAY_TOPICS`. Years with no posts show an empty state; the year selector automatically covers the earliest post through the current year. Use the Markdown image `title` attribute for captions:
+To add a post, add an entry to `content/essays.json` and its four Markdown files (en/zh/fr/ja), plus all four localized titles, summaries and tags. `topics` controls the tag filter; adding a new topic also needs labels in `src/client/lib/i18n.ts` and in the generator's `topicLabels`, plus an addition to `ESSAY_TOPICS`. Years with no posts show an empty state; the year selector automatically covers the earliest post through the current year. Use the Markdown image `title` attribute for captions:
 
 ```md
 ![Alt description](/charts/file.png "Caption text")
@@ -45,7 +45,7 @@ Article Markdown highlights dollar-prefixed tickers such as `$CRWV`, `$MU`, `$SN
 
 ## Disclosure
 
-**All posts are coauthored by AI. This is not investment advice, just a personal record.** The statement is shown in the site footer and at the end of every article, in both English and Chinese. Keep it visible whenever article chrome or footer copy changes.
+**All posts are coauthored by AI. This is not investment advice, just a personal record.** The statement is shown in the site footer and at the end of every article, in all four languages. Keep it visible whenever article chrome or footer copy changes.
 
 ## Design
 
@@ -63,9 +63,10 @@ The interface follows the Apple design reference at `~/Desktop/apple.DESIGN.md`:
 - `src/client/pages/EssayPage.tsx` — article reading page.
 - `src/client/lib/archive.ts` — year + topic selection logic.
 - `src/client/lib/metadata.ts` — canonical Markdown URLs and BlogPosting JSON-LD.
-- `src/client/lib/routes.ts` — English-default, `/zh`-prefixed routes.
+- `src/client/lib/routes.ts` — English-default routes with `/zh`, `/fr`, `/ja` prefixes.
+- `src/client/lib/locale.ts` — locale list (en/zh/fr/ja), HTML lang, OG locale and URL prefixes.
 - `src/client/lib/stockSymbols.ts` — `$TICKER` detection and `.stock-symbol` transformation.
-- `src/client/lib/i18n.ts` — small bilingual interface dictionary.
+- `src/client/lib/i18n.ts` — four-language interface dictionary and disclosure copy.
 - `scripts/generate-agent-files.mjs` — LLM text, Markdown mirrors, JSON index, sitemap and robots generator.
 - `src/client/styles/` — theme tokens and global Stitches styles.
 - `src/server/index.ts` — Hono health route; static assets are served by Cloudflare.
