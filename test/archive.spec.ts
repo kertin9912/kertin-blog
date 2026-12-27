@@ -4,20 +4,23 @@ import { archiveYears, essaysInYear, latestArchiveYear, selectedArchiveYear, yea
 describe('year archive', () => {
 	it('offers every year from the earliest post through the current year', () => {
 		expect(archiveYears(2026)).toEqual([2026, 2025, 2024, 2023, 2022]);
-		expect(archiveYears(2022)).toEqual([2022]);
+		expect(archiveYears(2022)).toEqual([2025, 2024, 2023, 2022]);
 	});
 
 	it('defaults to the latest year that has posts, not the current empty year', () => {
-		expect(latestArchiveYear()).toBe(2022);
-		expect(selectedArchiveYear('', 2026)).toBe(2022);
+		expect(latestArchiveYear()).toBe(2025);
+		expect(selectedArchiveYear('', 2026)).toBe(2025);
 		expect(selectedArchiveYear('?year=2024', 2026)).toBe(2024);
-		expect(selectedArchiveYear('?year=1999', 2026)).toBe(2022);
-		expect(selectedArchiveYear('?year=hello', 2026)).toBe(2022);
+		expect(selectedArchiveYear('?year=1999', 2026)).toBe(2025);
+		expect(selectedArchiveYear('?year=hello', 2026)).toBe(2025);
 	});
 
-	it('groups the four letters under 2022 only', () => {
+	it('groups the posts into their published years', () => {
 		expect(essaysInYear(2022)).toHaveLength(4);
-		expect(essaysInYear(2023)).toHaveLength(0);
+		expect(essaysInYear(2023)).toHaveLength(1);
+		expect(essaysInYear(2024)).toHaveLength(3);
+		expect(essaysInYear(2025)).toHaveLength(2);
+		expect(essaysInYear(2026)).toHaveLength(0);
 	});
 
 	it('builds language-aware year links', () => {

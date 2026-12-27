@@ -28,16 +28,26 @@ describe("kertin's blog pages", () => {
 	});
 
 	it('shows a quiet empty state for a year without posts', () => {
-		const html = renderToStaticMarkup(<HomePage locale="en" year={2023} />);
+		const html = renderToStaticMarkup(<HomePage locale="en" year={2026} />);
 		expect(html).toContain('Nothing here yet.');
 		expect(html).toContain('Choose another year to keep browsing.');
 		expect(html).not.toContain('Before the Storm');
 	});
 
-	it('renders the requested year rather than the default', () => {
+	it('renders the three posts requested for 2024', () => {
 		const html = renderToStaticMarkup(<HomePage locale="en" year={2024} />);
 		expect(html).toContain('<h2 id="year-heading">2024</h2>');
-		expect(html).toContain('0 posts');
+		expect(html).toContain('3 posts');
+		expect(html).toContain('The Giants of US ETF Issuers');
+		expect(html).toContain('This Is Not 2000');
+	});
+
+	it('renders the 2025 posts', () => {
+		const html = renderToStaticMarkup(<HomePage locale="zh" year={2025} />);
+		expect(html).toContain('<h2 id="year-heading">2025</h2>');
+		expect(html).toContain('2 篇');
+		expect(html).toContain('2022 熊市复盘');
+		expect(html).toContain('史诗级抛售之后');
 	});
 
 	it('renders an article with its chart, caption and next post', () => {

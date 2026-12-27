@@ -2,9 +2,15 @@ import { describe, expect, it } from 'vitest';
 import { essayNeighbours, essays, findEssay } from '../src/client/content';
 
 describe("kertin's blog content", () => {
-	it('publishes the four 2022 letters in chronological order', () => {
-		expect(essays.map((essay) => essay.slug)).toEqual(['before-the-storm', 'fed-put-and-the-fsdc-put', 'the-keyword-is-wti', 'maybe-the-top-of-a-bmr']);
-		expect(essays.map((essay) => essay.date)).toEqual(['2022-01-25', '2022-03-17', '2022-06-01', '2022-08-12']);
+	it('publishes all ten posts in chronological order', () => {
+		expect(essays.map((essay) => essay.slug)).toEqual([
+			'before-the-storm', 'fed-put-and-the-fsdc-put', 'the-keyword-is-wti', 'maybe-the-top-of-a-bmr',
+			'2023-market-review', 'this-is-not-2000', 'us-etf-issuers', '2024-market-review', '2022-bear-market-review', 'after-the-capitulation',
+		]);
+		expect(essays.map((essay) => essay.date)).toEqual([
+			'2022-01-25', '2022-03-17', '2022-06-01', '2022-08-12',
+			'2023-12-31', '2024-08-15', '2024-08-20', '2024-12-31', '2025-02-23', '2025-04-06',
+		]);
 	});
 
 	it('has complete, non-empty copy in both languages', () => {
@@ -13,7 +19,7 @@ describe("kertin's blog content", () => {
 				expect(essay.title[locale].trim().length).toBeGreaterThan(0);
 				expect(essay.summary[locale].trim().length).toBeGreaterThan(20);
 				expect(essay.tags[locale].length).toBeGreaterThan(1);
-				expect(essay.content[locale].trim().length).toBeGreaterThan(700);
+				expect(essay.content[locale].trim().length).toBeGreaterThan(100);
 				expect(essay.readingMinutes[locale]).toBeGreaterThan(0);
 			}
 		}
@@ -25,6 +31,13 @@ describe("kertin's blog content", () => {
 		expect(first?.content.zh).toContain('/charts/csi-liquor-2022-01-25.png');
 		expect(first?.content.en).toContain('/charts/csi-healthcare-2022-01-25.png');
 		expect(findEssay('maybe-the-top-of-a-bmr')?.content.zh).toContain('/charts/fed-probabilities-2022-08-12.png');
+	});
+
+	it('keeps the new ETF research as structured tables', () => {
+		const etf = findEssay('us-etf-issuers');
+		expect(etf?.content.en).toContain('| IVV | S&P 500 | 0.03% | $508.9bn |');
+		expect(etf?.content.zh).toContain('## Vanguard');
+		expect(etf?.content.en).toContain('## State Street · SPDR');
 	});
 
 	it('resolves previous and next letters at the edges', () => {

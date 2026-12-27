@@ -66,5 +66,107 @@
 			"zh": ["熊市反弹", "宏观", "油价"],
 			"en": ["Bear market rally", "Macro", "Oil"]
 		}
+	},
+	{
+		"slug": "2023-market-review",
+		"date": "2023-12-31",
+		"order": 5,
+		"title": {
+			"zh": "2023 年度市场总结",
+			"en": "2023 Market Review"
+		},
+		"summary": {
+			"zh": "2023 年的共识被硅谷银行事件打断：美国没有衰退，中国没有复苏。对 2024 年的美股与地产，我分别押注什么。",
+			"en": "The 2023 consensus was interrupted by Silicon Valley Bank: no US recession, no Chinese recovery. Where I stand on US equities and Chinese property for 2024."
+		},
+		"tags": {
+			"zh": ["年度总结", "美股", "中国经济"],
+			"en": ["Annual review", "US equities", "China"]
+		}
+	},
+	{
+		"slug": "this-is-not-2000",
+		"date": "2024-08-15",
+		"order": 6,
+		"title": {
+			"zh": "这次不是 2000 年",
+			"en": "This Is Not 2000"
+		},
+		"summary": {
+			"zh": "QE、回购和有韧性的经济：为什么今天的科技股牛市，还不是 2000 年。",
+			"en": "QE, buybacks and a resilient economy: why today’s tech rally is not the dot-com bubble."
+		},
+		"tags": {
+			"zh": ["美股", "科技股", "QE"],
+			"en": ["US equities", "Technology", "QE"]
+		}
+	},
+	{
+		"slug": "us-etf-issuers",
+		"date": "2024-08-20",
+		"order": 7,
+		"title": {
+			"zh": "美国大型 ETF 发行商研究",
+			"en": "The Giants of US ETF Issuers"
+		},
+		"summary": {
+			"zh": "BlackRock、Vanguard、State Street、Schwab、Invesco 与 Fidelity：美国 ETF 市场的几张重要面孔，以及它们最有代表性的产品。",
+			"en": "BlackRock, Vanguard, State Street, Schwab, Invesco and Fidelity — the issuers behind America’s largest ETFs, and the products that define them."
+		},
+		"tags": {
+			"zh": ["ETF", "美国市场", "基金公司"],
+			"en": ["ETFs", "US markets", "Asset managers"]
+		}
+	},
+	{
+		"slug": "2024-market-review",
+		"date": "2024-12-31",
+		"order": 8,
+		"title": {
+			"zh": "2024 年度市场总结",
+			"en": "2024 Market Review"
+		},
+		"summary": {
+			"zh": "A 股两次股灾后迎来政策强刺激，美股牛市仍在继续。我的 2024 复盘与 2025 点位预测。",
+			"en": "Two A-share crashes, a forceful policy response, and a US bull market that would not quit. My 2024 review and 2025 targets."
+		},
+		"tags": {
+			"zh": ["年度总结", "美股", "A 股"],
+			"en": ["Annual review", "US equities", "China"]
+		}
+	},
+	{
+		"slug": "2022-bear-market-review",
+		"date": "2025-02-23",
+		"order": 9,
+		"title": {
+			"zh": "2022 熊市复盘",
+			"en": "2022 Bear Market Review"
+		},
+		"summary": {
+			"zh": "2022 年的熊市教会我的事：真正有动物精神的公司，会在废墟里重新站起来；而下一次危机，我会用杠杆 ETF 接住它们。",
+			"en": "What the 2022 bear market taught me: companies with animal spirits come back from the rubble — and next time I plan to meet them with leveraged ETFs."
+		},
+		"tags": {
+			"zh": ["熊市复盘", "美股", "科技股"],
+			"en": ["Bear market", "US equities", "Technology"]
+		}
+	},
+	{
+		"slug": "after-the-capitulation",
+		"date": "2025-04-06",
+		"order": 10,
+		"title": {
+			"zh": "史诗级抛售之后",
+			"en": "After the Capitulation"
+		},
+		"summary": {
+			"zh": "1987、2008、2020 之后的又一次投降式抛售。大跌之后，至少会有一次暴涨。",
+			"en": "Another capitulation for the history books, after 1987, 2008 and 2020. After a fall this violent, at least one sharp rally should follow."
+		},
+		"tags": {
+			"zh": ["美股", "波动率", "市场情绪"],
+			"en": ["US equities", "Volatility", "Market psychology"]
+		}
 	}
 ]
