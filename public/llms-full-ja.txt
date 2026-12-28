@@ -1626,6 +1626,7 @@ Google、Microsoft、Amazon、Meta、Nvidia、そして半導体業界全体がA
 
 | 日付 | マイルストーン |
 | :--- | :--- |
+| 1月30日 | Peter Steinberger、Clawdbot を OpenClaw に正式に改名。オープンソースのパーソナル AI エージェントが大きな話題に |
 | 2月5日 | Anthropic、Claude Opus 4.6 をリリース |
 | 4月8日 | Meta、Muse シリーズ初のモデル Muse Spark をリリース |
 | 6月9日 | Anthropic、Claude Fable 5 と Claude Mythos 5 をリリース |

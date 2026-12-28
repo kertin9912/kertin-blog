@@ -125,6 +125,19 @@ describe("Kertin's blog content", () => {
 		expect(findEssay('msft-fy26-q4-azure-accelerates')?.content.zh).toContain('| Bear |');
 	});
 
+	it('starts the AI Milestones timeline with the Clawdbot-to-OpenClaw milestone in four languages', () => {
+		const content = findEssay('ai-milestones-2026')?.content;
+		if (!content) throw new Error('AI Milestones essay is missing');
+		expect(content.en).toContain('| January 30 | Peter Steinberger officially renames Clawdbot to OpenClaw; the open-source personal AI agent goes viral |\n| February 5 |');
+		expect(content.zh).toContain('| 1 月 30 日 | Peter Steinberger 正式将 Clawdbot 更名为 OpenClaw');
+		expect(content.fr).toContain('| 30 janvier | Peter Steinberger renomme officiellement Clawdbot en OpenClaw');
+		expect(content.ja).toContain('| 1月30日 | Peter Steinberger、Clawdbot を OpenClaw に正式に改名');
+		const nextDates = { en: 'February 5', zh: '2 月 5 日', fr: '5 février', ja: '2月5日' };
+		for (const locale of LOCALES) {
+			expect(content[locale].indexOf('OpenClaw')).toBeLessThan(content[locale].indexOf(nextDates[locale]));
+		}
+	});
+
 	it('keeps A-share and personal-position content out of every static post except the Fed Put letter', () => {
 		const aShare = /\bA[ -]?shares?\b|A 股|A股|actions? A\b|A株|\bCSI\b|沪深\s*300|中证|上证|创业板|科创板|贵州茅台|茅台|Moutai|比亚迪|BYD|China Market|中国市场|Chinese (?:equities|stocks|market)|中国股市|A股市场/u;
 		const personalPosition = /\bmy (?:own )?(?:portfolio|position|positions|holdings|account|net worth|trades?|allocation|brokerage)|I (?:am|was|have been|am now|'m) (?:all-in|long|short|fully invested|heavy in)|I (?:bought|sold|owned|hold|traded|rotated|went all-in)|all-in|net worth|brokerage account|\bbase position\b|我的?(?:仓位|持仓|投资组合|账户|净值|持股)|我个人(?:持有|仓位)|个人操作|满仓|全仓|重仓|割肉|换仓|底仓|美股账户|A 股账户|我的美股账户/i;

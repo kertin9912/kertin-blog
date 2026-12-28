@@ -16,6 +16,7 @@ summary: "From Claude Opus 4.6 and GPT-6 Astra to an AI-assisted Riemann hypothe
 
 | Date | Milestone |
 | :--- | :--- |
+| January 30 | Peter Steinberger officially renames Clawdbot to OpenClaw; the open-source personal AI agent goes viral |
 | February 5 | Anthropic releases Claude Opus 4.6 |
 | April 8 | Meta releases Muse Spark, the first model in the Muse series |
 | June 9 | Anthropic releases Claude Fable 5 and Claude Mythos 5 |

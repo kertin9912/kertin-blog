@@ -4,6 +4,7 @@
 
 | 日期 | 里程碑 |
 | :--- | :--- |
+| 1 月 30 日 | Peter Steinberger 正式将 Clawdbot 更名为 OpenClaw；这款开源的个人 AI agent 走红 |
 | 2 月 5 日 | Anthropic 发布 Claude Opus 4.6 |
 | 4 月 8 日 | Meta 发布 Muse Spark，Muse 系列的首个模型 |
 | 6 月 9 日 | Anthropic 发布 Claude Fable 5 和 Claude Mythos 5 |

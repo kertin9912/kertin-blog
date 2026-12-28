@@ -4,6 +4,7 @@ En 2026, les progrès de l’IA ont été à la fois une liste de lancements de 
 
 | Date | Jalon |
 | :--- | :--- |
+| 30 janvier | Peter Steinberger renomme officiellement Clawdbot en OpenClaw ; l’agent d’IA personnel open source devient viral |
 | 5 février | Anthropic lance Claude Opus 4.6 |
 | 8 avril | Meta lance Muse Spark, le premier modèle de la série Muse |
 | 9 juin | Anthropic lance Claude Fable 5 et Claude Mythos 5 |
