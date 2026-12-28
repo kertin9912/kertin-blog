@@ -25,6 +25,7 @@ const topicLabels = {
 	ai: { en: 'AI', zh: 'AI', fr: 'IA', ja: 'AI' },
 	trump: { en: 'Trump', zh: 'Trump', fr: 'Trump', ja: 'Trump' },
 	valuation: { en: 'Valuation', zh: '估值', fr: 'Valorisation', ja: 'バリュエーション' },
+	oil: { en: 'Oil', zh: '原油', fr: 'Pétrole', ja: '原油' },
 };
 const fullTextFiles = {
 	en: 'llms-full.txt',

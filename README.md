@@ -17,7 +17,7 @@ English is the default at `/`, with articles at `/essays/:slug`. Chinese, French
 
 The header also links to a **Charts** section at `/charts` (localized `/zh/charts`, `/fr/charts`, `/ja/charts`). It has no visible page title or introduction — the page opens directly on the carousel, with a screen-reader-only `<h1>` for document structure. It reads `src/client/content/charts.ts` and renders only the latest chart date — currently five charts dated `2026-12-28` — as a horizontal, scroll-snapped carousel: the active chart is centered, adjacent covers peek at the sides, and the local title/description/alt are shown for the active card. Swipe, the prev/next buttons, dots or the left/right arrow keys anywhere on the page switch charts; the active image opens at full size. The large images ship as 1200/2400 AVIF and WebP variants with a PNG fallback, selected responsively by `<picture>`. Older chart images stay in articles and are not shown in this section. The page still has its own title/description/canonical metadata and is included in the sitemap and agent index.
 
-The archive renders at most **10 posts initially**. When the reader reaches the bottom, the next 10 are added (then another 10, and so on); a status line reports counts for the current selection (currently 31 static posts, or 33 after the two live synced posts load). Short result sets render at once with no status line.
+The archive renders at most **10 posts initially**. When the reader reaches the bottom, the next 10 are added (then another 10, and so on); a status line reports counts for the current selection (currently 32 static posts, or 34 after the two live synced posts load). Short result sets render at once with no status line.
 
 ## Agent-friendly access
 
@@ -52,7 +52,7 @@ Set `ASIDE_SYNC_SECRET` to the same value as Aside's `BLOG_SYNC_SECRET`. There i
 
 ## Content
 
-- `content/essays.json` — order, slug, date, four-language title/summary/tags, `topics` for archive filters (`investment`, `ai`, `trump`, `valuation`), and an optional `verdict`.
+- `content/essays.json` — order, slug, date, four-language title/summary/tags, `topics` for archive filters (`investment`, `ai`, `trump`, `valuation`, `oil`), and an optional `verdict`.
 - `content/essays/<slug>.en.md`, `<slug>.zh.md`, `<slug>.fr.md`, `<slug>.ja.md` — article bodies.
 - `content/essay-stats.json` and `content/search/<locale>.json` — generated reading times and per-language searchable body text.
 - `public/charts/` — chart images used by the letters and the Charts section.

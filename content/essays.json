@@ -675,9 +675,33 @@
 		"topics": ["investment"]
 	},
 	{
+		"slug": "hormuz-strait-oil-shock-and-2027-surplus",
+		"date": "2026-12-01",
+		"order": 29,
+		"title": {
+			"zh": "霍尔木兹海峡没有把油价推到 200 美元：供应冲击、库存缓冲与 2027 年的过剩预期",
+			"en": "The Strait of Hormuz Has Not Pushed Oil to $200: Supply Shock, Inventory Buffers and the 2027 Surplus Outlook",
+			"fr": "Le détroit d'Ormuz n'a pas poussé le prix du pétrole à 200 dollars : choc d'offre, réserves tampons et perspectives de surplus en 2027",
+			"ja": "ホルムズ海峡は原油価格を200ドルに押し上げなかった：供給ショック、在庫バッファー、そして2027年の過剰見通し"
+		},
+		"summary": {
+			"zh": "霍尔木兹海峡的石油流量仍远低于战前，海湾出口下降 28%，但替代管道、全球库存、需求收缩和期货市场的未来预期让油价没有冲向 200 美元。IEA 与 EIA 同时预警，2027 年市场可能从短缺转向供应过剩。",
+			"en": "Oil flows through the Strait of Hormuz remain far below pre-war levels and Gulf exports are down 28%, but alternative pipelines, global inventories, demand contraction and futures-market expectations for the future have kept oil from surging to $200. The IEA and EIA both warn that the market could shift from shortage to oversupply in 2027.",
+			"fr": "Les flux pétroliers dans le détroit d'Ormuz restent bien inférieurs à leur niveau d'avant-guerre et les exportations du Golfe ont chuté de 28 %, mais les pipelines alternatifs, les stocks mondiaux, la contraction de la demande et les anticipations des marchés à terme empêchent le prix du pétrole de s'envoler vers 200 dollars. L'AIE et l'EIA alertent simultanément : en 2027, le marché pourrait passer de la pénurie à un excédent d'offre.",
+			"ja": "ホルムズ海峡の石油流量は依然として戦前を大きく下回り、湾岸の輸出は28%減少しているが、代替パイプライン、世界の在庫、需要の縮小、そして先物市場の将来見通しにより、原油価格は200ドルへと急騰しなかった。IEAとEIAは同時に警告しており、2027年には市場が不足から供給過剰へ転じる可能性がある。"
+		},
+		"tags": {
+			"zh": ["原油", "霍尔木兹海峡", "供应冲击", "2027 年展望"],
+			"en": ["Crude Oil", "Strait of Hormuz", "Supply Shock", "2027 Outlook"],
+			"fr": ["Pétrole brut", "Détroit d'Ormuz", "Choc d'offre", "Perspectives 2027"],
+			"ja": ["原油", "ホルムズ海峡", "供給ショック", "2027年見通し"]
+		},
+		"topics": ["oil"]
+	},
+	{
 		"slug": "ai-milestones-2026",
 		"date": "2026-12-27",
-		"order": 29,
+		"order": 30,
 		"title": {
 			"zh": "2026 年值得纪念的 AI 里程碑",
 			"en": "AI Milestones Worth Remembering From 2026",
@@ -701,7 +725,7 @@
 	{
 		"slug": "trump-2-0",
 		"date": "2026-12-28",
-		"order": 30,
+		"order": 31,
 		"title": {
 			"zh": "TRUMP 2.0：战争、关税与地缘政治胁迫",
 			"en": "TRUMP 2.0: War, Tariffs, and Geopolitical Coercion",
@@ -725,7 +749,7 @@
 	{
 		"slug": "nasdaq-2026-recap",
 		"date": "2026-12-31",
-		"order": 31,
+		"order": 32,
 		"title": {
 			"zh": "纳斯达克 2026 Recap",
 			"en": "Nasdaq 2026 Recap",

@@ -36,15 +36,16 @@ describe('year archive', () => {
 		expect(essaysInYear(2023)).toHaveLength(4);
 		expect(essaysInYear(2024)).toHaveLength(3);
 		expect(essaysInYear(2025)).toHaveLength(2);
-		expect(essaysInYear(2026)).toHaveLength(16);
+		expect(essaysInYear(2026)).toHaveLength(17);
 	});
 
 	it('filters by topic with and without a year', () => {
-		expect(archivePosts(null, null)).toHaveLength(31);
+		expect(archivePosts(null, null)).toHaveLength(32);
 		expect(archivePosts(null, 'investment')).toHaveLength(28);
 		expect(archivePosts(null, 'ai')).toHaveLength(1);
 		expect(archivePosts(null, 'trump')).toHaveLength(1);
 		expect(archivePosts(null, 'valuation')).toHaveLength(1);
+		expect(archivePosts(null, 'oil')).toHaveLength(1);
 		expect(archivePosts(2024, 'investment')).toHaveLength(3);
 		expect(archivePosts(2024, 'ai')).toHaveLength(0);
 		expect(archivePosts(2026, 'ai')).toHaveLength(1);

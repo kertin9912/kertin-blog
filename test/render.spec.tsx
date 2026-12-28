@@ -80,11 +80,11 @@ describe("Kertin's blog pages", () => {
 		expect(html).toContain('史诗级抛售之后');
 	});
 
-	it('renders the newest year with 16 posts and newest-first order', () => {
+	it('renders the newest year with 17 posts and newest-first order', () => {
 		const html = renderToStaticMarkup(<HomePage locale="en" year={2026} />);
 		expect(html).toContain('<h2 id="year-heading">2026</h2>');
-		expect(html).toContain('16 posts');
-		expect(html).toContain('Showing 10 of 16');
+		expect(html).toContain('17 posts');
+		expect(html).toContain('Showing 10 of 17');
 		expect(html).toContain('November 5, 2026 — The Great AI Stock Massacre');
 		expect(html).toContain('The AI Bear Case');
 		expect(html).toContain('Tenfold, Maybe Twenty');
@@ -174,7 +174,7 @@ describe("Kertin's blog pages", () => {
 	it('renders at most the first ten posts until the reader scrolls to the bottom', () => {
 		const allYears = renderToStaticMarkup(<HomePage locale="en" year={null} />);
 		expect(allYears.match(/class="post-card"/g)).toHaveLength(10);
-		expect(allYears).toContain('Showing 10 of 31');
+		expect(allYears).toContain('Showing 10 of 32');
 		expect(allYears).toContain('Nasdaq 2026 Recap');
 		expect(allYears).toContain('TRUMP 2.0: War, Tariffs, and Geopolitical Coercion');
 		expect(allYears).toContain('NV Is the Nasdaq, and the Nasdaq Is NV');
