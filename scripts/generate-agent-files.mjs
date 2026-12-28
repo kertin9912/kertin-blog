@@ -23,6 +23,7 @@ const description = {
 const topicLabels = {
 	investment: { en: 'Investment', zh: '投资', fr: 'Investissement', ja: '投資' },
 	ai: { en: 'AI', zh: 'AI', fr: 'IA', ja: 'AI' },
+	trump: { en: 'Trump', zh: 'Trump', fr: 'Trump', ja: 'Trump' },
 };
 const fullTextFiles = {
 	en: 'llms-full.txt',

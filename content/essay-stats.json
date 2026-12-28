@@ -143,6 +143,12 @@
     "fr": 1,
     "ja": 1
   },
+  "nvda-is-nasdaq": {
+    "en": 1,
+    "zh": 1,
+    "fr": 1,
+    "ja": 1
+  },
   "the-ai-bear-case": {
     "en": 1,
     "zh": 2,
@@ -160,6 +166,12 @@
     "zh": 2,
     "fr": 2,
     "ja": 2
+  },
+  "trump-2-0": {
+    "en": 2,
+    "zh": 2,
+    "fr": 2,
+    "ja": 3
   },
   "nasdaq-2026-recap": {
     "en": 12,

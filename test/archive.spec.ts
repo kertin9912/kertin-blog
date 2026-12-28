@@ -16,6 +16,7 @@ describe('year archive', () => {
 
 	it('lets a tag select every year, then combines with a chosen year', () => {
 		expect(resolveArchiveState('?tag=ai', 2026)).toEqual({ year: null, tag: 'ai', sort: 'desc' });
+		expect(resolveArchiveState('?tag=trump', 2026)).toEqual({ year: null, tag: 'trump', sort: 'desc' });
 		expect(resolveArchiveState('?tag=investment&year=2024', 2026)).toEqual({ year: 2024, tag: 'investment', sort: 'desc' });
 		expect(resolveArchiveState('?year=all', 2026)).toEqual({ year: null, tag: null, sort: 'desc' });
 		expect(resolveArchiveState('?tag=nope', 2026)).toEqual({ year: 2026, tag: null, sort: 'desc' });
@@ -35,13 +36,14 @@ describe('year archive', () => {
 		expect(essaysInYear(2023)).toHaveLength(3);
 		expect(essaysInYear(2024)).toHaveLength(3);
 		expect(essaysInYear(2025)).toHaveLength(2);
-		expect(essaysInYear(2026)).toHaveLength(14);
+		expect(essaysInYear(2026)).toHaveLength(16);
 	});
 
 	it('filters by topic with and without a year', () => {
-		expect(archivePosts(null, null)).toHaveLength(28);
-		expect(archivePosts(null, 'investment')).toHaveLength(27);
+		expect(archivePosts(null, null)).toHaveLength(30);
+		expect(archivePosts(null, 'investment')).toHaveLength(28);
 		expect(archivePosts(null, 'ai')).toHaveLength(1);
+		expect(archivePosts(null, 'trump')).toHaveLength(1);
 		expect(archivePosts(2024, 'investment')).toHaveLength(3);
 		expect(archivePosts(2024, 'ai')).toHaveLength(0);
 		expect(archivePosts(2026, 'ai')).toHaveLength(1);

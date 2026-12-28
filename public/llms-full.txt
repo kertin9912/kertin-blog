@@ -1552,6 +1552,32 @@ Or this is one of the greatest buying opportunities in the entire secular AI bul
 
 ---
 
+# NV Is the Nasdaq, and the Nasdaq Is NV
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/essays/nvda-is-nasdaq
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/essays/nvda-is-nasdaq.md
+- Published: 2026-11-13
+- Topics: investment
+- Summary: Nvidia led the Nasdaq out of the 2022 bear market and became the first $5 trillion company; the Jensen Huang incident has brought the AI bull market its biggest crisis since ChatGPT, and the market is waiting for his return.
+
+Who has been leading the Nasdaq through every hurdle and cutting through obstacles since the 2022 bear market, creating a bull market that has run for 4 consecutive years?
+
+Who has beaten earnings estimates quarter after quarter, exceeding even the most optimistic analyst forecasts for more than a dozen consecutive quarters?
+
+Who became the first $5 trillion market-cap company in human history?
+
+Who hit a new high in sync with the Nasdaq on October 6, 2026?
+
+All of them are $NVDA.
+
+The Jensen Huang incident this time is the biggest crisis for the AI bull market since the end of 2022, when ChatGPT launched. Jensen himself represents global AI capital's faith in AI, and one can foresee that no matter what earnings results $NVDA reports in the coming days, the market will respond with a sharp selloff.
+
+Only Jensen Huang's return can save $NVDA's precarious share price, and thereby break the tech stocks' downward spiral.
+
+This is a moment of grave crisis, of life and death.
+
+---
+
 # The AI Bear Case
 
 - Canonical page: https://kertin-blog.kkertin1214.workers.dev/essays/the-ai-bear-case
@@ -1649,6 +1675,68 @@ Looking back, three breakthroughs stand out in AI in 2026:
 - A rapid leap in model capabilities
 - The rapid emergence of intelligent agents
 - The build-out of compute infrastructure — with AI commercialization only just beginning
+
+---
+
+# TRUMP 2.0: War, Tariffs, and Geopolitical Coercion
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/essays/trump-2-0
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/essays/trump-2-0.md
+- Published: 2026-12-28
+- Topics: trump
+- Summary: A review of Trump 2.0's economic warfare, military operations, and geopolitical pressure from January 2025 to December 2026, and how the three work together.
+
+January 2025 — December 2026
+
+## 1. Economic Warfare
+
+- Canada / Mexico: North American trade war
+- China: US-China tariff war
+- Global: Liberation Day reciprocal tariffs
+- EU / Japan / South Korea: bilateral trade negotiations
+- India: tariffs related to Russian oil
+- Cuba: oil supply blockade and third-country tariffs
+
+## 2. Military Operations
+
+- Somalia: ISIS / al-Shabaab
+- Iraq: ISIS counterterrorism operations
+- Yemen: Operation "Rough Rider"
+- Iran: Operation "Midnight Hammer"
+- Syria: Operation "Hawkeye Strike"
+- Nigeria: ISIS airstrikes
+- Venezuela: Operation "Absolute Resolve"
+- Iran: 2026 joint US-Israeli military operation
+- Cuba: December 2026 military strike
+
+## 3. Geopolitical Pressure
+
+- Greenland: territorial claims and military threats
+- Panama: control of the Panama Canal
+- Colombia: military threats and the drug issue
+- Cuba: regime pressure and energy blockade
+- Venezuela: regime change and oil control
+
+## Observations
+
+**First, Trump 2.0's military operations have clearly broken through the traditional counterterrorism framework.**
+
+From counterterrorism operations in Somalia and Iraq, to military strikes in Yemen, to strategic airstrikes on Iran and the capture of Venezuela's president, the nature and political objectives of these military operations differ greatly. They cannot all simply be called wars, but together they reflect an increased willingness by the US executive branch to use military force.
+
+**Second, the Western Hemisphere is becoming a priority region for US policy.**
+
+Venezuela, Cuba, Panama, Greenland, Colombia—these countries and territories appear scattered, but in fact they are all related to the US re-emphasis on strategic interests in the Western Hemisphere.
+
+In particular, Venezuela and Cuba have direct energy and geopolitical links between them.
+
+**Third, trade wars and hot wars are not two separate tracks.**
+
+They often work in tandem:
+
+- Toward China: pressure mainly through tariffs, technology export restrictions, and supply chain restructuring.
+- Toward Iran: economic sanctions and military strikes in parallel.
+- Toward Venezuela: economic sanctions, tanker interceptions, military deployments, ultimately escalating to the direct capture of the president.
+- Toward Cuba: first cutting off energy supplies, then expanding financial and diplomatic pressure, and finally escalating to military conflict.
 
 ---
 

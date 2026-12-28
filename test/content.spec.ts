@@ -4,7 +4,7 @@ import { essays as catalogEssays } from '../src/client/content/catalog';
 import { LOCALES } from '../src/client/lib/locale';
 
 describe("Kertin's blog content", () => {
-	it('publishes all twenty-eight posts in chronological order', () => {
+	it('publishes all thirty posts in chronological order', () => {
 		expect(essays.map((essay) => essay.slug)).toEqual([
 			'before-the-storm', 'fed-put-and-the-fsdc-put', 'tsunami-incoming-dont-fight-the-fed', 'the-keyword-is-wti', 'maybe-the-top-of-a-bmr',
 			'no-capitulation-yet-hold-fire', 'market-is-still-in-lalaland',
@@ -13,8 +13,8 @@ describe("Kertin's blog content", () => {
 			'two-investment-principles',
 			'tsm-q2-results-guidance-and-capex', 'google-26q2-search-cloud-and-capex', 'ai-capex-and-tech-buybacks',
 			'amzn-26q2-aws-accelerates', 'msft-fy26-q4-azure-accelerates', 'sndk-q4-growth-deceleration', 'nvda-q2-fy2027-results',
-			'the-great-ai-stock-massacre', 'either-everyone-is-wrong', 'the-ai-bear-case', 'tenfold-maybe-twenty',
-			'ai-milestones-2026', 'nasdaq-2026-recap',
+			'the-great-ai-stock-massacre', 'either-everyone-is-wrong', 'nvda-is-nasdaq', 'the-ai-bear-case', 'tenfold-maybe-twenty',
+			'ai-milestones-2026', 'trump-2-0', 'nasdaq-2026-recap',
 		]);
 		expect(essays.map((essay) => essay.date)).toEqual([
 			'2022-01-25', '2022-03-17', '2022-03-20', '2022-06-01', '2022-08-12', '2022-09-24', '2023-05-11',
@@ -22,13 +22,13 @@ describe("Kertin's blog content", () => {
 			'2023-12-31', '2024-08-15', '2024-08-20', '2024-12-31', '2025-02-23', '2025-04-06',
 			'2026-01-08',
 			'2026-07-16', '2026-07-23', '2026-07-27', '2026-07-30', '2026-07-30', '2026-08-06', '2026-08-27',
-			'2026-11-07', '2026-11-11', '2026-11-21', '2026-11-22',
-			'2026-12-27', '2026-12-31',
+			'2026-11-07', '2026-11-11', '2026-11-13', '2026-11-21', '2026-11-22',
+			'2026-12-27', '2026-12-28', '2026-12-31',
 		]);
 	});
 
 	it('keeps lightweight catalog reading times in sync without bundling article bodies', () => {
-		expect(catalogEssays).toHaveLength(28);
+		expect(catalogEssays).toHaveLength(30);
 		for (const essay of essays) {
 			const meta = catalogEssays.find((entry) => entry.slug === essay.slug);
 			expect(meta?.readingMinutes).toEqual(essay.readingMinutes);
@@ -135,6 +135,21 @@ describe("Kertin's blog content", () => {
 		expect(findEssay('msft-fy26-q4-azure-accelerates')?.content.zh).toContain('| Bear |');
 	});
 
+	it('includes the NVDA Nasdaq and Trump 2.0 notes with the dedicated Trump topic', () => {
+		const nvda = findEssay('nvda-is-nasdaq');
+		expect(nvda?.date).toBe('2026-11-13');
+		expect(nvda?.topics).toEqual(['investment']);
+		const trump = findEssay('trump-2-0');
+		expect(trump?.date).toBe('2026-12-28');
+		expect(trump?.topics).toEqual(['trump']);
+		for (const locale of LOCALES) {
+			expect(nvda?.content[locale]).toContain('$NVDA');
+			expect(trump?.content[locale].match(/^- /gm)).toHaveLength(24);
+		}
+		expect(trump?.content.zh).toContain('## 1. 经济战');
+		expect(trump?.content.en).toContain('## 1. Economic Warfare');
+	});
+
 	it('starts the AI Milestones timeline with the Clawdbot-to-OpenClaw milestone in four languages', () => {
 		const content = findEssay('ai-milestones-2026')?.content;
 		if (!content) throw new Error('AI Milestones essay is missing');
@@ -149,7 +164,7 @@ describe("Kertin's blog content", () => {
 	});
 
 	it('keeps A-share and personal-position content out of every static post except the Fed Put letter', () => {
-		const aShare = /\bA[ -]?shares?\b|A 股|A股|actions? A\b|A株|\bCSI\b|沪深\s*300|中证|上证|创业板|科创板|贵州茅台|茅台|Moutai|比亚迪|BYD|China Market|中国市场|Chinese (?:equities|stocks|market)|中国股市|A股市场/u;
+		const aShare = /\bA[ -]?shares?\b|(?<![A-Za-z])A\s?股|actions? A\b|A株|\bCSI\b|沪深\s*300|中证|上证|创业板|科创板|贵州茅台|茅台|Moutai|比亚迪|BYD|China Market|中国市场|Chinese (?:equities|stocks|market)|中国股市|A股市场/u;
 		const personalPosition = /\bmy (?:own )?(?:portfolio|position|positions|holdings|account|net worth|trades?|allocation|brokerage)|I (?:am|was|have been|am now|'m) (?:all-in|long|short|fully invested|heavy in)|I (?:bought|sold|owned|hold|traded|rotated|went all-in)|all-in|net worth|brokerage account|\bbase position\b|我的?(?:仓位|持仓|投资组合|账户|净值|持股)|我个人(?:持有|仓位)|个人操作|满仓|全仓|重仓|割肉|换仓|底仓|美股账户|A 股账户|我的美股账户/i;
 		for (const essay of essays) {
 			if (essay.slug === 'fed-put-and-the-fsdc-put') continue;
@@ -170,7 +185,7 @@ describe("Kertin's blog content", () => {
 
 	it('files every post under exactly one archive topic', () => {
 		const counts = Object.fromEntries(ESSAY_TOPICS.map((topic) => [topic, essays.filter((essay) => essay.topics.includes(topic)).length]));
-		expect(counts).toEqual({ investment: 27, ai: 1 });
+		expect(counts).toEqual({ investment: 28, ai: 1, trump: 1 });
 		expect(essays.every((essay) => essay.topics.length === 1)).toBe(true);
 	});
 
@@ -212,7 +227,7 @@ describe("Kertin's blog content", () => {
 			gallery: [{ url: '/media/ramblings/test/pixel.png', alt: { ...essays[0].title } }],
 		};
 		const merged = mergeEssayLists([remote, essays[0], remote]);
-		expect(merged).toHaveLength(29);
+		expect(merged).toHaveLength(31);
 		expect(findEssay('synced-remote-test', merged)).toBe(remote);
 		expect(findEssay('synced-remote-test')).toBeUndefined();
 		expect(merged.some((essay) => essay.slug === 'before-the-storm')).toBe(true);
