@@ -60,7 +60,7 @@ Azure成为本次财报最亮眼的部分。
 
 公司此前给出的Azure固定汇率增长指引为39%—40%，实际达到43%。管理层表示，新增CPU和GPU产能上线后很快就被客户消化，目前需求依然超过可用供给。
 
-Azure全年收入首次突破$100B，同比增长41%；Microsoft Cloud全年收入超过$214B。
+Azure全年收入首次突破$100B，同比增长41%。Microsoft Cloud全年收入超过$214B。
 
 ### More Personal Computing
 
@@ -80,9 +80,9 @@ Xbox内容与服务：同比下降10%
 
 第一层是基础设施。Azure向企业和模型公司出售AI算力，季度增速已经达到43%。
 
-第二层是平台。Microsoft Foundry客户达到10万，收入同比翻倍；Fabric付费客户超过4万，同比增长60%以上。
+第二层是平台。Microsoft Foundry客户达到10万，收入同比翻倍。Fabric付费客户超过4万，同比增长60%以上。
 
-第三层是应用。Microsoft 365 Copilot拥有超过3000万付费席位；GitHub Copilot用户达到5000万，收入环比增长超过60%。
+第三层是应用。Microsoft 365 Copilot拥有超过3000万付费席位。GitHub Copilot用户达到5000万，收入环比增长超过60%。
 
 商业剩余履约义务（Commercial RPO）达到$678B，同比增长84%。即使剔除OpenAI，RPO仍增长25%。其中约30%将在未来12个月确认为收入，为FY27的云业务增长提供了较高能见度。
 

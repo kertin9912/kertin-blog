@@ -1,4 +1,4 @@
-以下按发行商整理，费率与规模为原文记录值；未列出的数值以“—”表示。iShares 是 BlackRock 的 ETF 品牌，SPDR 则属于 State Street。
+以下按发行商整理，费率与规模为原文记录值。未列出的数值以“—”表示。iShares 是 BlackRock 的 ETF 品牌，SPDR 则属于 State Street。
 
 ## BlackRock · iShares
 
