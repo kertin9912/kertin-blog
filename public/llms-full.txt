@@ -129,6 +129,40 @@ What broke the Chinese market:
 
 ---
 
+# Tsunami Incoming: Don’t Fight the Fed
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/essays/tsunami-incoming-dont-fight-the-fed
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/essays/tsunami-incoming-dont-fight-the-fed.md
+- Published: 2022-03-20
+- Topics: investment
+- Summary: The Fed has barely begun. Rate hikes and balance-sheet runoff could be more destructive than the market expects, and my worst case for 2022 is a deflationary bust.
+
+The March FOMC meeting raised the federal funds target to 0.25–0.50%. CME FedWatch now implies a rate of 1.00–1.25% by the June meeting and 2.00–2.25% by December. The Fed also looks likely to begin balance-sheet runoff at the May FOMC.
+
+“Rate hikes + liquidity withdrawal”
+
+If all of that happens, the tsunami has already begun. I do not believe the Fed has the nerve to take rates above 2%, but even a rate above 1.5% would be destructive. Holding any stock under that pressure seems idiotic.
+
+My worst case for 2022 is a deflationary bust.
+
+## Targets for this cycle
+
+The table compares the extremes of the previous tightening cycle with the March 18, 2022 levels and my targets for this cycle.
+
+| | 2018 cycle extreme | Mar 18, 2022 | My target |
+| :--- | ---: | ---: | ---: |
+| Federal funds rate | 2.25–2.50% (Dec 19, 2018–Jul 31, 2019) | 0.25–0.50% | — |
+| US 2-year yield | 2.977% (Nov 8, 2018) | 1.9423% | — |
+| US 5-year yield | 1.17% (Nov 8, 2018) | −1.34% | — |
+| US 10-year yield | 3.261% (Oct 9, 2018) | 2.153% | — |
+| China 10-year minus US 10-year spread | 21.2 bp (Nov 9, 2018) | 63.7 bp | — |
+| Fed balance sheet | −$0.675T (Oct 1, 2017–Jul 31, 2019; QT) | $8.954T | — |
+| CSI 300 | 2935.83 (Jan 4, 2019) | 4265.90 | <3000 |
+| Kweichow Moutai P/E | 20.68x (Oct 30, 2018) | 42.79x | 1707.79 × (20.68 / 42.79) = 825.36 |
+| CNT | 1184.91 (Oct 19, 2018) | 2713.79 | — |
+
+---
+
 # The Keyword Is WTI
 
 - Canonical page: https://kertin-blog.kkertin1214.workers.dev/essays/the-keyword-is-wti
@@ -212,6 +246,108 @@ According to new BOE projections, CPI inflation is expected to rise to 13.3% in 
 ## My view
 
 Let the bullets fly a little longer. We are still some way from the tightest point in global liquidity. I think the rallies in both A-shares and US equities in recent months are bear-market rallies.
+
+---
+
+# Not Yet Capitulated: Holding Fire for Now
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/essays/no-capitulation-yet-hold-fire
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/essays/no-capitulation-yet-hold-fire.md
+- Published: 2022-09-24
+- Topics: investment
+- Summary: The dollar and rates are still surging, but true capitulation selling has yet to appear. The current US stock decline looks more like a normal adjustment from discount-rate changes; I'm waiting for the next moment of panic.
+
+The 10-year US Treasury yield briefly broke above 3.8%, and the dollar index DXY broke above 113.
+
+## FX
+
+This is the largest dollar tightening cycle since the financial crisis, and it has already broken major currencies:
+
+- The yen fell to 145, forcing the Japanese government and the Bank of Japan to intervene;
+- The pound fell to 1.1, and the UK suffered a triple hit across stocks, bonds and the currency;
+- The euro fell below parity;
+- The rupee, renminbi and Korean won also depreciated sharply.
+
+## Commodities
+
+US crude oil fell below $80; gold hit a more than two-year low.
+
+## Stocks
+
+The S&P 500 and Nasdaq 100 are already close to their June lows, while the Dow has already broken below its late-June level. But the most resilient stocks still haven't collapsed: Apple and Tesla in the US, and Moutai and BYD in A-shares, remain high up; Bitcoin is still hovering around $19,000.
+
+So far, I think this US stock decline is just a normal adjustment brought on by changes in the rate environment; the panic selling I've been waiting for hasn't appeared yet. 2020 was the largest liquidity injection in human history, and the tightening so far is still not enough to drain the water.
+
+## Fed watch
+
+![CME FedWatch: implied Fed meeting probabilities](/charts/fed-probabilities-2022-09-24.png "CME FedWatch probabilities · September 2022")
+
+The market is still pricing a 75bp hike in November, another 50bp in December, and a final 25bp hike in February 2023, pushing the policy rate to 4.5%–4.75%.
+
+Back in March this year, the market still expected the Fed to raise rates to 2%–2.25% by year-end. Looking back now, all I can say is that expectations have changed too fast. Current pricing is almost crazy; in my view, the Fed could even be forced into an emergency rate cut as early as this December or next January.
+
+## What I didn't anticipate
+
+- The extent of the Fed's tightening;
+- The resilience of the market.
+
+Next, short covering or passive fund buying could bring another bear market rally (BMR), but the overall trend is still down.
+
+A few target levels in extreme scenarios:
+
+- NDX 7,500
+- SPX 2,800
+- GBP/USD 0.9
+- EUR/USD 0.8
+- USD/JPY 160
+- USD/CNY 7.6
+
+---
+
+# The Market Is Still Dreaming
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/essays/market-is-still-in-lalaland
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/essays/market-is-still-in-lalaland.md
+- Published: 2023-05-11
+- Topics: investment
+- Summary: The Fed's rate-hike cycle may be over, but QT continues after the Silicon Valley Bank episode. Reverse repos and Bitcoin show liquidity remains ample, while the market has held its October 2022 low.
+
+In May 2023, the market still looks like it's living in a dream.
+
+## Several factors affecting the market
+
+**The Fed.** This rate-hike cycle is expected to be over, with a terminal rate of 5.08%:
+
+![CME FedWatch: implied Fed meeting probabilities](/charts/fed-funds-rate-2023-05-11.png "CME FedWatch probabilities · May 2023")
+
+The Fed's QT is still continuing after the Silicon Valley Bank episode:
+
+![Federal Reserve total assets, 2007–2023](/charts/fed-balance-sheet-2023-05-11.png "Federal Reserve total assets · 2007–2023")
+
+**The dollar.** The dollar index peaked in November 2022 and has now fallen to around 101.
+
+**Treasuries.** The 10-year Treasury yield is still around 3.5%; the inversion between the 10-year and 3-month Treasury yields has reached a depth of 181 basis points.
+
+## Signs of excess liquidity
+
+The size of Treasury reverse repos is still above $2 trillion:
+
+![Overnight reverse repos at the New York Fed](/charts/reverse-repo-2023-05-11.png "Overnight reverse repo balances · billions of US dollars")
+
+Bitcoin is still close to $30,000:
+
+![Bitcoin in US dollars on Coinbase](/charts/bitcoin-2023-05-11.png "Bitcoin / USD · Coinbase")
+
+## The market
+
+After touching 3500 points on October 13, 2022, US stocks established a support level:
+
+![S&P 500 index](/charts/spx-2023-05-11.png "S&P 500 · 2018–2023")
+
+## Points I hadn't anticipated
+
+- The Fed really did raise rates above 5%;
+- The market actually held up for now despite such a huge change in rates, especially with European markets even hitting record highs.
 
 ---
 

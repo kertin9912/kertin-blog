@@ -3,16 +3,17 @@ import { ESSAY_TOPICS, essayNeighbours, essays, findEssay, mergeEssayLists, type
 import { LOCALES } from '../src/client/lib/locale';
 
 describe("Kertin's blog content", () => {
-	it('publishes all eighteen posts in chronological order', () => {
+	it('publishes all twenty-one posts in chronological order', () => {
 		expect(essays.map((essay) => essay.slug)).toEqual([
-			'before-the-storm', 'fed-put-and-the-fsdc-put', 'the-keyword-is-wti', 'maybe-the-top-of-a-bmr',
+			'before-the-storm', 'fed-put-and-the-fsdc-put', 'tsunami-incoming-dont-fight-the-fed', 'the-keyword-is-wti', 'maybe-the-top-of-a-bmr',
+			'no-capitulation-yet-hold-fire', 'market-is-still-in-lalaland',
 			'when-will-the-us-enter-a-recession',
 			'2023-market-review', 'this-is-not-2000', 'us-etf-issuers', '2024-market-review', '2022-bear-market-review', 'after-the-capitulation',
 			'two-investment-principles', 'the-great-ai-stock-massacre', 'either-everyone-is-wrong', 'the-ai-bear-case', 'tenfold-maybe-twenty',
 			'ai-milestones-2026', 'nasdaq-2026-recap',
 		]);
 		expect(essays.map((essay) => essay.date)).toEqual([
-			'2022-01-25', '2022-03-17', '2022-06-01', '2022-08-12',
+			'2022-01-25', '2022-03-17', '2022-03-20', '2022-06-01', '2022-08-12', '2022-09-24', '2023-05-11',
 			'2023-11-26',
 			'2023-12-31', '2024-08-15', '2024-08-20', '2024-12-31', '2025-02-23', '2025-04-06',
 			'2026-01-08', '2026-11-07', '2026-11-11', '2026-11-21', '2026-11-22',
@@ -49,9 +50,29 @@ describe("Kertin's blog content", () => {
 		expect(etf?.content.en).toContain('## State Street · SPDR');
 	});
 
+	it('includes the three new 2022–2023 market letters and their charts in every language', () => {
+		const additions = [
+			['tsunami-incoming-dont-fight-the-fed', '2022-03-20', 0],
+			['no-capitulation-yet-hold-fire', '2022-09-24', 1],
+			['market-is-still-in-lalaland', '2023-05-11', 5],
+		] as const;
+		for (const [slug, date, imageCount] of additions) {
+			const essay = findEssay(slug);
+			expect(essay?.date).toBe(date);
+			for (const locale of LOCALES) {
+				expect(essay?.content[locale].match(/!\[/g) ?? []).toHaveLength(imageCount);
+			}
+		}
+		expect(findEssay('tsunami-incoming-dont-fight-the-fed')?.content.en).toContain('| Kweichow Moutai P/E |');
+		expect(findEssay('no-capitulation-yet-hold-fire')?.content.zh).toContain('/charts/fed-probabilities-2022-09-24.png');
+		for (const slug of ['fed-funds-rate', 'fed-balance-sheet', 'reverse-repo', 'bitcoin', 'spx']) {
+			expect(findEssay('market-is-still-in-lalaland')?.content.fr).toContain(`/charts/${slug}-2023-05-11.png`);
+		}
+	});
+
 	it('files every post under exactly one archive topic', () => {
 		const counts = Object.fromEntries(ESSAY_TOPICS.map((topic) => [topic, essays.filter((essay) => essay.topics.includes(topic)).length]));
-		expect(counts).toEqual({ investment: 17, ai: 1 });
+		expect(counts).toEqual({ investment: 20, ai: 1 });
 		expect(essays.every((essay) => essay.topics.length === 1)).toBe(true);
 	});
 
@@ -67,9 +88,9 @@ describe("Kertin's blog content", () => {
 	it('keeps the new 2023-11-26 revision in sequence and marks its verdict as wrong', () => {
 		const essay = findEssay('when-will-the-us-enter-a-recession');
 		expect(essay?.date).toBe('2023-11-26');
-		expect(essay?.order).toBe(5);
+		expect(essay?.order).toBe(8);
 		expect(essay?.verdict).toBe('wrong');
-		expect(essayNeighbours(essay!).previous?.slug).toBe('maybe-the-top-of-a-bmr');
+		expect(essayNeighbours(essay!).previous?.slug).toBe('market-is-still-in-lalaland');
 		expect(essayNeighbours(essay!).next?.slug).toBe('2023-market-review');
 		expect(essays.filter((entry) => entry.verdict).map((entry) => entry.slug)).toEqual(['when-will-the-us-enter-a-recession']);
 		for (const locale of LOCALES) {
@@ -89,7 +110,7 @@ describe("Kertin's blog content", () => {
 			gallery: [{ url: '/media/ramblings/test/pixel.png', alt: { ...essays[0].title } }],
 		};
 		const merged = mergeEssayLists([remote, essays[0], remote]);
-		expect(merged).toHaveLength(19);
+		expect(merged).toHaveLength(22);
 		expect(findEssay('synced-remote-test', merged)).toBe(remote);
 		expect(findEssay('synced-remote-test')).toBeUndefined();
 		expect(merged.some((essay) => essay.slug === 'before-the-storm')).toBe(true);

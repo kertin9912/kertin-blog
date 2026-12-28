@@ -129,6 +129,40 @@ Ce qui a fait plonger le marché chinois :
 
 ---
 
+# Tsunami en approche : ne luttez pas contre la Fed
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/fr/essays/tsunami-incoming-dont-fight-the-fed
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/fr/essays/tsunami-incoming-dont-fight-the-fed.md
+- Published: 2022-03-20
+- Topics: investment
+- Summary: La Fed n’a fait que commencer. Les hausses de taux et la réduction du bilan pourraient être plus destructrices que le marché ne l’anticipe, et mon pire scénario pour 2022 est une crise déflationniste.
+
+La réunion du FOMC de mars a relevé la cible des fonds fédéraux à 0,25–0,50 %. CME FedWatch implique désormais un taux de 1,00–1,25 % d’ici la réunion de juin et de 2,00–2,25 % d’ici décembre. La Fed semble également susceptible de commencer la réduction de son bilan lors du FOMC de mai.
+
+« Hausses de taux + retrait de liquidités »
+
+Si tout cela se produit, le tsunami a déjà commencé. Je ne crois pas que la Fed ait le cran de porter les taux au-dessus de 2 %, mais même un taux supérieur à 1,5 % serait destructeur. Détenir une action sous cette pression semble idiot.
+
+Mon pire scénario pour 2022 est une crise déflationniste.
+
+## Cibles pour ce cycle
+
+Le tableau compare les extrêmes du cycle de resserrement précédent avec les niveaux du 18 mars 2022 et mes cibles pour ce cycle.
+
+| | Extrême du cycle 2018 | 18 mars 2022 | Ma cible |
+| :--- | ---: | ---: | ---: |
+| Taux des fonds fédéraux | 2,25–2,50 % (19 déc. 2018–31 juil. 2019) | 0,25–0,50 % | — |
+| Rendement américain à 2 ans | 2,977 % (8 nov. 2018) | 1,9423 % | — |
+| Rendement américain à 5 ans | 1,17 % (8 nov. 2018) | −1,34 % | — |
+| Rendement américain à 10 ans | 3,261 % (9 oct. 2018) | 2,153 % | — |
+| Écart entre le 10 ans chinois et le 10 ans américain | 21,2 pb (9 nov. 2018) | 63,7 pb | — |
+| Bilan de la Fed | −0,675 T$ (1er oct. 2017–31 juil. 2019 ; QT) | 8,954 T$ | — |
+| CSI 300 | 2935,83 (4 janv. 2019) | 4265,90 | <3000 |
+| P/E de Kweichow Moutai | 20,68x (30 oct. 2018) | 42,79x | 1707,79 × (20,68 / 42,79) = 825,36 |
+| CNT | 1184,91 (19 oct. 2018) | 2713,79 | — |
+
+---
+
 # Le mot-clé, c'est le WTI
 
 - Canonical page: https://kertin-blog.kkertin1214.workers.dev/fr/essays/the-keyword-is-wti
@@ -212,6 +246,108 @@ Selon les nouvelles projections de la BoE, l'inflation IPC devrait monter à 13,
 ## Mon point de vue
 
 Laissez les balles voler encore un peu. Nous sommes encore loin du point le plus tendu des liquidités mondiales. Je pense que les rebonds des actions A et des actions américaines de ces derniers mois sont des rebonds de marché baissier.
+
+---
+
+# Pas encore capitulé : attendre sans bouger
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/fr/essays/no-capitulation-yet-hold-fire
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/fr/essays/no-capitulation-yet-hold-fire.md
+- Published: 2022-09-24
+- Topics: investment
+- Summary: Le dollar et les taux continuent de s'emballer, mais la capitulation n'a pas encore eu lieu. La baisse actuelle des actions américaines ressemble à un ajustement normal lié au taux d'actualisation ; j'attends le prochain moment de panique.
+
+Le rendement des bons du Trésor américain à 10 ans a brièvement franchi 3,8 %, et l'indice du dollar DXY a dépassé 113.
+
+## Devises
+
+Il s'agit du plus grand cycle de resserrement du dollar depuis la crise financière, et il a déjà fait céder les principales devises :
+
+- Le yen est tombé à 145, forçant le gouvernement japonais et la Banque du Japon à intervenir ;
+- La livre sterling est tombée à 1,1, le Royaume-Uni subissant une triple chute des actions, des obligations et de la devise ;
+- L'euro est passé sous la parité ;
+- La roupie, le yuan et le won coréen se sont également fortement dépréciés.
+
+## Matières premières
+
+Le pétrole brut américain est passé sous 80 dollars ; l'or a atteint son plus bas niveau en plus de deux ans.
+
+## Actions
+
+Le S&P 500 et le Nasdaq 100 approchent de leurs points bas de juin, tandis que le Dow Jones est déjà passé sous son niveau de fin juin. Mais les actions les plus solides ne se sont toujours pas effondrées : Apple et Tesla aux États-Unis, ainsi que Moutai et BYD en Chine, restent perchées en haut ; le bitcoin oscille toujours autour de 19 000 dollars.
+
+Jusqu'à présent, je considère que cette baisse des actions américaines n'est qu'un ajustement normal lié à l'évolution de l'environnement de taux ; la vente panique que j'attends n'est pas encore apparue. 2020 a été la plus grande injection de liquidités de l'histoire de l'humanité, et le resserrement opéré jusqu'ici ne suffit pas encore à assécher l'eau.
+
+## Fed watch
+
+![CME FedWatch : probabilités implicites des réunions de la Fed](/charts/fed-probabilities-2022-09-24.png "Probabilités CME FedWatch · septembre 2022")
+
+Le marché intègre toujours une hausse de 75 points de base en novembre, puis de 50 points de base en décembre, et enfin de 25 points de base en février 2023, ce qui porterait le taux directeur à 4,5 %–4,75 %.
+
+En mars de cette année, le marché anticipait encore que la Fed porterait les taux à 2 %–2,25 % d'ici la fin de l'année. Avec le recul, on ne peut que constater que les anticipations évoluent trop vite. La valorisation actuelle est presque délirante ; à mon avis, la Fed pourrait même être contrainte de baisser ses taux en urgence dès décembre de cette année ou janvier prochain.
+
+## Ce que je n'avais pas prévu
+
+- L'ampleur du resserrement de la Fed ;
+- La résistance du marché.
+
+Par la suite, des rachats de positions à découvert ou des achats de fonds passifs pourraient à nouveau provoquer un rebond de marché baissier (BMR), mais la tendance générale reste à la baisse.
+
+Quelques objectifs en cas de scénario extrême :
+
+- NDX 7 500
+- SPX 2 800
+- GBP/USD 0,9
+- EUR/USD 0,8
+- USD/JPY 160
+- USD/CNY 7,6
+
+---
+
+# Le marché vit encore dans un rêve
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/fr/essays/market-is-still-in-lalaland
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/fr/essays/market-is-still-in-lalaland.md
+- Published: 2023-05-11
+- Topics: investment
+- Summary: Le cycle de hausse des taux de la Fed est peut-être terminé, mais le QT se poursuit après l'affaire Silicon Valley Bank. Reverse repos et bitcoin montrent une liquidité encore abondante ; le marché a tenu son point bas d'octobre 2022.
+
+En mai 2023, le marché semble encore vivre dans un rêve.
+
+## Quelques facteurs qui influencent le marché
+
+**La Fed.** Ce cycle de hausse des taux est censé être terminé, avec un taux terminal de 5,08 % :
+
+![CME FedWatch : probabilités implicites des réunions de la Fed](/charts/fed-funds-rate-2023-05-11.png "Probabilités CME FedWatch · mai 2023")
+
+Le QT de la Fed se poursuit encore après l'affaire Silicon Valley Bank :
+
+![Actifs totaux de la Réserve fédérale, 2007–2023](/charts/fed-balance-sheet-2023-05-11.png "Actifs totaux de la Réserve fédérale · 2007–2023")
+
+**Le dollar.** L'indice du dollar a culminé en novembre 2022 et est désormais tombé autour de 101.
+
+**Les bons du Trésor américain.** Le rendement du bon du Trésor à 10 ans reste autour de 3,5 % ; l'inversion entre le rendement à 10 ans et celui à 3 mois a atteint une profondeur de 181 points de base.
+
+## Les manifestations de la liquidité excédentaire
+
+Le volume des reverse repos sur les bons du Trésor reste supérieur à 2 000 milliards de dollars :
+
+![Reverse repos au jour le jour à la Fed de New York](/charts/reverse-repo-2023-05-11.png "Encours de reverse repos au jour le jour · milliards de dollars américains")
+
+Le bitcoin reste proche de 30 000 dollars :
+
+![Bitcoin en dollars américains sur Coinbase](/charts/bitcoin-2023-05-11.png "Bitcoin / USD · Coinbase")
+
+## Le marché
+
+Après avoir touché 3 500 points le 13 octobre 2022, les actions américaines ont établi un support :
+
+![Indice S&P 500](/charts/spx-2023-05-11.png "S&P 500 · 2018–2023")
+
+## Les points que je n'avais pas anticipés
+
+- La Fed a réellement porté les taux au-delà de 5 % ;
+- Le marché a tout de même temporairement résisté à un changement de taux aussi considérable, et les marchés européens ont même atteint des sommets historiques.
 
 ---
 

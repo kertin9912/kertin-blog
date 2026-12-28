@@ -65,11 +65,11 @@
       },
       {
         "year": "2023",
-        "count": 2
+        "count": 3
       },
       {
         "year": "2022",
-        "count": 4
+        "count": 6
       }
     ],
     "topics": [
@@ -81,7 +81,7 @@
           "fr": "Investissement",
           "ja": "投資"
         },
-        "count": 17
+        "count": 20
       },
       {
         "id": "ai",
@@ -223,10 +223,70 @@
       }
     },
     {
+      "slug": "tsunami-incoming-dont-fight-the-fed",
+      "date": "2022-03-20",
+      "year": 2022,
+      "order": 3,
+      "topics": [
+        "investment"
+      ],
+      "title": {
+        "zh": "海啸将至：不要与美联储作对",
+        "en": "Tsunami Incoming: Don’t Fight the Fed",
+        "fr": "Tsunami en approche : ne luttez pas contre la Fed",
+        "ja": "津波襲来：FRBに逆らうな"
+      },
+      "summary": {
+        "zh": "美联储才刚刚开始。加息和缩表可能比市场预期的更具破坏性，而我对2022年最坏情况的设想是通缩性萧条。",
+        "en": "The Fed has barely begun. Rate hikes and balance-sheet runoff could be more destructive than the market expects, and my worst case for 2022 is a deflationary bust.",
+        "fr": "La Fed n’a fait que commencer. Les hausses de taux et la réduction du bilan pourraient être plus destructrices que le marché ne l’anticipe, et mon pire scénario pour 2022 est une crise déflationniste.",
+        "ja": "FRBはまだ始まったばかりだ。利上げとバランスシート縮小は市場の予想以上に破壊的になり得る。2022年の私の最悪シナリオはデフレ的な破綻だ。"
+      },
+      "tags": {
+        "zh": [
+          "美联储",
+          "美股",
+          "加息",
+          "量化紧缩"
+        ],
+        "en": [
+          "Federal Reserve",
+          "US equities",
+          "Rate hikes",
+          "Quantitative tightening"
+        ],
+        "fr": [
+          "Réserve fédérale",
+          "Actions américaines",
+          "Hausses de taux",
+          "Resserrement quantitatif"
+        ],
+        "ja": [
+          "連邦準備制度",
+          "米国株",
+          "利上げ",
+          "量的引き締め"
+        ]
+      },
+      "verdict": null,
+      "urls": {
+        "en": "https://kertin-blog.kkertin1214.workers.dev/essays/tsunami-incoming-dont-fight-the-fed",
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/tsunami-incoming-dont-fight-the-fed",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/tsunami-incoming-dont-fight-the-fed",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/tsunami-incoming-dont-fight-the-fed"
+      },
+      "markdown": {
+        "en": "https://kertin-blog.kkertin1214.workers.dev/essays/tsunami-incoming-dont-fight-the-fed.md",
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/tsunami-incoming-dont-fight-the-fed.md",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/tsunami-incoming-dont-fight-the-fed.md",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/tsunami-incoming-dont-fight-the-fed.md"
+      }
+    },
+    {
       "slug": "the-keyword-is-wti",
       "date": "2022-06-01",
       "year": 2022,
-      "order": 3,
+      "order": 4,
       "topics": [
         "investment"
       ],
@@ -282,7 +342,7 @@
       "slug": "maybe-the-top-of-a-bmr",
       "date": "2022-08-12",
       "year": 2022,
-      "order": 4,
+      "order": 5,
       "topics": [
         "investment"
       ],
@@ -335,10 +395,130 @@
       }
     },
     {
+      "slug": "no-capitulation-yet-hold-fire",
+      "date": "2022-09-24",
+      "year": 2022,
+      "order": 6,
+      "topics": [
+        "investment"
+      ],
+      "title": {
+        "zh": "尚未投降：先按兵不动",
+        "en": "Not Yet Capitulated: Holding Fire for Now",
+        "fr": "Pas encore capitulé : attendre sans bouger",
+        "ja": "まだ降伏せず：まず様子見"
+      },
+      "summary": {
+        "zh": "美元与利率仍在狂奔，但真正的投降式抛售尚未出现。美股目前的下跌更像折现率变化带来的正常调整，我在等待下一个恐慌时刻。",
+        "en": "The dollar and rates are still surging, but true capitulation selling has yet to appear. The current US stock decline looks more like a normal adjustment from discount-rate changes; I'm waiting for the next moment of panic.",
+        "fr": "Le dollar et les taux continuent de s'emballer, mais la capitulation n'a pas encore eu lieu. La baisse actuelle des actions américaines ressemble à un ajustement normal lié au taux d'actualisation ; j'attends le prochain moment de panique.",
+        "ja": "ドルと金利は依然として急騰しているが、本当の降伏売りはまだ現れていない。米国株の現在の下落は割引率の変化による正常な調整に見え、私は次のパニックの瞬間を待っている。"
+      },
+      "tags": {
+        "zh": [
+          "美元",
+          "美联储",
+          "美股",
+          "大宗商品"
+        ],
+        "en": [
+          "US Dollar",
+          "Federal Reserve",
+          "US Stocks",
+          "Commodities"
+        ],
+        "fr": [
+          "Dollar",
+          "Fed",
+          "Actions américaines",
+          "Matières premières"
+        ],
+        "ja": [
+          "ドル",
+          "FRB",
+          "米国株",
+          "コモディティ"
+        ]
+      },
+      "verdict": null,
+      "urls": {
+        "en": "https://kertin-blog.kkertin1214.workers.dev/essays/no-capitulation-yet-hold-fire",
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/no-capitulation-yet-hold-fire",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/no-capitulation-yet-hold-fire",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/no-capitulation-yet-hold-fire"
+      },
+      "markdown": {
+        "en": "https://kertin-blog.kkertin1214.workers.dev/essays/no-capitulation-yet-hold-fire.md",
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/no-capitulation-yet-hold-fire.md",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/no-capitulation-yet-hold-fire.md",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/no-capitulation-yet-hold-fire.md"
+      }
+    },
+    {
+      "slug": "market-is-still-in-lalaland",
+      "date": "2023-05-11",
+      "year": 2023,
+      "order": 7,
+      "topics": [
+        "investment"
+      ],
+      "title": {
+        "zh": "市场还在梦里",
+        "en": "The Market Is Still Dreaming",
+        "fr": "Le marché vit encore dans un rêve",
+        "ja": "市場はまだ夢の中にいる"
+      },
+      "summary": {
+        "zh": "联储的加息周期或许已经结束，QT 却在硅谷银行事件后继续。逆回购和比特币显示流动性依然充裕，而市场已经守住 2022 年 10 月的低点。",
+        "en": "The Fed's rate-hike cycle may be over, but QT continues after the Silicon Valley Bank episode. Reverse repos and Bitcoin show liquidity remains ample, while the market has held its October 2022 low.",
+        "fr": "Le cycle de hausse des taux de la Fed est peut-être terminé, mais le QT se poursuit après l'affaire Silicon Valley Bank. Reverse repos et bitcoin montrent une liquidité encore abondante ; le marché a tenu son point bas d'octobre 2022.",
+        "ja": "FRBの利上げサイクルはすでに終わったかもしれないが、QTはシリコンバレー銀行の事件後も続いている。逆レポとビットコインは流動性が依然として潤沢であることを示しており、市場は2022年10月の安値を守り抜いている。"
+      },
+      "tags": {
+        "zh": [
+          "美联储",
+          "量化紧缩",
+          "美股",
+          "比特币"
+        ],
+        "en": [
+          "Federal Reserve",
+          "Quantitative Tightening",
+          "US Stocks",
+          "Bitcoin"
+        ],
+        "fr": [
+          "Réserve fédérale",
+          "Resserrement quantitatif",
+          "Actions américaines",
+          "Bitcoin"
+        ],
+        "ja": [
+          "FRB",
+          "量的引き締め",
+          "米国株",
+          "ビットコイン"
+        ]
+      },
+      "verdict": null,
+      "urls": {
+        "en": "https://kertin-blog.kkertin1214.workers.dev/essays/market-is-still-in-lalaland",
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/market-is-still-in-lalaland",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/market-is-still-in-lalaland",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/market-is-still-in-lalaland"
+      },
+      "markdown": {
+        "en": "https://kertin-blog.kkertin1214.workers.dev/essays/market-is-still-in-lalaland.md",
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/market-is-still-in-lalaland.md",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/market-is-still-in-lalaland.md",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/market-is-still-in-lalaland.md"
+      }
+    },
+    {
       "slug": "when-will-the-us-enter-a-recession",
       "date": "2023-11-26",
       "year": 2023,
-      "order": 5,
+      "order": 8,
       "topics": [
         "investment"
       ],
@@ -394,7 +574,7 @@
       "slug": "2023-market-review",
       "date": "2023-12-31",
       "year": 2023,
-      "order": 6,
+      "order": 9,
       "topics": [
         "investment"
       ],
@@ -450,7 +630,7 @@
       "slug": "this-is-not-2000",
       "date": "2024-08-15",
       "year": 2024,
-      "order": 7,
+      "order": 10,
       "topics": [
         "investment"
       ],
@@ -506,7 +686,7 @@
       "slug": "us-etf-issuers",
       "date": "2024-08-20",
       "year": 2024,
-      "order": 8,
+      "order": 11,
       "topics": [
         "investment"
       ],
@@ -562,7 +742,7 @@
       "slug": "2024-market-review",
       "date": "2024-12-31",
       "year": 2024,
-      "order": 9,
+      "order": 12,
       "topics": [
         "investment"
       ],
@@ -618,7 +798,7 @@
       "slug": "2022-bear-market-review",
       "date": "2025-02-23",
       "year": 2025,
-      "order": 10,
+      "order": 13,
       "topics": [
         "investment"
       ],
@@ -674,7 +854,7 @@
       "slug": "after-the-capitulation",
       "date": "2025-04-06",
       "year": 2025,
-      "order": 11,
+      "order": 14,
       "topics": [
         "investment"
       ],
@@ -730,7 +910,7 @@
       "slug": "two-investment-principles",
       "date": "2026-01-08",
       "year": 2026,
-      "order": 12,
+      "order": 15,
       "topics": [
         "investment"
       ],
@@ -786,7 +966,7 @@
       "slug": "the-great-ai-stock-massacre",
       "date": "2026-11-07",
       "year": 2026,
-      "order": 13,
+      "order": 16,
       "topics": [
         "investment"
       ],
@@ -842,7 +1022,7 @@
       "slug": "either-everyone-is-wrong",
       "date": "2026-11-11",
       "year": 2026,
-      "order": 14,
+      "order": 17,
       "topics": [
         "investment"
       ],
@@ -898,7 +1078,7 @@
       "slug": "the-ai-bear-case",
       "date": "2026-11-21",
       "year": 2026,
-      "order": 15,
+      "order": 18,
       "topics": [
         "investment"
       ],
@@ -954,7 +1134,7 @@
       "slug": "tenfold-maybe-twenty",
       "date": "2026-11-22",
       "year": 2026,
-      "order": 16,
+      "order": 19,
       "topics": [
         "investment"
       ],
@@ -1010,7 +1190,7 @@
       "slug": "ai-milestones-2026",
       "date": "2026-12-27",
       "year": 2026,
-      "order": 17,
+      "order": 20,
       "topics": [
         "ai"
       ],
@@ -1066,7 +1246,7 @@
       "slug": "nasdaq-2026-recap",
       "date": "2026-12-31",
       "year": 2026,
-      "order": 18,
+      "order": 21,
       "topics": [
         "investment"
       ],

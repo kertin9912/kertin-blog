@@ -48,9 +48,33 @@
 		"topics": ["investment"]
 	},
 	{
+		"slug": "tsunami-incoming-dont-fight-the-fed",
+		"date": "2022-03-20",
+		"order": 3,
+		"title": {
+			"zh": "海啸将至：不要与美联储作对",
+			"en": "Tsunami Incoming: Don’t Fight the Fed",
+			"fr": "Tsunami en approche : ne luttez pas contre la Fed",
+			"ja": "津波襲来：FRBに逆らうな"
+		},
+		"summary": {
+			"zh": "美联储才刚刚开始。加息和缩表可能比市场预期的更具破坏性，而我对2022年最坏情况的设想是通缩性萧条。",
+			"en": "The Fed has barely begun. Rate hikes and balance-sheet runoff could be more destructive than the market expects, and my worst case for 2022 is a deflationary bust.",
+			"fr": "La Fed n’a fait que commencer. Les hausses de taux et la réduction du bilan pourraient être plus destructrices que le marché ne l’anticipe, et mon pire scénario pour 2022 est une crise déflationniste.",
+			"ja": "FRBはまだ始まったばかりだ。利上げとバランスシート縮小は市場の予想以上に破壊的になり得る。2022年の私の最悪シナリオはデフレ的な破綻だ。"
+		},
+		"tags": {
+			"zh": ["美联储", "美股", "加息", "量化紧缩"],
+			"en": ["Federal Reserve", "US equities", "Rate hikes", "Quantitative tightening"],
+			"fr": ["Réserve fédérale", "Actions américaines", "Hausses de taux", "Resserrement quantitatif"],
+			"ja": ["連邦準備制度", "米国株", "利上げ", "量的引き締め"]
+		},
+		"topics": ["investment"]
+	},
+	{
 		"slug": "the-keyword-is-wti",
 		"date": "2022-06-01",
-		"order": 3,
+		"order": 4,
 		"title": {
 			"zh": "关键词是 WTI",
 			"en": "The Keyword Is WTI",
@@ -74,7 +98,7 @@
 	{
 		"slug": "maybe-the-top-of-a-bmr",
 		"date": "2022-08-12",
-		"order": 4,
+		"order": 5,
 		"title": {
 			"zh": "也许，这只是熊市反弹的顶部",
 			"en": "Maybe the Top of a BMR",
@@ -96,9 +120,57 @@
 		"topics": ["investment"]
 	},
 	{
+		"slug": "no-capitulation-yet-hold-fire",
+		"date": "2022-09-24",
+		"order": 6,
+		"title": {
+			"zh": "尚未投降：先按兵不动",
+			"en": "Not Yet Capitulated: Holding Fire for Now",
+			"fr": "Pas encore capitulé : attendre sans bouger",
+			"ja": "まだ降伏せず：まず様子見"
+		},
+		"summary": {
+			"zh": "美元与利率仍在狂奔，但真正的投降式抛售尚未出现。美股目前的下跌更像折现率变化带来的正常调整，我在等待下一个恐慌时刻。",
+			"en": "The dollar and rates are still surging, but true capitulation selling has yet to appear. The current US stock decline looks more like a normal adjustment from discount-rate changes; I'm waiting for the next moment of panic.",
+			"fr": "Le dollar et les taux continuent de s'emballer, mais la capitulation n'a pas encore eu lieu. La baisse actuelle des actions américaines ressemble à un ajustement normal lié au taux d'actualisation ; j'attends le prochain moment de panique.",
+			"ja": "ドルと金利は依然として急騰しているが、本当の降伏売りはまだ現れていない。米国株の現在の下落は割引率の変化による正常な調整に見え、私は次のパニックの瞬間を待っている。"
+		},
+		"tags": {
+			"zh": ["美元", "美联储", "美股", "大宗商品"],
+			"en": ["US Dollar", "Federal Reserve", "US Stocks", "Commodities"],
+			"fr": ["Dollar", "Fed", "Actions américaines", "Matières premières"],
+			"ja": ["ドル", "FRB", "米国株", "コモディティ"]
+		},
+		"topics": ["investment"]
+	},
+	{
+		"slug": "market-is-still-in-lalaland",
+		"date": "2023-05-11",
+		"order": 7,
+		"title": {
+			"zh": "市场还在梦里",
+			"en": "The Market Is Still Dreaming",
+			"fr": "Le marché vit encore dans un rêve",
+			"ja": "市場はまだ夢の中にいる"
+		},
+		"summary": {
+			"zh": "联储的加息周期或许已经结束，QT 却在硅谷银行事件后继续。逆回购和比特币显示流动性依然充裕，而市场已经守住 2022 年 10 月的低点。",
+			"en": "The Fed's rate-hike cycle may be over, but QT continues after the Silicon Valley Bank episode. Reverse repos and Bitcoin show liquidity remains ample, while the market has held its October 2022 low.",
+			"fr": "Le cycle de hausse des taux de la Fed est peut-être terminé, mais le QT se poursuit après l'affaire Silicon Valley Bank. Reverse repos et bitcoin montrent une liquidité encore abondante ; le marché a tenu son point bas d'octobre 2022.",
+			"ja": "FRBの利上げサイクルはすでに終わったかもしれないが、QTはシリコンバレー銀行の事件後も続いている。逆レポとビットコインは流動性が依然として潤沢であることを示しており、市場は2022年10月の安値を守り抜いている。"
+		},
+		"tags": {
+			"zh": ["美联储", "量化紧缩", "美股", "比特币"],
+			"en": ["Federal Reserve", "Quantitative Tightening", "US Stocks", "Bitcoin"],
+			"fr": ["Réserve fédérale", "Resserrement quantitatif", "Actions américaines", "Bitcoin"],
+			"ja": ["FRB", "量的引き締め", "米国株", "ビットコイン"]
+		},
+		"topics": ["investment"]
+	},
+	{
 		"slug": "when-will-the-us-enter-a-recession",
 		"date": "2023-11-26",
-		"order": 5,
+		"order": 8,
 		"title": {
 			"zh": "美国何时陷入衰退？",
 			"en": "When Will the US Enter a Recession?",
@@ -123,7 +195,7 @@
 	{
 		"slug": "2023-market-review",
 		"date": "2023-12-31",
-		"order": 6,
+		"order": 9,
 		"title": {
 			"zh": "2023 年度市场总结",
 			"en": "2023 Market Review",
@@ -147,7 +219,7 @@
 	{
 		"slug": "this-is-not-2000",
 		"date": "2024-08-15",
-		"order": 7,
+		"order": 10,
 		"title": {
 			"zh": "这次不是 2000 年",
 			"en": "This Is Not 2000",
@@ -171,7 +243,7 @@
 	{
 		"slug": "us-etf-issuers",
 		"date": "2024-08-20",
-		"order": 8,
+		"order": 11,
 		"title": {
 			"zh": "美国大型 ETF 发行商研究",
 			"en": "The Giants of US ETF Issuers",
@@ -195,7 +267,7 @@
 	{
 		"slug": "2024-market-review",
 		"date": "2024-12-31",
-		"order": 9,
+		"order": 12,
 		"title": {
 			"zh": "2024 年度市场总结",
 			"en": "2024 Market Review",
@@ -219,7 +291,7 @@
 	{
 		"slug": "2022-bear-market-review",
 		"date": "2025-02-23",
-		"order": 10,
+		"order": 13,
 		"title": {
 			"zh": "2022 熊市复盘",
 			"en": "2022 Bear Market Review",
@@ -243,7 +315,7 @@
 	{
 		"slug": "after-the-capitulation",
 		"date": "2025-04-06",
-		"order": 11,
+		"order": 14,
 		"title": {
 			"zh": "史诗级抛售之后",
 			"en": "After the Capitulation",
@@ -267,7 +339,7 @@
 	{
 		"slug": "two-investment-principles",
 		"date": "2026-01-08",
-		"order": 12,
+		"order": 15,
 		"title": {
 			"zh": "我的两大基准投资理念",
 			"en": "My Two Baseline Investment Principles",
@@ -291,7 +363,7 @@
 	{
 		"slug": "the-great-ai-stock-massacre",
 		"date": "2026-11-07",
-		"order": 13,
+		"order": 16,
 		"title": {
 			"zh": "AI 股大屠杀：2026 年 11 月 5 日",
 			"en": "November 5, 2026 — The Great AI Stock Massacre",
@@ -315,7 +387,7 @@
 	{
 		"slug": "either-everyone-is-wrong",
 		"date": "2026-11-11",
-		"order": 14,
+		"order": 17,
 		"title": {
 			"zh": "要么全错了，要么这是 AI 牛市最大的买点",
 			"en": "Either Everyone Is Wrong, or This Is the Buy",
@@ -339,7 +411,7 @@
 	{
 		"slug": "the-ai-bear-case",
 		"date": "2026-11-21",
-		"order": 15,
+		"order": 18,
 		"title": {
 			"zh": "AI 的看空理由",
 			"en": "The AI Bear Case",
@@ -363,7 +435,7 @@
 	{
 		"slug": "tenfold-maybe-twenty",
 		"date": "2026-11-22",
-		"order": 16,
+		"order": 19,
 		"title": {
 			"zh": "10 倍，或者 20 倍",
 			"en": "Tenfold, Maybe Twenty",
@@ -387,7 +459,7 @@
 	{
 		"slug": "ai-milestones-2026",
 		"date": "2026-12-27",
-		"order": 17,
+		"order": 20,
 		"title": {
 			"zh": "2026 年值得纪念的 AI 里程碑",
 			"en": "AI Milestones Worth Remembering From 2026",
@@ -411,7 +483,7 @@
 	{
 		"slug": "nasdaq-2026-recap",
 		"date": "2026-12-31",
-		"order": 18,
+		"order": 21,
 		"title": {
 			"zh": "纳斯达克 2026 Recap",
 			"en": "Nasdaq 2026 Recap",

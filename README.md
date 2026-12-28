@@ -15,7 +15,7 @@ npm run deploy
 
 English is the default at `/`, with articles at `/essays/:slug`. Chinese, French and Japanese live at `/zh`, `/fr` and `/ja` (articles at `/zh/essays/:slug`, `/fr/essays/:slug`, `/ja/essays/:slug`). Old `/en` links remain readable as aliases, but canonical English URLs have no prefix. The archive query string works in every locale, for example `/fr?year=2024`; the language switch is ordered **EN / 中文 / FR / 日本語**. Sorting is chronological ascending by default; add `?sort=desc` for newest first.
 
-The archive renders at most **10 posts initially**. When the reader reaches the bottom, the next 10 are added (then another 10, and so on); a status line reports `Showing 10 of 18` and `All 18 posts shown`. Short result sets render at once with no status line.
+The archive renders at most **10 posts initially**. When the reader reaches the bottom, the next 10 are added (then another 10, and so on); a status line reports `Showing 10 of 21` and `All 21 posts shown`. Short result sets render at once with no status line.
 
 ## Agent-friendly access
 

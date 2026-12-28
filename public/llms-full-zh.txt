@@ -131,6 +131,40 @@ A 股现在那些所谓“白马股”的估值仍然很高，下跌很正常。
 
 ---
 
+# 海啸将至：不要与美联储作对
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/zh/essays/tsunami-incoming-dont-fight-the-fed
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/zh/essays/tsunami-incoming-dont-fight-the-fed.md
+- Published: 2022-03-20
+- Topics: investment
+- Summary: 美联储才刚刚开始。加息和缩表可能比市场预期的更具破坏性，而我对2022年最坏情况的设想是通缩性萧条。
+
+3月FOMC会议将联邦基金目标利率上调至0.25–0.50%。CME FedWatch目前暗示，到6月会议时利率将达到1.00–1.25%，到12月将达到2.00–2.25%。美联储还可能在5月FOMC会议上开始缩表。
+
+“加息 + 流动性抽离”
+
+如果这一切都发生，海啸就已经开始了。我不认为美联储有胆量将利率提高到2%以上，但即使利率高于1.5%也具有破坏性。在这种压力下持有任何股票似乎都是愚蠢的。
+
+我对2022年最坏情况的设想是通缩性萧条。
+
+## 本轮周期的目标
+
+下表将上一轮紧缩周期的极值与2022年3月18日的水平以及我对本轮周期的目标进行了比较。
+
+| | 2018年周期极值 | 2022年3月18日 | 我的目标 |
+| :--- | ---: | ---: | ---: |
+| 联邦基金利率 | 2.25–2.50%（2018年12月19日–2019年7月31日） | 0.25–0.50% | — |
+| 美国2年期收益率 | 2.977%（2018年11月8日） | 1.9423% | — |
+| 美国5年期收益率 | 1.17%（2018年11月8日） | −1.34% | — |
+| 美国10年期收益率 | 3.261%（2018年10月9日） | 2.153% | — |
+| 中国10年期减美国10年期利差 | 21.2 bp（2018年11月9日） | 63.7 bp | — |
+| 美联储资产负债表 | −$0.675T（2017年10月1日–2019年7月31日；QT） | $8.954T | — |
+| 沪深300 | 2935.83（2019年1月4日） | 4265.90 | <3000 |
+| 贵州茅台市盈率 | 20.68x（2018年10月30日） | 42.79x | 1707.79 × (20.68 / 42.79) = 825.36 |
+| CNT | 1184.91（2018年10月19日） | 2713.79 | — |
+
+---
+
 # 关键词是 WTI
 
 - Canonical page: https://kertin-blog.kkertin1214.workers.dev/zh/essays/the-keyword-is-wti
@@ -214,6 +248,108 @@ According to new BOE projections, CPI inflation is expected to rise to 13.3% in 
 ## 个人想法
 
 让子弹飞一会儿。距离宏观流动性最紧缩的时间仍然还有一段距离，我认为最近数月 A 股和美股的上涨都是熊市反弹。
+
+---
+
+# 尚未投降：先按兵不动
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/zh/essays/no-capitulation-yet-hold-fire
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/zh/essays/no-capitulation-yet-hold-fire.md
+- Published: 2022-09-24
+- Topics: investment
+- Summary: 美元与利率仍在狂奔，但真正的投降式抛售尚未出现。美股目前的下跌更像折现率变化带来的正常调整，我在等待下一个恐慌时刻。
+
+10 年期美国国债收益率一度突破 3.8%，美元指数 DXY 突破 113。
+
+## 外汇
+
+本轮是金融危机以来最大的一轮美元紧缩周期，它已经击穿了主要货币：
+
+- 日元跌至 145，日本政府和日本央行被迫入场干预；
+- 英镑跌至 1.1，英国遭遇股、债、汇三杀；
+- 欧元跌破平价；
+- 卢比、人民币和韩元也大幅贬值。
+
+## 大宗商品
+
+美国原油跌破 80 美元；黄金创下两年多新低。
+
+## 股票
+
+标普 500 和纳斯达克 100 已接近 6 月低点，道指则已经跌破 6 月底。但最坚挺的股票依然没有崩盘：美股的苹果、特斯拉，以及 A 股的茅台、比亚迪仍然高悬在上；比特币仍在 19,000 美元附近徘徊。
+
+到目前为止，我认为美股这轮下跌只是利率环境变化带来的正常调整；我一直在等的恐慌性抛售还没有出现。2020 年是人类历史上规模最大的一次流动性注入，而到目前为止的紧缩仍不足以把水抽干。
+
+## Fed watch
+
+![CME FedWatch: implied Fed meeting probabilities](/charts/fed-probabilities-2022-09-24.png "CME FedWatch probabilities · September 2022")
+
+市场仍在定价 11 月加息 75 个基点、12 月再加 50 个基点，以及 2023 年 2 月最后加息 25 个基点，将政策利率推到 4.5%–4.75%。
+
+今年 3 月时，市场还预期联储会在年底把利率加到 2%–2.25%。现在回头看，只能说预期变化太快了。眼下的定价近乎疯狂；按我的看法，联储甚至有可能在今年 12 月或明年 1 月就被迫紧急降息。
+
+## 我没有预料到的
+
+- 联储的紧缩程度；
+- 市场的坚挺程度。
+
+接下来，空头回补或被动基金买入可能再次带来一轮熊市反弹（BMR），但大趋势仍然向下。
+
+极端情况下的几个目标位：
+
+- NDX 7,500
+- SPX 2,800
+- GBP/USD 0.9
+- EUR/USD 0.8
+- USD/JPY 160
+- USD/CNY 7.6
+
+---
+
+# 市场还在梦里
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/zh/essays/market-is-still-in-lalaland
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/zh/essays/market-is-still-in-lalaland.md
+- Published: 2023-05-11
+- Topics: investment
+- Summary: 联储的加息周期或许已经结束，QT 却在硅谷银行事件后继续。逆回购和比特币显示流动性依然充裕，而市场已经守住 2022 年 10 月的低点。
+
+2023 年 5 月，市场看起来仍活在梦里。
+
+## 影响市场的几个因素
+
+**联储。** 这一轮加息周期预计已经结束，终点利率为 5.08%：
+
+![CME FedWatch: implied Fed meeting probabilities](/charts/fed-funds-rate-2023-05-11.png "CME FedWatch probabilities · May 2023")
+
+联储的 QT 在硅谷银行事件之后仍在继续：
+
+![Federal Reserve total assets, 2007–2023](/charts/fed-balance-sheet-2023-05-11.png "Federal Reserve total assets · 2007–2023")
+
+**美元。** 美元指数在 2022 年 11 月见顶，如今已跌至 101 附近。
+
+**美债。** 10 年期美债收益率仍在 3.5% 附近；10 年期与 3 个月期美债收益率的倒挂深度已达到 181 个基点。
+
+## 多余流动性的体现
+
+国债逆回购规模仍在 2 万亿美元以上：
+
+![Overnight reverse repos at the New York Fed](/charts/reverse-repo-2023-05-11.png "Overnight reverse repo balances · billions of US dollars")
+
+比特币仍然接近 3 万美元：
+
+![Bitcoin in US dollars on Coinbase](/charts/bitcoin-2023-05-11.png "Bitcoin / USD · Coinbase")
+
+## 市场
+
+美股在 2022 年 10 月 13 日触及 3500 点之后，就建立起了一条支撑：
+
+![S&P 500 index](/charts/spx-2023-05-11.png "S&P 500 · 2018–2023")
+
+## 没有预想到的点
+
+- 联储真的把利率加到了 5% 以上；
+- 市场竟然暂时扛住了如此巨大的利率变化，尤其是欧洲市场还创下了历史新高。
 
 ---
 

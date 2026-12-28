@@ -13,13 +13,15 @@ describe("Kertin's blog pages", () => {
 		const html = renderToStaticMarkup(<HomePage locale="zh" year={2022} />);
 		expect(html).toContain('<h1 class="sr-only">文章</h1>');
 		expect(html).not.toContain('archive-header');
-		expect(html).not.toContain('18 篇');
-		expect(html).toContain('4 篇');
+		expect(html).not.toContain('21 篇');
+		expect(html).toContain('6 篇');
 		expect(html).toContain('aria-current="page"');
 		expect(html).toContain('山雨欲来风满楼');
 		expect(html).toContain('Fed Put 与“金委会看跌期权”保护');
 		expect(html).toContain('关键词是 WTI');
 		expect(html).toContain('也许，这只是熊市反弹的顶部');
+		expect(html).toContain('海啸将至：不要与美联储作对');
+		expect(html).toContain('尚未投降：先按兵不动');
 		expect(html).toContain('/essays/before-the-storm');
 		expect(html).not.toContain('把判断');
 		expect(html).not.toContain('投资观点');
@@ -28,7 +30,7 @@ describe("Kertin's blog pages", () => {
 	it('renders the English archive and routes to every year', () => {
 		const html = renderToStaticMarkup(<HomePage locale="en" year={2022} />);
 		expect(html).toContain('<h1 class="sr-only">Writing</h1>');
-		expect(html).not.toContain('18 posts');
+		expect(html).not.toContain('21 posts');
 		expect(html).toContain('The Keyword Is WTI');
 		expect(html).toContain('href="/?year=2022"');
 		expect(html).toContain('href="/essays/before-the-storm"');
@@ -37,7 +39,7 @@ describe("Kertin's blog pages", () => {
 	it('renders the French and Japanese archive chrome', () => {
 		const french = renderToStaticMarkup(<HomePage locale="fr" year={2022} />);
 		expect(french).toContain('<h1 class="sr-only">Articles</h1>');
-		expect(french).toContain('4 articles');
+		expect(french).toContain('6 articles');
 		expect(french).toContain('Année');
 		expect(french).toContain('Thèmes');
 		expect(french).toContain('Plus anciens d’abord');
@@ -46,7 +48,7 @@ describe("Kertin's blog pages", () => {
 
 		const japanese = renderToStaticMarkup(<HomePage locale="ja" year={2022} />);
 		expect(japanese).toContain('<h1 class="sr-only">記事</h1>');
-		expect(japanese).toContain('4 記事');
+		expect(japanese).toContain('6 記事');
 		expect(japanese).toContain('年');
 		expect(japanese).toContain('タグ');
 		expect(japanese).toContain('古い順');
@@ -100,9 +102,10 @@ describe("Kertin's blog pages", () => {
 
 		const investment = renderToStaticMarkup(<HomePage locale="zh" year={null} tag="investment" />);
 		expect(investment).toContain('<h2 id="year-heading">投资</h2>');
-		expect(investment).toContain('17 篇');
-		expect(investment).toContain('已显示 10 / 17 篇');
-		expect(investment).toContain('美国大型 ETF 发行商研究');
+		expect(investment).toContain('20 篇');
+		expect(investment).toContain('已显示 10 / 20 篇');
+		expect(investment).toContain('这次不是 2000 年');
+		expect(investment).not.toContain('美国大型 ETF 发行商研究');
 		expect(investment).not.toContain('AI 的看空理由');
 
 		const combined = renderToStaticMarkup(<HomePage locale="en" year={2024} tag="ai" />);
@@ -135,7 +138,7 @@ describe("Kertin's blog pages", () => {
 	it('shows one complete date with the year on each card instead of a large day number', () => {
 		const allYears = renderToStaticMarkup(<HomePage locale="en" year={null} />);
 		expect(allYears).toContain('<time class="post-date" dateTime="2022-01-25">Jan 25 2022</time>');
-		expect(allYears).toContain('<time class="post-date" dateTime="2025-02-23">Feb 23 2025</time>');
+		expect(allYears).toContain('<time class="post-date" dateTime="2022-09-24">Sep 24 2022</time>');
 		expect(allYears).not.toContain('class="post-month"');
 		expect(allYears).not.toContain('class="post-day"');
 		expect(allYears).not.toContain('class="post-year"');
@@ -151,9 +154,11 @@ describe("Kertin's blog pages", () => {
 	it('renders at most the first ten posts until the reader scrolls to the bottom', () => {
 		const allYears = renderToStaticMarkup(<HomePage locale="en" year={null} />);
 		expect(allYears.match(/class="post-card"/g)).toHaveLength(10);
-		expect(allYears).toContain('Showing 10 of 18');
+		expect(allYears).toContain('Showing 10 of 21');
 		expect(allYears).toContain('Before the Storm');
-		expect(allYears).toContain('2022 Bear Market Review');
+		expect(allYears).toContain('Tsunami Incoming: Don’t Fight the Fed');
+		expect(allYears).toContain('The Market Is Still Dreaming');
+		expect(allYears).not.toContain('2022 Bear Market Review');
 		expect(allYears).not.toContain('After the Capitulation');
 		expect(allYears).not.toContain('Nasdaq 2026 Recap');
 		expect(allYears).toContain('class="load-status" role="status" aria-live="polite"');
