@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type KeyboardEvent } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { ArrowLeft, ArrowRight, ArrowUpRight } from 'lucide-react';
 import { latestCharts } from '../content/charts';
 import { formatListDate } from '../lib/format';
@@ -66,16 +66,20 @@ export default function ChartsPage({ locale }: { locale: Locale }) {
 		});
 	};
 
-	const onRailKeyDown = (event: KeyboardEvent<HTMLOListElement>) => {
-		if (event.target !== event.currentTarget) return;
-		if (event.key === 'ArrowLeft') {
+	useEffect(() => {
+		if (total <= 1) return;
+		const onPageKeyDown = (event: KeyboardEvent) => {
+			if (event.defaultPrevented || event.isComposing || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+			const target = event.target;
+			if (target instanceof HTMLElement && (target.isContentEditable || ['INPUT', 'TEXTAREA', 'SELECT'].includes(target.tagName))) return;
+			if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
 			event.preventDefault();
-			goToChart(Math.max(0, activeIndex - 1));
-		} else if (event.key === 'ArrowRight') {
-			event.preventDefault();
-			goToChart(Math.min(total - 1, activeIndex + 1));
-		}
-	};
+			const next = event.key === 'ArrowLeft' ? Math.max(0, activeIndex - 1) : Math.min(total - 1, activeIndex + 1);
+			if (next !== activeIndex) goToChart(next);
+		};
+		window.addEventListener('keydown', onPageKeyDown);
+		return () => window.removeEventListener('keydown', onPageKeyDown);
+	}, [activeIndex, total]);
 
 	return (
 		<main id="main" className="charts-page" aria-labelledby="charts-title">
@@ -90,8 +94,6 @@ export default function ChartsPage({ locale }: { locale: Locale }) {
 							id="chart-rail"
 							ref={railRef}
 							className="chart-list"
-							tabIndex={0}
-							onKeyDown={onRailKeyDown}
 						>
 							{latestCharts.map((chart, index) => {
 								const title = chart.title[locale];
