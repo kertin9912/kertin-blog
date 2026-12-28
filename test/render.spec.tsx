@@ -14,7 +14,7 @@ describe("Kertin's blog pages", () => {
 		const html = renderToStaticMarkup(<HomePage locale="zh" year={2022} />);
 		expect(html).toContain('<h1 class="sr-only">文章</h1>');
 		expect(html).not.toContain('archive-header');
-		expect(html).not.toContain('21 篇');
+		expect(html).not.toContain('28 篇');
 		expect(html).toContain('6 篇');
 		expect(html).toContain('aria-current="page"');
 		expect(html).toContain('山雨欲来风满楼');
@@ -31,7 +31,7 @@ describe("Kertin's blog pages", () => {
 	it('renders the English archive and routes to every year', () => {
 		const html = renderToStaticMarkup(<HomePage locale="en" year={2022} />);
 		expect(html).toContain('<h1 class="sr-only">Writing</h1>');
-		expect(html).not.toContain('21 posts');
+		expect(html).not.toContain('28 posts');
 		expect(html).toContain('The Keyword Is WTI');
 		expect(html).toContain('href="/?year=2022"');
 		expect(html).toContain('href="/essays/before-the-storm"');
@@ -43,7 +43,7 @@ describe("Kertin's blog pages", () => {
 		expect(french).toContain('6 articles');
 		expect(french).toContain('Année');
 		expect(french).toContain('Thèmes');
-		expect(french).toContain('Plus anciens d’abord');
+		expect(french).toContain('Plus récents d’abord');
 		expect(french).toContain('/fr/essays/before-the-storm');
 		expect(french).toContain('<time class="post-date" dateTime="2022-01-25">25 janv. 2022</time>');
 
@@ -52,7 +52,7 @@ describe("Kertin's blog pages", () => {
 		expect(japanese).toContain('6 記事');
 		expect(japanese).toContain('年');
 		expect(japanese).toContain('タグ');
-		expect(japanese).toContain('古い順');
+		expect(japanese).toContain('新しい順');
 		expect(japanese).toContain('/ja/essays/before-the-storm');
 		expect(japanese).toContain('<time class="post-date" dateTime="2022-01-25">2022年1月25日</time>');
 	});
@@ -80,16 +80,20 @@ describe("Kertin's blog pages", () => {
 		expect(html).toContain('史诗级抛售之后');
 	});
 
-	it('renders the seven 2026 posts as the newest year', () => {
+	it('renders the newest year with 14 posts and newest-first order', () => {
 		const html = renderToStaticMarkup(<HomePage locale="en" year={2026} />);
 		expect(html).toContain('<h2 id="year-heading">2026</h2>');
-		expect(html).toContain('7 posts');
-		expect(html).toContain('My Two Baseline Investment Principles');
+		expect(html).toContain('14 posts');
+		expect(html).toContain('Showing 10 of 14');
 		expect(html).toContain('November 5, 2026 — The Great AI Stock Massacre');
 		expect(html).toContain('The AI Bear Case');
 		expect(html).toContain('Tenfold, Maybe Twenty');
 		expect(html).toContain('AI Milestones Worth Remembering From 2026');
 		expect(html).toContain('Nasdaq 2026 Recap');
+		expect(html).toContain('MSFT FY26 Q4: Azure Accelerates to 43%, AI Investment Continues to Pay Off');
+		expect(html).toContain('NVDA Q2 Earnings Analysis: Quarterly Revenue Nears $100 Billion');
+		expect(html).not.toContain('My Two Baseline Investment Principles');
+		expect(html).not.toContain('TSM Q2: Earnings, Guidance, and CAPEX All Revised Upward');
 	});
 
 	it('filters by tag across every year and keeps the year filter combinable', () => {
@@ -103,11 +107,11 @@ describe("Kertin's blog pages", () => {
 
 		const investment = renderToStaticMarkup(<HomePage locale="zh" year={null} tag="investment" />);
 		expect(investment).toContain('<h2 id="year-heading">投资</h2>');
-		expect(investment).toContain('20 篇');
-		expect(investment).toContain('已显示 10 / 20 篇');
-		expect(investment).toContain('这次不是 2000 年');
+		expect(investment).toContain('27 篇');
+		expect(investment).toContain('已显示 10 / 27 篇');
+		expect(investment).toContain('NVDA Q2财报解析：单季营收逼近千亿美元');
 		expect(investment).not.toContain('美国大型 ETF 发行商研究');
-		expect(investment).not.toContain('AI 的看空理由');
+		expect(investment).toContain('AI 的看空理由');
 
 		const combined = renderToStaticMarkup(<HomePage locale="en" year={2024} tag="ai" />);
 		expect(combined).toContain('Nothing here yet.');
@@ -116,13 +120,14 @@ describe("Kertin's blog pages", () => {
 	it('toggles chronological order while preserving the current filters', () => {
 		const ascending = renderToStaticMarkup(<HomePage locale="en" year={2026} tag="investment" sort="asc" />);
 		expect(ascending).toContain('Sort: Oldest first');
-		expect(ascending).toContain('year=2026&amp;tag=investment&amp;sort=desc');
-		expect(ascending.indexOf('My Two Baseline Investment Principles')).toBeLessThan(ascending.indexOf('Nasdaq 2026 Recap'));
+		expect(ascending).toContain('href="/?year=2026&amp;tag=investment"');
+		expect(ascending.indexOf('TSM Q2: Earnings, Guidance, and CAPEX All Revised Upward')).toBeLessThan(ascending.indexOf('NVDA Q2 Earnings Analysis: Quarterly Revenue Nears $100 Billion'));
 
 		const descending = renderToStaticMarkup(<HomePage locale="en" year={2026} tag="investment" sort="desc" />);
 		expect(descending).toContain('Sort: Newest first');
-		expect(descending.indexOf('Nasdaq 2026 Recap')).toBeLessThan(descending.indexOf('My Two Baseline Investment Principles'));
-		expect(descending).not.toContain('sort=asc');
+		expect(descending.indexOf('Nasdaq 2026 Recap')).toBeLessThan(descending.indexOf('NVDA Q2 Earnings Analysis: Quarterly Revenue Nears $100 Billion'));
+		expect(descending).toContain('href="/?year=2026&amp;tag=investment&amp;sort=asc"');
+		expect(descending).not.toContain('TSM Q2: Earnings, Guidance, and CAPEX All Revised Upward');
 	});
 
 	it('shows all four languages in the agreed switch order', () => {
@@ -137,7 +142,7 @@ describe("Kertin's blog pages", () => {
 	});
 
 	it('shows one complete date with the year on each card instead of a large day number', () => {
-		const allYears = renderToStaticMarkup(<HomePage locale="en" year={null} />);
+		const allYears = renderToStaticMarkup(<HomePage locale="en" year={null} sort="asc" />);
 		expect(allYears).toContain('<time class="post-date" dateTime="2022-01-25">Jan 25 2022</time>');
 		expect(allYears).toContain('<time class="post-date" dateTime="2022-09-24">Sep 24 2022</time>');
 		expect(allYears).not.toContain('class="post-month"');
@@ -155,22 +160,22 @@ describe("Kertin's blog pages", () => {
 	it('renders at most the first ten posts until the reader scrolls to the bottom', () => {
 		const allYears = renderToStaticMarkup(<HomePage locale="en" year={null} />);
 		expect(allYears.match(/class="post-card"/g)).toHaveLength(10);
-		expect(allYears).toContain('Showing 10 of 21');
-		expect(allYears).toContain('Before the Storm');
-		expect(allYears).toContain('Tsunami Incoming: Don’t Fight the Fed');
-		expect(allYears).toContain('The Market Is Still Dreaming');
-		expect(allYears).not.toContain('2022 Bear Market Review');
+		expect(allYears).toContain('Showing 10 of 28');
+		expect(allYears).toContain('Nasdaq 2026 Recap');
+		expect(allYears).toContain('MSFT FY26 Q4: Azure Accelerates to 43%, AI Investment Continues to Pay Off');
+		expect(allYears).toContain('AMZN 26Q2: AWS Accelerates to 37%, AI CAPEX Raised to $220B');
+		expect(allYears).not.toContain('Before the Storm');
 		expect(allYears).not.toContain('After the Capitulation');
-		expect(allYears).not.toContain('Nasdaq 2026 Recap');
+		expect(allYears).not.toContain('TSM Q2: Earnings, Guidance, and CAPEX All Revised Upward');
 		expect(allYears).toContain('class="load-status" role="status" aria-live="polite"');
 
-		const newest = renderToStaticMarkup(<HomePage locale="en" year={null} sort="desc" />);
-		expect(newest.match(/class="post-card"/g)).toHaveLength(10);
-		expect(newest).toContain('Nasdaq 2026 Recap');
-		expect(newest).not.toContain('Before the Storm');
+		const oldest = renderToStaticMarkup(<HomePage locale="en" year={null} sort="asc" />);
+		expect(oldest.match(/class="post-card"/g)).toHaveLength(10);
+		expect(oldest).toContain('Before the Storm');
+		expect(oldest).not.toContain('Nasdaq 2026 Recap');
 
-		const shortList = renderToStaticMarkup(<HomePage locale="en" year={2026} />);
-		expect(shortList.match(/class="post-card"/g)).toHaveLength(7);
+		const shortList = renderToStaticMarkup(<HomePage locale="en" year={2024} />);
+		expect(shortList.match(/class="post-card"/g)).toHaveLength(3);
 		expect(shortList).not.toContain('class="load-status"');
 	});
 

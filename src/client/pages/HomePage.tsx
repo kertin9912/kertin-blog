@@ -8,7 +8,7 @@ import { getCopy } from '../lib/i18n';
 import type { Locale } from '../lib/locale';
 import { routePath } from '../lib/routes';
 
-export default function HomePage({ locale, year, tag = null, sort = 'asc', allEssays = essays }: { locale: Locale; year: number | null; tag?: EssayTopic | null; sort?: SortOrder; allEssays?: Essay[] }) {
+export default function HomePage({ locale, year, tag = null, sort = 'desc', allEssays = essays }: { locale: Locale; year: number | null; tag?: EssayTopic | null; sort?: SortOrder; allEssays?: Essay[] }) {
 	const c = getCopy(locale);
 	const posts = archivePosts(year, tag, sort, allEssays);
 	const [visibleCount, setVisibleCount] = useState(ARCHIVE_PAGE_SIZE);

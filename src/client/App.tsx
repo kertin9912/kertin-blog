@@ -102,7 +102,7 @@ export default function App() {
 	const staticEssay = route.page === 'essay' && route.slug ? findEssay(route.slug) : undefined;
 	const pendingEssay = route.page === 'essay' && Boolean(route.slug) && !essay && !syncedLoaded;
 	const search = route.page === 'home' ? window.location.search : '';
-	const archive = route.page === 'home' ? resolveArchiveState(search, new Date().getFullYear(), allEssays) : { year: null, tag: null, sort: 'asc' as const };
+	const archive = route.page === 'home' ? resolveArchiveState(search, new Date().getFullYear(), allEssays) : { year: null, tag: null, sort: 'desc' as const };
 
 	useEffect(() => {
 		document.documentElement.lang = c.htmlLang;

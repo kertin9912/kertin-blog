@@ -13,11 +13,11 @@ npm run check
 npm run deploy
 ```
 
-English is the default at `/`, with articles at `/essays/:slug`. Chinese, French and Japanese live at `/zh`, `/fr` and `/ja` (articles at `/zh/essays/:slug`, `/fr/essays/:slug`, `/ja/essays/:slug`). Old `/en` links remain readable as aliases, but canonical English URLs have no prefix. The archive query string works in every locale, for example `/fr?year=2024`; the language switch is ordered **EN / 中文 / FR / 日本語**. Sorting is chronological ascending by default; add `?sort=desc` for newest first.
+English is the default at `/`, with articles at `/essays/:slug`. Chinese, French and Japanese live at `/zh`, `/fr` and `/ja` (articles at `/zh/essays/:slug`, `/fr/essays/:slug`, `/ja/essays/:slug`). Old `/en` links remain readable as aliases, but canonical English URLs have no prefix. The archive query string works in every locale, for example `/fr?year=2024`; the language switch is ordered **EN / 中文 / FR / 日本語**. With no query, the homepage opens on **Year 2026** with **Sort: Newest first**; add `?sort=asc` for oldest first.
 
 The header also links to a **Charts** section at `/charts` (localized `/zh/charts`, `/fr/charts`, `/ja/charts`). It reads `src/client/content/charts.ts` and renders only the latest chart date — currently five charts dated `2026-12-28` — as a single-column gallery of large images with localized titles, descriptions and alt text. Each image opens at full size. Older chart images stay in articles and are not shown in this section. The page has its own title/description/canonical metadata and is included in the sitemap and agent index.
 
-The archive renders at most **10 posts initially**. When the reader reaches the bottom, the next 10 are added (then another 10, and so on); a status line reports `Showing 10 of 21` and `All 21 posts shown`. Short result sets render at once with no status line.
+The archive renders at most **10 posts initially**. When the reader reaches the bottom, the next 10 are added (then another 10, and so on); a status line reports `Showing 10 of 28` and `All 28 posts shown`. Short result sets render at once with no status line.
 
 ## Agent-friendly access
 

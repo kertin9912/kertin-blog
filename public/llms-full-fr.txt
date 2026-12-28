@@ -587,6 +587,914 @@ Les grandes entreprises s’efforcent d’innover, d’accroître leurs bénéfi
 
 ---
 
+# TSM T2 : résultats, prévisions et CAPEX revus à la hausse
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/fr/essays/tsm-q2-results-guidance-and-capex
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/fr/essays/tsm-q2-results-guidance-and-capex.md
+- Published: 2026-07-16
+- Topics: investment
+- Summary: TSMC dépasse les attentes au T2 et relève ses prévisions. Les commandes IA restent solides, mais le démarrage du 2 nm et un CAPEX élevé pèseront sur les marges.
+
+## Résultats du T2
+
+**Chiffre d'affaires : 40,2 milliards de dollars, contre environ 39,9 milliards attendus par le marché**
+
+**BPA ADR : 4,31 dollars, contre environ 3,83 dollars attendus par le marché**
+
+**Marge brute : 67,7 %, contre 67,1 % attendus par le marché**
+
+**Marge opérationnelle : 60,3 %, contre 58,6 % attendus par le marché**
+
+**Résultat net : 706,6 milliards de dollars taïwanais, en hausse de 77,4 % sur un an, contre environ 632,6 milliards attendus par le marché**
+
+Les procédés avancés de 7 nm et moins représentent 77 % du chiffre d'affaires wafers
+
+Le HPC représente 66 % du chiffre d'affaires total, en hausse de 20 % en glissement trimestriel
+
+À noter : le résultat net inclut un gain exceptionnel de 63,2 milliards de dollars taïwanais lié à la cession de la participation dans Vanguard ; l'activité principale reste au-dessus des attentes, mais l'ampleur réelle est moins spectaculaire que les 77 %.
+
+## Prévisions du T3
+
+Chiffre d'affaires : 44,6 à 45,8 milliards de dollars, médiane à 45,2 milliards ; le marché attendait environ 42,8 à 43,1 milliards
+
+La médiane correspond à une croissance de 37 % sur un an et de 12 % en glissement trimestriel
+
+Marge brute : 65 % à 67 %, médiane à 66 %
+
+Marge opérationnelle : 56 % à 58 %, médiane à 57 %
+
+La médiane de la marge brute du T3 recule de 1,7 point en glissement trimestriel, principalement parce que la montée en cadence à grande échelle du 2 nm diluera la marge brute d'environ 3 à 4 points.
+
+## Perspectives annuelles
+
+La croissance du chiffre d'affaires en dollars pour 2026 est relevée à un peu plus de 40 %, contre plus de 30 % auparavant
+
+Le CAPEX passe de 52 à 56 milliards de dollars à 60 à 64 milliards de dollars
+
+Dont 70 % à 80 % consacrés aux procédés avancés
+
+Le CAPEX des trois prochaines années sera « nettement plus élevé » que celui des trois dernières années
+
+La direction estime que la demande de procédés avancés pourrait rester forte jusqu'en 2029-2030
+
+## Point de vue
+
+Il s'agit clairement d'un rapport de « **résultats supérieurs aux attentes + prévisions relevées** ».
+
+Les commandes IA que voit TSMC restent très solides, sans point d'inflexion de la demande pour l'instant.
+
+Remarque : la montée en cadence du 2 nm pèse actuellement sur la marge brute à court terme, et un CAPEX de 60 à 64 milliards de dollars pèsera également sur le flux de trésorerie disponible.
+
+---
+
+# Google 26T2 : recherche solide, explosion du cloud, CAPEX relevé à nouveau
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/fr/essays/google-26q2-search-cloud-and-capex
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/fr/essays/google-26q2-search-cloud-and-capex.md
+- Published: 2026-07-23
+- Topics: investment
+- Summary: Google dépasse les attentes au T2 : le Cloud accélère à 82 %, Gemini atteint 950 M d'utilisateurs mensuels. Mais les capex atteignent un record et le flux de trésorerie devient négatif.
+
+## Résultats
+
+Chiffre d'affaires de 119,8 Md$ contre 117,1 Md$ attendus, en hausse de 24 % sur un an
+
+Résultat opérationnel de 40,8 Md$, en hausse de 30 %
+
+Marge opérationnelle de 34,0 % contre 32,4 % l'an dernier à la même période
+
+Résultat net de 112,1 Md$, BPA de 9,11 $
+
+Attention : le résultat net inclut environ 98 Md$ de plus-values d'investissement, principalement liées à la valorisation de la participation dans SpaceX après son introduction en bourse ; il ne faut donc pas comparer directement le BPA de 9,11 $ au BPA récurrent attendu par le marché. Ce qui mérite vraiment l'attention, c'est la croissance de 30 % du résultat opérationnel.
+
+## Composition de l'activité
+
+Chiffre d'affaires de Google Services : 94,5 Md$, en hausse de 15 % sur un an
+
+Chiffre d'affaires de Search : 63,3 Md$, en hausse de 17 % sur un an
+
+Chiffre d'affaires publicitaire de YouTube : 11,1 Md$, en hausse de 13 % sur un an
+
+Chiffre d'affaires de Google Cloud : 24,8 Md$, en hausse de 82 % sur un an
+
+Résultat opérationnel de Cloud : 8,8 Md$, marge de 35,6 % contre 20,7 % l'an dernier à la même période
+
+Carnet de commandes de Cloud : 514 Md$, en hausse d'environ 52 Md$ en glissement trimestriel
+
+Le point le plus fort de ce rapport n'est pas la recherche, mais le Cloud : la croissance du chiffre d'affaires accélère de 63 % au trimestre précédent à 82 %, tout en affichant une forte hausse de la marge, ce qui montre que la demande de puissance de calcul pour l'IA est non seulement réelle, mais qu'elle s'est déjà convertie en profits de qualité.
+
+## Avancées en IA
+
+L'application Gemini atteint 950 millions d'utilisateurs actifs mensuels
+
+AI Mode dépasse le milliard d'utilisateurs actifs mensuels
+
+Plus de 9 millions de développeurs utilisent les modèles Gemini chaque mois
+
+Le chiffre d'affaires de la recherche continue de croître de 17 %, ce qui réfute largement la thèse baissière de court terme selon laquelle « l'IA générative est en train de détruire rapidement le modèle économique de la recherche Google ». Aujourd'hui, l'IA semble plutôt élargir l'usage de la recherche et la monétisation publicitaire, plutôt que de remplacer la recherche.
+
+## CAPEX
+
+CapEx du T2 : 44,9 Md$, soit le double sur un an
+
+Flux de trésorerie opérationnel : 39,1 Md$
+
+Flux de trésorerie disponible : environ -5,9 Md$
+
+Prévisions de CapEx pour 2026 relevées de 180-190 Md$ à 195-205 Md$
+
+La direction s'attend à ce que le CapEx continue de « croître significativement » en 2027
+
+C'est clairement favorable pour NVDA, AVGO, AMD, MU ainsi que pour la chaîne d'approvisionnement des serveurs, de la communication optique et de l'électricité pour les centres de données ; mais c'est plutôt neutre pour la valorisation de Google elle-même, car les pressions liées à l'amortissement, au flux de trésorerie et au rendement du capital continueront d'augmenter.
+
+## Point de vue
+
+C'est un rapport aux « activités extrêmement solides, mais à la trésorerie extrêmement lourde ». La croissance de 82 % du Cloud et la marge portée à 35,6 % prouvent que Google transforme ses investissements dans l'IA en chiffre d'affaires et en profits ; mais le CapEx d'un seul trimestre dépasse déjà le flux de trésorerie opérationnel et le flux de trésorerie disponible devient négatif. Le marché ne se contentera plus de regarder la croissance de l'IA : il demandera combien de retour chaque dollar de CapEx peut générer.
+
+Pour la chaîne de valeur de l'IA, ce rapport est très solide : les investissements en puissance de calcul des hyperscalers sont loin d'avoir atteint leur sommet. Pour GOOGL, la question centrale n'est plus de savoir si « l'IA va bouleverser la recherche », mais si « la croissance des profits du Cloud et de l'IA peut surpasser les pressions liées au CapEx, aux amortissements et à la valorisation ».
+
+---
+
+# Les CAPEX liés à l’IA dévorent-ils les rachats d’actions des géants technologiques ?
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/fr/essays/ai-capex-and-tech-buybacks
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/fr/essays/ai-capex-and-tech-buybacks.md
+- Published: 2026-07-27
+- Topics: investment
+- Summary: Quand les capex liés à l’IA bondissent, les géants technologiques préservent d’abord les dividendes et réduisent les rachats d’actions. Plus la trésorerie est tendue, plus le rachat devient un amortisseur.
+
+Ces dernières années, les géants technologiques américains ont eu deux moyens courants de rémunérer leurs actionnaires.
+
+Le premier est le dividende en espèces : les actionnaires reçoivent directement du cash ; le second est le rachat d’actions : l’entreprise réduit le nombre d’actions en circulation, ce qui augmente le bénéfice par action.
+
+Microsoft et Apple versent des dividendes depuis de nombreuses années.
+
+NVIDIA verse également un dividende trimestriel, mais son montant est très faible ; l’entreprise restitue principalement du cash aux actionnaires par le biais de rachats d’actions.
+
+Meta et Alphabet ont tous deux lancé leur premier dividende en espèces en 2024. Au dernier trimestre, les deux entreprises ont suspendu leurs rachats d’actions, mais continuent de verser des dividendes.
+
+Amazon et Tesla ne versent actuellement pas de dividende en espèces régulier et n’ont pas procédé à des rachats d’actions substantiels.
+
+## Dernier trimestre : CapEx, dividendes et rachats d’actions
+
+| Entreprise | CapEx en espèces | Flux de trésorerie disponible | Dividendes + rachats d’actions = rémunération des actionnaires |
+| --------- | --------- | ---------- | ------------------------- |
+| Microsoft | 30,9 Md$    | 15,8 Md$     | 6,8 Md$ + 4,6 Md$ = **11,4 Md$**  |
+| Alphabet  | 44,9 Md$    | -5,9 Md$     | 2,7 Md$ + 0 = **2,7 Md$**      |
+| Meta      | 19,8 Md$    | 12,4 Md$     | 1,3 Md$ + 0 = **1,3 Md$**      |
+| Amazon    | 43,2 Md$    | -17,2 Md$    | 0 + 0 = **0**            |
+| Apple     | 2,0 Md$     | 26,7 Md$     | 3,8 Md$ + 11,0 Md$ = **14,8 Md$** |
+| NVIDIA    | 1,8 Md$     | 48,6 Md$     | 0,2 Md$ + 20,2 Md$ = **20,4 Md$** |
+| Tesla     | 5,8 Md$     | -1,1 Md$     | 0 + 0 = **0**            |
+
+Unité : milliards de dollars.
+
+Note : les exercices fiscaux des entreprises diffèrent ; nous utilisons le dernier trimestre publié de chacune. Le flux de trésorerie disponible est approximativement égal aux flux de trésorerie opérationnels moins le CapEx en espèces. Les arrondis peuvent créer de légers écarts.
+
+## Pourquoi les dividendes sont-ils préservés alors que les rachats d’actions sont fortement réduits ?
+
+Le dividende en espèces est associé à une attente de plus grande continuité.
+
+Une fois qu’une entreprise commence à verser un dividende, les investisseurs s’attendent généralement à un versement stable chaque année, idéalement en augmentation d’une année sur l’autre. Une réduction soudaine du dividende est facilement interprétée par le marché comme une dégradation de la trésorerie ou une baisse de confiance de la direction.
+
+Le rachat d’actions est plus flexible. Le montant autorisé par le conseil d’administration n’est qu’un plafond ; l’entreprise peut ajuster à tout moment le rythme d’exécution en fonction de la valorisation, de la trésorerie et des besoins d’investissement.
+
+Lorsque le CapEx augmente soudainement, la direction protège généralement d’abord le dividende, puis comprime les rachats d’actions.
+
+Ainsi, les rachats d’actions ressemblent davantage à un « Shock Absorber » dans l’allocation du capital : ils accélèrent quand la trésorerie est abondante, ralentissent quand les investissements augmentent et peuvent être suspendus directement lorsqu’il faut préserver des liquidités.
+
+## Microsoft : dividendes et rachats d’actions toujours présents, mais le coussin de sécurité s’amincit
+
+Au dernier trimestre, le flux de trésorerie disponible de Microsoft s’élevait à environ 15,8 milliards de dollars ; l’entreprise a versé environ 6,8 milliards de dollars de dividendes en espèces et racheté environ 4,6 milliards de dollars d’actions, pour une rémunération totale des actionnaires de 11,4 milliards de dollars.
+
+Cela représente environ 72 % du flux de trésorerie disponible du trimestre.
+
+Microsoft peut encore assumer simultanément le CapEx, les dividendes et les rachats d’actions, mais son CapEx en espèces a déjà augmenté de 84 % en glissement annuel. Si les investissements dans l’IA continuent de s’accélérer, ou si l’amortissement et les coûts d’électricité augmentent plus vite que les revenus liés à l’IA, les rachats d’actions joueront très probablement encore le rôle de variable d’ajustement.
+
+## Alphabet : dividende maintenu, rachats d’actions ramenés à zéro
+
+Au dernier trimestre, les flux de trésorerie opérationnels d’Alphabet s’élevaient à environ 39,1 milliards de dollars, le CapEx en espèces a atteint 44,9 milliards de dollars et le flux de trésorerie disponible était d’environ -5,9 milliards de dollars.
+
+L’entreprise a tout de même versé environ 2,7 milliards de dollars de dividendes en espèces, mais les rachats d’actions sont tombés à zéro ; au trimestre comparable de l’année précédente, ils dépassaient 13,2 milliards de dollars.
+
+Plus notable encore, Alphabet a levé environ 49,6 milliards de dollars au deuxième trimestre via des actions ordinaires et des actions privilégiées convertibles obligatoires, tout en émettant environ 20,3 milliards de dollars de billets non garantis. L’entreprise indique que le produit de ces financements peut servir à l’infrastructure d’IA et au déploiement mondial de puissance de calcul.
+
+L’ordre de priorité d’Alphabet en matière d’allocation du capital est désormais très clair :
+
+Alphabet dispose encore d’une autorisation de rachat d’actions considérable, mais cette autorisation ne s’est pas encore traduite en achats réels.
+
+## Meta : un dividende modeste pour maintenir la rémunération des actionnaires
+
+Au dernier trimestre, le flux de trésorerie disponible de Meta s’élevait à environ 12,4 milliards de dollars ; l’entreprise a versé environ 1,3 milliard de dollars de dividendes en espèces et n’a procédé à aucun rachat d’actions.
+
+Son dividende en espèces ne représente qu’environ 11 % du flux de trésorerie disponible, ce qui limite relativement sa consommation de trésorerie. Meta peut continuer à verser des dividendes aux actionnaires tout en consacrant l’essentiel de sa trésorerie aux serveurs, aux centres de données et aux contrats d’électricité.
+
+Par rapport au passé, où elle s’appuyait sur d’importants rachats d’actions pour stimuler le BPA, la croissance du bénéfice par action de Meta dépendra davantage des bénéfices eux-mêmes.
+
+## Apple : toujours une machine stable de rémunération des actionnaires
+
+Au dernier trimestre, le flux de trésorerie disponible d’Apple s’élevait à environ 26,7 milliards de dollars ; l’entreprise a versé environ 3,8 milliards de dollars de dividendes en espèces et racheté environ 11,0 milliards de dollars d’actions, pour une rémunération totale des actionnaires d’environ 14,8 milliards de dollars.
+
+Ce montant représente environ 55 % du flux de trésorerie disponible.
+
+La fabrication d’Apple est largement externalisée et son CapEx en espèces n’atteint qu’environ 2,0 milliards de dollars ; elle dispose donc encore de suffisamment de marge pour verser des dividendes et racheter des actions simultanément.
+
+Toutefois, Apple avait racheté environ 25 milliards de dollars d’actions au trimestre comparable de l’année précédente, contre 11,0 milliards de dollars au dernier trimestre. Une nouvelle autorisation de rachat de 100 milliards de dollars ne signifie pas que l’entreprise utilisera immédiatement la totalité du montant.
+
+Apple continue de procéder à d’importants rachats d’actions, mais le rythme d’exécution effectif a déjà ralenti.
+
+## NVIDIA : un dividende très faible, les rachats d’actions sont le principal outil
+
+Au dernier trimestre, le flux de trésorerie disponible de NVIDIA s’élevait à environ 48,6 milliards de dollars ; le dividende en espèces n’était que d’environ 0,24 milliard de dollars, tandis que les rachats d’actions ont atteint 20,2 milliards de dollars.
+
+Dividendes et rachats d’actions totalisent environ 20,4 milliards de dollars, soit 42 % du flux de trésorerie disponible.
+
+Le dividende de NVIDIA s’apparente davantage à une rémunération symbolique des actionnaires et a très peu d’impact sur le rendement total. La rémunération du capital de l’entreprise repose principalement sur les rachats d’actions.
+
+Les fournisseurs de cloud augmentent leurs CapEx liés à l’IA, et ces dépenses se transforment en revenus et en flux de trésorerie pour NVIDIA. NVIDIA utilise ensuite cette trésorerie pour racheter ses propres actions, ce qui crée une transmission de capitaux très marquée le long de la chaîne de valeur.
+
+## Amazon et Tesla : aucune rémunération en espèces des actionnaires actuellement
+
+Amazon et Tesla ne versent pas de dividende en espèces régulier et n’ont pas non plus procédé à des rachats d’actions au dernier trimestre.
+
+Au dernier trimestre, le flux de trésorerie disponible d’Amazon était d’environ -17,2 milliards de dollars, et son CapEx pour 2026 est estimé à près de 200 milliards de dollars. Au dernier trimestre, le flux de trésorerie disponible de Tesla était d’environ -1,1 milliard de dollars, et son CapEx pour 2026 est estimé à plus de 25 milliards de dollars.
+
+Pour ces deux entreprises, l’allocation du capital reste actuellement centrée sur l’expansion des activités ; le rétablissement de dividendes ou de rachats d’actions manque pour l’instant de base en termes de trésorerie.
+
+## Dividendes et rachats d’actions n’ont pas le même impact sur la valorisation
+
+Le dividende est un rendement direct en espèces, mais il ne réduit pas le nombre d’actions en circulation et n’augmente pas mécaniquement le BPA.
+
+Les rachats d’actions peuvent réduire le nombre d’actions, compenser la dilution liée à la rémunération en actions et augmenter le bénéfice par action futur. À condition que le prix de rachat soit raisonnable et que le volume de rachats dépasse celui des nouvelles actions émises.
+
+Par le passé, les grandes entreprises pouvaient s’appuyer simultanément sur la croissance des bénéfices et la réduction du nombre d’actions pour faire grimper le BPA. Avec le ralentissement des rachats d’actions, la contribution de la réduction du nombre d’actions diminuera. Le marché se concentrera davantage sur les revenus liés à l’IA, la marge opérationnelle et le rendement du capital.
+
+---
+
+# AMZN 26T2 : AWS accélère à 37 %, CAPEX IA relevé à 220 milliards de dollars
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/fr/essays/amzn-26q2-aws-accelerates
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/fr/essays/amzn-26q2-aws-accelerates.md
+- Published: 2026-07-30
+- Topics: investment
+- Summary: AWS accélère de 28 % à 37 %, avec une marge opérationnelle de 39,4 % et plus de 25 milliards de dollars de revenus IA annualisés. Mais le capex monte à 220 milliards et le flux de trésorerie devient négatif.
+
+Amazon a publié des résultats financiers très solides. La croissance d'AWS est passée de 28 % à 37 %, tandis que sa marge a atteint 39,4 %.
+
+## Chiffre d'affaires : retour à une croissance de 20 %
+
+Au T2, le chiffre d'affaires d'Amazon s'élève à 200,6 milliards de dollars, en hausse de 20 % sur un an, au-dessus des attentes du marché d'environ 197 milliards de dollars.
+
+Les principales activités affichent les performances suivantes :
+
+Amérique du Nord : 116,2 milliards de dollars de chiffre d'affaires, en hausse de 16 % sur un an
+
+International : 42,2 milliards de dollars de chiffre d'affaires, en hausse de 15 % sur un an
+
+AWS : 42,2 milliards de dollars de chiffre d'affaires, en hausse de 37 % sur un an
+
+Boutique en ligne : 70,4 milliards de dollars de revenus, en hausse de 15 % sur un an
+
+Services aux vendeurs tiers : 46,8 milliards de dollars de revenus, en hausse de 16 % sur un an
+
+Publicité : 19,8 milliards de dollars de revenus, en hausse de 26 % sur un an
+
+Services d'abonnement : 13,7 milliards de dollars de revenus, en hausse de 12 % sur un an
+
+Le résultat opérationnel du T2 atteint 27,46 milliards de dollars, en hausse de 43 % sur un an, et la marge opérationnelle passe de 11,4 % à 13,7 %.
+
+Ce chiffre mérite davantage d'attention que le résultat net, car il reflète plus précisément la performance opérationnelle des activités principales d'Amazon.
+
+Le résultat net d'Amazon pour le trimestre s'élève à 62,65 milliards de dollars, avec un BPA GAAP de 5,75 dollars, ce qui paraît bien supérieur aux attentes du marché de 1,82 dollar. Mais ce résultat inclut 53,4 milliards de dollars de gains avant impôts non opérationnels, principalement liés à la variation de la valeur comptable de la participation dans Anthropic.
+
+Si l'on exclut ce gain et que l'on estime simplement le BPA opérationnel à partir du taux d'imposition effectif du trimestre, le BPA opérationnel d'Amazon ressort à environ 1,95–2,00 dollar. Autrement dit, le bénéfice sous-jacent dépasse tout de même les attentes du marché.
+
+## AWS : c'est le cœur de ce rapport
+
+Au T2, AWS a réalisé 42,2 milliards de dollars de chiffre d'affaires, en hausse de 36,7 % sur un an, nettement au-dessus des attentes du marché d'environ 40,5 milliards de dollars, et il s'agit de la croissance la plus rapide des 18 derniers trimestres.
+
+La trajectoire de croissance d'AWS sur les derniers trimestres est désormais la suivante :
+
+17 % → 20 % → 24 % → 28 % → 37 %
+
+Plus important encore, le résultat opérationnel d'AWS atteint 16,6 milliards de dollars, en hausse de 64 % sur un an ; sa marge opérationnelle passe de 32,9 % à 39,4 % sur un an, très au-dessus des attentes du marché d'environ 33,8 %.
+
+AWS ne représente qu'environ 21 % du chiffre d'affaires d'Amazon, mais environ 61 % de son résultat opérationnel. Cela signifie que chaque dollar de revenu supplémentaire d'AWS a un effet bien plus important sur le bénéfice d'Amazon que l'activité de vente au détail.
+
+Amazon a également indiqué :
+
+Les revenus annualisés de l'activité IA d'AWS dépassent déjà 25 milliards de dollars
+
+Les revenus annualisés de l'activité de puces maison dépassent 25 milliards de dollars
+
+Les deux activités affichent une croissance à trois chiffres
+
+Anthropic et OpenAI ont tous deux pris des engagements pluriannuels, de plusieurs GW, en matière de puissance de calcul sur Trainium
+
+Les dépenses des clients de Bedrock au cours du trimestre ont dépassé la somme de tous les trimestres précédents
+
+Ces données envoient un signal très clair : la demande d'IA d'AWS ne provient pas seulement de quelques sociétés de modèles ; elle commence à se diffuser vers les clients entreprises, les puces maison, les plateformes de modèles et l'infrastructure d'agents.
+
+## Vente au détail et publicité : l'amélioration des marges ne s'arrête pas
+
+En Amérique du Nord, le résultat opérationnel atteint 9,1 milliards de dollars, en hausse de 21 % sur un an, avec une marge maintenue à 7,9 % ; à l'international, le résultat opérationnel s'élève à 1,7 milliard de dollars, en hausse de 15 % sur un an, avec une marge de 4,1 %.
+
+Les volumes mondiaux de produits vendus augmentent de 17 %, les vendeurs tiers représentant 61 % des volumes de produits vendus. Les revenus publicitaires progressent de 26 %, continuant de croître nettement plus vite que le chiffre d'affaires global d'Amazon.
+
+L'IA commence aussi à stimuler en retour l'activité de vente au détail. Le panier moyen des utilisateurs d'achats Alexa est supérieur de plus de 40 % à celui des utilisateurs ordinaires, et les clients utilisant Alexa+ ont une probabilité supérieure de près de 25 % de s'abonner à Prime.
+
+Toutefois, la vente au détail subit aussi des pressions. Les coûts mondiaux de livraison augmentent de 19 % sur un an, soit plus vite que les revenus de la vente au détail. Le prix du pétrole, les droits de douane, les coûts de main-d'œuvre et des services de livraison plus rapides pourraient continuer de peser sur les marges de la vente au détail.
+
+## CAPEX : relevé de 200 à 220 milliards de dollars
+
+Lors de la conférence téléphonique, Amazon a relevé sa prévision de dépenses d'investissement en trésorerie pour 2026 d'environ 200 milliards de dollars à 220 milliards de dollars, soit une hausse d'environ 71 % par rapport aux 128,3 milliards de dollars de 2025.
+
+La direction indique que cette révision est principalement due à la hausse des prix des puces de stockage, et non à un affaiblissement de la demande d'IA ou à un dérapage de nouveaux projets.
+
+Même avec 220 milliards de dollars d'investissements, Amazon prévoit toujours de ne pas pouvoir satisfaire entièrement la demande de puissance de calcul de ses clients en 2026 ; l'offre pourrait rester inférieure à la demande en 2027, et la demande observée par l'entreprise pour 2028 est également très forte. Points clés de la conférence téléphonique
+
+C'est une validation très forte de la demande pour la chaîne d'approvisionnement du matériel d'IA, qui profite notamment à :
+
+GPU et accélérateurs d'IA
+
+HBM, DRAM et NAND d'entreprise
+
+Commutation réseau et communications optiques
+
+Électricité et refroidissement liquide pour centres de données
+
+Puces personnalisées et packaging avancé
+
+Amazon ne relève pas son CAPEX par optimisme aveugle, mais continue d'augmenter l'offre alors que le chiffre d'affaires d'AWS croît de 37 % et que la demande reste insatisfaite.
+
+## Flux de trésorerie disponible : le coût est tout aussi évident
+
+Sur les 12 mois précédant le T2 :
+
+Flux de trésorerie opérationnel : 161,4 milliards de dollars, en hausse de 33 % sur un an
+
+Dépenses d'investissement nettes : 169 milliards de dollars, en hausse de 64 % sur un an
+
+Flux de trésorerie disponible : -7,6 milliards de dollars
+
+Flux de trésorerie disponible de l'année précédente : +18,2 milliards de dollars
+
+Au seul T2, les acquisitions d'immobilisations corporelles atteignent 54,2 milliards de dollars, contre un flux de trésorerie opérationnel de 45,4 milliards de dollars. Amazon finance par la dette et son bilan des investissements supérieurs à son flux de trésorerie opérationnel de la période.
+
+À fin juin, la dette à long terme est passée de 65,6 milliards de dollars à fin 2025 à 128,9 milliards de dollars, soit presque le double ; la trésorerie et les titres négociables s'élevaient à environ 123 milliards de dollars à la même date.
+
+Amazon ne verse actuellement pas de dividende et n'a pas procédé à des rachats d'actions massifs ; le nombre d'actions en circulation et d'actions liées aux rémunérations en actions a augmenté d'environ 1 % sur un an. À ce stade, la priorité d'allocation du capital de l'entreprise est très claire : l'infrastructure d'IA passe avant le retour de trésorerie aux actionnaires.
+
+## Prévisions pour le T3 : en apparence faibles, mais affectées par le décalage du Prime Day
+
+Amazon prévoit un chiffre d'affaires au T3 de 197 à 202 milliards de dollars, soit un point médian de 199,5 milliards de dollars, en hausse de 9 % à 12 % sur un an, en dessous des attentes du marché d'environ 203,9 milliards de dollars.
+
+Mais cette année, le Prime Day est passé du T3 au T2. Si l'on exclut simultanément l'effet du Prime Day de 2025 et de 2026, la croissance du chiffre d'affaires du T3 serait supérieure de près de 4 points de pourcentage à la prévision apparente.
+
+Le résultat opérationnel du T3 est attendu entre 22,5 et 26,5 milliards de dollars, soit un point médian de 24,5 milliards de dollars, en hausse d'environ 41 % sur un an. Ainsi, si la prévision de chiffre d'affaires est plutôt faible, la prévision de résultat ne l'est pas.
+
+Il faudra surveiller le fait que les prix de l'énergie, les droits de douane, les coûts de stockage et les investissements dans l'activité satellitaire Amazon Leo pourraient tous faire pencher le résultat réel vers différents points de la fourchette de prévision.
+
+## Point de vue
+
+Parmi les résultats des grandes entreprises technologiques de cette saison, il s'agit de la validation la plus convaincante de la demande d'IA. La croissance et la marge d'AWS montrent que le CAPEX IA commence à produire des retours.
+
+---
+
+# MSFT FY26 Q4 : Azure accélère à 43 %, les investissements dans l'IA continuent de porter leurs fruits
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/fr/essays/msft-fy26-q4-azure-accelerates
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/fr/essays/msft-fy26-q4-azure-accelerates.md
+- Published: 2026-07-30
+- Topics: investment
+- Summary: Microsoft dépasse les attentes au T4 FY26 : Azure progresse de 43 % et Copilot dépasse 30 millions de sièges payants. Les investissements IA portent enfin leurs fruits, mais le capex pèse encore.
+
+Microsoft a publié des résultats financiers très solides : chiffre d'affaires, bénéfice, croissance d'Azure et prévisions pour le trimestre suivant dépassent toutes les attentes du marché.
+
+## Chiffres clés
+
+**Chiffre d'affaires : $90,0 Md, en hausse de 18 % sur un an, supérieur aux $87,6 Md attendus**
+
+Résultat opérationnel : $40,6 Md, en hausse de 18 % sur un an
+
+Bénéfice net GAAP : $35,8 Md, en hausse de 31 % sur un an
+
+BPA GAAP : $4,81, en hausse de 32 % sur un an
+
+**BPA ajusté : $4,74, en hausse de 23 % sur un an, supérieur aux $4,24 attendus**
+
+Marge brute : 67 %, contre environ 68,6 % l'an dernier
+
+Marge opérationnelle : 45 %, en légère hausse sur un an
+
+Le BPA inclut des éléments non récurrents tels que les gains d'investissement dans Anthropic et des charges de retraite inférieures aux attentes, contribuant ensemble à environ $0,27 par action. Après exclusion de ces éléments, le BPA sous-jacent s'établit à environ $4,47, toujours supérieur aux attentes du marché.
+
+## Composition de l'activité
+
+### Productivity and Business Processes
+
+Chiffre d'affaires : $37,8 Md, en hausse de 14 % sur un an
+
+Microsoft 365 Commercial Cloud : en hausse de 14 % sur un an
+
+LinkedIn : en hausse de 12 % sur un an
+
+Dynamics 365 : en hausse de 13 % sur un an
+
+Marge opérationnelle du segment : environ 58 %
+
+Les sièges payants Microsoft 365 Copilot dépassent désormais 30 millions, avec un nombre net de nouveaux sièges ayant doublé d'un trimestre sur l'autre. Copilot, E5 et le nouveau E7 tirent l'ARPU à la hausse, et Microsoft commence également à étendre son modèle économique d'une simple tarification par siège à un modèle « siège + consommation ».
+
+### Intelligent Cloud
+
+Chiffre d'affaires : $39,3 Md, en hausse de 32 % sur un an
+
+Azure et autres services cloud : en hausse de 43 % sur un an
+
+Résultat opérationnel du segment : $16,0 Md, en hausse de 31 % sur un an
+
+Marge opérationnelle du segment : environ 41 %
+
+Azure est le point le plus remarquable de ces résultats.
+
+La société avait précédemment donné une prévision de croissance d'Azure à taux de change constants de 39 %—40 %, et le chiffre réel atteint 43 %. La direction indique que les nouvelles capacités CPU et GPU mises en ligne sont rapidement absorbées par les clients, et que la demande dépasse encore l'offre disponible.
+
+Le chiffre d'affaires annuel d'Azure dépasse pour la première fois $100 Md, en hausse de 41 % sur un an ; le chiffre d'affaires annuel de Microsoft Cloud dépasse $214 Md.
+
+### More Personal Computing
+
+Chiffre d'affaires : $12,9 Md, en baisse de 4 % sur un an
+
+Windows OEM et Devices : en baisse de 7 % sur un an
+
+Contenu et services Xbox : en baisse de 10 % sur un an
+
+Revenus de la publicité sur la recherche (hors TAC) : en hausse de 10 % sur un an
+
+Les activités traditionnelles PC et jeux restent faibles, mais ce segment ne représente plus qu'environ 14 % du chiffre d'affaires total de Microsoft, avec un impact sur la valorisation bien inférieur à celui d'Azure et de Microsoft 365.
+
+## Où en est l'activité IA ?
+
+Les revenus IA de Microsoft se concrétisent à trois niveaux.
+
+Le premier niveau est l'infrastructure. Azure vend de la puissance de calcul IA aux entreprises et aux sociétés de modèles, avec une croissance trimestrielle déjà à 43 %.
+
+Le deuxième niveau est la plateforme. Microsoft Foundry compte 100 000 clients, avec un chiffre d'affaires ayant doublé sur un an ; Fabric dépasse 40 000 clients payants, en hausse de plus de 60 % sur un an.
+
+Le troisième niveau est les applications. Microsoft 365 Copilot compte plus de 30 millions de sièges payants ; GitHub Copilot atteint 50 millions d'utilisateurs, avec un chiffre d'affaires en hausse de plus de 60 % d'un trimestre sur l'autre.
+
+Les obligations de performance restantes commerciales (Commercial RPO) atteignent $678 Md, en hausse de 84 % sur un an. Même en excluant OpenAI, le RPO progresse encore de 25 %. Environ 30 % seront comptabilisés en chiffre d'affaires au cours des 12 prochains mois, offrant une bonne visibilité sur la croissance du cloud en FY27.
+
+## CAPEX et flux de trésorerie disponible
+
+CAPEX total au T4 : $41,0 Md, en hausse d'environ 70 % sur un an
+
+Acquisitions d'immobilisations en numéraire : $35,8 Md, en hausse d'environ 110 % sur un an
+
+Flux de trésorerie opérationnel : $55,4 Md, en hausse de 30 % sur un an
+
+Flux de trésorerie disponible : $19,6 Md, en baisse de 23 % sur un an
+
+Rachats d'actions et dividendes au T4 : $10,2 Md
+
+Retour aux actionnaires sur l'ensemble de FY26 : plus de $43 Md
+
+Environ deux tiers du CAPEX de Microsoft sont consacrés à des actifs à cycle court tels que CPU et GPU. Ces équipements se renouvellent rapidement et continueront de générer des amortissements et des besoins de remplacement à l'avenir.
+
+Le compte de résultat reste beau, mais la pression sur les flux de trésorerie devient de plus en plus manifeste. Le flux de trésorerie disponible sur l'ensemble de FY26 s'élève à environ $67 Md, en baisse d'environ 6,5 % sur un an, précisément parce que le CAPEX en numéraire est passé de $64,6 Md à $115,9 Md.
+
+La direction prévoit que le CAPEX de FY27 continuera de croître sur un an, et dépassera $50 Md au T1 FY27.
+
+Le CAPEX 2026 perçu par le marché a été ajusté d'environ $190 Md à $175 Md, principalement en raison de l'allongement de la durée d'utilisation des actifs de centres de données de 15 à 25 ans, certains crédits-baux financiers étant ainsi reclassés en crédits-baux opérationnels. L'ampleur de l'investissement économique est globalement inchangée ; il ne faut pas y voir une réduction des investissements IA de Microsoft.
+
+## Prévisions futures
+
+T1 FY27 :
+
+Chiffre d'affaires total : $89,85 Md—$90,95 Md, en hausse de 16 %—17 % sur un an
+
+Productivity and Business Processes : $36,7 Md—$37,0 Md, en hausse de 11 %—12 % sur un an
+
+Intelligent Cloud : $40,95 Md—$41,25 Md, en hausse de 33 %—34 % sur un an
+
+Azure : croissance d'environ 45 % à taux de change constants
+
+More Personal Computing : $12,2 Md—$12,7 Md
+
+CAPEX : plus de $50 Md
+
+Marge opérationnelle : globalement stable sur un an
+
+Ensemble de FY27 :
+
+Chiffre d'affaires en croissance à deux chiffres
+
+Résultat opérationnel en croissance à deux chiffres
+
+Marge opérationnelle en baisse de moins de 1 point de pourcentage
+
+Flux de trésorerie disponible positif
+
+Windows OEM et Devices attendus en baisse de pourcentage élevé à deux chiffres
+
+Azure passe de 43 % à environ 45 %, ce qui indique que la demande d'IA continue de s'accélérer et qu'aucun signe de ralentissement des dépenses IA des entreprises n'est visible, du moins à court terme.
+
+## Forward P/E et objectif de cours
+
+Après la publication des résultats, l'action Microsoft s'échangeait à environ $426 en séance après clôture.
+
+Les analystes n'ayant pas encore achevé leurs ajustements complets post-résultats, l'évaluation ci-dessous utilise des scénarios de BPA ajusté FY27 :
+
+| Scénario | BPA FY27 | Forward P/E | Objectif de cours | Potentiel |
+| ---- | -------- | ----------- | ------ | -------- |
+| Bear | $18,8    | 18×         | $338   | -21%     |
+| Base | $19,9    | 23×         | $458   | +7%      |
+| Bull | $21,0    | 26×         | $546   | +28%     |
+
+Sur la base d'un BPA de référence de $19,9, le Forward P/E actuel de Microsoft est d'environ 21,4 fois.
+
+Pour une entreprise dont le chiffre d'affaires peut encore croître de 16 %—18 %, dont Azure croît de plus de 40 % et dont le résultat opérationnel progresse à deux chiffres, un Forward P/E d'environ 21 fois n'est pas cher. Toutefois, la hausse en séance après clôture intègre déjà une partie des bonnes nouvelles, et le rapport risque/rendement à court terme est moins attractif qu'avant la publication des résultats.
+
+## Point de vue
+
+Ces résultats atténuent les doutes du marché quant au retour sur investissement des CAPEX IA.
+
+Azure croît de 43 %, la prévision pour le trimestre suivant est d'environ 45 %, et les sièges payants Copilot dépassent 30 millions, ce qui montre que Microsoft est désormais capable de transformer ses investissements IA en revenus cloud, en abonnements logiciels et en revenus à l'usage. Le marché craignait auparavant que Microsoft ne dépense trop vite ; il voit enfin la réponse du côté des revenus.
+
+---
+
+# SNDK T4 : chiffre d'affaires et bénéfices au-dessus des attentes, le marché craint un ralentissement de la croissance
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/fr/essays/sndk-q4-growth-deceleration
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/fr/essays/sndk-q4-growth-deceleration.md
+- Published: 2026-08-06
+- Topics: investment
+- Summary: Sandisk dépasse les attentes, avec des revenus datacenter qui doublent ; mais la hausse des prix NAND est déjà intégrée et la croissance trimestrielle passera de 51 % à environ 18 %.
+
+Le chiffre d'affaires, la marge brute et le BPA dépassent toutes les attentes du marché, les revenus datacenter doublent, et la prévision de BPA pour le trimestre suivant est également supérieure au consensus d'avant publication. Le titre recule pourtant d'environ 5 % après la clôture, principalement pour deux raisons : le marché avait déjà parié sur une hausse plus agressive des prix NAND, et la croissance séquentielle trimestrielle passera de 51 % à environ 18 %.
+
+## Aperçu des résultats
+
+Sandisk, quatrième trimestre de l'exercice 2026 :
+
+**Chiffre d'affaires : 8,965 milliards de dollars, +372 % en glissement annuel, +51 % en séquentiel. Attentes du marché : environ 8,4 milliards de dollars**
+
+Marge brute GAAP : 84,6 %, contre 78,4 % au trimestre précédent
+
+Résultat opérationnel GAAP : 7,037 milliards de dollars, +71 % en séquentiel
+
+Résultat net GAAP : 6,903 milliards de dollars
+
+BPA dilué GAAP : 43,97 dollars
+
+Résultat net Non-GAAP : 6,162 milliards de dollars
+
+**BPA Non-GAAP : 39,25 dollars, attentes du marché environ 34,5 dollars**
+
+Flux de trésorerie disponible : 7,083 milliards de dollars. Flux de trésorerie disponible ajusté : 5,035 milliards de dollars
+
+Le chiffre d'affaires augmente de 3,015 milliards de dollars en séquentiel, dont environ un tiers provient de la hausse des volumes livrés et deux tiers de la hausse des prix. Autrement dit, la hausse des prix reste le principal moteur de rentabilité du trimestre.
+
+Le résultat net GAAP inclut également environ 804 millions de dollars de gains sur titres de participation ; pour évaluer la performance opérationnelle, le résultat net et le résultat opérationnel Non-GAAP sont donc plus pertinents.
+
+## Composition de l'activité
+
+| Activité   | CA T4        | Variation séquentielle | Variation annuelle |
+| ---------- | ------------ | ----------------------- | ------------------ |
+| Datacenter | 2,977 milliards de dollars | +103 %    | forte croissance |
+| Edge       | 5,432 milliards de dollars | +48 %     | +392 %    |
+| Consumer   | 556 millions de dollars  | -32 %     | -5 %      |
+| Total      | 8,965 milliards de dollars | +51 %     | +372 %    |
+
+Les données les plus importantes viennent du Datacenter.
+
+Les revenus datacenter sont passés de 1,467 milliard à 2,977 milliards de dollars en un trimestre, et représentent désormais 33 % du chiffre d'affaires total. L'entraînement et l'inférence d'IA, les bases de données vectorielles et les data lakes accroissent continuellement la demande de NAND haute performance ; Sandisk passe progressivement d'une entreprise de stockage grand public traditionnelle à un fournisseur de stockage pour datacenters d'IA.
+
+Edge reste la première source de revenus, avec environ 61 %. Ce segment couvre les SSD clients, le stockage embarqué, l'automobile et les applications industrielles, et bénéficie lui aussi de la hausse des prix NAND.
+
+Les revenus Consumer reculent de 32 % en séquentiel, ce qui montre que cette croissance n'est pas une prospérité simultanée de tous les terminaux. L'entreprise alloue volontairement une offre limitée au datacenter et aux clients à forte valeur, et son portefeuille d'activités s'oriente continuellement vers les produits à forte marge.
+
+## Nouveau modèle d'affaires : verrouiller les clients et la trésorerie à l'avance
+
+L'entreprise avait déjà annoncé cinq accords New Business Model, et en a ajouté cinq ce trimestre :
+
+Trois proviennent de nouveaux clients
+
+Deux sont des extensions d'accords existants
+
+Le nombre cumulé d'accords atteint dix
+
+Ces accords comprennent généralement des engagements d'achat pluriannuels, des paiements d'avance ou des garanties financières, ce qui peut réduire la volatilité cyclique traditionnelle du secteur NAND : « hausse des prix suivie d'une expansion effrénée des capacités, puis déstockage après la baisse des prix ».
+
+Le bilan montre des changements notables :
+
+Les produits constatés d'avance passent à 1,242 milliard de dollars
+
+Les passifs de remboursement passent à 1,5 milliard de dollars
+
+Trésorerie et équivalents de trésorerie : 4,762 milliards de dollars
+
+Dette à long terme ramenée à zéro
+
+Les accords de long terme améliorent la visibilité des résultats, mais introduisent aussi des risques de concentration client, d'engagements de livraison et de mécanismes de prix. Il faudra finalement observer si ces accords permettent de prolonger les marges élevées actuelles au-delà de 2027.
+
+## Prévisions
+
+Prévisions pour le premier trimestre de l'exercice 2027 :
+
+Chiffre d'affaires : 10,3 à 10,8 milliards de dollars
+
+Valeur médiane : 10,55 milliards de dollars
+
+Croissance séquentielle : environ 17,7 %
+
+Marge brute Non-GAAP : 83 % à 85 %
+
+Charges opérationnelles Non-GAAP : 520 à 540 millions de dollars
+
+BPA Non-GAAP : 44 à 46 dollars
+
+Nombre d'actions diluées : environ 155 millions
+
+Les prévisions ne sont pas faibles en soi.
+
+La valeur médiane du chiffre d'affaires est globalement conforme au consensus d'environ 10,56 milliards de dollars d'avant publication, tandis que la valeur médiane du BPA de 45 dollars dépasse l'attente du marché d'environ 40,7 dollars. La marge brute médiane de 84 % est proche des 84,6 % du trimestre, ce qui indique que la direction ne constate pas pour l'instant de détérioration rapide des prix NAND ou du mix produits.
+
+Le problème vient de la croissance : le chiffre d'affaires a progressé de 51 % en séquentiel ce trimestre, contre environ 18 % au trimestre suivant. Le marché s'est habitué à ce que Sandisk relève continuellement ses prévisions de manière significative ; simplement « conforme au consensus » ne suffit plus à faire progresser la valorisation.
+
+## CAPEX et flux de trésorerie
+
+Les dépenses d'investissement comptables de Sandisk au quatrième trimestre s'élèvent à environ 43 millions de dollars, et à environ 177 millions de dollars sur l'année, ce qui paraît bien inférieur à celui des fabricants de stockage traditionnels.
+
+Ce chiffre doit être compris à la lumière du modèle de fabrication de l'entreprise. Sandisk participe à la production de NAND via la coentreprise Flash Ventures avec Kioxia ; une partie des investissements de fabrication n'apparaît pas intégralement dans les dépenses d'investissement en immobilisations corporelles de l'entreprise elle-même. Les sorties de trésorerie nettes liées à Flash Ventures s'élèvent à environ 110 millions de dollars au quatrième trimestre et à environ 275 millions de dollars sur l'année.
+
+Un CAPEX comptable faible ne signifie donc pas que l'expansion des capacités NAND est sans coût. Cela montre que l'intensité capitalistique propre de Sandisk est faible, une partie des investissements de fabrication et des risques étant supportée par la coentreprise.
+
+Les flux de trésorerie opérationnels du quatrième trimestre atteignent 7,126 milliards de dollars ; même après déduction de l'impact des paiements d'avance et des dépôts liés au NBM, le flux de trésorerie disponible ajusté reste de 5,035 milliards de dollars, ce qui témoigne d'une capacité de génération de trésorerie très forte.
+
+Le conseil d'administration a ajouté une autorisation de rachat de 14 milliards de dollars ; avec le solde précédent, l'autorisation totale disponible atteint 15,5 milliards de dollars.
+
+Sur la base d'un cours différé d'environ 1 350 dollars après la publication, la capitalisation boursière de l'entreprise est d'environ 212 milliards de dollars, et l'autorisation de rachat représente 7,3 % de cette capitalisation. L'entreprise a déjà racheté pour 4,524 milliards de dollars d'actions au quatrième trimestre.
+
+La prévision du nombre d'actions diluées pour le trimestre suivant est d'environ 155 millions, inférieure aux 157 millions de ce trimestre. Les rachats réduiront directement le nombre d'actions et soutiendront le bénéfice par action.
+
+Toutefois, 15,5 milliards de dollars constituent un plafond d'autorisation ; l'exécution réelle dépendra encore des flux de trésorerie, du cours de l'action et de l'allocation du capital par le conseil d'administration. Le montant autorisé ne peut pas être intégré directement dans la valorisation.
+
+## Valorisation Forward P/E
+
+Avant la publication, le consensus du marché pour le BPA Non-GAAP de l'exercice 2027 s'établissait à environ 185,89 dollars, avec une fourchette de 163,17 à 224,79 dollars.
+
+Sur la base d'un cours d'environ 1 350 dollars :
+
+Sur la base du BPA Non-GAAP réel de l'exercice 2026 de 70,88 dollars : environ 19,0 fois
+
+Sur la base du consensus d'avant publication de 185,89 dollars pour l'exercice 2027 : environ 7,3 fois
+
+Sur la base d'une annualisation simple de la valeur médiane de la prévision T1 de 45 dollars : environ 7,5 fois
+
+Un Forward P/E bas offre une marge de sécurité, mais intègre aussi le doute du marché quant à la pérennité des bénéfices.
+
+---
+
+# Analyse des résultats du T2 de NVDA : un chiffre d'affaires trimestriel proche de 100 milliards de dollars
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/fr/essays/nvda-q2-fy2027-results
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/fr/essays/nvda-q2-fy2027-results.md
+- Published: 2026-08-27
+- Topics: investment
+- Summary: Nvidia a réalisé 96,2 milliards de dollars de chiffre d’affaires, en hausse de 106 % sur un an, et vise 100 milliards au trimestre prochain. La croissance reste forte, mais créances, stocks et garanties pèsent sur le cash-flow.
+
+Au deuxième trimestre de l'exercice 2027, le chiffre d'affaires, la marge brute et le BPA de Nvidia ont tous dépassé les attentes du marché, les revenus des centres de données ont progressé de 117 % sur un an, et les prévisions de chiffre d'affaires pour le troisième trimestre sont également supérieures au consensus d'avant publication.
+
+Ces résultats prolongent la forte croissance de Nvidia, tout en révélant une évolution digne d'un suivi de long terme : l'entreprise passe du statut de fournisseur de GPU à celui d'organisateur d'infrastructure IA, en sécurisant l'approvisionnement, en allongeant les délais de paiement des clients, en achetant de la capacité cloud et en accordant des soutiens de crédit, afin d'aider davantage de projets de centres de données à voir le jour.
+
+Cette stratégie pourrait prolonger le cycle de croissance, mais elle accroît aussi les risques liés aux créances clients, aux stocks, aux engagements à long terme et aux garanties.
+
+## I. Aperçu des résultats : chiffre d'affaires et BPA largement supérieurs aux attentes
+
+Le chiffre d'affaires du deuxième trimestre de Nvidia atteint 96,221 milliards de dollars, en hausse de 106 % sur un an, soit environ 3,95 milliards de dollars de plus que les attentes du marché.
+
+Le BPA Non-GAAP s'élève à 2,22 dollars, au-dessus des 2,09 dollars attendus par le marché, soit un dépassement d'environ 6,2 %.
+
+| Indicateur clé          |    T2 FY2027 | Variation en glissement trimestriel | Variation sur un an | Attentes du marché |
+| :---------------------- | -----------: | -----------------------------------: | ------------------: | -----------------: |
+| Chiffre d'affaires      | 96,221 Md$   |                                 +18% |               +106% |      env. 92,27 Md$ |
+| Marge brute GAAP        |        75,0% |                       +0,1 point de % |        +2,6 points de % |          env. 74,9% |
+| Résultat opérationnel GAAP | 63,734 Md$ |                                 +19% |               +124% |                  — |
+| Résultat net GAAP       | 59,688 Md$   |                                  +2% |               +126% |                  — |
+| BPA dilué GAAP          |      2,46 $  |                                  +3% |               +128% |                  — |
+| Résultat net Non-GAAP   | 53,954 Md$   |                                 +18% |               +118% |                  — |
+| BPA Non-GAAP            |      2,22 $  |                                 +19% |               +120% |          env. 2,09 $ |
+| Flux de trésorerie opérationnels | 24,077 Md$ |                           -52% |                +57% |                  — |
+| Flux de trésorerie disponible | 21,341 Md$ |                              -56% |                +59% |                  — |
+
+Le chiffre d'affaires a augmenté de 14,606 milliards de dollars par rapport au trimestre précédent, dont 13,777 milliards de dollars provenant des centres de données. Autrement dit, les centres de données ont contribué à environ 94 % de la croissance trimestrielle du chiffre d'affaires.
+
+Le résultat net GAAP inclut également environ 7,771 milliards de dollars de gains nets sur titres de participation. Pour évaluer l'activité principale, le résultat net Non-GAAP et le résultat opérationnel sont donc plus pertinents.
+
+La marge brute se maintient à 75 %, ce qui montre que Nvidia conserve un fort pouvoir de fixation des prix alors même que son chiffre d'affaires double. L'amélioration du mix produits apportée par Blackwell Ultra compense une partie des coûts liés à la complexité des nouveaux systèmes et à la montée en cadence des produits.
+
+## II. Composition des résultats : les centres de données représentent 92,5 % du chiffre d'affaires
+
+Pour l'exercice 2027, Nvidia a adopté une nouvelle présentation de ses activités, en répartissant le chiffre d'affaires entre deux plateformes, Data Center et Edge Computing, et en subdivisant en outre les centres de données en Hyperscale et ACIE.
+
+| Segment d'activité | Chiffre d'affaires T2 | Variation en glissement trimestriel | Variation sur un an | Part du chiffre d'affaires |
+| :----------------- | --------------------: | -----------------------------------: | ------------------: | -------------------------: |
+| Data Center        | 89,023 Md$            |                                 +18% |               +117% |                     92,5% |
+| dont : Hyperscale  | 48,710 Md$            |                                 +13% |               +102% |                     50,6% |
+| dont : ACIE        | 40,313 Md$            |                                 +25% |               +138% |                     41,9% |
+| Edge Computing     | 7,198 Md$             |                                 +13% |                +27% |                      7,5% |
+| Total              | 96,221 Md$            |                                 +18% |               +106% |                      100% |
+
+### 1. ACIE devient le segment à la croissance la plus rapide
+
+ACIE regroupe les clients du cloud IA, de l'industrie, des entreprises et du calcul souverain. Le chiffre d'affaires du trimestre s'élève à 40,313 milliards de dollars, en hausse de 25 % en glissement trimestriel, nettement plus vite que les 13 % d'Hyperscale.
+
+Cette évolution montre que la demande d'infrastructure IA se diffuse depuis une poignée de grands fournisseurs de cloud vers les entreprises natives de l'IA, les clients entreprises et les projets de calcul nationaux.
+
+Hyperscale reste la première source de revenus de Nvidia, avec 48,710 milliards de dollars sur un seul trimestre, soit plus de la moitié du chiffre d'affaires total de l'entreprise. Les dépenses d'investissement des grandes entreprises technologiques telles que Microsoft, Amazon, Google et Meta continueront d'influencer directement le rythme de croissance de Nvidia.
+
+### 2. La concentration des clients diminue quelque peu
+
+Ce trimestre, le plus grand client direct unique représente 16 % du chiffre d'affaires total de Nvidia.
+
+À la même période l'an dernier, deux clients directs représentaient respectivement 23 % et 16 % du chiffre d'affaires total. Le risque de concentration des clients demeure, mais il ne s'est pas aggravé avec l'augmentation de l'échelle du chiffre d'affaires.
+
+### 3. Edge Computing reste en phase de maturation
+
+Le chiffre d'affaires d'Edge Computing s'élève à 7,198 milliards de dollars, en hausse de 27 % sur un an, principalement porté par la demande de stations de travail Blackwell.
+
+Les PC grand public subissent la hausse des prix de la mémoire et des machines complètes. L'automobile, la robotique et l'IA en périphérie offrent un potentiel de croissance à long terme, mais ne suffisent pas encore, à court terme, à modifier la structure de revenus de Nvidia, très dépendante des centres de données.
+
+## III. Perspectives : le chiffre d'affaires franchira pour la première fois les 100 milliards de dollars au prochain trimestre
+
+Nvidia prévoit un chiffre d'affaires médian de 108 milliards de dollars pour le troisième trimestre de l'exercice 2027, supérieur aux attentes du marché d'environ 105,16 milliards de dollars avant publication.
+
+| Indicateur de prévision | Prévision T3 FY2027 | Médiane de la prévision | Attentes du marché |
+| :---------------------- | ------------------: | ----------------------: | -----------------: |
+| Chiffre d'affaires      | 105,84–110,16 Md$   | 108 Md$                 | env. 105,16 Md$    |
+| Croissance en glissement trimestriel | env. 10 %–15 % | env. 12,2 % | — |
+| Marge brute GAAP        | 73,5 %–74,5 %       | 74,0 %                  | —                  |
+| Marge brute Non-GAAP    | 73,5 %–74,5 %       | 74,0 %                  | —                  |
+| Charges opérationnelles GAAP | —              | env. 9,2 Md$            | —                  |
+| Charges opérationnelles Non-GAAP | —           | env. 9,0 Md$            | —                  |
+| Taux d'imposition annuel | 16 %–18 %          | env. 17 %               | —                  |
+
+Si les prévisions de chiffre d'affaires se concrétisent, Nvidia dépassera pour la première fois 100 milliards de dollars de chiffre d'affaires sur un seul trimestre.
+
+Les prévisions du troisième trimestre n'intègrent aucun revenu de calcul pour les centres de données en Chine. L'objectif de croissance fixé par la direction repose principalement sur les États-Unis, le Moyen-Orient, l'Europe, le reste de l'Asie et les clients du cloud IA.
+
+### Rubin commence à remplacer Blackwell Ultra
+
+Blackwell Ultra est la principale source de croissance du deuxième trimestre ; Vera Rubin est entré en production de masse et commencera à contribuer au chiffre d'affaires au troisième trimestre.
+
+Les stocks de Nvidia sont passés de 25,796 milliards de dollars au trimestre précédent à 31,575 milliards de dollars, principalement pour préparer le lancement des produits Rubin. Les données actuelles n'indiquent pas de rupture marquée lors de la transition entre les anciennes et les nouvelles plateformes.
+
+La médiane de la marge brute du troisième trimestre passe de 75 % à 74 %, ce qui pourrait s'expliquer par la montée en cadence de Rubin, le coût de la mémoire, la complexité des nouveaux systèmes et l'évolution du mix produits.
+
+La direction anticipe par ailleurs une croissance du chiffre d'affaires d'environ 70 % pour l'exercice 2028, nettement supérieure aux attentes du marché d'environ 45 % avant publication. Cette perspective de long terme constitue un moteur important de la hausse du cours après la publication des résultats.
+
+## IV. CAPEX et flux de trésorerie : des dépenses d'investissement comptables modestes, mais une pression accrue sur le fonds de roulement
+
+Nvidia fonctionne selon un modèle sans usine : la plupart des puces sont fabriquées par TSMC et d'autres partenaires de la chaîne d'approvisionnement, ce qui explique que ses dépenses d'investissement comptables soient nettement inférieures à celles des grands fournisseurs de cloud.
+
+| Indicateur de flux de trésorerie | T2 FY2027 | T1 FY2027 | T2 FY2026 | Variation en glissement trimestriel |
+| :------------------------------- | --------: | --------: | --------: | -----------------------------------: |
+| Flux de trésorerie opérationnels | 24,077 Md$ | 50,344 Md$ | 15,365 Md$ | -52% |
+| Dépenses en immobilisations corporelles et incorporelles | 2,677 Md$ | 1,757 Md$ | 1,894 Md$ | +52% |
+| Paiements de principal associés | 0,059 Md$ | 0,033 Md$ | 0,021 Md$ | +79% |
+| Flux de trésorerie disponible | 21,341 Md$ | 48,554 Md$ | 13,450 Md$ | -56% |
+
+Les dépenses d'investissement du deuxième trimestre ont augmenté d'environ 41 % sur un an. Au premier semestre de l'exercice 2027, elles totalisent 4,434 milliards de dollars, et l'entreprise dispose en outre de 8 milliards de dollars d'engagements de dépenses d'investissement futurs.
+
+Le flux de trésorerie disponible a progressé de 59 % sur un an, mais reculé de 56 % en glissement trimestriel, principalement en raison de l'évolution des créances clients, des stocks, des impôts payés en espèces et d'autres éléments du fonds de roulement.
+
+### Les créances clients et les stocks augmentent sensiblement
+
+| Indicateur du bilan | 26 juillet 2026 | 25 janvier 2026 | Variation |
+| :------------------ | --------------: | --------------: | --------: |
+| Créances clients    | 63,059 Md$      | 38,466 Md$      | +64%      |
+| Délai de recouvrement des créances clients | 60 jours | 45 jours au trimestre précédent | +15 jours |
+| Stocks              | 31,575 Md$      | 21,403 Md$      | +47,5%    |
+| Stocks de matières premières | 11,341 Md$ | 3,807 Md$ | +198% |
+| Trésorerie et titres négociables | 56,586 Md$ | 49,670 Md$ | +14% |
+
+Nvidia indique que certains contrats d'achat importants et pluritrimestriels conclus avec des clients de qualité investissement bénéficient de délais de paiement prolongés de 90 jours à un an.
+
+Cela peut aider les clients à mener à bien la construction de grands centres de données IA, mais allonge le cycle d'encaissement de Nvidia. Alors que le chiffre d'affaires de l'entreprise croît rapidement, les flux de trésorerie opérationnels reculent en glissement trimestriel ; il faudra surveiller si le délai de recouvrement des créances clients pourra redescendre.
+
+La hausse des stocks est principalement liée aux préparatifs de Rubin. Les stocks de matières premières ont presque triplé en six mois, ce qui montre que Nvidia sécurise par anticipation la mémoire et les composants clés.
+
+## V. Engagements à long terme et garanties : le bilan devient un outil de concurrence
+
+Au 26 juillet, les engagements futurs divulgués par Nvidia s'élèvent à 366 milliards de dollars.
+
+| Type d'engagement | Montant | Principale utilisation |
+| :---------------- | ------: | :--------------------- |
+| Engagements d'approvisionnement et de capacité | 279 Md$ | Mémoire, capacités de fabrication et systèmes de centres de données |
+| Accords de services cloud | 29 Md$ | Recherche sur les modèles et ressources de cloud computing |
+| Baux de centres de données non encore commencés | 25 Md$ | Ingénierie, conception de produits et tests |
+| Engagements de participation | 25 Md$ | Sociétés de modèles IA et financeurs d'infrastructures |
+| Engagements de dépenses d'investissement | 8 Md$ | Équipements de centres de données et infrastructures de fabrication |
+| Total | 366 Md$ | — |
+
+Les engagements d'approvisionnement et de capacité sont passés de 119 milliards de dollars au trimestre précédent à 279 milliards de dollars, principalement pour sécuriser la mémoire et les capacités de fabrication.
+
+L'entreprise dispose en outre de 56 milliards de dollars d'accords de cloud IA et de baux de centres de données destinés à être cédés à des tiers.
+
+Certains partenariats reposent sur la structure suivante : un client du cloud IA achète l'infrastructure de Nvidia, tandis que Nvidia s'engage simultanément à acheter une certaine capacité de cloud computing. Si le fournisseur de cloud revend la capacité à un tiers, l'engagement d'achat de Nvidia diminue en conséquence, et l'entreprise peut également participer au partage des revenus du tiers.
+
+### L'exposition maximale au titre des garanties atteint 108,5 milliards de dollars
+
+| Élément de garantie | Exposition nominale maximale |
+| :------------------ | ---------------------------: |
+| Garanties sur terrains, électricité et salles machines des partenaires de cloud IA | 3,5 Md$ |
+| Garanties du projet SB Energy | 105 Md$ |
+| Total | 108,5 Md$ |
+
+Le projet SB Energy est situé dans l'Ohio, aux États-Unis, et porte sur environ 4,25 GW de charge informatique. Nvidia accorde un soutien de crédit par étapes au bail de centre de données d'une entité liée à OpenAI.
+
+Ces garanties devraient prendre effet progressivement à partir de l'exercice 2029, à mesure de l'achèvement des différentes phases du projet, puis diminuer au fil du bail de 20 ans.
+
+Les 108,5 milliards de dollars correspondent à l'exposition nominale maximale ; ils ne peuvent pas être comptabilisés directement en passif de la période et ne signifient pas nécessairement que des sorties de trésorerie d'un montant équivalent se produiront à l'avenir.
+
+Ces arrangements permettent d'aider les clients à résoudre les problèmes de terrain, d'électricité, de salles machines et de financement, et d'accélérer la transformation des commandes de GPU en chiffre d'affaires. En revanche, un retard de projet, des difficultés de financement des clients ou une demande de calcul IA inférieure aux attentes pourraient amener Nvidia à supporter une partie des coûts de capacité cloud, de baux et de crédit.
+
+## VI. Dividendes et rachats d'actions : environ 26 milliards de dollars restitués aux actionnaires sur un trimestre
+
+Au deuxième trimestre, Nvidia a restitué environ 26 milliards de dollars à ses actionnaires par le biais de rachats d'actions et de dividendes en espèces.
+
+| Indicateur de retour aux actionnaires | T2 FY2027 |
+| :------------------------------------ | --------: |
+| Dépenses de rachat d'actions | env. 19,674 Md$ |
+| Dividendes en espèces | env. 6,047 Md$ |
+| Total du retour aux actionnaires | env. 25,721 Md$ |
+| Nombre d'actions rachetées | env. 94 millions |
+| Autorisation de rachat restante | env. 99 Md$ |
+| Prochain dividende trimestriel | 0,25 $ par action |
+| Dividende annualisé | 1 $ par action |
+
+Sur la base d'un cours d'environ 225,32 dollars et d'une capitalisation boursière de 5 480 milliards de dollars, l'autorisation de rachat restante de 99 milliards de dollars représente environ 1,8 % de la capitalisation boursière de l'entreprise.
+
+Le montant effectivement racheté au cours du trimestre représente environ 0,36 % de la capitalisation boursière actuelle.
+
+Le nombre moyen pondéré d'actions diluées s'élève à 24,285 milliards, contre 24,532 milliards à la même période l'an dernier, soit une baisse d'environ 1 % sur un an. Les rachats commencent à compenser les actions attribuées et la dilution, mais le principal moteur de la croissance du bénéfice par action reste l'expansion des profits.
+
+Sur la base d'un dividende annualisé de 1 dollar par action, le rendement actuel du dividende est d'environ 0,44 %. Le retour aux actionnaires de Nvidia reste dominé par les rachats d'actions, les dividendes en espèces jouant davantage un rôle de stabilité.
+
+## VII. Valorisation Forward P/E : environ 24 à 25 fois, l'essentiel dépend de la durée de la croissance
+
+Après la publication des résultats, le cours de Nvidia s'établit à environ 225,32 dollars, pour une capitalisation boursière totale d'environ 5 480 milliards de dollars.
+
+| Base de valorisation | Base de BPA | P/E correspondant |
+| :------------------- | ----------: | ----------------: |
+| BPA Non-GAAP réel FY2026 | 4,77 $ | env. 47,2 fois |
+| Consensus avant publication FY2027 | env. 9,0–9,3 $ | env. 24–25 fois |
+| BPA annualisé simplement à partir des prévisions du T3 | env. 9,8 $ | env. 23 fois |
+| BPA GAAP des douze derniers mois | env. 7,97 $ | env. 28,3 fois |
+
+Le BPA du troisième trimestre ne constitue pas une prévision officielle fournie par Nvidia.
+
+Sur la base d'un chiffre d'affaires de 108 milliards de dollars, d'une marge brute de 74 %, de charges opérationnelles Non-GAAP de 9 milliards de dollars, d'un taux d'imposition d'environ 17 % et du nombre actuel d'actions diluées, le BPA Non-GAAP du troisième trimestre pourrait s'établir autour de 2,45 dollars, soit environ 9,8 dollars en annualisation simple.
+
+Après la publication des résultats, les analystes pourraient continuer à relever leurs prévisions de bénéfices pour FY2027 et FY2028. Le Forward P/E actuel reste donc un chiffre dynamique.
+
+Pour une entreprise dont le chiffre d'affaires progresse de 106 % et le BPA Non-GAAP de 120 %, un Forward P/E de 24 à 25 fois n'est pas agressif. Mais cette valorisation suppose déjà que Nvidia continuera à concrétiser une croissance rapide au cours des prochains trimestres.
+
+Sur la base d'un BPA attendu de 9,3 dollars :
+
+| Hypothèse de Forward P/E | Cours correspondant |
+| :----------------------- | ------------------: |
+| 20 fois                  | env. 186 $          |
+| 25 fois                  | env. 233 $          |
+| 30 fois                  | env. 279 $          |
+
+Il s'agit uniquement d'une analyse de sensibilité de la valorisation, et non d'un objectif de cours.
+
+Un Forward P/E plus bas offre un certain soutien à la valorisation, tout en intégrant le doute du marché quant à la pérennité des bénéfices. La question centrale de la valorisation actuelle est de savoir si Nvidia pourra prolonger sa croissance rapide au-delà de l'exercice 2028.
+
+## VIII. Conclusion : la croissance reste forte, la qualité des flux de trésorerie devient un nouvel enjeu
+
+Le chiffre d'affaires du deuxième trimestre de Nvidia s'élève à 96,221 milliards de dollars, et les prévisions de chiffre d'affaires du troisième trimestre atteignent 108 milliards de dollars. Le chiffre d'affaires, les profits et les perspectives futures dépassent toutes les attentes du marché, et Rubin est également entré sans encombre en production de masse.
+
+Le signal le plus positif vient de l'activité ACIE. Le chiffre d'affaires des clients du cloud IA, de l'industrie, des entreprises et du calcul souverain progresse de 25 % en glissement trimestriel, ce qui montre que la demande de calcul IA se diffuse vers une clientèle plus large.
+
+Le signal le plus important à surveiller concerne les flux de trésorerie et le bilan :
+
+Le délai de recouvrement des créances clients est passé de 45 à 60 jours ;
+
+Les stocks ont augmenté de 47,5 % en six mois ;
+
+Les engagements d'approvisionnement et de capacité atteignent 279 milliards de dollars ;
+
+L'exposition nominale maximale au titre des garanties atteint 108,5 milliards de dollars ;
+
+Les flux de trésorerie opérationnels et le flux de trésorerie disponible ont tous deux nettement reculé en glissement trimestriel.
+
+Nvidia passe du statut de fournisseur de GPU à celui d'organisateur d'infrastructure IA et de soutien financier pour certains projets. Cela peut prolonger le cycle de croissance, mais accroît aussi les risques liés au crédit des clients, à l'exécution des projets et à l'allocation du capital.
+
+---
+
 # 5 novembre 2026 — Le grand massacre des valeurs de l’IA
 
 - Canonical page: https://kertin-blog.kkertin1214.workers.dev/fr/essays/the-great-ai-stock-massacre

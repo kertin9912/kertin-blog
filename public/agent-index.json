@@ -61,7 +61,7 @@
     "years": [
       {
         "year": "2026",
-        "count": 7
+        "count": 14
       },
       {
         "year": "2025",
@@ -89,7 +89,7 @@
           "fr": "Investissement",
           "ja": "投資"
         },
-        "count": 20
+        "count": 27
       },
       {
         "id": "ai",
@@ -112,7 +112,7 @@
           "asc",
           "desc"
         ],
-        "default": "asc"
+        "default": "desc"
       },
       "note": "A tag without a year parameter lists all years; year and tag may be combined."
     }
@@ -963,10 +963,430 @@
       }
     },
     {
+      "slug": "tsm-q2-results-guidance-and-capex",
+      "date": "2026-07-16",
+      "year": 2026,
+      "order": 16,
+      "topics": [
+        "investment"
+      ],
+      "title": {
+        "zh": "TSM Q2：业绩、指引、CAPEX全面上修",
+        "en": "TSM Q2: Earnings, Guidance, and CAPEX All Revised Upward",
+        "fr": "TSM T2 : résultats, prévisions et CAPEX revus à la hausse",
+        "ja": "TSM Q2：業績、ガイダンス、CAPEXを全面的に上方修正"
+      },
+      "summary": {
+        "zh": "台积电 Q2 营收、EPS 与毛利率均超预期，Q3 指引和全年营收增速上调；AI 订单仍强，但 2nm 爬坡与高额 CAPEX 将压制短期毛利率和自由现金流。",
+        "en": "TSMC's Q2 revenue, EPS, and gross margin all beat expectations, with Q3 guidance and full-year revenue growth raised; AI orders remain strong, but the 2nm ramp and high CAPEX will weigh on near-term gross margin and free cash flow.",
+        "fr": "TSMC dépasse les attentes au T2 et relève ses prévisions. Les commandes IA restent solides, mais le démarrage du 2 nm et un CAPEX élevé pèseront sur les marges.",
+        "ja": "TSMCのQ2売上高、EPS、粗利益率はいずれも予想を上回り、Q3ガイダンスと通年売上高成長率が引き上げられた。AI受注は依然として強く、2nmの立ち上げと高額なCAPEXが短期的な粗利益率とフリーキャッシュフローを圧迫する見通し。"
+      },
+      "tags": {
+        "zh": [
+          "台积电",
+          "财报",
+          "AI",
+          "资本开支"
+        ],
+        "en": [
+          "TSMC",
+          "Earnings",
+          "AI",
+          "Capital Expenditure"
+        ],
+        "fr": [
+          "TSMC",
+          "résultats financiers",
+          "IA",
+          "dépenses d'investissement"
+        ],
+        "ja": [
+          "TSMC",
+          "決算",
+          "AI",
+          "設備投資"
+        ]
+      },
+      "verdict": null,
+      "urls": {
+        "en": "https://kertin-blog.kkertin1214.workers.dev/essays/tsm-q2-results-guidance-and-capex",
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/tsm-q2-results-guidance-and-capex",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/tsm-q2-results-guidance-and-capex",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/tsm-q2-results-guidance-and-capex"
+      },
+      "markdown": {
+        "en": "https://kertin-blog.kkertin1214.workers.dev/essays/tsm-q2-results-guidance-and-capex.md",
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/tsm-q2-results-guidance-and-capex.md",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/tsm-q2-results-guidance-and-capex.md",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/tsm-q2-results-guidance-and-capex.md"
+      }
+    },
+    {
+      "slug": "google-26q2-search-cloud-and-capex",
+      "date": "2026-07-23",
+      "year": 2026,
+      "order": 17,
+      "topics": [
+        "investment"
+      ],
+      "title": {
+        "zh": "Google 26Q2：搜索稳健、云业务爆发，CAPEX再度上修",
+        "en": "Google 26Q2: Steady Search, Cloud Explosion, CAPEX Raised Again",
+        "fr": "Google 26T2 : recherche solide, explosion du cloud, CAPEX relevé à nouveau",
+        "ja": "Google 26Q2：検索は堅調、クラウドは急成長、CAPEXは再び上方修正"
+      },
+      "summary": {
+        "zh": "Google Q2 营收和营业利润超预期，Cloud 增速加速至 82%，Gemini 月活达 9.5 亿；但资本开支再创新高、自由现金流转负，AI 投入的回报成为下一道考题。",
+        "en": "Google Q2 revenue and operating income beat expectations, Cloud growth accelerated to 82%, Gemini MAU reached 950 million; but capex hit a new high and free cash flow turned negative, making AI returns the next test.",
+        "fr": "Google dépasse les attentes au T2 : le Cloud accélère à 82 %, Gemini atteint 950 M d'utilisateurs mensuels. Mais les capex atteignent un record et le flux de trésorerie devient négatif.",
+        "ja": "GoogleのQ2売上高と営業利益は予想を上回り、Cloudの成長率は82%に加速、Geminiの月間アクティブユーザーは9.5億人に達した。一方で設備投資は過去最高を更新し、フリーキャッシュフローはマイナスに転じた。AI投資のリターンが次の課題となる。"
+      },
+      "tags": {
+        "zh": [
+          "谷歌",
+          "财报",
+          "云业务",
+          "AI资本开支"
+        ],
+        "en": [
+          "Google",
+          "Earnings",
+          "Cloud Business",
+          "AI Capex"
+        ],
+        "fr": [
+          "Google",
+          "résultats financiers",
+          "cloud",
+          "capex IA"
+        ],
+        "ja": [
+          "グーグル",
+          "決算",
+          "クラウド事業",
+          "AI設備投資"
+        ]
+      },
+      "verdict": null,
+      "urls": {
+        "en": "https://kertin-blog.kkertin1214.workers.dev/essays/google-26q2-search-cloud-and-capex",
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/google-26q2-search-cloud-and-capex",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/google-26q2-search-cloud-and-capex",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/google-26q2-search-cloud-and-capex"
+      },
+      "markdown": {
+        "en": "https://kertin-blog.kkertin1214.workers.dev/essays/google-26q2-search-cloud-and-capex.md",
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/google-26q2-search-cloud-and-capex.md",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/google-26q2-search-cloud-and-capex.md",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/google-26q2-search-cloud-and-capex.md"
+      }
+    },
+    {
+      "slug": "ai-capex-and-tech-buybacks",
+      "date": "2026-07-27",
+      "year": 2026,
+      "order": 18,
+      "topics": [
+        "investment"
+      ],
+      "title": {
+        "zh": "AI CAPEX正在吞噬科技巨头的股票回购吗？",
+        "en": "Is AI CAPEX Eating Into Big Tech's Share Buybacks?",
+        "fr": "Les CAPEX liés à l’IA dévorent-ils les rachats d’actions des géants technologiques ?",
+        "ja": "AI CAPEXはテック大手の自社株買いを飲み込んでいるのか？"
+      },
+      "summary": {
+        "zh": "当 AI 资本开支陡然上升，科技巨头先保分红、压缩回购。最新季度数据说明，现金流越紧，回购越像资本配置中的缓冲垫。",
+        "en": "When AI capital spending surges, Big Tech protects dividends first and trims buybacks. The latest quarterly data shows that the tighter cash flow gets, the more buybacks act as a buffer in capital allocation.",
+        "fr": "Quand les capex liés à l’IA bondissent, les géants technologiques préservent d’abord les dividendes et réduisent les rachats d’actions. Plus la trésorerie est tendue, plus le rachat devient un amortisseur.",
+        "ja": "AI設備投資が急増すると、テック大手はまず配当を守り、自社株買いを圧縮する。最新四半期のデータは、キャッシュフローが逼迫するほど自社株買いが資本配分のクッションのようになることを示している。"
+      },
+      "tags": {
+        "zh": [
+          "AI",
+          "资本开支",
+          "股票回购",
+          "大型科技股"
+        ],
+        "en": [
+          "AI",
+          "Capital Expenditure",
+          "Share Buybacks",
+          "Big Tech"
+        ],
+        "fr": [
+          "IA",
+          "dépenses d’investissement",
+          "rachats d’actions",
+          "grandes valeurs technologiques"
+        ],
+        "ja": [
+          "AI",
+          "設備投資",
+          "自社株買い",
+          "大手テック株"
+        ]
+      },
+      "verdict": null,
+      "urls": {
+        "en": "https://kertin-blog.kkertin1214.workers.dev/essays/ai-capex-and-tech-buybacks",
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/ai-capex-and-tech-buybacks",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/ai-capex-and-tech-buybacks",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/ai-capex-and-tech-buybacks"
+      },
+      "markdown": {
+        "en": "https://kertin-blog.kkertin1214.workers.dev/essays/ai-capex-and-tech-buybacks.md",
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/ai-capex-and-tech-buybacks.md",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/ai-capex-and-tech-buybacks.md",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/ai-capex-and-tech-buybacks.md"
+      }
+    },
+    {
+      "slug": "amzn-26q2-aws-accelerates",
+      "date": "2026-07-30",
+      "year": 2026,
+      "order": 19,
+      "topics": [
+        "investment"
+      ],
+      "title": {
+        "zh": "AMZN 26Q2：AWS加速至37%，AI CAPEX上调至2200亿美元",
+        "en": "AMZN 26Q2: AWS Accelerates to 37%, AI CAPEX Raised to $220B",
+        "fr": "AMZN 26T2 : AWS accélère à 37 %, CAPEX IA relevé à 220 milliards de dollars",
+        "ja": "AMZN 26Q2：AWSが37%へ加速、AI CAPEXを2200億ドルに引き上げ"
+      },
+      "summary": {
+        "zh": "AWS 收入增速从 28% 加速至 37%、经营利润率升至 39.4%，AI 业务年化收入已超过 250 亿美元；但资本开支上调至 2200 亿美元，自由现金流转负。",
+        "en": "AWS revenue growth accelerated from 28% to 37% and operating margin rose to 39.4%, with AI business annualized revenue now over $25B; but capex was raised to $220B and free cash flow turned negative.",
+        "fr": "AWS accélère de 28 % à 37 %, avec une marge opérationnelle de 39,4 % et plus de 25 milliards de dollars de revenus IA annualisés. Mais le capex monte à 220 milliards et le flux de trésorerie devient négatif.",
+        "ja": "AWSの売上成長率は28%から37%へ加速し、営業利益率は39.4%に上昇。AI事業の年換算売上高は250億ドルを超えた。一方、設備投資は2200億ドルに引き上げられ、フリーキャッシュフローはマイナスに転じた。"
+      },
+      "tags": {
+        "zh": [
+          "亚马逊",
+          "AWS",
+          "财报",
+          "AI资本开支"
+        ],
+        "en": [
+          "Amazon",
+          "AWS",
+          "Earnings",
+          "AI Capex"
+        ],
+        "fr": [
+          "Amazon",
+          "AWS",
+          "résultats financiers",
+          "CAPEX IA"
+        ],
+        "ja": [
+          "アマゾン",
+          "AWS",
+          "決算",
+          "AI設備投資"
+        ]
+      },
+      "verdict": null,
+      "urls": {
+        "en": "https://kertin-blog.kkertin1214.workers.dev/essays/amzn-26q2-aws-accelerates",
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/amzn-26q2-aws-accelerates",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/amzn-26q2-aws-accelerates",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/amzn-26q2-aws-accelerates"
+      },
+      "markdown": {
+        "en": "https://kertin-blog.kkertin1214.workers.dev/essays/amzn-26q2-aws-accelerates.md",
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/amzn-26q2-aws-accelerates.md",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/amzn-26q2-aws-accelerates.md",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/amzn-26q2-aws-accelerates.md"
+      }
+    },
+    {
+      "slug": "msft-fy26-q4-azure-accelerates",
+      "date": "2026-07-30",
+      "year": 2026,
+      "order": 20,
+      "topics": [
+        "investment"
+      ],
+      "title": {
+        "zh": "MSFT FY26 Q4：Azure加速至43%，AI投入继续兑现",
+        "en": "MSFT FY26 Q4: Azure Accelerates to 43%, AI Investment Continues to Pay Off",
+        "fr": "MSFT FY26 Q4 : Azure accélère à 43 %, les investissements dans l'IA continuent de porter leurs fruits",
+        "ja": "MSFT FY26 Q4：Azureが43%へ加速、AI投資が引き続き成果を実現"
+      },
+      "summary": {
+        "zh": "微软 FY26 Q4 的营收、利润、Azure 增速与下季指引全面超预期，Azure 增长 43%、Copilot 付费席位突破 3000 万；AI 投入终于转化为收入回应，但资本开支压力仍在。",
+        "en": "Microsoft beat expectations in FY26 Q4, with Azure up 43% and more than 30 million paid Copilot seats. AI investment is finally translating into revenue, though capex pressure remains.",
+        "fr": "Microsoft dépasse les attentes au T4 FY26 : Azure progresse de 43 % et Copilot dépasse 30 millions de sièges payants. Les investissements IA portent enfin leurs fruits, mais le capex pèse encore.",
+        "ja": "マイクロソフトのFY26 Q4は売上高、利益、Azure成長率、来期ガイダンスがすべて市場予想を上回り、Azureは43%成長、Copilot有料シートは3000万を突破。AI投資がついに収益面で応答したが、設備投資の圧力は依然残る。"
+      },
+      "tags": {
+        "zh": [
+          "微软",
+          "Azure",
+          "财报",
+          "AI资本开支"
+        ],
+        "en": [
+          "Microsoft",
+          "Azure",
+          "Earnings",
+          "AI Capex"
+        ],
+        "fr": [
+          "Microsoft",
+          "Azure",
+          "résultats financiers",
+          "capex IA"
+        ],
+        "ja": [
+          "マイクロソフト",
+          "Azure",
+          "決算",
+          "AI設備投資"
+        ]
+      },
+      "verdict": null,
+      "urls": {
+        "en": "https://kertin-blog.kkertin1214.workers.dev/essays/msft-fy26-q4-azure-accelerates",
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/msft-fy26-q4-azure-accelerates",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/msft-fy26-q4-azure-accelerates",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/msft-fy26-q4-azure-accelerates"
+      },
+      "markdown": {
+        "en": "https://kertin-blog.kkertin1214.workers.dev/essays/msft-fy26-q4-azure-accelerates.md",
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/msft-fy26-q4-azure-accelerates.md",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/msft-fy26-q4-azure-accelerates.md",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/msft-fy26-q4-azure-accelerates.md"
+      }
+    },
+    {
+      "slug": "sndk-q4-growth-deceleration",
+      "date": "2026-08-06",
+      "year": 2026,
+      "order": 21,
+      "topics": [
+        "investment"
+      ],
+      "title": {
+        "zh": "SNDK Q4：营收、利润再超预期，市场开始担心增长降速",
+        "en": "SNDK Q4: Revenue and Profit Beat Again, but the Market Is Starting to Worry About Slowing Growth",
+        "fr": "SNDK T4 : chiffre d'affaires et bénéfices au-dessus des attentes, le marché craint un ralentissement de la croissance",
+        "ja": "SNDK Q4：売上・利益が再び予想超え、市場は成長減速を懸念し始める"
+      },
+      "summary": {
+        "zh": "Sandisk 的营收、毛利率和 EPS 均超预期，数据中心收入翻倍；但 NAND 涨价红利已被提前定价，而季度增速将从 51% 降至约 18%，盘后股价下跌。",
+        "en": "Sandisk beat on revenue, gross margin and EPS, with data center revenue doubling; but the NAND price-hike gains were priced in early, and quarterly growth will slow from 51% to about 18%, sending shares lower after hours.",
+        "fr": "Sandisk dépasse les attentes, avec des revenus datacenter qui doublent ; mais la hausse des prix NAND est déjà intégrée et la croissance trimestrielle passera de 51 % à environ 18 %.",
+        "ja": "Sandiskの売上、粗利率、EPSはいずれも予想を上回り、データセンター収入は倍増した。しかしNAND値上げの恩恵はすでに先に織り込まれており、四半期成長率は51%から約18%へ減速する見通しで、時間外株価は下落した。"
+      },
+      "tags": {
+        "zh": [
+          "闪迪",
+          "NAND",
+          "财报",
+          "数据中心"
+        ],
+        "en": [
+          "SanDisk",
+          "NAND",
+          "Earnings",
+          "Data Center"
+        ],
+        "fr": [
+          "Sandisk",
+          "NAND",
+          "résultats",
+          "datacenter"
+        ],
+        "ja": [
+          "サンディスク",
+          "NAND",
+          "決算",
+          "データセンター"
+        ]
+      },
+      "verdict": null,
+      "urls": {
+        "en": "https://kertin-blog.kkertin1214.workers.dev/essays/sndk-q4-growth-deceleration",
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/sndk-q4-growth-deceleration",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/sndk-q4-growth-deceleration",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/sndk-q4-growth-deceleration"
+      },
+      "markdown": {
+        "en": "https://kertin-blog.kkertin1214.workers.dev/essays/sndk-q4-growth-deceleration.md",
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/sndk-q4-growth-deceleration.md",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/sndk-q4-growth-deceleration.md",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/sndk-q4-growth-deceleration.md"
+      }
+    },
+    {
+      "slug": "nvda-q2-fy2027-results",
+      "date": "2026-08-27",
+      "year": 2026,
+      "order": 22,
+      "topics": [
+        "investment"
+      ],
+      "title": {
+        "zh": "NVDA Q2财报解析：单季营收逼近千亿美元",
+        "en": "NVDA Q2 Earnings Analysis: Quarterly Revenue Nears $100 Billion",
+        "fr": "Analyse des résultats du T2 de NVDA : un chiffre d'affaires trimestriel proche de 100 milliards de dollars",
+        "ja": "NVDA Q2決算分析：四半期売上高が1000億ドルに迫る"
+      },
+      "summary": {
+        "zh": "英伟达单季营收 962 亿美元、同比增长 106%，下季指引首次指向千亿美元；增长依然强劲，但应收账款、库存和担保敞口让现金流质量成为新考题。",
+        "en": "Nvidia reported $96.2 billion in quarterly revenue, up 106% year on year, with guidance pointing to $100 billion. Growth remains strong, but receivables, inventory and guarantees put cash-flow quality in focus.",
+        "fr": "Nvidia a réalisé 96,2 milliards de dollars de chiffre d’affaires, en hausse de 106 % sur un an, et vise 100 milliards au trimestre prochain. La croissance reste forte, mais créances, stocks et garanties pèsent sur le cash-flow.",
+        "ja": "エヌビディアの四半期売上高は962億ドル、前年同期比106%増。次四半期のガイダンスは初めて1000億ドル台を指し示した。成長は依然として力強いが、売掛金、在庫、保証エクスポージャーによりキャッシュフローの質が新たな課題となっている。"
+      },
+      "tags": {
+        "zh": [
+          "英伟达",
+          "财报",
+          "AI基础设施",
+          "数据中心"
+        ],
+        "en": [
+          "Nvidia",
+          "Earnings",
+          "AI Infrastructure",
+          "Data Center"
+        ],
+        "fr": [
+          "Nvidia",
+          "Résultats financiers",
+          "Infrastructure IA",
+          "Centres de données"
+        ],
+        "ja": [
+          "エヌビディア",
+          "決算",
+          "AIインフラ",
+          "データセンター"
+        ]
+      },
+      "verdict": null,
+      "urls": {
+        "en": "https://kertin-blog.kkertin1214.workers.dev/essays/nvda-q2-fy2027-results",
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/nvda-q2-fy2027-results",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/nvda-q2-fy2027-results",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/nvda-q2-fy2027-results"
+      },
+      "markdown": {
+        "en": "https://kertin-blog.kkertin1214.workers.dev/essays/nvda-q2-fy2027-results.md",
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/nvda-q2-fy2027-results.md",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/nvda-q2-fy2027-results.md",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/nvda-q2-fy2027-results.md"
+      }
+    },
+    {
       "slug": "the-great-ai-stock-massacre",
       "date": "2026-11-07",
       "year": 2026,
-      "order": 16,
+      "order": 23,
       "topics": [
         "investment"
       ],
@@ -1022,7 +1442,7 @@
       "slug": "either-everyone-is-wrong",
       "date": "2026-11-11",
       "year": 2026,
-      "order": 17,
+      "order": 24,
       "topics": [
         "investment"
       ],
@@ -1078,7 +1498,7 @@
       "slug": "the-ai-bear-case",
       "date": "2026-11-21",
       "year": 2026,
-      "order": 18,
+      "order": 25,
       "topics": [
         "investment"
       ],
@@ -1134,7 +1554,7 @@
       "slug": "tenfold-maybe-twenty",
       "date": "2026-11-22",
       "year": 2026,
-      "order": 19,
+      "order": 26,
       "topics": [
         "investment"
       ],
@@ -1190,7 +1610,7 @@
       "slug": "ai-milestones-2026",
       "date": "2026-12-27",
       "year": 2026,
-      "order": 20,
+      "order": 27,
       "topics": [
         "ai"
       ],
@@ -1246,7 +1666,7 @@
       "slug": "nasdaq-2026-recap",
       "date": "2026-12-31",
       "year": 2026,
-      "order": 21,
+      "order": 28,
       "topics": [
         "investment"
       ],

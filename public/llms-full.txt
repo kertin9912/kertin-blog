@@ -587,6 +587,914 @@ Great companies strive to innovate, expand earnings and create shareholder value
 
 ---
 
+# TSM Q2: Earnings, Guidance, and CAPEX All Revised Upward
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/essays/tsm-q2-results-guidance-and-capex
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/essays/tsm-q2-results-guidance-and-capex.md
+- Published: 2026-07-16
+- Topics: investment
+- Summary: TSMC's Q2 revenue, EPS, and gross margin all beat expectations, with Q3 guidance and full-year revenue growth raised; AI orders remain strong, but the 2nm ramp and high CAPEX will weigh on near-term gross margin and free cash flow.
+
+## Q2 Results
+
+**Revenue: $40.2 billion, market expected ~$39.9 billion**
+
+**ADR EPS: $4.31, market expected ~$3.83**
+
+**Gross margin: 67.7%, market expected 67.1%**
+
+**Operating margin: 60.3%, market expected 58.6%**
+
+**Net profit: NT$706.6 billion, up 77.4% YoY, market expected ~NT$632.6 billion**
+
+Advanced process nodes at 7nm and below accounted for 77% of wafer revenue
+
+HPC accounted for 66% of total revenue, up 20% QoQ
+
+Note: Net profit includes a one-time gain of NT$63.2 billion from the sale of its stake in Vanguard International Semiconductor; the core business still beat expectations, but the actual magnitude is not as exaggerated as 77%.
+
+## Q3 Guidance
+
+Revenue: $44.6 billion to $45.8 billion, midpoint $45.2 billion; market expected ~$42.8 billion to $43.1 billion
+
+Midpoint up 37% YoY and 12% QoQ
+
+Gross margin: 65% to 67%, midpoint 66%
+
+Operating margin: 56% to 58%, midpoint 57%
+
+The Q3 gross margin midpoint is down 1.7 percentage points QoQ, mainly because the large-scale 2nm ramp will dilute gross margin by about 3 to 4 percentage points.
+
+## Full-Year Outlook
+
+2026 USD revenue growth raised to slightly above 40%, previously more than 30%
+
+CAPEX raised from $52 billion to $56 billion to $60 billion to $64 billion
+
+Of which 70% to 80% is for advanced process nodes
+
+CAPEX over the next three years will increase "more significantly" than over the past three years
+
+Management believes demand for advanced process nodes may remain strong through 2029–2030
+
+## View
+
+This is a clear "**earnings beat + guidance raise**" report.
+
+The AI orders TSMC is seeing remain very strong, with no demand inflection point for now.
+
+Note: The 2nm ramp is pressuring near-term gross margin, and the $60 billion to $64 billion in CAPEX will also weigh on free cash flow.
+
+---
+
+# Google 26Q2: Steady Search, Cloud Explosion, CAPEX Raised Again
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/essays/google-26q2-search-cloud-and-capex
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/essays/google-26q2-search-cloud-and-capex.md
+- Published: 2026-07-23
+- Topics: investment
+- Summary: Google Q2 revenue and operating income beat expectations, Cloud growth accelerated to 82%, Gemini MAU reached 950 million; but capex hit a new high and free cash flow turned negative, making AI returns the next test.
+
+## Results
+
+Revenue $119.8B vs. expected $117.1B, up 24% year over year
+
+Operating income $40.8B, up 30% year over year
+
+Operating margin 34.0% vs. 32.4% in the year-ago period
+
+Net income $112.1B, EPS $9.11
+
+Note: Net income includes roughly $98B in investment gains, mainly from appreciation of its SpaceX stake after the IPO, so $9.11 cannot be directly compared with the market's expected recurring EPS. What really deserves attention is the 30% growth in operating income.
+
+## Business Breakdown
+
+Google Services revenue $94.5B, up 15% year over year
+
+Search revenue $63.3B, up 17% year over year
+
+YouTube advertising revenue $11.1B, up 13% year over year
+
+Google Cloud revenue $24.8B, up 82% year over year
+
+Cloud operating income $8.8B, margin 35.6% vs. 20.7% in the year-ago period
+
+Cloud backlog $514B, up about $52B quarter over quarter
+
+The strongest part of this earnings report is not Search but Cloud: revenue growth accelerated further from 63% last quarter to 82%, while margins rose sharply, showing that AI compute demand is not only real but has already been converted into high-quality profit.
+
+## AI Progress
+
+Gemini App monthly active users reached 950 million
+
+AI Mode monthly active users surpassed 1 billion
+
+More than 9 million developers use Gemini models each month
+
+Search revenue continued to grow 17%, essentially refuting the short-term bearish thesis that "generative AI is rapidly destroying Google's search business model." At present, AI seems more like expanding search usage and ad monetization rather than replacing search.
+
+## CAPEX
+
+Q2 CapEx $44.9B, doubled year over year
+
+Operating cash flow $39.1B
+
+Free cash flow approximately -$5.9B
+
+2026 CapEx guidance raised from $180B—190B to $195B—205B
+
+Management expects 2027 CapEx to still "increase significantly"
+
+This is a clear positive for NVDA, AVGO, AMD, MU and the server, optical communications, and data center power supply chains; but it is roughly neutral for Google's own valuation, because pressure from depreciation, cash flow, and return on capital will continue to rise.
+
+## View
+
+This is an earnings report of "extremely strong business, extremely heavy cash flow." Cloud growth of 82% and margin rising to 35.6% prove that Google is turning AI investment into revenue and profit; but quarterly CapEx has already exceeded operating cash flow and free cash flow has turned negative, so the market will no longer look only at AI growth rates but will ask how much return each dollar of CapEx can generate.
+
+For the AI supply chain, this earnings report is very strong: compute investment by hyperscale cloud providers is far from peaking. For GOOGL, the core tension has shifted from "will AI disrupt search" to "can Cloud and AI profit growth outpace CapEx, depreciation, and valuation pressure."
+
+---
+
+# Is AI CAPEX Eating Into Big Tech's Share Buybacks?
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/essays/ai-capex-and-tech-buybacks
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/essays/ai-capex-and-tech-buybacks.md
+- Published: 2026-07-27
+- Topics: investment
+- Summary: When AI capital spending surges, Big Tech protects dividends first and trims buybacks. The latest quarterly data shows that the tighter cash flow gets, the more buybacks act as a buffer in capital allocation.
+
+Over the past few years, US tech giants have had two common ways to return capital to shareholders.
+
+The first is cash dividends, where shareholders receive cash directly; the second is share buybacks, where companies reduce the number of shares outstanding, thereby raising earnings per share.
+
+Microsoft and Apple have been paying dividends for many years.
+
+NVIDIA also pays a quarterly dividend, but the dividend amount is very small, and the company mainly returns cash to shareholders through buybacks.
+
+Meta and Alphabet both initiated cash dividends for the first time in 2024. Although both companies paused buybacks in their latest quarter, they continued to pay dividends.
+
+Amazon and Tesla currently pay no regular cash dividends and have not conducted any substantive share buybacks.
+
+## Latest Quarter: CapEx, Dividends and Buybacks
+
+| Company   | Cash CapEx | Free Cash Flow | Dividends + Buybacks = Shareholder Returns |
+| --------- | ---------- | -------------- | ------------------------------------------ |
+| Microsoft | $30.9B     | $15.8B         | $6.8B + $4.6B = **$11.4B**                 |
+| Alphabet  | $44.9B     | -$5.9B         | $2.7B + $0 = **$2.7B**                     |
+| Meta      | $19.8B     | $12.4B         | $1.3B + $0 = **$1.3B**                     |
+| Amazon    | $43.2B     | -$17.2B        | $0 + $0 = **$0**                           |
+| Apple     | $2.0B      | $26.7B         | $3.8B + $11.0B = **$14.8B**                |
+| NVIDIA    | $1.8B      | $48.6B         | $0.2B + $20.2B = **$20.4B**                |
+| Tesla     | $5.8B      | -$1.1B         | $0 + $0 = **$0**                           |
+
+Unit: billions of US dollars.
+
+Note: Each company has a different fiscal year, and each company's latest reported quarter is used; free cash flow is approximately operating cash flow minus cash CapEx. Rounding may cause minor discrepancies.
+
+## Why Are Dividends Preserved While Buybacks Are Sharply Cut?
+
+Cash dividends carry a stronger expectation of continuity.
+
+Once a company starts paying dividends, investors usually expect stable annual payments, ideally increasing year by year. A sudden dividend cut is easily interpreted by the market as deteriorating cash flow or declining management confidence.
+
+Share buybacks are more flexible. The buyback authorization approved by the board is only a ceiling; the company can adjust the pace of execution at any time based on valuation, cash flow and investment needs.
+
+When CapEx suddenly increases, management usually prioritizes protecting dividends and then trims buybacks.
+
+Therefore, buybacks are closer to a "Shock Absorber" in capital allocation—accelerating when cash is abundant, slowing when investment increases, and able to be paused outright when liquidity needs to be preserved.
+
+## Microsoft: Both Dividends and Buybacks Remain, but the Safety Cushion Has Thinned
+
+Microsoft's latest quarter free cash flow was about $15.8 billion; it paid about $6.8 billion in cash dividends and repurchased about $4.6 billion of shares, for total shareholder returns of $11.4 billion.
+
+That amounts to using about 72% of quarterly free cash flow.
+
+Microsoft can still shoulder CapEx, dividends and buybacks simultaneously, but its cash CapEx has already grown 84% year over year. If AI investment continues to accelerate, or if depreciation and electricity costs grow faster than AI revenue, buybacks will most likely continue to serve as the adjustment item.
+
+## Alphabet: Dividends Continue, Buybacks Fall to Zero
+
+Alphabet's latest quarter operating cash flow was about $39.1 billion, cash CapEx reached $44.9 billion, and free cash flow was about negative $5.9 billion.
+
+The company still paid about $2.7 billion in cash dividends, but share buybacks fell to zero; in the same period a year earlier, buybacks exceeded $13.2 billion.
+
+More noteworthy is that in the second quarter, Alphabet raised about $49.6 billion through common stock and mandatory convertible preferred stock, while also issuing about $20.3 billion in unsecured notes. The company said the proceeds can be used for AI infrastructure and global computing capacity buildout.
+
+Alphabet's capital priority order is already very clear:
+
+Alphabet still has a massive buyback authorization, but the authorization has not yet translated into actual buying.
+
+## Meta: Using a Small Dividend to Maintain Shareholder Returns
+
+Meta's latest quarter free cash flow was about $12.4 billion; it paid about $1.3 billion in cash dividends, and share buybacks were zero.
+
+Its cash dividend accounts for only about 11% of free cash flow, so the drain on funds is relatively limited. Meta can continue paying dividends to shareholders while putting most of its cash into servers, data centers and power contracts.
+
+Compared with the past, when it relied on large buybacks to boost EPS, Meta's future earnings-per-share growth will depend more on profits themselves.
+
+## Apple: Still a Stable Shareholder Return Machine
+
+Apple's latest quarter free cash flow was about $26.7 billion; cash dividends were about $3.8 billion and share buybacks about $11.0 billion, for total shareholder returns of about $14.8 billion.
+
+That amount is about 55% of free cash flow.
+
+Apple's manufacturing is highly outsourced, and its cash CapEx is only about $2.0 billion, so it still has enough room to pay dividends and buy back shares at the same time.
+
+However, Apple's buybacks in the same period a year earlier were about $25 billion, and have fallen to $11.0 billion in the latest quarter. A new $100 billion buyback authorization does not mean the company will immediately use the entire amount.
+
+Apple is still buying back shares in large amounts, but the actual pace of execution has already slowed.
+
+## NVIDIA: Dividends Are Tiny; Buybacks Are the Main Tool
+
+NVIDIA's latest quarter free cash flow was about $48.6 billion; cash dividends were only about $240 million, while share buybacks reached $20.2 billion.
+
+Dividends plus buybacks totaled about $20.4 billion, equivalent to 42% of free cash flow.
+
+NVIDIA's dividend is closer to a symbolic shareholder return and has little impact on total returns. The company's capital returns rely mainly on share buybacks.
+
+Cloud providers increase AI CapEx, and the related spending converts into NVIDIA's revenue and cash flow. NVIDIA then uses that cash to buy back its own shares, forming a very clear capital flow through the industry chain.
+
+## Amazon and Tesla: Currently No Cash Returns to Shareholders
+
+Neither Amazon nor Tesla pays a regular cash dividend, and neither conducted share buybacks in the latest quarter.
+
+Amazon's latest quarter free cash flow was about negative $17.2 billion, and its 2026 CapEx is expected to approach $200 billion. Tesla's latest quarter free cash flow was about negative $1.1 billion, and its 2026 CapEx is expected to exceed $25 billion.
+
+Both companies' current capital allocation focus remains business expansion, and restoring dividends or buybacks currently lacks a cash flow foundation.
+
+## Dividends and Buybacks Have Different Effects on Valuation
+
+Dividends are a direct cash return, but they do not reduce the number of shares outstanding, nor do they mechanically raise EPS.
+
+Buybacks can reduce shares, offset dilution caused by stock-based compensation, and raise future earnings per share. The premise is that the buyback price is reasonable and the buyback size exceeds newly issued shares.
+
+In the past, big tech companies could boost EPS through both profit growth and share count reduction. As buybacks slow, the contribution from share count reduction will decline. The market will focus more on AI revenue, operating margins and return on capital.
+
+---
+
+# AMZN 26Q2: AWS Accelerates to 37%, AI CAPEX Raised to $220B
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/essays/amzn-26q2-aws-accelerates
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/essays/amzn-26q2-aws-accelerates.md
+- Published: 2026-07-30
+- Topics: investment
+- Summary: AWS revenue growth accelerated from 28% to 37% and operating margin rose to 39.4%, with AI business annualized revenue now over $25B; but capex was raised to $220B and free cash flow turned negative.
+
+Amazon delivered a very strong earnings report. AWS growth accelerated from 28% to 37%, while its margin rose to 39.4%.
+
+## Revenue: Back to 20% Growth
+
+Amazon's Q2 revenue was $200.6 billion, up 20% year over year, above the market expectation of about $197 billion.
+
+Key business segment performance:
+
+North America revenue was $116.2 billion, up 16% year over year
+
+International revenue was $42.2 billion, up 15% year over year
+
+AWS revenue was $42.2 billion, up 37% year over year
+
+Online stores revenue was $70.4 billion, up 15% year over year
+
+Third-party seller services revenue was $46.8 billion, up 16% year over year
+
+Advertising revenue was $19.8 billion, up 26% year over year
+
+Subscription services revenue was $13.7 billion, up 12% year over year
+
+Q2 operating income reached $27.46 billion, up 43% year over year, with operating margin rising from 11.4% to 13.7%.
+
+This figure is more noteworthy than net income because it more accurately reflects the operating performance of Amazon's core businesses.
+
+Amazon's net income for the quarter was $62.65 billion, with GAAP EPS of $5.75, which looks far above the market expectation of $1.82. But this includes $53.4 billion in non-operating pre-tax gains, mainly from changes in the carrying value of its Anthropic investment.
+
+If this gain is excluded and estimated simply using the quarter's effective tax rate, Amazon's operating EPS is about $1.95–2.00. In other words, core earnings still beat market expectations.
+
+## AWS: The Core of the Entire Report
+
+AWS Q2 revenue was $42.2 billion, up 36.7% year over year, clearly above the market expectation of about $40.5 billion, and the fastest growth rate in the past 18 quarters.
+
+AWS's growth trajectory in recent quarters has become:
+
+17% → 20% → 24% → 28% → 37%
+
+More importantly, AWS operating income reached $16.6 billion, up 64% year over year; operating margin rose from 32.9% in the year-ago period to 39.4%, also far above the previous market expectation of about 33.8%.
+
+AWS contributes only about 21% of Amazon's revenue but about 61% of its operating income. This means that each additional dollar of AWS revenue has a far greater impact on Amazon's profit than the retail business.
+
+Amazon also disclosed:
+
+AWS's AI business annualized revenue has exceeded $25 billion
+
+Its in-house chip business annualized revenue has exceeded $25 billion
+
+Both businesses are maintaining triple-digit growth
+
+Both Anthropic and OpenAI have made multi-year, multi-GW compute commitments to Trainium
+
+Bedrock customer spending this quarter exceeded the sum of all previous quarters
+
+This set of data sends a very clear signal: AWS's AI demand is not coming only from a handful of model companies; it has begun to spread to enterprise customers, in-house chips, model platforms and Agent infrastructure.
+
+## Retail and Advertising: Profit Improvement Has Not Stopped
+
+North America operating income was $9.1 billion, up 21% year over year, with margin holding at 7.9%; International operating income was $1.7 billion, up 15% year over year, with margin reaching 4.1%.
+
+Global unit sales grew 17%, with third-party sellers contributing 61% of unit sales. Advertising revenue grew 26%, continuing to grow clearly faster than Amazon's overall revenue.
+
+AI has also begun to drive the retail business in reverse. Alexa shopping users have an average order value more than 40% higher than ordinary users, and customers using Alexa+ are nearly 25% more likely to subscribe to Prime.
+
+However, there is also pressure on the retail side. Global fulfillment costs rose 19% year over year, already higher than retail revenue growth. Oil prices, tariffs, labor costs and faster delivery services could all continue to weigh on retail margins.
+
+## CAPEX: Raised from $200 Billion to $220 Billion
+
+On the earnings call, Amazon raised its 2026 cash capital expenditure expectation from about $200 billion to $220 billion, an increase of about 71% from $128.3 billion in 2025.
+
+Management said the increase was mainly due to rising memory chip prices, rather than weakening AI demand or runaway new projects.
+
+Even with $220 billion in investment, Amazon still expects it will not be able to fully meet customer compute demand in 2026; supply may remain short of demand in 2027, and the company currently sees very strong demand in 2028 as well. Earnings call highlights
+
+This is very strong demand validation for the AI hardware supply chain, particularly benefiting:
+
+GPUs and AI accelerators
+
+HBM, DRAM and enterprise NAND
+
+Network switching and optical communications
+
+Data center power and liquid cooling
+
+Custom chips and advanced packaging
+
+Amazon is not raising CAPEX out of blind optimism; it is continuing to add supply while AWS revenue is growing 37% and demand still cannot be met.
+
+## Free Cash Flow: The Cost Is Also Very Clear
+
+For the trailing 12 months through Q2:
+
+Operating cash flow was $161.4 billion, up 33% year over year
+
+Net capital expenditure was $169 billion, up 64% year over year
+
+Free cash flow was negative $7.6 billion
+
+Free cash flow was positive $18.2 billion in the year-ago period
+
+Q2 purchases of property and equipment reached $54.2 billion, while operating cash flow was $45.4 billion. Amazon is using debt and its balance sheet to fund investment that exceeds current operating cash flow.
+
+As of the end of June, long-term debt had risen from $65.6 billion at the end of 2025 to $128.9 billion, nearly doubling; cash and marketable securities were about $123 billion over the same period.
+
+Amazon currently pays no dividend and has not conducted large-scale share buybacks, while shares outstanding and equity incentive counts increased by about 1% year over year. At this stage, the company's capital allocation priorities are very clear: AI infrastructure comes before cash returns to shareholders.
+
+## Q3 Guidance: Weak on the Surface, but Affected by Prime Day Timing Shift
+
+Amazon expects Q3 revenue of $197 billion–$202 billion, with a midpoint of $199.5 billion, up 9%–12% year over year, below the market expectation of about $203.9 billion.
+
+But this year Prime Day moved from Q3 to Q2. If the Prime Day impact is excluded from both 2025 and 2026, Q3 revenue growth would be nearly 4 percentage points higher than the headline guidance.
+
+Q3 operating income is expected to be $22.5 billion–$26.5 billion, with a midpoint of $24.5 billion, up about 41% from the year-ago period. Therefore, although revenue guidance is weak, profit guidance is not bad.
+
+It is worth noting that energy prices, tariffs, memory costs and investment in Amazon Leo satellite business could all cause actual profit to land at different points within the guidance range.
+
+## View
+
+This is the most convincing validation of AI demand among this round of large technology company earnings reports. AWS's growth and margin show that AI CAPEX is generating returns.
+
+---
+
+# MSFT FY26 Q4: Azure Accelerates to 43%, AI Investment Continues to Pay Off
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/essays/msft-fy26-q4-azure-accelerates
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/essays/msft-fy26-q4-azure-accelerates.md
+- Published: 2026-07-30
+- Topics: investment
+- Summary: Microsoft beat expectations in FY26 Q4, with Azure up 43% and more than 30 million paid Copilot seats. AI investment is finally translating into revenue, though capex pressure remains.
+
+Microsoft delivered a very strong earnings report, with revenue, profit, Azure growth and next-quarter guidance all above market expectations.
+
+## Key Figures
+
+**Revenue: $90.0B, up 18% YoY, above the expected $87.6B**
+
+Operating income: $40.6B, up 18% YoY
+
+GAAP net income: $35.8B, up 31% YoY
+
+GAAP EPS: $4.81, up 32% YoY
+
+**Adjusted EPS: $4.74, up 23% YoY, above the expected $4.24**
+
+Gross margin: 67%, versus about 68.6% a year ago
+
+Operating margin: 45%, up slightly YoY
+
+EPS includes one-off items such as investment gains from Anthropic and lower-than-expected retirement plan expenses, contributing about $0.27/share in total. Stripping these out further, core EPS is about $4.47, still above market expectations.
+
+## Business Segments
+
+### Productivity and Business Processes
+
+Revenue: $37.8B, up 14% YoY
+
+Microsoft 365 Commercial Cloud: up 14% YoY
+
+LinkedIn: up 12% YoY
+
+Dynamics 365: up 13% YoY
+
+Segment operating margin: about 58%
+
+Microsoft 365 Copilot paid seats have surpassed 30 million, with net new seats in the quarter doubling sequentially. Copilot, E5 and the newly launched E7 are lifting ARPU, and Microsoft is also starting to expand its business model from pure per-seat pricing to "seat + usage."
+
+### Intelligent Cloud
+
+Revenue: $39.3B, up 32% YoY
+
+Azure and other cloud services: up 43% YoY
+
+Segment operating income: $16.0B, up 31% YoY
+
+Segment operating margin: about 41%
+
+Azure was the standout part of this earnings report.
+
+The company had previously guided Azure growth at 39%–40% in constant currency; actual growth reached 43%. Management said newly added CPU and GPU capacity was quickly absorbed by customers once online, and demand still exceeds available supply.
+
+Azure annual revenue surpassed $100B for the first time, up 41% YoY; Microsoft Cloud annual revenue exceeded $214B.
+
+### More Personal Computing
+
+Revenue: $12.9B, down 4% YoY
+
+Windows OEM and Devices: down 7% YoY
+
+Xbox content and services: down 10% YoY
+
+Search advertising revenue (excluding TAC): up 10% YoY
+
+The traditional PC and gaming businesses remain weak, but this segment's share of Microsoft's total revenue has fallen to about 14%, so its impact on valuation is far smaller than that of Azure and Microsoft 365.
+
+## Where Does the AI Business Stand?
+
+Microsoft's AI revenue is materializing across three layers.
+
+The first layer is infrastructure. Azure sells AI compute to enterprises and model companies, with quarterly growth already reaching 43%.
+
+The second layer is platform. Microsoft Foundry has reached 100,000 customers, with revenue doubling YoY; Fabric has more than 40,000 paid customers, up over 60% YoY.
+
+The third layer is applications. Microsoft 365 Copilot has more than 30 million paid seats; GitHub Copilot has reached 50 million users, with revenue up over 60% sequentially.
+
+Commercial remaining performance obligations (Commercial RPO) reached $678B, up 84% YoY. Even excluding OpenAI, RPO still grew 25%. About 30% of this will be recognized as revenue over the next 12 months, providing high visibility for FY27 cloud growth.
+
+## CAPEX and Free Cash Flow
+
+Q4 total CAPEX: $41.0B, up about 70% YoY
+
+Cash purchases of property and equipment: $35.8B, up about 110% YoY
+
+Operating cash flow: $55.4B, up 30% YoY
+
+Free cash flow: $19.6B, down 23% YoY
+
+Q4 buybacks and dividends: $10.2B
+
+FY26 full-year shareholder returns: over $43B
+
+About two-thirds of Microsoft's CAPEX goes to short-cycle assets such as CPUs and GPUs. This equipment turns over quickly and will continue to generate depreciation and replacement needs going forward.
+
+The income statement still looks great, but the pressure on cash flow is becoming increasingly evident. FY26 full-year free cash flow was about $67B, down about 6.5% YoY, precisely because cash CAPEX rose from $64.6B to $115.9B.
+
+Management expects FY27 CAPEX to continue growing YoY, with FY27 Q1 exceeding $50B.
+
+The market's 2026 CAPEX figure was adjusted from about $190B to $175B, mainly due to extending the useful life of data center assets from 15 years to 25 years and reclassifying some finance leases as operating leases. The scale of economic investment is basically unchanged, and this should not be interpreted as Microsoft cutting AI investment.
+
+## Forward Guidance
+
+FY27 Q1:
+
+Total revenue: $89.85B–$90.95B, up 16%–17% YoY
+
+Productivity and Business Processes: $36.7B–$37.0B, up 11%–12% YoY
+
+Intelligent Cloud: $40.95B–$41.25B, up 33%–34% YoY
+
+Azure: about 45% growth in constant currency
+
+More Personal Computing: $12.2B–$12.7B
+
+CAPEX: over $50B
+
+Operating margin: roughly flat YoY
+
+FY27 full year:
+
+Revenue to maintain double-digit growth
+
+Operating income to maintain double-digit growth
+
+Operating margin to decline by less than 1 percentage point
+
+Free cash flow to remain positive
+
+Windows OEM and Devices expected to decline by high double digits
+
+Azure moving from 43% to 45% indicates AI demand is still accelerating, with no evidence at least in the short term that enterprise AI spending is cooling.
+
+## Forward P/E and Price Targets
+
+After the earnings release, Microsoft's after-hours share price was about $426.
+
+Since analysts have not yet completed their full post-earnings revisions, the following uses FY27 adjusted EPS scenario valuations:
+
+| Scenario | FY27 EPS | Forward P/E | Price Target | Potential Upside |
+| ---- | -------- | ----------- | ------ | -------- |
+| Bear | $18.8    | 18×         | $338   | -21%     |
+| Base | $19.9    | 23×         | $458   | +7%      |
+| Bull | $21.0    | 26×         | $546   | +28%     |
+
+Based on base-case EPS of $19.9, Microsoft's current Forward P/E is about 21.4x.
+
+For a company that can still grow revenue 16%–18%, with Azure growth above 40% and operating income growing at double digits, a Forward P/E of around 21x is not expensive. However, the after-hours gain has already priced in some of the earnings upside, so the short-term risk-reward is not as attractive as it was before the earnings release.
+
+## View
+
+This earnings report eased the market's doubts about the return on AI CAPEX.
+
+Azure growing 43% with next-quarter guidance of about 45%, and Copilot paid seats surpassing 30 million, show that Microsoft can already convert AI investment into cloud revenue, software subscriptions and usage revenue. The market used to worry that Microsoft was spending too fast; now it is finally seeing the response on the revenue side.
+
+---
+
+# SNDK Q4: Revenue and Profit Beat Again, but the Market Is Starting to Worry About Slowing Growth
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/essays/sndk-q4-growth-deceleration
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/essays/sndk-q4-growth-deceleration.md
+- Published: 2026-08-06
+- Topics: investment
+- Summary: Sandisk beat on revenue, gross margin and EPS, with data center revenue doubling; but the NAND price-hike gains were priced in early, and quarterly growth will slow from 51% to about 18%, sending shares lower after hours.
+
+Revenue, gross margin and EPS all beat market expectations, data center revenue doubled, and next quarter's EPS guidance is also above the consensus estimate from before the earnings release. Yet the stock fell about 5% after hours, mainly for two reasons: the market had already bet on more aggressive NAND price increases, and sequential quarterly growth will slow from 51% to about 18%.
+
+## Earnings at a Glance
+
+Sandisk fiscal 2026 fourth quarter:
+
+**Revenue: $8.965 billion, up 372% year over year, up 51% quarter over quarter. Market expectation: about $8.4 billion**
+
+GAAP gross margin: 84.6%, versus 78.4% last quarter
+
+GAAP operating income: $7.037 billion, up 71% quarter over quarter
+
+GAAP net income: $6.903 billion
+
+GAAP diluted EPS: $43.97
+
+Non-GAAP net income: $6.162 billion
+
+**Non-GAAP EPS: $39.25, versus market expectation of about $34.5**
+
+Free cash flow: $7.083 billion. Adjusted free cash flow: $5.035 billion
+
+Revenue rose $3.015 billion quarter over quarter, with about one-third from higher shipment volumes and two-thirds from higher prices. In other words, price increases remained the most important profit driver this quarter.
+
+GAAP net income also includes about $804 million in gains on equity securities, so Non-GAAP net income and operating income are more useful for gauging operating performance.
+
+## Business Breakdown
+
+| Segment    | Q4 Revenue   | QoQ Change | YoY Change     |
+| ---------- | ------------ | ---------- | -------------- |
+| Datacenter | $2.977 billion | +103%    | Sharp increase |
+| Edge       | $5.432 billion | +48%     | +392%          |
+| Consumer   | $556 million  | -32%     | -5%            |
+| Total      | $8.965 billion | +51%     | +372%          |
+
+The most important data point comes from Datacenter.
+
+Data center revenue grew from $1.467 billion to $2.977 billion in a single quarter and now accounts for 33% of total revenue. AI training, inference, vector databases and data lakes continue to increase demand for high-performance NAND, and Sandisk is gradually transforming from a traditional consumer storage company into an AI data center storage supplier.
+
+Edge remains the largest revenue source, at about 61%. This segment covers client SSDs, embedded storage, automotive and industrial applications, and it also benefits from higher NAND prices.
+
+Consumer revenue fell 32% quarter over quarter, showing that this round of growth is not a synchronized boom across all end markets. The company is actively allocating limited supply to data centers and high-value customers, and its business mix continues to tilt toward higher-margin products.
+
+## New Business Model: Locking In Customers and Cash in Advance
+
+The company had previously announced five New Business Model agreements and added five more this quarter:
+
+Three from new customers
+
+Two expansions of existing agreements
+
+Total agreements reached ten
+
+These agreements typically include multi-year purchase commitments, prepayments or financial guarantees, which can reduce the traditional NAND industry cycle of "frantic capacity expansion after prices rise, then inventory clearance after prices fall."
+
+The balance sheet has already changed noticeably:
+
+Contract liabilities rose to $1.242 billion
+
+Refund liabilities rose to $1.5 billion
+
+Cash and cash equivalents of $4.762 billion
+
+Long-term debt reduced to zero
+
+Long-term agreements can improve earnings visibility, but they also bring risks around customer concentration, delivery commitments and pricing mechanisms. Ultimately, we need to see whether these agreements can extend current high margins beyond 2027.
+
+## Forward Guidance
+
+Fiscal 2027 first-quarter guidance:
+
+Revenue: $10.3 billion–$10.8 billion
+
+Midpoint: $10.55 billion
+
+Sequential growth: about 17.7%
+
+Non-GAAP gross margin: 83%–85%
+
+Non-GAAP operating expenses: $520 million–$540 million
+
+Non-GAAP EPS: $44–$46
+
+Diluted share count: about 155 million shares
+
+The guidance itself is not weak.
+
+The revenue midpoint is basically in line with the pre-earnings consensus of about $10.56 billion, while the EPS midpoint of $45 is above the prior market expectation of about $40.7. The gross margin midpoint of 84% is close to this quarter's 84.6%, indicating that management does not yet see a rapid deterioration in NAND pricing or product mix.
+
+The problem is growth: revenue grew 51% quarter over quarter this quarter, and will grow about 18% next quarter. The market has grown used to Sandisk repeatedly raising expectations by large amounts, and merely "meeting consensus" is no longer enough to drive further valuation expansion.
+
+## CAPEX and Cash Flow
+
+Sandisk's fourth-quarter reported capital expenditure was about $43 million, and about $177 million for the full year, which looks far lower than traditional storage makers.
+
+This figure needs to be understood in the context of the company's manufacturing model. Sandisk participates in NAND production through its Flash Ventures joint venture system with Kioxia, and some manufacturing investment does not fully show up as the company's own PP&E capital expenditure. Fourth-quarter net cash outflow related to Flash Ventures was about $110 million, and about $275 million for the full year.
+
+Therefore, low reported CAPEX does not mean NAND capacity expansion is costless. It shows that Sandisk itself has lower capital intensity, with some manufacturing investment and risk borne by the joint venture system.
+
+Fourth-quarter operating cash flow reached $7.126 billion. Even after deducting the impact of NBM prepayments and deposits, adjusted free cash flow was still $5.035 billion, showing very strong cash generation.
+
+The board added $14 billion in buyback authorization, which together with the remaining prior authorization brings total available authorization to $15.5 billion.
+
+Based on a delayed quote of about $1,350 after the earnings release, the company's market capitalization is about $212 billion, and the buyback authorization equals about 7.3% of market cap. The company actually repurchased $4.524 billion of stock in the fourth quarter.
+
+Next quarter's diluted share count guidance is about 155 million shares, below this quarter's 157 million. Buybacks will directly reduce the share count and support earnings per share.
+
+However, $15.5 billion is an authorization ceiling, and actual execution still depends on cash flow, the share price and the board's capital allocation. Authorization amounts cannot be counted directly in valuation.
+
+## Forward P/E Valuation
+
+Before the earnings release, the market consensus for fiscal 2027 Non-GAAP EPS was about $185.89, with a range of $163.17–$224.79.
+
+At a share price of about $1,350:
+
+Based on FY2026 actual Non-GAAP EPS of $70.88: about 19.0x
+
+Based on the pre-earnings FY2027 consensus of $185.89: about 7.3x
+
+Based on simple annualization of the Q1 guidance midpoint of $45: about 7.5x
+
+The low Forward P/E provides a margin of safety, but it also reflects the market's doubts about earnings sustainability.
+
+---
+
+# NVDA Q2 Earnings Analysis: Quarterly Revenue Nears $100 Billion
+
+- Canonical page: https://kertin-blog.kkertin1214.workers.dev/essays/nvda-q2-fy2027-results
+- Markdown file: https://kertin-blog.kkertin1214.workers.dev/essays/nvda-q2-fy2027-results.md
+- Published: 2026-08-27
+- Topics: investment
+- Summary: Nvidia reported $96.2 billion in quarterly revenue, up 106% year on year, with guidance pointing to $100 billion. Growth remains strong, but receivables, inventory and guarantees put cash-flow quality in focus.
+
+Nvidia's fiscal 2027 second-quarter revenue, gross margin and EPS all beat market expectations, with data center revenue up 117% year over year, and third-quarter revenue guidance also above the consensus estimate prior to the earnings release.
+
+This earnings report continues Nvidia's high growth while revealing a change worth watching over the long term: the company is moving from GPU supplier to AI infrastructure organizer, helping more data center projects get off the ground by locking in supply, extending customer payment terms, purchasing cloud capacity and providing credit support.
+
+This strategy could extend the growth cycle, but it will also increase receivables, inventory, long-term commitments and guarantee risk.
+
+## 1. Results at a Glance: Revenue and EPS Beat Across the Board
+
+Nvidia's second-quarter revenue reached $96.221 billion, up 106% year over year and about $3.95 billion above market expectations.
+
+Non-GAAP EPS was $2.22, above the market expectation of $2.09, a beat of about 6.2%.
+
+| Key Metric       |    Q2 FY2027 |     QoQ Change |     YoY Change |      Market Expectation |
+| :------------- | -----------: | -----------: | -----------: | ------------: |
+| Revenue           | $96.221 billion |         +18% |        +106% | ~$92.27 billion |
+| GAAP Gross Margin     |        75.0% | +0.1 pp | +2.6 pp |       ~74.9% |
+| GAAP Operating Income   | $63.734 billion |         +19% |        +124% |             — |
+| GAAP Net Income     | $59.688 billion |          +2% |        +126% |             — |
+| GAAP Diluted EPS    |     $2.46 |          +3% |        +128% |             — |
+| Non-GAAP Net Income | $53.954 billion |         +18% |        +118% |             — |
+| Non-GAAP EPS   |     $2.22 |         +19% |        +120% |    ~$2.09 |
+| Operating Cash Flow     | $24.077 billion |         -52% |         +57% |             — |
+| Free Cash Flow     | $21.341 billion |         -56% |         +59% |             — |
+
+Revenue increased by $14.606 billion from the prior quarter, of which data center revenue rose by $13.777 billion. That works out to data center contributing about 94% of the quarterly revenue increase.
+
+GAAP net income also includes about $7.771 billion in net gains on equity securities. Therefore, when looking at the core business, Non-GAAP net income and operating income are more useful references.
+
+Gross margin held at 75%, showing that Nvidia still has strong pricing power even as revenue doubled. The product mix improvement from Blackwell Ultra offset some of the costs arising from new system complexity and product ramp.
+
+## 2. Revenue Breakdown: Data Center Accounts for 92.5% of Revenue
+
+Nvidia adopted a new business disclosure format in fiscal 2027, dividing revenue into two platforms, Data Center and Edge Computing, and further splitting Data Center into Hyperscale and ACIE.
+
+| Business Segment         |      Q2 Revenue | QoQ Change | YoY Change | Revenue Share |
+| :--------------- | -----------: | -------: | -------: | -------: |
+| Data Center      | $89.023 billion |     +18% |    +117% |    92.5% |
+| of which: Hyperscale | $48.710 billion |     +13% |    +102% |    50.6% |
+| of which: ACIE       | $40.313 billion |     +25% |    +138% |    41.9% |
+| Edge Computing   |  $7.198 billion |     +13% |     +27% |     7.5% |
+| Total             | $96.221 billion |     +18% |    +106% |     100% |
+
+### 1. ACIE Becomes the Fastest-Growing Segment
+
+ACIE includes AI cloud, industrial, enterprise and sovereign compute customers. Revenue in the quarter was $40.313 billion, up 25% quarter over quarter, clearly faster than Hyperscale's 13%.
+
+This change shows that AI infrastructure demand is spreading from a handful of large cloud providers to AI-native companies, enterprise customers and national-level compute projects.
+
+Hyperscale remains Nvidia's largest revenue source, with quarterly revenue of $48.710 billion, accounting for more than half of the company's total revenue. Capital spending by large tech companies such as Microsoft, Amazon, Google and Meta will still directly affect Nvidia's growth rate.
+
+### 2. Customer Concentration Has Declined Somewhat
+
+The largest single direct customer accounted for 16% of Nvidia's total revenue in the quarter.
+
+In the same period last year, two direct customers accounted for 23% and 16% of total revenue, respectively. Customer concentration risk remains, but it has not worsened further as revenue scale has expanded.
+
+### 3. Edge Computing Is Still in a Cultivation Phase
+
+Edge Computing revenue was $7.198 billion, up 27% year over year, mainly driven by demand for Blackwell workstations.
+
+Consumer PCs were affected by rising memory and system prices. Automotive, robotics and edge AI have long-term growth potential, but in the near term they are not enough to change Nvidia's revenue structure, which is highly dependent on data centers.
+
+## 3. Forward Guidance: Next-Quarter Revenue to Top $100 Billion for the First Time
+
+Nvidia expects fiscal 2027 third-quarter revenue with a midpoint of $108 billion, above the market expectation of about $105.16 billion prior to the earnings release.
+
+| Guidance Metric         |        Q3 FY2027 Guidance |   Guidance Midpoint |       Market Expectation |
+| :--------------- | --------------------: | ---------: | -------------: |
+| Revenue             | $105.84B–$110.16B | $108 billion | ~$105.16 billion |
+| QoQ Growth         |             ~10%–15% |    ~12.2% |              — |
+| GAAP Gross Margin       |           73.5%–74.5% |      74.0% |              — |
+| Non-GAAP Gross Margin   |           73.5%–74.5% |      74.0% |              — |
+| GAAP Operating Expenses     |                     — | ~$9.2 billion |              — |
+| Non-GAAP Operating Expenses |                     — | ~$9.0 billion |              — |
+| Full-Year Tax Rate         |               16%–18% |      ~17% |              — |
+
+If the revenue guidance is met, Nvidia will exceed $100 billion in quarterly revenue for the first time.
+
+The third-quarter guidance does not include any China data center compute revenue. The growth target given by management relies mainly on the United States, the Middle East, Europe, the rest of Asia and AI cloud customers.
+
+### Rubin Begins to Replace Blackwell Ultra
+
+Blackwell Ultra was the main growth driver in the second quarter, and Vera Rubin has entered mass production and will begin contributing revenue in the third quarter.
+
+Nvidia's inventory rose from $25.796 billion in the prior quarter to $31.575 billion, mainly to prepare for the Rubin product launch. Current data do not show any obvious gap in the transition between the old and new platforms.
+
+The third-quarter gross margin midpoint falls from 75% to 74%, possibly affected by the Rubin ramp, memory costs, new system complexity and product mix changes.
+
+Management also expects revenue to grow about 70% in fiscal 2028, clearly above the market expectation of about 45% prior to the earnings release. This long-term outlook became an important driver of the post-earnings stock price rise.
+
+## 4. CAPEX and Cash Flow: Book Capital Expenditure Is Not High, but Working Capital Pressure Is Rising
+
+Nvidia uses a fabless model, with most chips produced by TSMC and other supply chain partners, so its own book capital expenditure is clearly lower than that of large cloud providers.
+
+| Cash Flow Metric               |    Q2 FY2027 |    Q1 FY2027 |    Q2 FY2026 | QoQ Change |
+| :----------------------- | -----------: | -----------: | -----------: | -------: |
+| Operating Cash Flow               | $24.077 billion | $50.344 billion | $15.365 billion |     -52% |
+| Purchases of Property, Equipment and Intangible Assets |  $2.677 billion |  $1.757 billion |  $1.894 billion |     +52% |
+| Related Principal Payments             |   $0.059 billion |   $0.033 billion |   $0.021 billion |     +79% |
+| Free Cash Flow               | $21.341 billion | $48.554 billion | $13.450 billion |     -56% |
+
+Second-quarter capital expenditure rose about 41% year over year. In the first half of fiscal 2027, capital expenditure totaled $4.434 billion, and the company has an additional $8 billion in future capital expenditure commitments.
+
+Free cash flow rose 59% year over year but fell 56% quarter over quarter, mainly due to changes in receivables, inventory, cash taxes and other working capital items.
+
+### Receivables and Inventory Increased Significantly
+
+| Balance Sheet Metric   | July 26, 2026 | January 25, 2026 |   Change |
+| :--------------- | ------------: | ------------: | -----: |
+| Accounts Receivable         |  $63.059 billion |  $38.466 billion |   +64% |
+| Days Sales Outstanding |          60 days |    Prior quarter 45 days |  +15 days |
+| Inventory             |  $31.575 billion |  $21.403 billion | +47.5% |
+| Raw Materials Inventory       |  $11.341 billion |   $3.807 billion |  +198% |
+| Cash and Marketable Securities |  $56.586 billion |  $49.670 billion |   +14% |
+
+Nvidia disclosed that some large, multi-quarter purchase agreements with investment-grade customers received extended payment terms of 90 days to one year.
+
+This can help customers complete large AI data center builds, but it lengthens Nvidia's collection cycle. Revenue is growing rapidly while operating cash flow fell quarter over quarter, so it remains to be seen whether days sales outstanding can come back down.
+
+Inventory growth is mainly related to Rubin stockpiling. Raw materials inventory nearly tripled over six months, indicating that Nvidia is locking in memory and key components in advance.
+
+## 5. Long-Term Commitments and Guarantees: The Balance Sheet Becomes a Competitive Tool
+
+As of July 26, Nvidia disclosed total future commitments of $366 billion.
+
+| Commitment Type               |       Amount | Main Purpose                     |
+| :--------------------- | ---------: | :--------------------------- |
+| Supply and Capacity Commitments         | $279 billion | Memory, manufacturing capacity and data center systems |
+| Cloud Service Agreements             |  $29 billion | Model R&D and cloud computing resources         |
+| Data Center Leases Not Yet Commenced |  $25 billion | Engineering, product design and testing         |
+| Equity Investment Commitments           |  $25 billion | AI model companies and infrastructure financiers   |
+| Capital Expenditure Commitments           |   $8 billion | Data center equipment and manufacturing infrastructure   |
+| Total                   | $366 billion | —                            |
+
+Supply and capacity commitments rose from $119 billion in the prior quarter to $279 billion, mainly to lock in memory and manufacturing capacity.
+
+In addition, the company has $56 billion in AI cloud agreements and data center leases to be transferred to third parties.
+
+Some partnerships use a structure like this: AI cloud customers purchase Nvidia infrastructure, while Nvidia simultaneously commits to purchasing a certain amount of cloud computing capacity. If the cloud provider sells the capacity to a third party, Nvidia's purchase commitment is reduced accordingly, and the company may also participate in third-party revenue sharing.
+
+### Largest Guarantee Exposure Reaches $108.5 Billion
+
+| Guarantee Item                         | Maximum Notional Exposure |
+| :------------------------------- | -----------: |
+| AI cloud partner land, power and facility guarantees |     $3.5 billion |
+| SB Energy project guarantees                |   $105 billion |
+| Total                             |   $108.5 billion |
+
+The SB Energy project is located in Ohio, USA, and involves about 4.25GW of IT load. Nvidia provides phased credit support for data center leases of an OpenAI affiliate.
+
+The related guarantees are expected to take effect gradually starting in fiscal 2029 as different phases of the project are completed, and to decline over the 20-year lease term.
+
+$108.5 billion is the maximum notional exposure; it cannot be directly recorded as a current liability, nor does it mean cash outflows of the same scale will necessarily occur in the future.
+
+These arrangements can help customers resolve land, power, facility and financing issues, driving GPU orders to convert into revenue faster. Project delays, customer financing difficulties or AI compute demand falling short of expectations could leave Nvidia bearing part of the cloud capacity, lease and credit costs.
+
+## 6. Dividends and Buybacks: About $26 Billion Returned to Shareholders in a Single Quarter
+
+Nvidia returned about $26 billion to shareholders in the second quarter through share repurchases and cash dividends.
+
+| Shareholder Return Metric   |      Q2 FY2027 |
+| :------------- | -------------: |
+| Share Repurchase Spending   | ~$19.674 billion |
+| Cash Dividends       |  ~$6.047 billion |
+| Total Shareholder Returns   | ~$25.721 billion |
+| Shares Repurchased       |     ~94 million shares |
+| Remaining Repurchase Authorization   |    ~$99 billion |
+| Next Quarterly Dividend |   $0.25 per share |
+| Annualized Dividend       |      $1 per share |
+
+Based on a share price of about $225.32 and a market capitalization of $5.48 trillion, the remaining $99 billion repurchase authorization represents about 1.8% of the company's market capitalization.
+
+Actual repurchases in the quarter represented about 0.36% of the current market capitalization.
+
+The diluted weighted average share count was 24.285 billion shares, compared with 24.532 billion shares in the same period last year, a decrease of about 1% year over year. Buybacks have begun to offset equity incentives and share dilution, but the main driver of EPS growth is still profit expansion.
+
+Based on the annualized dividend of $1 per share, the current dividend yield is about 0.44%. Nvidia's shareholder returns remain primarily buyback-driven, with cash dividends playing more of a stabilizing role.
+
+## 7. Forward P/E Valuation: About 24–25x, Core Depends on How Long Growth Lasts
+
+After the earnings release, Nvidia's share price was about $225.32, with a total market capitalization of about $5.48 trillion.
+
+| Valuation Basis               |      EPS Basis |   Corresponding P/E |
+| :--------------------- | ------------: | --------: |
+| FY2026 Actual Non-GAAP EPS |      $4.77 |  ~47.2x |
+| FY2027 Pre-Earnings Consensus   | ~$9.0–$9.3 | ~24–25x |
+| Q3 Guidance-Implied EPS Simple Annualized  |     ~$9.8 |    ~23x |
+| Trailing Twelve Months GAAP EPS   |    ~$7.97 |  ~28.3x |
+
+Third-quarter EPS is not official guidance provided by Nvidia.
+
+Based on $108 billion in revenue, a 74% gross margin, $9 billion in Non-GAAP operating expenses, a tax rate of about 17% and the current diluted share count, third-quarter Non-GAAP EPS could be around $2.45, or about $9.8 on a simple annualized basis.
+
+After the earnings release, analysts may continue to raise FY2027 and FY2028 earnings forecasts. Therefore, the current Forward P/E is still a moving number.
+
+For a company with 106% revenue growth and 120% Non-GAAP EPS growth, a 24–25x Forward P/E is not aggressive. But this valuation already assumes Nvidia can continue to deliver high growth over the next several quarters.
+
+Based on an expected EPS of $9.3:
+
+| Forward P/E Assumption |  Corresponding Share Price |
+| :-------------- | --------: |
+| 20x            | ~$186 |
+| 25x            | ~$233 |
+| 30x            | ~$279 |
+
+The above is only a valuation sensitivity analysis and does not represent a target price.
+
+A lower Forward P/E provides some valuation support, while also reflecting the market's doubts about earnings sustainability. The core question for the current valuation is whether Nvidia can extend high growth beyond fiscal 2028.
+
+## 8. Conclusion: Growth Remains Strong, Cash Flow Quality Becomes a New Test
+
+Nvidia's second-quarter revenue was $96.221 billion, and third-quarter revenue guidance reached $108 billion. Revenue, profit and forward guidance all beat market expectations, and Rubin has also smoothly entered mass production.
+
+The most positive signal comes from the ACIE business. Revenue from AI cloud, industrial, enterprise and sovereign compute customers rose 25% quarter over quarter, showing that AI compute demand is spreading to a broader customer base.
+
+The signals most worth watching come from cash flow and the balance sheet:
+
+Days sales outstanding rose from 45 days to 60 days;
+
+Inventory increased 47.5% over six months;
+
+Supply and capacity commitments reached $279 billion;
+
+Maximum notional guarantee exposure reached $108.5 billion;
+
+Both operating cash flow and free cash flow fell significantly quarter over quarter.
+
+Nvidia is moving from GPU supplier to AI infrastructure organizer and capital supporter for some projects. This can extend the growth cycle, but it will also increase customer credit, project execution and capital allocation risk.
+
+---
+
 # November 5, 2026 — The Great AI Stock Massacre
 
 - Canonical page: https://kertin-blog.kkertin1214.workers.dev/essays/the-great-ai-stock-massacre

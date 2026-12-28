@@ -15,7 +15,8 @@ describe('agent-friendly site files', () => {
 		expect(llms).toContain('`ai` (AI / AI / IA / AI, 1 essay)');
 		expect(llms).toContain('?year=2024');
 		expect(llms).toContain('?tag=investment');
-		expect(llms).toContain('sort=desc');
+		expect(llms).toContain('sort=asc');
+		expect(llms).toContain('default newest-first order');
 		expect(llms).toContain('/fr');
 		expect(llms).toContain('/ja');
 		expect(llms).toContain('/api/posts');
@@ -64,12 +65,12 @@ describe('agent-friendly site files', () => {
 			fr: 'https://kertin-blog.kkertin1214.workers.dev/fr/charts',
 			ja: 'https://kertin-blog.kkertin1214.workers.dev/ja/charts',
 		});
-		expect(index.essays).toHaveLength(21);
+		expect(index.essays).toHaveLength(28);
 		expect(index.archive.topics).toEqual([
-			{ id: 'investment', label: { en: 'Investment', zh: '投资', fr: 'Investissement', ja: '投資' }, count: 20 },
+			{ id: 'investment', label: { en: 'Investment', zh: '投资', fr: 'Investissement', ja: '投資' }, count: 27 },
 			{ id: 'ai', label: { en: 'AI', zh: 'AI', fr: 'IA', ja: 'AI' }, count: 1 },
 		]);
-		expect(index.archive.filters.sort).toEqual({ parameter: 'sort', values: ['asc', 'desc'], default: 'asc' });
+		expect(index.archive.filters.sort).toEqual({ parameter: 'sort', values: ['asc', 'desc'], default: 'desc' });
 		const first = index.essays[0];
 		expect(first.verdict).toBeNull();
 		expect(first.urls.en).toBe('https://kertin-blog.kkertin1214.workers.dev/essays/before-the-storm');
@@ -96,7 +97,7 @@ describe('agent-friendly site files', () => {
 				expect(sitemap).toContain(`<loc>https://kertin-blog.kkertin1214.workers.dev${prefix(locale)}/essays/${essay.slug}</loc>`);
 			}
 		}
-		expect(sitemap.match(/<url>/g)).toHaveLength(92);
+		expect(sitemap.match(/<url>/g)).toHaveLength(120);
 		for (const code of ['en', 'zh-CN', 'fr', 'ja']) expect(sitemap).toContain(`hreflang="${code}"`);
 		expect(sitemap).not.toContain('hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/en');
 		expect(read('robots.txt')).toContain('Sitemap: https://kertin-blog.kkertin1214.workers.dev/sitemap.xml');

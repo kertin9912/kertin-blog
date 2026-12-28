@@ -3,20 +3,25 @@ import { ESSAY_TOPICS, essayNeighbours, essays, findEssay, mergeEssayLists, type
 import { LOCALES } from '../src/client/lib/locale';
 
 describe("Kertin's blog content", () => {
-	it('publishes all twenty-one posts in chronological order', () => {
+	it('publishes all twenty-eight posts in chronological order', () => {
 		expect(essays.map((essay) => essay.slug)).toEqual([
 			'before-the-storm', 'fed-put-and-the-fsdc-put', 'tsunami-incoming-dont-fight-the-fed', 'the-keyword-is-wti', 'maybe-the-top-of-a-bmr',
 			'no-capitulation-yet-hold-fire', 'market-is-still-in-lalaland',
 			'when-will-the-us-enter-a-recession',
 			'2023-market-review', 'this-is-not-2000', 'us-etf-issuers', '2024-market-review', '2022-bear-market-review', 'after-the-capitulation',
-			'two-investment-principles', 'the-great-ai-stock-massacre', 'either-everyone-is-wrong', 'the-ai-bear-case', 'tenfold-maybe-twenty',
+			'two-investment-principles',
+			'tsm-q2-results-guidance-and-capex', 'google-26q2-search-cloud-and-capex', 'ai-capex-and-tech-buybacks',
+			'amzn-26q2-aws-accelerates', 'msft-fy26-q4-azure-accelerates', 'sndk-q4-growth-deceleration', 'nvda-q2-fy2027-results',
+			'the-great-ai-stock-massacre', 'either-everyone-is-wrong', 'the-ai-bear-case', 'tenfold-maybe-twenty',
 			'ai-milestones-2026', 'nasdaq-2026-recap',
 		]);
 		expect(essays.map((essay) => essay.date)).toEqual([
 			'2022-01-25', '2022-03-17', '2022-03-20', '2022-06-01', '2022-08-12', '2022-09-24', '2023-05-11',
 			'2023-11-26',
 			'2023-12-31', '2024-08-15', '2024-08-20', '2024-12-31', '2025-02-23', '2025-04-06',
-			'2026-01-08', '2026-11-07', '2026-11-11', '2026-11-21', '2026-11-22',
+			'2026-01-08',
+			'2026-07-16', '2026-07-23', '2026-07-27', '2026-07-30', '2026-07-30', '2026-08-06', '2026-08-27',
+			'2026-11-07', '2026-11-11', '2026-11-21', '2026-11-22',
 			'2026-12-27', '2026-12-31',
 		]);
 	});
@@ -97,6 +102,29 @@ describe("Kertin's blog content", () => {
 		}
 	});
 
+	it('includes the seven new 2026 earnings and AI-capex notes in four languages', () => {
+		const additions = [
+			['tsm-q2-results-guidance-and-capex', '2026-07-16'],
+			['google-26q2-search-cloud-and-capex', '2026-07-23'],
+			['ai-capex-and-tech-buybacks', '2026-07-27'],
+			['amzn-26q2-aws-accelerates', '2026-07-30'],
+			['msft-fy26-q4-azure-accelerates', '2026-07-30'],
+			['sndk-q4-growth-deceleration', '2026-08-06'],
+			['nvda-q2-fy2027-results', '2026-08-27'],
+		] as const;
+		for (const [slug, date] of additions) {
+			const essay = findEssay(slug);
+			expect(essay?.date).toBe(date);
+			expect(essay?.topics).toEqual(['investment']);
+			for (const locale of LOCALES) {
+				expect(essay?.content[locale]).toContain('## ');
+				expect(essay?.title[locale].trim().length).toBeGreaterThan(4);
+			}
+		}
+		expect(findEssay('ai-capex-and-tech-buybacks')?.content.en).toContain('| Microsoft | $30.9B');
+		expect(findEssay('msft-fy26-q4-azure-accelerates')?.content.zh).toContain('| Bear |');
+	});
+
 	it('keeps A-share and personal-position content out of every static post except the Fed Put letter', () => {
 		const aShare = /\bA[ -]?shares?\b|A 股|A股|actions? A\b|A株|\bCSI\b|沪深\s*300|中证|上证|创业板|科创板|贵州茅台|茅台|Moutai|比亚迪|BYD|China Market|中国市场|Chinese (?:equities|stocks|market)|中国股市|A股市场/u;
 		const personalPosition = /\bmy (?:own )?(?:portfolio|position|positions|holdings|account|net worth|trades?|allocation|brokerage)|I (?:am|was|have been|am now|'m) (?:all-in|long|short|fully invested|heavy in)|I (?:bought|sold|owned|hold|traded|rotated|went all-in)|all-in|net worth|brokerage account|\bbase position\b|我的?(?:仓位|持仓|投资组合|账户|净值|持股)|我个人(?:持有|仓位)|个人操作|满仓|全仓|重仓|割肉|换仓|底仓|美股账户|A 股账户|我的美股账户/i;
@@ -119,7 +147,7 @@ describe("Kertin's blog content", () => {
 
 	it('files every post under exactly one archive topic', () => {
 		const counts = Object.fromEntries(ESSAY_TOPICS.map((topic) => [topic, essays.filter((essay) => essay.topics.includes(topic)).length]));
-		expect(counts).toEqual({ investment: 20, ai: 1 });
+		expect(counts).toEqual({ investment: 27, ai: 1 });
 		expect(essays.every((essay) => essay.topics.length === 1)).toBe(true);
 	});
 
@@ -161,7 +189,7 @@ describe("Kertin's blog content", () => {
 			gallery: [{ url: '/media/ramblings/test/pixel.png', alt: { ...essays[0].title } }],
 		};
 		const merged = mergeEssayLists([remote, essays[0], remote]);
-		expect(merged).toHaveLength(22);
+		expect(merged).toHaveLength(29);
 		expect(findEssay('synced-remote-test', merged)).toBe(remote);
 		expect(findEssay('synced-remote-test')).toBeUndefined();
 		expect(merged.some((essay) => essay.slug === 'before-the-storm')).toBe(true);

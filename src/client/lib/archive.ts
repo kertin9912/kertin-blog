@@ -20,7 +20,7 @@ export function essaysInYear(year: number, source: Essay[] = essays) {
 	return source.filter((essay) => essayYear(essay) === year);
 }
 
-export function archivePosts(year: number | null, tag: EssayTopic | null, sort: SortOrder = 'asc', source: Essay[] = essays) {
+export function archivePosts(year: number | null, tag: EssayTopic | null, sort: SortOrder = 'desc', source: Essay[] = essays) {
 	const filtered = source.filter((essay) => (year === null || essayYear(essay) === year) && (tag === null || essay.topics.includes(tag)));
 	return filtered.sort((left, right) => {
 		const chronological = left.date.localeCompare(right.date) || left.order - right.order;
@@ -42,7 +42,7 @@ export function resolveArchiveState(search: string, nowYear = new Date().getFull
 	const params = new URLSearchParams(search);
 	const requestedTag = params.get('tag');
 	const tag = requestedTag && (ESSAY_TOPICS as readonly string[]).includes(requestedTag) ? requestedTag as EssayTopic : null;
-	const sort: SortOrder = params.get('sort') === 'desc' ? 'desc' : 'asc';
+	const sort: SortOrder = params.get('sort') === 'asc' ? 'asc' : 'desc';
 	const value = params.get('year');
 	if (value === 'all') return { year: null, tag, sort };
 	if (value && /^\d{4}$/u.test(value)) {
@@ -53,7 +53,7 @@ export function resolveArchiveState(search: string, nowYear = new Date().getFull
 	return { year: latestArchiveYear(source), tag, sort };
 }
 
-export function yearHref(locale: Locale, year: number | null, tag: EssayTopic | null = null, sort: SortOrder = 'asc') {
+export function yearHref(locale: Locale, year: number | null, tag: EssayTopic | null = null, sort: SortOrder = 'desc') {
 	const params = new URLSearchParams();
 	if (year === null) {
 		if (!tag) params.set('year', 'all');
@@ -61,11 +61,11 @@ export function yearHref(locale: Locale, year: number | null, tag: EssayTopic | 
 		params.set('year', String(year));
 	}
 	if (tag) params.set('tag', tag);
-	if (sort === 'desc') params.set('sort', 'desc');
+	if (sort === 'asc') params.set('sort', 'asc');
 	const query = params.toString();
 	return `${routePath(locale, 'home')}${query ? `?${query}` : ''}`;
 }
 
-export function tagHref(locale: Locale, tag: EssayTopic | null, sort: SortOrder = 'asc') {
+export function tagHref(locale: Locale, tag: EssayTopic | null, sort: SortOrder = 'desc') {
 	return yearHref(locale, null, tag, sort);
 }
