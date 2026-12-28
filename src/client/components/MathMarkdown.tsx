@@ -6,7 +6,7 @@ import remarkMath from 'remark-math';
 import { HTML_LANG, type Locale } from '../lib/locale';
 import { rehypeStockSymbols } from '../lib/stockSymbols';
 
-export default function GuideMarkdown({ children, locale }: { children: string; locale: Locale }) {
+export default function MathMarkdown({ children, locale }: { children: string; locale: Locale }) {
 	return (
 		<div className="prose" lang={HTML_LANG[locale]}>
 			<ReactMarkdown

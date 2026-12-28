@@ -9,7 +9,7 @@ export const copy = {
 		agentFriendly: { title: 'This is an agent-friendly site.', body: 'LLMs and agents can read the plain-text guide or the machine-readable index:' },
 		language: { label: 'Language', zh: '中文', en: 'EN', fr: 'FR', ja: '日本語' },
 		theme: { toDark: 'Switch to dark mode', toLight: 'Switch to light mode' },
-		navigation: { label: 'Sections', charts: 'Charts', guides: 'Guides' },
+		navigation: { label: 'Sections', charts: 'Charts' },
 		charts: {
 			title: 'Charts',
 			description: 'A growing collection of charts on markets, cycles and long-term value.',
@@ -21,12 +21,6 @@ export const copy = {
 			nextChart: 'Next chart',
 			showChart: 'Show chart {n}: {title}',
 		},
-		guides: {
-			title: 'Guides',
-			description: 'Evergreen explainers on investing and markets.',
-			eyebrow: 'Guide',
-			back: 'All guides',
-		},
 		archive: {
 			title: 'Writing',
 			description: 'A year-by-year, tag-browsable archive of writing.',
@@ -37,7 +31,7 @@ export const copy = {
 			sortLabel: 'Sort',
 			oldestFirst: 'Oldest first',
 			newestFirst: 'Newest first',
-			tags: { investment: 'Investment', ai: 'AI', trump: 'Trump' },
+			tags: { investment: 'Investment', ai: 'AI', trump: 'Trump', valuation: 'Valuation' },
 			emptyTitle: 'Nothing here yet.',
 			emptyBody: 'Try another year or tag to keep browsing.',
 			showing: 'Showing {shown} of {total}',
@@ -74,7 +68,7 @@ export const copy = {
 		agentFriendly: { title: '这是一个 agent-friendly 站点。', body: 'LLM 与 Agent 可以从这里读取纯文本指南或机器可读索引：' },
 		language: { label: '语言', zh: '中文', en: 'EN', fr: 'FR', ja: '日本語' },
 		theme: { toDark: '切换到深色模式', toLight: '切换到浅色模式' },
-		navigation: { label: '站点分区', charts: '图表', guides: '指南' },
+		navigation: { label: '站点分区', charts: '图表' },
 		charts: {
 			title: '图表',
 			description: '关于市场、周期与长期价值的图表合集。',
@@ -86,12 +80,6 @@ export const copy = {
 			nextChart: '下一张图表',
 			showChart: '查看第 {n} 张图表：{title}',
 		},
-		guides: {
-			title: '指南',
-			description: '关于投资与市场的长期指南。',
-			eyebrow: '指南',
-			back: '全部指南',
-		},
 		archive: {
 			title: '文章',
 			description: '按年份与标签浏览的文章归档。',
@@ -102,7 +90,7 @@ export const copy = {
 			sortLabel: '排序',
 			oldestFirst: '最早在前',
 			newestFirst: '最新在前',
-			tags: { investment: '投资', ai: 'AI', trump: 'Trump' },
+			tags: { investment: '投资', ai: 'AI', trump: 'Trump', valuation: '估值' },
 			emptyTitle: '这一年还没有文章。',
 			emptyBody: '换一个年份或标签看看。',
 			showing: '已显示 {shown} / {total} 篇',
@@ -139,7 +127,7 @@ export const copy = {
 		agentFriendly: { title: 'Ce site est agent-friendly.', body: 'Les LLM et les agents peuvent lire le guide en texte brut ou l’index lisible par machine :' },
 		language: { label: 'Langue', zh: '中文', en: 'EN', fr: 'FR', ja: '日本語' },
 		theme: { toDark: 'Passer en mode sombre', toLight: 'Passer en mode clair' },
-		navigation: { label: 'Sections', charts: 'Graphiques', guides: 'Guides' },
+		navigation: { label: 'Sections', charts: 'Graphiques' },
 		charts: {
 			title: 'Graphiques',
 			description: 'Une collection de graphiques sur les marchés, les cycles et la valeur à long terme.',
@@ -151,12 +139,6 @@ export const copy = {
 			nextChart: 'Graphique suivant',
 			showChart: 'Afficher le graphique {n} : {title}',
 		},
-		guides: {
-			title: 'Guides',
-			description: 'Des guides de fond sur l’investissement et les marchés.',
-			eyebrow: 'Guide',
-			back: 'Tous les guides',
-		},
 		archive: {
 			title: 'Articles',
 			description: 'Archives d’articles à parcourir par année et par thème.',
@@ -167,7 +149,7 @@ export const copy = {
 			sortLabel: 'Trier',
 			oldestFirst: 'Plus anciens d’abord',
 			newestFirst: 'Plus récents d’abord',
-			tags: { investment: 'Investissement', ai: 'IA', trump: 'Trump' },
+			tags: { investment: 'Investissement', ai: 'IA', trump: 'Trump', valuation: 'Valorisation' },
 			emptyTitle: 'Rien ici pour le moment.',
 			emptyBody: 'Essayez une autre année ou un autre thème.',
 			showing: 'Affichage de {shown} sur {total}',
@@ -204,7 +186,7 @@ export const copy = {
 		agentFriendly: { title: 'このサイトは agent-friendly です。', body: 'LLM やエージェントはプレーンテキストのガイドや機械可読なインデックスを読めます：' },
 		language: { label: '言語', zh: '中文', en: 'EN', fr: 'FR', ja: '日本語' },
 		theme: { toDark: 'ダークモードに切り替え', toLight: 'ライトモードに切り替え' },
-		navigation: { label: 'セクション', charts: 'チャート', guides: 'ガイド' },
+		navigation: { label: 'セクション', charts: 'チャート' },
 		charts: {
 			title: 'チャート',
 			description: '市場、サイクル、長期価値についてのチャート集。',
@@ -216,12 +198,6 @@ export const copy = {
 			nextChart: '次のチャート',
 			showChart: 'チャート {n}「{title}」を表示',
 		},
-		guides: {
-			title: 'ガイド',
-			description: '投資と市場についてのじっくり読めるガイド。',
-			eyebrow: 'ガイド',
-			back: 'すべてのガイド',
-		},
 		archive: {
 			title: '記事',
 			description: '年別・タグ別に読める記事アーカイブ。',
@@ -232,7 +208,7 @@ export const copy = {
 			sortLabel: '並び替え',
 			oldestFirst: '古い順',
 			newestFirst: '新しい順',
-			tags: { investment: '投資', ai: 'AI', trump: 'Trump' },
+			tags: { investment: '投資', ai: 'AI', trump: 'Trump', valuation: 'バリュエーション' },
 			emptyTitle: 'まだ記事がありません。',
 			emptyBody: '別の年やタグを選んでみてください。',
 			showing: '{total} 記事中 {shown} 記事を表示',

@@ -33,17 +33,18 @@ describe('year archive', () => {
 
 	it('groups the posts into their published years', () => {
 		expect(essaysInYear(2022)).toHaveLength(6);
-		expect(essaysInYear(2023)).toHaveLength(3);
+		expect(essaysInYear(2023)).toHaveLength(4);
 		expect(essaysInYear(2024)).toHaveLength(3);
 		expect(essaysInYear(2025)).toHaveLength(2);
 		expect(essaysInYear(2026)).toHaveLength(16);
 	});
 
 	it('filters by topic with and without a year', () => {
-		expect(archivePosts(null, null)).toHaveLength(30);
+		expect(archivePosts(null, null)).toHaveLength(31);
 		expect(archivePosts(null, 'investment')).toHaveLength(28);
 		expect(archivePosts(null, 'ai')).toHaveLength(1);
 		expect(archivePosts(null, 'trump')).toHaveLength(1);
+		expect(archivePosts(null, 'valuation')).toHaveLength(1);
 		expect(archivePosts(2024, 'investment')).toHaveLength(3);
 		expect(archivePosts(2024, 'ai')).toHaveLength(0);
 		expect(archivePosts(2026, 'ai')).toHaveLength(1);
@@ -65,7 +66,7 @@ describe('year archive', () => {
 		expect(descending2026).toEqual([...ascending2026].reverse());
 
 		expect(archivePosts(null, 'investment', 'desc')[0]?.slug).toBe('nasdaq-2026-recap');
-		expect(archivePosts(2023, null, 'asc').map((essay) => essay.slug)).toEqual(['market-is-still-in-lalaland', 'when-will-the-us-enter-a-recession', '2023-market-review']);
+		expect(archivePosts(2023, null, 'asc').map((essay) => essay.slug)).toEqual(['market-is-still-in-lalaland', 'equity-valuation', 'when-will-the-us-enter-a-recession', '2023-market-review']);
 	});
 
 	it('builds year and tag links that preserve the other filters', () => {

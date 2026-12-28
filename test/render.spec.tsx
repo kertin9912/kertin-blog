@@ -121,6 +121,12 @@ describe("Kertin's blog pages", () => {
 		expect(investment).not.toContain('美国大型 ETF 发行商研究');
 		expect(investment).toContain('AI 的看空理由');
 
+		const valuation = renderToStaticMarkup(<HomePage locale="en" year={null} tag="valuation" />);
+		expect(valuation).toContain('<h2 id="year-heading">Valuation</h2>');
+		expect(valuation).toContain('1 post');
+		expect(valuation).toContain('Stock Valuation: How Do You Determine What a Company');
+		expect(valuation).toContain('href="/?tag=valuation"');
+
 		const combined = renderToStaticMarkup(<HomePage locale="en" year={2024} tag="ai" />);
 		expect(combined).toContain('Nothing here yet.');
 	});
@@ -168,7 +174,7 @@ describe("Kertin's blog pages", () => {
 	it('renders at most the first ten posts until the reader scrolls to the bottom', () => {
 		const allYears = renderToStaticMarkup(<HomePage locale="en" year={null} />);
 		expect(allYears.match(/class="post-card"/g)).toHaveLength(10);
-		expect(allYears).toContain('Showing 10 of 30');
+		expect(allYears).toContain('Showing 10 of 31');
 		expect(allYears).toContain('Nasdaq 2026 Recap');
 		expect(allYears).toContain('TRUMP 2.0: War, Tariffs, and Geopolitical Coercion');
 		expect(allYears).toContain('NV Is the Nasdaq, and the Nasdaq Is NV');

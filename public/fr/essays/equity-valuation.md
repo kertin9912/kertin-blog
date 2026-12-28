@@ -1,8 +1,10 @@
 ---
 title: "Valorisation des actions : comment savoir combien vaut vraiment une action ?"
 slug: "equity-valuation"
+date: "2023-06-01"
 language: "fr"
-canonical: "https://kertin-blog.kkertin1214.workers.dev/fr/guides/equity-valuation"
+topics: [valuation]
+canonical: "https://kertin-blog.kkertin1214.workers.dev/fr/essays/equity-valuation"
 summary: "Comprendre la valorisation des actions — des flux de trésorerie actualisés aux flux de trésorerie disponibles"
 ---
 

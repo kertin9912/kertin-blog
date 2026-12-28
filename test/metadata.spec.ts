@@ -1,7 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { findEssay } from '../src/client/content';
-import { findGuide } from '../src/client/content/guides';
-import { articleMarkdownUrl, articleStructuredData, guideMarkdownUrl, guideStructuredData } from '../src/client/lib/metadata';
+import { articleMarkdownUrl, articleStructuredData } from '../src/client/lib/metadata';
 
 describe('agent-facing page metadata', () => {
 	it('points Markdown mirrors at the right locale route', () => {
@@ -34,17 +33,5 @@ describe('agent-facing page metadata', () => {
 		expect(ja.inLanguage).toBe('ja');
 		expect(ja.url).toBe('https://kertin-blog.kkertin1214.workers.dev/ja/essays/before-the-storm');
 		expect(ja.headline).toBe(essay.title.ja);
-	});
-
-	it('builds an undated LearningResource for guides and localized Markdown URLs', () => {
-		const guide = findGuide('equity-valuation')!;
-		expect(guideMarkdownUrl('equity-valuation', 'en')).toBe('https://kertin-blog.kkertin1214.workers.dev/guides/equity-valuation.md');
-		expect(guideMarkdownUrl('equity-valuation', 'fr')).toBe('https://kertin-blog.kkertin1214.workers.dev/fr/guides/equity-valuation.md');
-		const data = guideStructuredData(guide, 'fr');
-		expect(data['@type']).toBe('LearningResource');
-		expect(data.learningResourceType).toBe('Guide');
-		expect(data.inLanguage).toBe('fr');
-		expect(data.url).toBe('https://kertin-blog.kkertin1214.workers.dev/fr/guides/equity-valuation');
-		expect('datePublished' in data).toBe(false);
 	});
 });

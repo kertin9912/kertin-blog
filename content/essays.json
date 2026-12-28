@@ -169,9 +169,33 @@
 		"verdict": "wrong"
 	},
 	{
+		"slug": "equity-valuation",
+		"date": "2023-06-01",
+		"order": 8,
+		"title": {
+			"zh": "股价估值：如何判断一家公司的股票究竟值多少钱？",
+			"en": "Stock Valuation: How Do You Determine What a Company's Shares Are Really Worth?",
+			"fr": "Valorisation des actions : comment savoir combien vaut vraiment une action ?",
+			"ja": "株価バリュエーション：ある企業の株は本当はいくらなのか？"
+		},
+		"summary": {
+			"zh": "Understanding Equity Valuation — From Discounted Cash Flow to Free Cash Flow",
+			"en": "Understanding Equity Valuation — From Discounted Cash Flow to Free Cash Flow",
+			"fr": "Comprendre la valorisation des actions — des flux de trésorerie actualisés aux flux de trésorerie disponibles",
+			"ja": "株式バリュエーションの理解 — 割引キャッシュフローからフリーキャッシュフローまで"
+		},
+		"tags": {
+			"zh": ["估值", "DCF", "自由现金流", "投资指南"],
+			"en": ["Valuation", "DCF", "Free Cash Flow", "Investing Guide"],
+			"fr": ["Valorisation", "DCF", "Flux de trésorerie disponibles", "Guide d’investissement"],
+			"ja": ["バリュエーション", "DCF", "フリーキャッシュフロー", "投資ガイド"]
+		},
+		"topics": ["valuation"]
+	},
+	{
 		"slug": "when-will-the-us-enter-a-recession",
 		"date": "2023-11-26",
-		"order": 8,
+		"order": 9,
 		"title": {
 			"zh": "美国何时陷入衰退？",
 			"en": "When Will the US Enter a Recession?",
@@ -196,7 +220,7 @@
 	{
 		"slug": "2023-market-review",
 		"date": "2023-12-31",
-		"order": 9,
+		"order": 10,
 		"title": {
 			"zh": "2023 年度市场总结",
 			"en": "2023 Market Review",
@@ -220,7 +244,7 @@
 	{
 		"slug": "this-is-not-2000",
 		"date": "2024-08-15",
-		"order": 10,
+		"order": 11,
 		"title": {
 			"zh": "这次不是 2000 年",
 			"en": "This Is Not 2000",
@@ -244,7 +268,7 @@
 	{
 		"slug": "us-etf-issuers",
 		"date": "2024-08-20",
-		"order": 11,
+		"order": 12,
 		"title": {
 			"zh": "美国大型 ETF 发行商研究",
 			"en": "The Giants of US ETF Issuers",
@@ -268,7 +292,7 @@
 	{
 		"slug": "2024-market-review",
 		"date": "2024-12-31",
-		"order": 12,
+		"order": 13,
 		"title": {
 			"zh": "2024 年度市场总结",
 			"en": "2024 Market Review",
@@ -292,7 +316,7 @@
 	{
 		"slug": "2022-bear-market-review",
 		"date": "2025-02-23",
-		"order": 13,
+		"order": 14,
 		"title": {
 			"zh": "2022 熊市复盘",
 			"en": "2022 Bear Market Review",
@@ -316,7 +340,7 @@
 	{
 		"slug": "after-the-capitulation",
 		"date": "2025-04-06",
-		"order": 14,
+		"order": 15,
 		"title": {
 			"zh": "史诗级抛售之后",
 			"en": "After the Capitulation",
@@ -341,7 +365,7 @@
 	{
 		"slug": "two-investment-principles",
 		"date": "2026-01-08",
-		"order": 15,
+		"order": 16,
 		"title": {
 			"zh": "我的两大基准投资理念",
 			"en": "My Two Baseline Investment Principles",
@@ -365,7 +389,7 @@
 	{
 		"slug": "tsm-q2-results-guidance-and-capex",
 		"date": "2026-07-16",
-		"order": 16,
+		"order": 17,
 		"title": {
 			"zh": "TSM Q2：业绩、指引、CAPEX全面上修",
 			"en": "TSM Q2: Earnings, Guidance, and CAPEX All Revised Upward",
@@ -389,7 +413,7 @@
 	{
 		"slug": "google-26q2-search-cloud-and-capex",
 		"date": "2026-07-23",
-		"order": 17,
+		"order": 18,
 		"title": {
 			"zh": "Google 26Q2：搜索稳健、云业务爆发，CAPEX再度上修",
 			"en": "Google 26Q2: Steady Search, Cloud Explosion, CAPEX Raised Again",
@@ -413,7 +437,7 @@
 	{
 		"slug": "ai-capex-and-tech-buybacks",
 		"date": "2026-07-27",
-		"order": 18,
+		"order": 19,
 		"title": {
 			"zh": "AI CAPEX正在吞噬科技巨头的股票回购吗？",
 			"en": "Is AI CAPEX Eating Into Big Tech's Share Buybacks?",
@@ -437,7 +461,7 @@
 	{
 		"slug": "amzn-26q2-aws-accelerates",
 		"date": "2026-07-30",
-		"order": 19,
+		"order": 20,
 		"title": {
 			"zh": "AMZN 26Q2：AWS加速至37%，AI CAPEX上调至2200亿美元",
 			"en": "AMZN 26Q2: AWS Accelerates to 37%, AI CAPEX Raised to $220B",
@@ -461,7 +485,7 @@
 	{
 		"slug": "msft-fy26-q4-azure-accelerates",
 		"date": "2026-07-30",
-		"order": 20,
+		"order": 21,
 		"title": {
 			"zh": "MSFT FY26 Q4：Azure加速至43%，AI投入继续兑现",
 			"en": "MSFT FY26 Q4: Azure Accelerates to 43%, AI Investment Continues to Pay Off",
@@ -485,7 +509,7 @@
 	{
 		"slug": "sndk-q4-growth-deceleration",
 		"date": "2026-08-06",
-		"order": 21,
+		"order": 22,
 		"title": {
 			"zh": "SNDK Q4：营收、利润再超预期，市场开始担心增长降速",
 			"en": "SNDK Q4: Revenue and Profit Beat Again, but the Market Is Starting to Worry About Slowing Growth",
@@ -509,7 +533,7 @@
 	{
 		"slug": "nvda-q2-fy2027-results",
 		"date": "2026-08-27",
-		"order": 22,
+		"order": 23,
 		"title": {
 			"zh": "NVDA Q2财报解析：单季营收逼近千亿美元",
 			"en": "NVDA Q2 Earnings Analysis: Quarterly Revenue Nears $100 Billion",
@@ -533,7 +557,7 @@
 	{
 		"slug": "the-great-ai-stock-massacre",
 		"date": "2026-11-07",
-		"order": 23,
+		"order": 24,
 		"title": {
 			"zh": "AI 股大屠杀：2026 年 11 月 5 日",
 			"en": "November 5, 2026 — The Great AI Stock Massacre",
@@ -557,7 +581,7 @@
 	{
 		"slug": "either-everyone-is-wrong",
 		"date": "2026-11-11",
-		"order": 24,
+		"order": 25,
 		"title": {
 			"zh": "要么全错了，要么这是 AI 牛市最大的买点",
 			"en": "Either Everyone Is Wrong, or This Is the Buy",
@@ -581,7 +605,7 @@
 	{
 		"slug": "nvda-is-nasdaq",
 		"date": "2026-11-13",
-		"order": 25,
+		"order": 26,
 		"title": {
 			"zh": "NV就是纳指，纳指就是NV",
 			"en": "NV Is the Nasdaq, and the Nasdaq Is NV",
@@ -605,7 +629,7 @@
 	{
 		"slug": "the-ai-bear-case",
 		"date": "2026-11-21",
-		"order": 26,
+		"order": 27,
 		"title": {
 			"zh": "AI 的看空理由",
 			"en": "The AI Bear Case",
@@ -629,7 +653,7 @@
 	{
 		"slug": "tenfold-maybe-twenty",
 		"date": "2026-11-22",
-		"order": 27,
+		"order": 28,
 		"title": {
 			"zh": "10 倍，或者 20 倍",
 			"en": "Tenfold, Maybe Twenty",
@@ -653,7 +677,7 @@
 	{
 		"slug": "ai-milestones-2026",
 		"date": "2026-12-27",
-		"order": 28,
+		"order": 29,
 		"title": {
 			"zh": "2026 年值得纪念的 AI 里程碑",
 			"en": "AI Milestones Worth Remembering From 2026",
@@ -677,7 +701,7 @@
 	{
 		"slug": "trump-2-0",
 		"date": "2026-12-28",
-		"order": 29,
+		"order": 30,
 		"title": {
 			"zh": "TRUMP 2.0：战争、关税与地缘政治胁迫",
 			"en": "TRUMP 2.0: War, Tariffs, and Geopolitical Coercion",
@@ -701,7 +725,7 @@
 	{
 		"slug": "nasdaq-2026-recap",
 		"date": "2026-12-31",
-		"order": 30,
+		"order": 31,
 		"title": {
 			"zh": "纳斯达克 2026 Recap",
 			"en": "Nasdaq 2026 Recap",

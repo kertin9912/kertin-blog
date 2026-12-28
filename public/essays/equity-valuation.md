@@ -1,8 +1,10 @@
 ---
 title: "Stock Valuation: How Do You Determine What a Company's Shares Are Really Worth?"
 slug: "equity-valuation"
+date: "2023-06-01"
 language: "en"
-canonical: "https://kertin-blog.kkertin1214.workers.dev/guides/equity-valuation"
+topics: [valuation]
+canonical: "https://kertin-blog.kkertin1214.workers.dev/essays/equity-valuation"
 summary: "Understanding Equity Valuation — From Discounted Cash Flow to Free Cash Flow"
 ---
 

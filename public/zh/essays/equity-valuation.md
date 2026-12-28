@@ -1,8 +1,10 @@
 ---
 title: "股价估值：如何判断一家公司的股票究竟值多少钱？"
 slug: "equity-valuation"
+date: "2023-06-01"
 language: "zh-CN"
-canonical: "https://kertin-blog.kkertin1214.workers.dev/zh/guides/equity-valuation"
+topics: [valuation]
+canonical: "https://kertin-blog.kkertin1214.workers.dev/zh/essays/equity-valuation"
 summary: "Understanding Equity Valuation — From Discounted Cash Flow to Free Cash Flow"
 ---
 

@@ -37,12 +37,6 @@
       "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/charts",
       "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/charts",
       "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/charts"
-    },
-    "guides": {
-      "en": "https://kertin-blog.kkertin1214.workers.dev/guides",
-      "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/guides",
-      "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/guides",
-      "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/guides"
     }
   },
   "author": {
@@ -79,7 +73,7 @@
       },
       {
         "year": "2023",
-        "count": 3
+        "count": 4
       },
       {
         "year": "2022",
@@ -114,6 +108,16 @@
           "zh": "Trump",
           "fr": "Trump",
           "ja": "Trump"
+        },
+        "count": 1
+      },
+      {
+        "id": "valuation",
+        "label": {
+          "en": "Valuation",
+          "zh": "估值",
+          "fr": "Valorisation",
+          "ja": "バリュエーション"
         },
         "count": 1
       }
@@ -535,10 +539,70 @@
       }
     },
     {
+      "slug": "equity-valuation",
+      "date": "2023-06-01",
+      "year": 2023,
+      "order": 8,
+      "topics": [
+        "valuation"
+      ],
+      "title": {
+        "zh": "股价估值：如何判断一家公司的股票究竟值多少钱？",
+        "en": "Stock Valuation: How Do You Determine What a Company's Shares Are Really Worth?",
+        "fr": "Valorisation des actions : comment savoir combien vaut vraiment une action ?",
+        "ja": "株価バリュエーション：ある企業の株は本当はいくらなのか？"
+      },
+      "summary": {
+        "zh": "Understanding Equity Valuation — From Discounted Cash Flow to Free Cash Flow",
+        "en": "Understanding Equity Valuation — From Discounted Cash Flow to Free Cash Flow",
+        "fr": "Comprendre la valorisation des actions — des flux de trésorerie actualisés aux flux de trésorerie disponibles",
+        "ja": "株式バリュエーションの理解 — 割引キャッシュフローからフリーキャッシュフローまで"
+      },
+      "tags": {
+        "zh": [
+          "估值",
+          "DCF",
+          "自由现金流",
+          "投资指南"
+        ],
+        "en": [
+          "Valuation",
+          "DCF",
+          "Free Cash Flow",
+          "Investing Guide"
+        ],
+        "fr": [
+          "Valorisation",
+          "DCF",
+          "Flux de trésorerie disponibles",
+          "Guide d’investissement"
+        ],
+        "ja": [
+          "バリュエーション",
+          "DCF",
+          "フリーキャッシュフロー",
+          "投資ガイド"
+        ]
+      },
+      "verdict": null,
+      "urls": {
+        "en": "https://kertin-blog.kkertin1214.workers.dev/essays/equity-valuation",
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/equity-valuation",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/equity-valuation",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/equity-valuation"
+      },
+      "markdown": {
+        "en": "https://kertin-blog.kkertin1214.workers.dev/essays/equity-valuation.md",
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/equity-valuation.md",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/equity-valuation.md",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/equity-valuation.md"
+      }
+    },
+    {
       "slug": "when-will-the-us-enter-a-recession",
       "date": "2023-11-26",
       "year": 2023,
-      "order": 8,
+      "order": 9,
       "topics": [
         "investment"
       ],
@@ -594,7 +658,7 @@
       "slug": "2023-market-review",
       "date": "2023-12-31",
       "year": 2023,
-      "order": 9,
+      "order": 10,
       "topics": [
         "investment"
       ],
@@ -650,7 +714,7 @@
       "slug": "this-is-not-2000",
       "date": "2024-08-15",
       "year": 2024,
-      "order": 10,
+      "order": 11,
       "topics": [
         "investment"
       ],
@@ -706,7 +770,7 @@
       "slug": "us-etf-issuers",
       "date": "2024-08-20",
       "year": 2024,
-      "order": 11,
+      "order": 12,
       "topics": [
         "investment"
       ],
@@ -762,7 +826,7 @@
       "slug": "2024-market-review",
       "date": "2024-12-31",
       "year": 2024,
-      "order": 12,
+      "order": 13,
       "topics": [
         "investment"
       ],
@@ -814,7 +878,7 @@
       "slug": "2022-bear-market-review",
       "date": "2025-02-23",
       "year": 2025,
-      "order": 13,
+      "order": 14,
       "topics": [
         "investment"
       ],
@@ -870,7 +934,7 @@
       "slug": "after-the-capitulation",
       "date": "2025-04-06",
       "year": 2025,
-      "order": 14,
+      "order": 15,
       "topics": [
         "investment"
       ],
@@ -926,7 +990,7 @@
       "slug": "two-investment-principles",
       "date": "2026-01-08",
       "year": 2026,
-      "order": 15,
+      "order": 16,
       "topics": [
         "investment"
       ],
@@ -982,7 +1046,7 @@
       "slug": "tsm-q2-results-guidance-and-capex",
       "date": "2026-07-16",
       "year": 2026,
-      "order": 16,
+      "order": 17,
       "topics": [
         "investment"
       ],
@@ -1042,7 +1106,7 @@
       "slug": "google-26q2-search-cloud-and-capex",
       "date": "2026-07-23",
       "year": 2026,
-      "order": 17,
+      "order": 18,
       "topics": [
         "investment"
       ],
@@ -1102,7 +1166,7 @@
       "slug": "ai-capex-and-tech-buybacks",
       "date": "2026-07-27",
       "year": 2026,
-      "order": 18,
+      "order": 19,
       "topics": [
         "investment"
       ],
@@ -1162,7 +1226,7 @@
       "slug": "amzn-26q2-aws-accelerates",
       "date": "2026-07-30",
       "year": 2026,
-      "order": 19,
+      "order": 20,
       "topics": [
         "investment"
       ],
@@ -1222,7 +1286,7 @@
       "slug": "msft-fy26-q4-azure-accelerates",
       "date": "2026-07-30",
       "year": 2026,
-      "order": 20,
+      "order": 21,
       "topics": [
         "investment"
       ],
@@ -1282,7 +1346,7 @@
       "slug": "sndk-q4-growth-deceleration",
       "date": "2026-08-06",
       "year": 2026,
-      "order": 21,
+      "order": 22,
       "topics": [
         "investment"
       ],
@@ -1342,7 +1406,7 @@
       "slug": "nvda-q2-fy2027-results",
       "date": "2026-08-27",
       "year": 2026,
-      "order": 22,
+      "order": 23,
       "topics": [
         "investment"
       ],
@@ -1402,7 +1466,7 @@
       "slug": "the-great-ai-stock-massacre",
       "date": "2026-11-07",
       "year": 2026,
-      "order": 23,
+      "order": 24,
       "topics": [
         "investment"
       ],
@@ -1458,7 +1522,7 @@
       "slug": "either-everyone-is-wrong",
       "date": "2026-11-11",
       "year": 2026,
-      "order": 24,
+      "order": 25,
       "topics": [
         "investment"
       ],
@@ -1514,7 +1578,7 @@
       "slug": "nvda-is-nasdaq",
       "date": "2026-11-13",
       "year": 2026,
-      "order": 25,
+      "order": 26,
       "topics": [
         "investment"
       ],
@@ -1574,7 +1638,7 @@
       "slug": "the-ai-bear-case",
       "date": "2026-11-21",
       "year": 2026,
-      "order": 26,
+      "order": 27,
       "topics": [
         "investment"
       ],
@@ -1630,7 +1694,7 @@
       "slug": "tenfold-maybe-twenty",
       "date": "2026-11-22",
       "year": 2026,
-      "order": 27,
+      "order": 28,
       "topics": [
         "investment"
       ],
@@ -1686,7 +1750,7 @@
       "slug": "ai-milestones-2026",
       "date": "2026-12-27",
       "year": 2026,
-      "order": 28,
+      "order": 29,
       "topics": [
         "ai"
       ],
@@ -1742,7 +1806,7 @@
       "slug": "trump-2-0",
       "date": "2026-12-28",
       "year": 2026,
-      "order": 29,
+      "order": 30,
       "topics": [
         "trump"
       ],
@@ -1802,7 +1866,7 @@
       "slug": "nasdaq-2026-recap",
       "date": "2026-12-31",
       "year": 2026,
-      "order": 30,
+      "order": 31,
       "topics": [
         "investment"
       ],
@@ -1852,42 +1916,6 @@
         "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/nasdaq-2026-recap.md",
         "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/nasdaq-2026-recap.md",
         "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/nasdaq-2026-recap.md"
-      }
-    }
-  ],
-  "guides": [
-    {
-      "slug": "equity-valuation",
-      "order": 1,
-      "title": {
-        "zh": "股价估值：如何判断一家公司的股票究竟值多少钱？",
-        "en": "Stock Valuation: How Do You Determine What a Company's Shares Are Really Worth?",
-        "fr": "Valorisation des actions : comment savoir combien vaut vraiment une action ?",
-        "ja": "株価バリュエーション：ある企業の株は本当はいくらなのか？"
-      },
-      "summary": {
-        "zh": "Understanding Equity Valuation — From Discounted Cash Flow to Free Cash Flow",
-        "en": "Understanding Equity Valuation — From Discounted Cash Flow to Free Cash Flow",
-        "fr": "Comprendre la valorisation des actions — des flux de trésorerie actualisés aux flux de trésorerie disponibles",
-        "ja": "株式バリュエーションの理解 — 割引キャッシュフローからフリーキャッシュフローまで"
-      },
-      "readingMinutes": {
-        "en": 14,
-        "zh": 13,
-        "fr": 17,
-        "ja": 19
-      },
-      "urls": {
-        "en": "https://kertin-blog.kkertin1214.workers.dev/guides/equity-valuation",
-        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/guides/equity-valuation",
-        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/guides/equity-valuation",
-        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/guides/equity-valuation"
-      },
-      "markdown": {
-        "en": "https://kertin-blog.kkertin1214.workers.dev/guides/equity-valuation.md",
-        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/guides/equity-valuation.md",
-        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/guides/equity-valuation.md",
-        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/guides/equity-valuation.md"
       }
     }
   ]

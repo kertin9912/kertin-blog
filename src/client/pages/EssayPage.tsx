@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { lazy, Suspense, useEffect, useState } from 'react';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import ArticleGallery from '../components/ArticleGallery';
 import ArticleMarkdown from '../components/ArticleMarkdown';
@@ -11,6 +11,8 @@ import { getCopy } from '../lib/i18n';
 import type { Locale } from '../lib/locale';
 import { routePath } from '../lib/routes';
 import NotFoundPage from './NotFoundPage';
+
+const MathMarkdown = lazy(() => import('../components/MathMarkdown'));
 
 function useEssayBody(essay: EssayRecord, locale: Locale) {
 	const supplied = essay.content?.[locale];
@@ -75,7 +77,13 @@ function EssayArticle({ essay, locale, allEssays }: { essay: EssayRecord; locale
 
 						<div className="article-content">
 							{body.content ? (
-								<ArticleMarkdown locale={locale}>{body.content}</ArticleMarkdown>
+								body.content.includes('$$') ? (
+									<Suspense fallback={<p className="article-loading" role="status">{c.article.loading}</p>}>
+										<MathMarkdown locale={locale}>{body.content}</MathMarkdown>
+									</Suspense>
+								) : (
+									<ArticleMarkdown locale={locale}>{body.content}</ArticleMarkdown>
+								)
 							) : (
 								<p className="article-loading" role={body.failed ? 'alert' : 'status'}>
 									{body.failed ? c.article.loadFailed : c.article.loading}

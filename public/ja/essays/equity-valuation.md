@@ -1,8 +1,10 @@
 ---
 title: "株価バリュエーション：ある企業の株は本当はいくらなのか？"
 slug: "equity-valuation"
+date: "2023-06-01"
 language: "ja"
-canonical: "https://kertin-blog.kkertin1214.workers.dev/ja/guides/equity-valuation"
+topics: [valuation]
+canonical: "https://kertin-blog.kkertin1214.workers.dev/ja/essays/equity-valuation"
 summary: "株式バリュエーションの理解 — 割引キャッシュフローからフリーキャッシュフローまで"
 ---
 

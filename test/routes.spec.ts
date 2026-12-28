@@ -16,10 +16,6 @@ describe("Kertin's blog routes", () => {
 		expect(parseRoute('/zh/charts')).toEqual({ locale: 'zh', page: 'charts' });
 		expect(parseRoute('/fr/charts/')).toEqual({ locale: 'fr', page: 'charts' });
 		expect(parseRoute('/ja/charts')).toEqual({ locale: 'ja', page: 'charts' });
-		expect(parseRoute('/guides')).toEqual({ locale: 'en', page: 'guides' });
-		expect(parseRoute('/zh/guides/')).toEqual({ locale: 'zh', page: 'guides' });
-		expect(parseRoute('/guides/equity-valuation')).toEqual({ locale: 'en', page: 'guide', slug: 'equity-valuation' });
-		expect(parseRoute('/ja/guides/equity-valuation/')).toEqual({ locale: 'ja', page: 'guide', slug: 'equity-valuation' });
 		expect(parseRoute('/about')).toEqual({ locale: 'en', page: 'not-found' });
 		expect(parseRoute('/ja/about')).toEqual({ locale: 'ja', page: 'not-found' });
 	});
@@ -28,7 +24,6 @@ describe("Kertin's blog routes", () => {
 		expect(parseRoute('/en')).toEqual({ locale: 'en', page: 'home' });
 		expect(parseRoute('/en/essays/before-the-storm')).toEqual({ locale: 'en', page: 'essay', slug: 'before-the-storm' });
 		expect(parseRoute('/en/charts')).toEqual({ locale: 'en', page: 'charts' });
-		expect(parseRoute('/en/guides/equity-valuation')).toEqual({ locale: 'en', page: 'guide', slug: 'equity-valuation' });
 		expect(parseRoute('/en/whatever')).toEqual({ locale: 'en', page: 'not-found' });
 	});
 
@@ -41,10 +36,6 @@ describe("Kertin's blog routes", () => {
 		expect(routePath('zh', 'charts')).toBe('/zh/charts');
 		expect(routePath('fr', 'charts')).toBe('/fr/charts');
 		expect(routePath('ja', 'charts')).toBe('/ja/charts');
-		expect(routePath('en', 'guides')).toBe('/guides');
-		expect(routePath('zh', 'guides')).toBe('/zh/guides');
-		expect(routePath('en', 'guide', 'equity-valuation')).toBe('/guides/equity-valuation');
-		expect(routePath('fr', 'guide', 'equity-valuation')).toBe('/fr/guides/equity-valuation');
 		expect(routePath('en', 'essay', 'before-the-storm')).toBe('/essays/before-the-storm');
 		expect(routePath('zh', 'essay', 'before-the-storm')).toBe('/zh/essays/before-the-storm');
 		expect(routePath('fr', 'essay', 'before-the-storm')).toBe('/fr/essays/before-the-storm');
@@ -54,7 +45,5 @@ describe("Kertin's blog routes", () => {
 		expect(localizedRoute({ locale: 'fr', page: 'home' }, 'ja')).toBe('/ja');
 		expect(localizedRoute({ locale: 'en', page: 'charts' }, 'fr')).toBe('/fr/charts');
 		expect(localizedRoute({ locale: 'ja', page: 'charts' }, 'zh')).toBe('/zh/charts');
-		expect(localizedRoute({ locale: 'en', page: 'guides' }, 'ja')).toBe('/ja/guides');
-		expect(localizedRoute({ locale: 'en', page: 'guide', slug: 'equity-valuation' }, 'fr')).toBe('/fr/guides/equity-valuation');
 	});
 });

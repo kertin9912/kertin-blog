@@ -6,7 +6,7 @@ This is an agent-friendly website. Prefer the Markdown files below for reading a
 All posts are coauthored by AI and are personal records, not investment advice.
 
 Default language: English (`/`). Chinese: `/zh`. French: `/fr`. Japanese: `/ja`.
-Every static essay and guide has a Markdown mirror at its canonical URL with `.md` appended. Synced Ramblings and their edits are listed at /api/posts.
+Every static essay has a Markdown mirror at its canonical URL with `.md` appended. Synced Ramblings and their edits are listed at /api/posts.
 
 ## Agent resources
 
@@ -18,10 +18,6 @@ Every static essay and guide has a Markdown mirror at its canonical URL with `.m
 - [Charts — 中文](https://kertin-blog.kkertin1214.workers.dev/zh/charts)
 - [Charts — Français](https://kertin-blog.kkertin1214.workers.dev/fr/charts)
 - [Charts — 日本語](https://kertin-blog.kkertin1214.workers.dev/ja/charts)
-- [Guides — English](https://kertin-blog.kkertin1214.workers.dev/guides)
-- [Guides — 中文](https://kertin-blog.kkertin1214.workers.dev/zh/guides)
-- [Guides — Français](https://kertin-blog.kkertin1214.workers.dev/fr/guides)
-- [Guides — 日本語](https://kertin-blog.kkertin1214.workers.dev/ja/guides)
 - [Agent index (JSON)](https://kertin-blog.kkertin1214.workers.dev/agent-index.json)
 - [Synced posts (JSON)](https://kertin-blog.kkertin1214.workers.dev/api/posts)
 - [Full text — English](https://kertin-blog.kkertin1214.workers.dev/llms-full.txt)
@@ -42,7 +38,7 @@ URLs are canonical and query parameters compose. The same query parameters work 
 - Oldest first: add `sort=asc` to any year or tag URL; omit it for the default newest-first order.
 - French and Japanese use the same paths: `/fr`, `/ja`.
 
-Topics: `investment` (Investment / 投资 / Investissement / 投資, 28 essays); `ai` (AI / AI / IA / AI, 1 essay); `trump` (Trump / Trump / Trump / Trump, 1 essay).
+Topics: `investment` (Investment / 投资 / Investissement / 投資, 28 essays); `ai` (AI / AI / IA / AI, 1 essay); `trump` (Trump / Trump / Trump / Trump, 1 essay); `valuation` (Valuation / 估值 / Valorisation / バリュエーション, 1 essay).
 A tag without a `year` parameter lists all years.
 
 ## Essays
@@ -106,6 +102,8 @@ Listed newest first. Links: English · 中文 · Français · 日本語. The sum
   The 2023 consensus was interrupted by Silicon Valley Bank: no US recession, no Chinese recovery. Where I stand on US equities and Chinese property for 2024.
 - [When Will the US Enter a Recession?](https://kertin-blog.kkertin1214.workers.dev/essays/when-will-the-us-enter-a-recession.md) · [美国何时陷入衰退？](https://kertin-blog.kkertin1214.workers.dev/zh/essays/when-will-the-us-enter-a-recession.md) · [Quand les États-Unis entreront-ils en récession ?](https://kertin-blog.kkertin1214.workers.dev/fr/essays/when-will-the-us-enter-a-recession.md) · [米国はいつ景気後退に入るのか？](https://kertin-blog.kkertin1214.workers.dev/ja/essays/when-will-the-us-enter-a-recession.md) — 2023-11-26 · investment · verdict: wrong
   The biggest misjudgment of 2022 was expecting a US recession in 2023. With excess savings and the reverse repo balance running out, I expected the US economy to fall into recession before the end of 2024.
+- [Stock Valuation: How Do You Determine What a Company's Shares Are Really Worth?](https://kertin-blog.kkertin1214.workers.dev/essays/equity-valuation.md) · [股价估值：如何判断一家公司的股票究竟值多少钱？](https://kertin-blog.kkertin1214.workers.dev/zh/essays/equity-valuation.md) · [Valorisation des actions : comment savoir combien vaut vraiment une action ?](https://kertin-blog.kkertin1214.workers.dev/fr/essays/equity-valuation.md) · [株価バリュエーション：ある企業の株は本当はいくらなのか？](https://kertin-blog.kkertin1214.workers.dev/ja/essays/equity-valuation.md) — 2023-06-01 · valuation
+  Understanding Equity Valuation — From Discounted Cash Flow to Free Cash Flow
 - [The Market Is Still Dreaming](https://kertin-blog.kkertin1214.workers.dev/essays/market-is-still-in-lalaland.md) · [市场还在梦里](https://kertin-blog.kkertin1214.workers.dev/zh/essays/market-is-still-in-lalaland.md) · [Le marché vit encore dans un rêve](https://kertin-blog.kkertin1214.workers.dev/fr/essays/market-is-still-in-lalaland.md) · [市場はまだ夢の中にいる](https://kertin-blog.kkertin1214.workers.dev/ja/essays/market-is-still-in-lalaland.md) — 2023-05-11 · investment · verdict: wrong
   The Fed's rate-hike cycle may be over, but QT continues after the Silicon Valley Bank episode. Reverse repos and Bitcoin show liquidity remains ample, while the market has held its October 2022 low.
 
@@ -123,11 +121,6 @@ Listed newest first. Links: English · 中文 · Français · 日本語. The sum
   From QE infinity in 2020 to a policy put from Beijing in March 2022: two very different backstops.
 - [Before the Storm](https://kertin-blog.kkertin1214.workers.dev/essays/before-the-storm.md) · [山雨欲来风满楼](https://kertin-blog.kkertin1214.workers.dev/zh/essays/before-the-storm.md) · [Avant la tempête](https://kertin-blog.kkertin1214.workers.dev/fr/essays/before-the-storm.md) · [嵐の前](https://kertin-blog.kkertin1214.workers.dev/ja/essays/before-the-storm.md) — 2022-01-25 · investment
   The Fed was still adding liquidity while inflation ran hot. Why this market was not December 2018.
-
-## Guides
-
-- [Stock Valuation: How Do You Determine What a Company's Shares Are Really Worth?](https://kertin-blog.kkertin1214.workers.dev/guides/equity-valuation.md) · [股价估值：如何判断一家公司的股票究竟值多少钱？](https://kertin-blog.kkertin1214.workers.dev/zh/guides/equity-valuation.md) · [Valorisation des actions : comment savoir combien vaut vraiment une action ?](https://kertin-blog.kkertin1214.workers.dev/fr/guides/equity-valuation.md) · [株価バリュエーション：ある企業の株は本当はいくらなのか？](https://kertin-blog.kkertin1214.workers.dev/ja/guides/equity-valuation.md)
-  Understanding Equity Valuation — From Discounted Cash Flow to Free Cash Flow
 
 ## Usage notes
 
