@@ -24,6 +24,13 @@ export default function SiteHeader({ locale, route, search = '' }: { locale: Loc
 						>
 							{c.navigation.charts}
 						</a>
+						<a
+							className="site-nav-link"
+							href={routePath(locale, 'guides')}
+							aria-current={route.page === 'guides' || route.page === 'guide' ? 'page' : undefined}
+						>
+							{c.navigation.guides}
+						</a>
 					</nav>
 				</div>
 				<div className="header-actions">

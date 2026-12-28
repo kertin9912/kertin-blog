@@ -6,7 +6,7 @@ This is an agent-friendly website. Prefer the Markdown files below for reading a
 All posts are coauthored by AI and are personal records, not investment advice.
 
 Default language: English (`/`). Chinese: `/zh`. French: `/fr`. Japanese: `/ja`.
-Every static essay has a Markdown mirror at its canonical URL with `.md` appended. Synced Ramblings and their edits are listed at /api/posts.
+Every static essay and guide has a Markdown mirror at its canonical URL with `.md` appended. Synced Ramblings and their edits are listed at /api/posts.
 
 ## Agent resources
 
@@ -18,6 +18,10 @@ Every static essay has a Markdown mirror at its canonical URL with `.md` appende
 - [Charts — 中文](https://kertin-blog.kkertin1214.workers.dev/zh/charts)
 - [Charts — Français](https://kertin-blog.kkertin1214.workers.dev/fr/charts)
 - [Charts — 日本語](https://kertin-blog.kkertin1214.workers.dev/ja/charts)
+- [Guides — English](https://kertin-blog.kkertin1214.workers.dev/guides)
+- [Guides — 中文](https://kertin-blog.kkertin1214.workers.dev/zh/guides)
+- [Guides — Français](https://kertin-blog.kkertin1214.workers.dev/fr/guides)
+- [Guides — 日本語](https://kertin-blog.kkertin1214.workers.dev/ja/guides)
 - [Agent index (JSON)](https://kertin-blog.kkertin1214.workers.dev/agent-index.json)
 - [Synced posts (JSON)](https://kertin-blog.kkertin1214.workers.dev/api/posts)
 - [Full text — English](https://kertin-blog.kkertin1214.workers.dev/llms-full.txt)
@@ -119,6 +123,11 @@ Listed newest first. Links: English · 中文 · Français · 日本語. The sum
   From QE infinity in 2020 to a policy put from Beijing in March 2022: two very different backstops.
 - [Before the Storm](https://kertin-blog.kkertin1214.workers.dev/essays/before-the-storm.md) · [山雨欲来风满楼](https://kertin-blog.kkertin1214.workers.dev/zh/essays/before-the-storm.md) · [Avant la tempête](https://kertin-blog.kkertin1214.workers.dev/fr/essays/before-the-storm.md) · [嵐の前](https://kertin-blog.kkertin1214.workers.dev/ja/essays/before-the-storm.md) — 2022-01-25 · investment
   The Fed was still adding liquidity while inflation ran hot. Why this market was not December 2018.
+
+## Guides
+
+- [Stock Valuation: How Do You Determine What a Company's Shares Are Really Worth?](https://kertin-blog.kkertin1214.workers.dev/guides/equity-valuation.md) · [股价估值：如何判断一家公司的股票究竟值多少钱？](https://kertin-blog.kkertin1214.workers.dev/zh/guides/equity-valuation.md) · [Valorisation des actions : comment savoir combien vaut vraiment une action ?](https://kertin-blog.kkertin1214.workers.dev/fr/guides/equity-valuation.md) · [株価バリュエーション：ある企業の株は本当はいくらなのか？](https://kertin-blog.kkertin1214.workers.dev/ja/guides/equity-valuation.md)
+  Understanding Equity Valuation — From Discounted Cash Flow to Free Cash Flow
 
 ## Usage notes
 

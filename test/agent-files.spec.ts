@@ -65,6 +65,18 @@ describe('agent-friendly site files', () => {
 			fr: 'https://kertin-blog.kkertin1214.workers.dev/fr/charts',
 			ja: 'https://kertin-blog.kkertin1214.workers.dev/ja/charts',
 		});
+		expect(index.sections.guides).toEqual({
+			en: 'https://kertin-blog.kkertin1214.workers.dev/guides',
+			zh: 'https://kertin-blog.kkertin1214.workers.dev/zh/guides',
+			fr: 'https://kertin-blog.kkertin1214.workers.dev/fr/guides',
+			ja: 'https://kertin-blog.kkertin1214.workers.dev/ja/guides',
+		});
+		expect(index.guides).toHaveLength(1);
+		expect(index.guides[0].slug).toBe('equity-valuation');
+		expect(index.guides[0].title.en).toContain('Stock Valuation');
+		expect(index.guides[0].urls.en).toBe('https://kertin-blog.kkertin1214.workers.dev/guides/equity-valuation');
+		expect(index.guides[0].markdown.fr).toBe('https://kertin-blog.kkertin1214.workers.dev/fr/guides/equity-valuation.md');
+		expect(llms).toContain('/guides/equity-valuation.md');
 		expect(index.essays).toHaveLength(30);
 		expect(index.archive.topics).toEqual([
 			{ id: 'investment', label: { en: 'Investment', zh: '投资', fr: 'Investissement', ja: '投資' }, count: 28 },
@@ -100,11 +112,13 @@ describe('agent-friendly site files', () => {
 			expect(sitemap).toContain(`<loc>https://kertin-blog.kkertin1214.workers.dev${prefix(locale) || '/'}</loc>`);
 			expect(sitemap).toContain(`<loc>https://kertin-blog.kkertin1214.workers.dev${prefix(locale)}/essays/before-the-storm</loc>`);
 			expect(sitemap).toContain(`<loc>https://kertin-blog.kkertin1214.workers.dev${prefix(locale)}/charts</loc>`);
+			expect(sitemap).toContain(`<loc>https://kertin-blog.kkertin1214.workers.dev${prefix(locale)}/guides</loc>`);
+			expect(sitemap).toContain(`<loc>https://kertin-blog.kkertin1214.workers.dev${prefix(locale)}/guides/equity-valuation</loc>`);
 			for (const essay of essays) {
 				expect(sitemap).toContain(`<loc>https://kertin-blog.kkertin1214.workers.dev${prefix(locale)}/essays/${essay.slug}</loc>`);
 			}
 		}
-		expect(sitemap.match(/<url>/g)).toHaveLength(128);
+		expect(sitemap.match(/<url>/g)).toHaveLength(136);
 		for (const code of ['en', 'zh-CN', 'fr', 'ja']) expect(sitemap).toContain(`hreflang="${code}"`);
 		expect(sitemap).not.toContain('hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/en');
 		expect(read('robots.txt')).toContain('Sitemap: https://kertin-blog.kkertin1214.workers.dev/sitemap.xml');

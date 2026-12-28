@@ -1,0 +1,18 @@
+[
+	{
+		"slug": "equity-valuation",
+		"order": 1,
+		"title": {
+			"zh": "股价估值：如何判断一家公司的股票究竟值多少钱？",
+			"en": "Stock Valuation: How Do You Determine What a Company's Shares Are Really Worth?",
+			"fr": "Valorisation des actions : comment savoir combien vaut vraiment une action ?",
+			"ja": "株価バリュエーション：ある企業の株は本当はいくらなのか？"
+		},
+		"summary": {
+			"zh": "Understanding Equity Valuation — From Discounted Cash Flow to Free Cash Flow",
+			"en": "Understanding Equity Valuation — From Discounted Cash Flow to Free Cash Flow",
+			"fr": "Comprendre la valorisation des actions — des flux de trésorerie actualisés aux flux de trésorerie disponibles",
+			"ja": "株式バリュエーションの理解 — 割引キャッシュフローからフリーキャッシュフローまで"
+		}
+	}
+]

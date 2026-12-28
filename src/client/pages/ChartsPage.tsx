@@ -135,9 +135,9 @@ export default function ChartsPage({ locale }: { locale: Locale }) {
 														alt={chart.alt[locale]}
 														width={chart.width}
 														height={chart.height}
-														loading={index === 0 ? 'eager' : 'lazy'}
-														decoding="async"
-														fetchPriority={index === 0 ? 'high' : undefined}
+													loading={index === 0 ? 'eager' : 'lazy'}
+													decoding="async"
+													{...(index === 0 ? { fetchpriority: 'high' } : {})}
 													/>
 												</picture>
 											</a>

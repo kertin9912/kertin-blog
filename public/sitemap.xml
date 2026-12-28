@@ -19,6 +19,22 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/charts" />
   </url>
   <url>
+    <loc>https://kertin-blog.kkertin1214.workers.dev/guides</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/guides" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/guides" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/guides" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/guides" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/guides" />
+  </url>
+  <url>
+    <loc>https://kertin-blog.kkertin1214.workers.dev/guides/equity-valuation</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/guides/equity-valuation" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/guides/equity-valuation" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/guides/equity-valuation" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/guides/equity-valuation" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/guides/equity-valuation" />
+  </url>
+  <url>
     <loc>https://kertin-blog.kkertin1214.workers.dev/zh</loc>
     <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/" />
@@ -35,6 +51,22 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/charts" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/charts" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/charts" />
+  </url>
+  <url>
+    <loc>https://kertin-blog.kkertin1214.workers.dev/zh/guides</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/guides" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/guides" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/guides" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/guides" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/guides" />
+  </url>
+  <url>
+    <loc>https://kertin-blog.kkertin1214.workers.dev/zh/guides/equity-valuation</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/guides/equity-valuation" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/guides/equity-valuation" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/guides/equity-valuation" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/guides/equity-valuation" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/guides/equity-valuation" />
   </url>
   <url>
     <loc>https://kertin-blog.kkertin1214.workers.dev/fr</loc>
@@ -55,6 +87,22 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/charts" />
   </url>
   <url>
+    <loc>https://kertin-blog.kkertin1214.workers.dev/fr/guides</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/guides" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/guides" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/guides" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/guides" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/guides" />
+  </url>
+  <url>
+    <loc>https://kertin-blog.kkertin1214.workers.dev/fr/guides/equity-valuation</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/guides/equity-valuation" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/guides/equity-valuation" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/guides/equity-valuation" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/guides/equity-valuation" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/guides/equity-valuation" />
+  </url>
+  <url>
     <loc>https://kertin-blog.kkertin1214.workers.dev/ja</loc>
     <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/" />
@@ -71,6 +119,22 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/charts" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/charts" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/charts" />
+  </url>
+  <url>
+    <loc>https://kertin-blog.kkertin1214.workers.dev/ja/guides</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/guides" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/guides" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/guides" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/guides" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/guides" />
+  </url>
+  <url>
+    <loc>https://kertin-blog.kkertin1214.workers.dev/ja/guides/equity-valuation</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/guides/equity-valuation" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/guides/equity-valuation" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/guides/equity-valuation" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/guides/equity-valuation" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/guides/equity-valuation" />
   </url>
   <url>
     <loc>https://kertin-blog.kkertin1214.workers.dev/essays/before-the-storm</loc>

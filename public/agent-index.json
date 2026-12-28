@@ -37,6 +37,12 @@
       "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/charts",
       "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/charts",
       "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/charts"
+    },
+    "guides": {
+      "en": "https://kertin-blog.kkertin1214.workers.dev/guides",
+      "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/guides",
+      "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/guides",
+      "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/guides"
     }
   },
   "author": {
@@ -1846,6 +1852,42 @@
         "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/nasdaq-2026-recap.md",
         "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/nasdaq-2026-recap.md",
         "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/essays/nasdaq-2026-recap.md"
+      }
+    }
+  ],
+  "guides": [
+    {
+      "slug": "equity-valuation",
+      "order": 1,
+      "title": {
+        "zh": "股价估值：如何判断一家公司的股票究竟值多少钱？",
+        "en": "Stock Valuation: How Do You Determine What a Company's Shares Are Really Worth?",
+        "fr": "Valorisation des actions : comment savoir combien vaut vraiment une action ?",
+        "ja": "株価バリュエーション：ある企業の株は本当はいくらなのか？"
+      },
+      "summary": {
+        "zh": "Understanding Equity Valuation — From Discounted Cash Flow to Free Cash Flow",
+        "en": "Understanding Equity Valuation — From Discounted Cash Flow to Free Cash Flow",
+        "fr": "Comprendre la valorisation des actions — des flux de trésorerie actualisés aux flux de trésorerie disponibles",
+        "ja": "株式バリュエーションの理解 — 割引キャッシュフローからフリーキャッシュフローまで"
+      },
+      "readingMinutes": {
+        "en": 14,
+        "zh": 13,
+        "fr": 17,
+        "ja": 19
+      },
+      "urls": {
+        "en": "https://kertin-blog.kkertin1214.workers.dev/guides/equity-valuation",
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/guides/equity-valuation",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/guides/equity-valuation",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/guides/equity-valuation"
+      },
+      "markdown": {
+        "en": "https://kertin-blog.kkertin1214.workers.dev/guides/equity-valuation.md",
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/guides/equity-valuation.md",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/guides/equity-valuation.md",
+        "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/guides/equity-valuation.md"
       }
     }
   ]

@@ -52,6 +52,7 @@ const defaultLanguageLines = {
 
 const essays = JSON.parse(await readFile(path.join(root, 'content/essays.json'), 'utf8')).sort((a, b) => a.order - b.order);
 const newestFirst = [...essays].sort((a, b) => b.date.localeCompare(a.date) || b.order - a.order);
+const guides = JSON.parse(await readFile(path.join(root, 'content/guides.json'), 'utf8')).sort((a, b) => a.order - b.order);
 
 const searchableText = (markdown) => markdown
 	.replace(/```[\s\S]*?```/g, ' ')
@@ -82,10 +83,23 @@ for (const locale of localeCodes) {
 }
 await writeFile(path.join(root, 'content/essay-stats.json'), `${JSON.stringify(readingStats, null, 2)}\n`);
 
+const guideReadingStats = {};
+for (const locale of localeCodes) {
+	for (const guide of guides) {
+		const source = await readFile(path.join(root, `content/guides/${guide.slug}.${locale}.md`), 'utf8');
+		guideReadingStats[guide.slug] ??= {};
+		guideReadingStats[guide.slug][locale] = readingMinutes(source);
+	}
+}
+await writeFile(path.join(root, 'content/guide-stats.json'), `${JSON.stringify(guideReadingStats, null, 2)}\n`);
+
 const pageUrl = (lang, slug) => `${siteUrl}${locales[lang].prefix}/essays/${slug}`;
 const markdownUrl = (lang, slug) => `${pageUrl(lang, slug)}.md`;
 const homeUrl = (lang) => (lang === 'en' ? `${siteUrl}/` : `${siteUrl}${locales[lang].prefix}`);
 const chartsUrl = (lang) => `${siteUrl}${locales[lang].prefix}/charts`;
+const guidesUrl = (lang) => `${siteUrl}${locales[lang].prefix}/guides`;
+const guideUrl = (lang, slug) => `${guidesUrl(lang)}/${slug}`;
+const guideMarkdownUrl = (lang, slug) => `${guideUrl(lang, slug)}.md`;
 const linkText = (text) => text.replace(/([\\[\]])/g, '\\$1');
 const escapeXml = (value) => String(value).replace(/[<>&'"]/g, (char) => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;', "'": '&apos;', '"': '&quot;' })[char]);
 
@@ -117,6 +131,31 @@ for (const locale of localeCodes) {
 	}
 }
 
+// Evergreen guides live outside the dated essays archive. Their mirrors carry no date.
+for (const locale of localeCodes) {
+	const dir = path.join(publicDir, locales[locale].prefix, 'guides');
+	await rm(dir, { recursive: true, force: true });
+	await mkdir(dir, { recursive: true });
+	for (const guide of guides) {
+		const source = await readFile(path.join(root, `content/guides/${guide.slug}.${locale}.md`), 'utf8');
+		const frontMatter = [
+			'---',
+			`title: ${JSON.stringify(guide.title[locale])}`,
+			`slug: ${JSON.stringify(guide.slug)}`,
+			`language: ${JSON.stringify(locales[locale].htmlLang)}`,
+			`canonical: ${JSON.stringify(guideUrl(locale, guide.slug))}`,
+			`summary: ${JSON.stringify(guide.summary[locale])}`,
+			'---',
+			'',
+			`# ${guide.title[locale]}`,
+			'',
+			source.trim(),
+			'',
+		].join('\n');
+		await writeFile(path.join(dir, `${guide.slug}.md`), frontMatter);
+	}
+}
+
 const yearCounts = [...new Set(essays.map((essay) => essay.date.slice(0, 4)))].sort().reverse()
 	.map((year) => ({ year, count: essays.filter((essay) => essay.date.startsWith(`${year}-`)).length }));
 const topicCounts = Object.keys(topicLabels).map((id) => ({
@@ -135,12 +174,13 @@ const llms = [
 	'All posts are coauthored by AI and are personal records, not investment advice.',
 	'',
 	'Default language: English (`/`). Chinese: `/zh`. French: `/fr`. Japanese: `/ja`.',
-	'Every static essay has a Markdown mirror at its canonical URL with `.md` appended. Synced Ramblings and their edits are listed at /api/posts.',
+	'Every static essay and guide has a Markdown mirror at its canonical URL with `.md` appended. Synced Ramblings and their edits are listed at /api/posts.',
 	'',
 	'## Agent resources',
 	'',
 	...localeCodes.map((code) => `- [Site (${locales[code].label})](${homeUrl(code)})`),
 	...localeCodes.map((code) => `- [Charts — ${locales[code].label}](${chartsUrl(code)})`),
+	...localeCodes.map((code) => `- [Guides — ${locales[code].label}](${guidesUrl(code)})`),
 	`- [Agent index (JSON)](${siteUrl}/agent-index.json)`,
 	`- [Synced posts (JSON)](${siteUrl}/api/posts)`,
 	...localeCodes.map((code) => `- [Full text — ${locales[code].label}](${siteUrl}/${fullTextFiles[code]})`),
@@ -175,6 +215,13 @@ for (const year of [...new Set(newestFirst.map((essay) => essay.date.slice(0, 4)
 	}
 	llms.push('');
 }
+llms.push('## Guides', '');
+for (const guide of guides) {
+	const links = localeCodes.map((code) => `[${linkText(guide.title[code])}](${guideMarkdownUrl(code, guide.slug)})`).join(' · ');
+	llms.push(`- ${links}`);
+	llms.push(`  ${guide.summary.en}`);
+}
+llms.push('');
 llms.push(
 	'## Usage notes',
 	'',
@@ -216,6 +263,22 @@ for (const locale of localeCodes) {
 			'',
 		);
 	}
+	for (const guide of guides) {
+		const source = await readFile(path.join(root, `content/guides/${guide.slug}.${locale}.md`), 'utf8');
+		parts.push(
+			`# ${guide.title[locale]}`,
+			'',
+			`- Canonical page: ${guideUrl(locale, guide.slug)}`,
+			`- Markdown file: ${guideMarkdownUrl(locale, guide.slug)}`,
+			'- Type: Guide (evergreen, no publication date)',
+			`- Summary: ${guide.summary[locale]}`,
+			'',
+			source.trim(),
+			'',
+			'---',
+			'',
+		);
+	}
 	await writeFile(path.join(publicDir, fullTextFiles[locale]), `${parts.join('\n').trimEnd()}\n`);
 }
 
@@ -226,7 +289,10 @@ const agentIndex = {
 	description,
 	defaultLanguage: 'en',
 	languages: localeCodes.map((code) => ({ code, htmlLang: locales[code].htmlLang, home: homeUrl(code) })),
-	sections: { charts: Object.fromEntries(localeCodes.map((code) => [code, chartsUrl(code)])) },
+	sections: {
+		charts: Object.fromEntries(localeCodes.map((code) => [code, chartsUrl(code)])),
+		guides: Object.fromEntries(localeCodes.map((code) => [code, guidesUrl(code)])),
+	},
 	author: { '@type': 'Person', name: 'Kertin', url: 'https://github.com/kertin9912' },
 	repository: 'https://github.com/kertin9912/kertin-blog',
 	resources: {
@@ -260,26 +326,38 @@ const agentIndex = {
 		urls: Object.fromEntries(localeCodes.map((code) => [code, pageUrl(code, essay.slug)])),
 		markdown: Object.fromEntries(localeCodes.map((code) => [code, markdownUrl(code, essay.slug)])),
 	})),
+	guides: guides.map((guide) => ({
+		slug: guide.slug,
+		order: guide.order,
+		title: guide.title,
+		summary: guide.summary,
+		readingMinutes: guideReadingStats[guide.slug],
+		urls: Object.fromEntries(localeCodes.map((code) => [code, guideUrl(code, guide.slug)])),
+		markdown: Object.fromEntries(localeCodes.map((code) => [code, guideMarkdownUrl(code, guide.slug)])),
+	})),
 };
 await writeFile(path.join(publicDir, 'agent-index.json'), `${JSON.stringify(agentIndex, null, 2)}\n`);
 
 // Canonical sitemap: English URLs are unprefixed; other locales use /zh, /fr and /ja.
 const latestDate = newestFirst[0].date;
-const alternateLinks = (slug, charts = false) => {
-	const url = (code) => (charts ? chartsUrl(code) : slug ? pageUrl(code, slug) : homeUrl(code));
-	return [
-		...localeCodes.map((code) => `<xhtml:link rel="alternate" hreflang="${locales[code].htmlLang}" href="${escapeXml(url(code))}" />`),
-		`<xhtml:link rel="alternate" hreflang="x-default" href="${escapeXml(url('en'))}" />`,
-	].join('\n\t');
-};
+const alternateLinks = (url) => [
+	...localeCodes.map((code) => `<xhtml:link rel="alternate" hreflang="${locales[code].htmlLang}" href="${escapeXml(url(code))}" />`),
+	`<xhtml:link rel="alternate" hreflang="x-default" href="${escapeXml(url('en'))}" />`,
+].join('\n\t');
 const sitemapEntries = [];
 for (const locale of localeCodes) {
-	sitemapEntries.push({ loc: homeUrl(locale), lastmod: latestDate, slug: null });
-	sitemapEntries.push({ loc: chartsUrl(locale), lastmod: latestDate, slug: null, charts: true });
+	sitemapEntries.push({ loc: homeUrl(locale), lastmod: latestDate, alternates: alternateLinks(homeUrl) });
+	sitemapEntries.push({ loc: chartsUrl(locale), lastmod: latestDate, alternates: alternateLinks(chartsUrl) });
+	sitemapEntries.push({ loc: guidesUrl(locale), lastmod: null, alternates: alternateLinks(guidesUrl) });
+	for (const guide of guides) {
+		const url = (code) => guideUrl(code, guide.slug);
+		sitemapEntries.push({ loc: guideUrl(locale, guide.slug), lastmod: null, alternates: alternateLinks(url) });
+	}
 }
 for (const essay of essays) {
 	for (const locale of localeCodes) {
-		sitemapEntries.push({ loc: pageUrl(locale, essay.slug), lastmod: essay.date, slug: essay.slug });
+		const url = (code) => pageUrl(code, essay.slug);
+		sitemapEntries.push({ loc: pageUrl(locale, essay.slug), lastmod: essay.date, alternates: alternateLinks(url) });
 	}
 }
 const sitemap = [
@@ -288,8 +366,8 @@ const sitemap = [
 	...sitemapEntries.map((entry) => [
 		'  <url>',
 		`    <loc>${escapeXml(entry.loc)}</loc>`,
-		`    <lastmod>${entry.lastmod}</lastmod>`,
-		...alternateLinks(entry.slug, entry.charts).split('\n').map((line) => `    ${line.trim()}`),
+		...(entry.lastmod ? [`    <lastmod>${entry.lastmod}</lastmod>`] : []),
+		...entry.alternates.split('\n').map((line) => `    ${line.trim()}`),
 		'  </url>',
 	].join('\n')),
 	'</urlset>',

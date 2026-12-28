@@ -9,7 +9,7 @@ export const copy = {
 		agentFriendly: { title: 'This is an agent-friendly site.', body: 'LLMs and agents can read the plain-text guide or the machine-readable index:' },
 		language: { label: 'Language', zh: '中文', en: 'EN', fr: 'FR', ja: '日本語' },
 		theme: { toDark: 'Switch to dark mode', toLight: 'Switch to light mode' },
-		navigation: { label: 'Sections', charts: 'Charts' },
+		navigation: { label: 'Sections', charts: 'Charts', guides: 'Guides' },
 		charts: {
 			title: 'Charts',
 			description: 'A growing collection of charts on markets, cycles and long-term value.',
@@ -20,6 +20,12 @@ export const copy = {
 			previousChart: 'Previous chart',
 			nextChart: 'Next chart',
 			showChart: 'Show chart {n}: {title}',
+		},
+		guides: {
+			title: 'Guides',
+			description: 'Evergreen explainers on investing and markets.',
+			eyebrow: 'Guide',
+			back: 'All guides',
 		},
 		archive: {
 			title: 'Writing',
@@ -68,7 +74,7 @@ export const copy = {
 		agentFriendly: { title: '这是一个 agent-friendly 站点。', body: 'LLM 与 Agent 可以从这里读取纯文本指南或机器可读索引：' },
 		language: { label: '语言', zh: '中文', en: 'EN', fr: 'FR', ja: '日本語' },
 		theme: { toDark: '切换到深色模式', toLight: '切换到浅色模式' },
-		navigation: { label: '站点分区', charts: '图表' },
+		navigation: { label: '站点分区', charts: '图表', guides: '指南' },
 		charts: {
 			title: '图表',
 			description: '关于市场、周期与长期价值的图表合集。',
@@ -79,6 +85,12 @@ export const copy = {
 			previousChart: '上一张图表',
 			nextChart: '下一张图表',
 			showChart: '查看第 {n} 张图表：{title}',
+		},
+		guides: {
+			title: '指南',
+			description: '关于投资与市场的长期指南。',
+			eyebrow: '指南',
+			back: '全部指南',
 		},
 		archive: {
 			title: '文章',
@@ -127,7 +139,7 @@ export const copy = {
 		agentFriendly: { title: 'Ce site est agent-friendly.', body: 'Les LLM et les agents peuvent lire le guide en texte brut ou l’index lisible par machine :' },
 		language: { label: 'Langue', zh: '中文', en: 'EN', fr: 'FR', ja: '日本語' },
 		theme: { toDark: 'Passer en mode sombre', toLight: 'Passer en mode clair' },
-		navigation: { label: 'Sections', charts: 'Graphiques' },
+		navigation: { label: 'Sections', charts: 'Graphiques', guides: 'Guides' },
 		charts: {
 			title: 'Graphiques',
 			description: 'Une collection de graphiques sur les marchés, les cycles et la valeur à long terme.',
@@ -138,6 +150,12 @@ export const copy = {
 			previousChart: 'Graphique précédent',
 			nextChart: 'Graphique suivant',
 			showChart: 'Afficher le graphique {n} : {title}',
+		},
+		guides: {
+			title: 'Guides',
+			description: 'Des guides de fond sur l’investissement et les marchés.',
+			eyebrow: 'Guide',
+			back: 'Tous les guides',
 		},
 		archive: {
 			title: 'Articles',
@@ -186,7 +204,7 @@ export const copy = {
 		agentFriendly: { title: 'このサイトは agent-friendly です。', body: 'LLM やエージェントはプレーンテキストのガイドや機械可読なインデックスを読めます：' },
 		language: { label: '言語', zh: '中文', en: 'EN', fr: 'FR', ja: '日本語' },
 		theme: { toDark: 'ダークモードに切り替え', toLight: 'ライトモードに切り替え' },
-		navigation: { label: 'セクション', charts: 'チャート' },
+		navigation: { label: 'セクション', charts: 'チャート', guides: 'ガイド' },
 		charts: {
 			title: 'チャート',
 			description: '市場、サイクル、長期価値についてのチャート集。',
@@ -197,6 +215,12 @@ export const copy = {
 			previousChart: '前のチャート',
 			nextChart: '次のチャート',
 			showChart: 'チャート {n}「{title}」を表示',
+		},
+		guides: {
+			title: 'ガイド',
+			description: '投資と市場についてのじっくり読めるガイド。',
+			eyebrow: 'ガイド',
+			back: 'すべてのガイド',
 		},
 		archive: {
 			title: '記事',
