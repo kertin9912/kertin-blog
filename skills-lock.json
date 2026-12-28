@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "lieflat-less-ai-tone": {
+      "commit": "fe77df00a27cf94428632ad449a4aecdcb83db41",
+      "computedHash": "9353fbc385c23a8bd228b409de3d952510a2bbe545da33fc67807460bf94b61d",
+      "skillPath": "SKILL.md",
+      "source": "larashero3-dotcom/lieflat-less-ai-tone",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
