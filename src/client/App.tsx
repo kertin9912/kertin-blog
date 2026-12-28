@@ -8,6 +8,7 @@ import { articleMarkdownUrl, articleStructuredData, SITE_URL } from './lib/metad
 import { HTML_LANG, LOCALES, OG_LOCALE, type Locale } from './lib/locale';
 import { localizedRoute, parseRoute } from './lib/routes';
 import { useSyncedPosts } from './lib/useSyncedPosts';
+import ChartsPage from './pages/ChartsPage';
 import EssayPage from './pages/EssayPage';
 import HomePage from './pages/HomePage';
 import NotFoundPage from './pages/NotFoundPage';
@@ -107,10 +108,13 @@ export default function App() {
 		document.documentElement.lang = c.htmlLang;
 		document.title = essay
 			? `${essay.title[locale]} — ${c.brand}`
+			: route.page === 'charts'
+				? `${c.charts.title} — ${c.brand}`
 			: route.page === 'not-found'
 				? `404 — ${c.brand}`
 				: c.brand;
-		const description = essay?.summary[locale] ?? (route.page === 'not-found' ? c.notFound.body : c.archive.description);
+		const description = essay?.summary[locale]
+			?? (route.page === 'not-found' ? c.notFound.body : route.page === 'charts' ? c.charts.description : c.archive.description);
 		setMeta('meta[name="description"]', description);
 		setMeta('meta[property="og:title"]', document.title);
 		setMeta('meta[property="og:description"]', description);
@@ -131,6 +135,8 @@ export default function App() {
 
 	const page = route.page === 'home'
 		? <HomePage locale={locale} year={archive.year} tag={archive.tag} sort={archive.sort} allEssays={allEssays} />
+		: route.page === 'charts'
+			? <ChartsPage locale={locale} />
 		: essay
 			? <EssayPage locale={locale} slug={essay.slug} allEssays={allEssays} />
 			: pendingEssay

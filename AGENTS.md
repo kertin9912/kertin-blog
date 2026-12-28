@@ -24,6 +24,7 @@ Run `npm run check` after code changes, then review desktop and 390px layouts in
 - `/en` is a legacy alias for English and should stay readable; canonical English URLs never use it.
 - Language is encoded in the path. There is no localStorage locale redirect: opening `/` must stay English.
 - `src/client/lib/routes.ts` owns `parseRoute`, `routePath` and `localizedRoute`. Use `localizedRoute` when making language links, and preserve the query string on home links.
+- The header links to a top-level **Charts** section at `/charts` (`page: 'charts'`, localized under `/zh/charts`, `/fr/charts`, `/ja/charts`). `ChartsPage` owns its empty state/title while no charts are supplied; keep the active link marked `aria-current="page"`, keep the page in the sitemap/agent index, and do not rename the existing `/charts/*.png` image asset directory. Add charts there when the owner supplies them.
 - The language switch is ordered `EN / 中文 / FR / 日本語` (English first). Keep that order by iterating `LOCALES` from `src/client/lib/locale.ts`.
 - Locale-specific HTML lang, Intl formatting, OG locale and URL prefix all come from `src/client/lib/locale.ts`; copy for every UI string lives in all four objects in `src/client/lib/i18n.ts`.
 

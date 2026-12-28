@@ -5,6 +5,7 @@ import SiteFooter from '../src/client/components/SiteFooter';
 import SiteHeader from '../src/client/components/SiteHeader';
 import VerdictNote from '../src/client/components/VerdictNote';
 import { essays, type Essay } from '../src/client/content';
+import ChartsPage from '../src/client/pages/ChartsPage';
 import EssayPage from '../src/client/pages/EssayPage';
 import HomePage from '../src/client/pages/HomePage';
 
@@ -243,6 +244,30 @@ describe("Kertin's blog pages", () => {
 		expect(html).toContain('s blog</span>');
 		expect(html).toContain('href="/zh?year=2022"');
 		expect(html).toContain('href="/?year=2022"');
+	});
+
+	it('renders the localized Charts section and marks it current in the header', () => {
+		const expected = [
+			['en', 'Charts', 'Charts are coming soon.', '/charts'],
+			['zh', '图表', '图表即将上线。', '/zh/charts'],
+			['fr', 'Graphiques', 'Les graphiques arrivent bientôt.', '/fr/charts'],
+			['ja', 'チャート', 'チャートは近日公開予定です。', '/ja/charts'],
+		] as const;
+		for (const [locale, title, empty, href] of expected) {
+			const page = renderToStaticMarkup(<ChartsPage locale={locale} />);
+			expect(page).toContain(`<h1 id="charts-title" class="charts-title">${title}</h1>`);
+			expect(page).toContain(empty);
+			expect(page).toContain(`href="${href.replace('/charts', '') || '/'}"`);
+
+			const header = renderToStaticMarkup(<SiteHeader locale={locale} route={{ locale, page: 'charts' }} />);
+			expect(header).toContain(`href="${href}"`);
+			expect(header).toContain('aria-current="page"');
+			expect(header).toMatch(new RegExp(`class="site-nav-link"[^>]*aria-current="page">${title}</a>`));
+		}
+		const header = renderToStaticMarkup(<SiteHeader locale="en" route={{ locale: 'en', page: 'charts' }} />);
+		expect(header).toContain('href="/zh/charts"');
+		expect(header).toContain('href="/fr/charts"');
+		expect(header).toContain('href="/ja/charts"');
 	});
 
 	it("capitalizes Kertin in the footer copyright", () => {

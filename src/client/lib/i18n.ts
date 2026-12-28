@@ -9,6 +9,14 @@ export const copy = {
 		agentFriendly: { title: 'This is an agent-friendly site.', body: 'LLMs and agents can read the plain-text guide or the machine-readable index:' },
 		language: { label: 'Language', zh: '中文', en: 'EN', fr: 'FR', ja: '日本語' },
 		theme: { toDark: 'Switch to dark mode', toLight: 'Switch to light mode' },
+		navigation: { label: 'Sections', charts: 'Charts' },
+		charts: {
+			title: 'Charts',
+			description: 'A growing collection of charts on markets, cycles and long-term value.',
+			emptyTitle: 'Charts are coming soon.',
+			emptyBody: 'New charts will appear here as they are made.',
+			archiveLink: 'Browse the writing',
+		},
 		archive: {
 			title: 'Writing',
 			description: 'A year-by-year, tag-browsable archive of writing.',
@@ -50,6 +58,14 @@ export const copy = {
 		agentFriendly: { title: '这是一个 agent-friendly 站点。', body: 'LLM 与 Agent 可以从这里读取纯文本指南或机器可读索引：' },
 		language: { label: '语言', zh: '中文', en: 'EN', fr: 'FR', ja: '日本語' },
 		theme: { toDark: '切换到深色模式', toLight: '切换到浅色模式' },
+		navigation: { label: '站点分区', charts: '图表' },
+		charts: {
+			title: '图表',
+			description: '关于市场、周期与长期价值的图表合集。',
+			emptyTitle: '图表即将上线。',
+			emptyBody: '新的图表会陆续出现在这里。',
+			archiveLink: '阅读文章',
+		},
 		archive: {
 			title: '文章',
 			description: '按年份与标签浏览的文章归档。',
@@ -91,6 +107,14 @@ export const copy = {
 		agentFriendly: { title: 'Ce site est agent-friendly.', body: 'Les LLM et les agents peuvent lire le guide en texte brut ou l’index lisible par machine :' },
 		language: { label: 'Langue', zh: '中文', en: 'EN', fr: 'FR', ja: '日本語' },
 		theme: { toDark: 'Passer en mode sombre', toLight: 'Passer en mode clair' },
+		navigation: { label: 'Sections', charts: 'Graphiques' },
+		charts: {
+			title: 'Graphiques',
+			description: 'Une collection de graphiques sur les marchés, les cycles et la valeur à long terme.',
+			emptyTitle: 'Les graphiques arrivent bientôt.',
+			emptyBody: 'De nouveaux graphiques apparaîtront ici au fil du temps.',
+			archiveLink: 'Lire les articles',
+		},
 		archive: {
 			title: 'Articles',
 			description: 'Archives d’articles à parcourir par année et par thème.',
@@ -132,6 +156,14 @@ export const copy = {
 		agentFriendly: { title: 'このサイトは agent-friendly です。', body: 'LLM やエージェントはプレーンテキストのガイドや機械可読なインデックスを読めます：' },
 		language: { label: '言語', zh: '中文', en: 'EN', fr: 'FR', ja: '日本語' },
 		theme: { toDark: 'ダークモードに切り替え', toLight: 'ライトモードに切り替え' },
+		navigation: { label: 'セクション', charts: 'チャート' },
+		charts: {
+			title: 'チャート',
+			description: '市場、サイクル、長期価値についてのチャート集。',
+			emptyTitle: 'チャートは近日公開予定です。',
+			emptyBody: '新しいチャートがここに追加されていきます。',
+			archiveLink: '記事を読む',
+		},
 		archive: {
 			title: '記事',
 			description: '年別・タグ別に読める記事アーカイブ。',

@@ -11,6 +11,11 @@ describe("Kertin's blog routes", () => {
 		expect(parseRoute('/zh/essays/before-the-storm/')).toEqual({ locale: 'zh', page: 'essay', slug: 'before-the-storm' });
 		expect(parseRoute('/fr/essays/before-the-storm')).toEqual({ locale: 'fr', page: 'essay', slug: 'before-the-storm' });
 		expect(parseRoute('/ja/essays/before-the-storm')).toEqual({ locale: 'ja', page: 'essay', slug: 'before-the-storm' });
+		expect(parseRoute('/charts')).toEqual({ locale: 'en', page: 'charts' });
+		expect(parseRoute('/charts/')).toEqual({ locale: 'en', page: 'charts' });
+		expect(parseRoute('/zh/charts')).toEqual({ locale: 'zh', page: 'charts' });
+		expect(parseRoute('/fr/charts/')).toEqual({ locale: 'fr', page: 'charts' });
+		expect(parseRoute('/ja/charts')).toEqual({ locale: 'ja', page: 'charts' });
 		expect(parseRoute('/about')).toEqual({ locale: 'en', page: 'not-found' });
 		expect(parseRoute('/ja/about')).toEqual({ locale: 'ja', page: 'not-found' });
 	});
@@ -18,6 +23,7 @@ describe("Kertin's blog routes", () => {
 	it('keeps old /en URLs readable as an English alias', () => {
 		expect(parseRoute('/en')).toEqual({ locale: 'en', page: 'home' });
 		expect(parseRoute('/en/essays/before-the-storm')).toEqual({ locale: 'en', page: 'essay', slug: 'before-the-storm' });
+		expect(parseRoute('/en/charts')).toEqual({ locale: 'en', page: 'charts' });
 		expect(parseRoute('/en/whatever')).toEqual({ locale: 'en', page: 'not-found' });
 	});
 
@@ -26,6 +32,10 @@ describe("Kertin's blog routes", () => {
 		expect(routePath('zh', 'home')).toBe('/zh');
 		expect(routePath('fr', 'home')).toBe('/fr');
 		expect(routePath('ja', 'home')).toBe('/ja');
+		expect(routePath('en', 'charts')).toBe('/charts');
+		expect(routePath('zh', 'charts')).toBe('/zh/charts');
+		expect(routePath('fr', 'charts')).toBe('/fr/charts');
+		expect(routePath('ja', 'charts')).toBe('/ja/charts');
 		expect(routePath('en', 'essay', 'before-the-storm')).toBe('/essays/before-the-storm');
 		expect(routePath('zh', 'essay', 'before-the-storm')).toBe('/zh/essays/before-the-storm');
 		expect(routePath('fr', 'essay', 'before-the-storm')).toBe('/fr/essays/before-the-storm');
@@ -33,5 +43,7 @@ describe("Kertin's blog routes", () => {
 		expect(localizedRoute({ locale: 'en', page: 'essay', slug: 'before-the-storm' }, 'fr')).toBe('/fr/essays/before-the-storm');
 		expect(localizedRoute({ locale: 'zh', page: 'essay', slug: 'before-the-storm' }, 'en')).toBe('/essays/before-the-storm');
 		expect(localizedRoute({ locale: 'fr', page: 'home' }, 'ja')).toBe('/ja');
+		expect(localizedRoute({ locale: 'en', page: 'charts' }, 'fr')).toBe('/fr/charts');
+		expect(localizedRoute({ locale: 'ja', page: 'charts' }, 'zh')).toBe('/zh/charts');
 	});
 });

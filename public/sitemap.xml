@@ -10,6 +10,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/" />
   </url>
   <url>
+    <loc>https://kertin-blog.kkertin1214.workers.dev/charts</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/charts" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/charts" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/charts" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/charts" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/charts" />
+  </url>
+  <url>
     <loc>https://kertin-blog.kkertin1214.workers.dev/zh</loc>
     <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/" />
@@ -17,6 +26,15 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/" />
+  </url>
+  <url>
+    <loc>https://kertin-blog.kkertin1214.workers.dev/zh/charts</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/charts" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/charts" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/charts" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/charts" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/charts" />
   </url>
   <url>
     <loc>https://kertin-blog.kkertin1214.workers.dev/fr</loc>
@@ -28,6 +46,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/" />
   </url>
   <url>
+    <loc>https://kertin-blog.kkertin1214.workers.dev/fr/charts</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/charts" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/charts" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/charts" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/charts" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/charts" />
+  </url>
+  <url>
     <loc>https://kertin-blog.kkertin1214.workers.dev/ja</loc>
     <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/" />
@@ -35,6 +62,15 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/" />
+  </url>
+  <url>
+    <loc>https://kertin-blog.kkertin1214.workers.dev/ja/charts</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/charts" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/charts" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/charts" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/charts" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/charts" />
   </url>
   <url>
     <loc>https://kertin-blog.kkertin1214.workers.dev/essays/before-the-storm</loc>

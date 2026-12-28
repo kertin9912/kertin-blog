@@ -11,10 +11,21 @@ export default function SiteHeader({ locale, route, search = '' }: { locale: Loc
 	return (
 		<header className="site-header">
 			<div className="container site-header-inner">
-				<a className="site-brand" href={brandHref}>
-					<img className="site-logo" src="/icon.png" alt="" width={28} height={28} />
-					<span>{c.brand}</span>
-				</a>
+				<div className="site-brand-group">
+					<a className="site-brand" href={brandHref}>
+						<img className="site-logo" src="/icon.png" alt="" width={28} height={28} />
+						<span>{c.brand}</span>
+					</a>
+					<nav className="site-nav" aria-label={c.navigation.label}>
+						<a
+							className="site-nav-link"
+							href={routePath(locale, 'charts')}
+							aria-current={route.page === 'charts' ? 'page' : undefined}
+						>
+							{c.navigation.charts}
+						</a>
+					</nav>
+				</div>
 				<div className="header-actions">
 					<LanguageSwitch locale={locale} route={route} search={route.page === 'home' ? search : ''} />
 					<ThemeToggle locale={locale} />

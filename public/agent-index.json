@@ -31,6 +31,14 @@
       "home": "https://kertin-blog.kkertin1214.workers.dev/ja"
     }
   ],
+  "sections": {
+    "charts": {
+      "en": "https://kertin-blog.kkertin1214.workers.dev/charts",
+      "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/charts",
+      "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/charts",
+      "ja": "https://kertin-blog.kkertin1214.workers.dev/ja/charts"
+    }
+  },
   "author": {
     "@type": "Person",
     "name": "Kertin",

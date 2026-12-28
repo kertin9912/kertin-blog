@@ -71,9 +71,14 @@ export const injectGlobalStyles = globalCss({
 		borderBottom: '1px solid var(--border)',
 	},
 	'.site-header-inner': { display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '16px', height: '44px' },
+	'.site-brand-group': { display: 'flex', alignItems: 'center', minWidth: 0, gap: '14px' },
 	'.site-brand': { display: 'inline-flex', alignItems: 'center', gap: '10px', color: 'var(--text)', fontSize: '17px', fontWeight: 600, letterSpacing: '-.37px', lineHeight: '1.47', whiteSpace: 'nowrap' },
 	'.site-logo': { display: 'block', flex: 'none', width: '28px', height: '28px' },
 	'.site-brand:hover': { color: 'var(--text)', textDecoration: 'none' },
+	'.site-nav': { display: 'flex', alignItems: 'center' },
+	'.site-nav-link': { display: 'inline-flex', alignItems: 'center', height: '44px', padding: '0 8px', color: 'var(--muted)', fontSize: '14px', fontWeight: 500, lineHeight: '1.29', letterSpacing: '-.22px', whiteSpace: 'nowrap' },
+	'.site-nav-link:hover': { color: 'var(--accent)', textDecoration: 'none' },
+	'.site-nav-link[aria-current="page"]': { color: 'var(--text)', fontWeight: 600 },
 	'.header-actions': { display: 'flex', alignItems: 'center', gap: '2px' },
 	'.language-switch': { display: 'flex', flex: 'none', alignItems: 'center', height: '44px', color: 'var(--muted)', fontSize: '14px', lineHeight: '1.29', letterSpacing: '-.22px' },
 	'.language-switch a': { display: 'inline-flex', flex: 'none', alignItems: 'center', height: '44px', padding: '0 8px', color: 'var(--muted)', whiteSpace: 'nowrap' },
@@ -177,6 +182,15 @@ export const injectGlobalStyles = globalCss({
 	'.empty-year .empty-title': { margin: '0 0 8px', color: 'var(--text)', fontSize: '28px', fontWeight: 600, lineHeight: '1.14', letterSpacing: '.2px' },
 	'.empty-year p:last-child': { margin: 0, fontSize: '17px', lineHeight: '1.47' },
 
+	/* Charts */
+	'.charts-page': { flex: '1 0 auto', padding: '56px 0 80px' },
+	'.charts-header': { maxWidth: '760px', marginBottom: '36px' },
+	'.charts-title': { margin: '0 0 14px', color: 'var(--text)', fontSize: '56px', fontWeight: 600, lineHeight: '1.07', letterSpacing: '-.5px', textWrap: 'balance' },
+	'.charts-description': { maxWidth: '620px', margin: 0, color: 'var(--body)', fontSize: '21px', fontWeight: 400, lineHeight: '1.35', letterSpacing: '.1px', textWrap: 'pretty' },
+	'.charts-empty': { display: 'flex', flexDirection: 'column', alignItems: 'flex-start' },
+	'.charts-empty p': { maxWidth: '560px', margin: '0 0 22px' },
+	'.charts-archive-link': { gap: '8px' },
+
 	/* Footer */
 	'.site-footer': { marginTop: 'auto', backgroundColor: 'var(--surface)' },
 	'.site-footer-inner': { display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', columnGap: '16px', rowGap: '4px', minHeight: '56px', padding: '16px 0', color: 'var(--muted)', fontSize: '12px', lineHeight: '1.33', letterSpacing: '-.12px' },
@@ -262,6 +276,10 @@ export const injectGlobalStyles = globalCss({
 	'@media (max-width: 768px)': {
 		'.site-footer-inner': { alignItems: 'flex-start', flexDirection: 'column' },
 		'.archive-page': { padding: '40px 0 64px' },
+		'.charts-page': { padding: '40px 0 64px' },
+		'.charts-header': { marginBottom: '28px' },
+		'.charts-title': { fontSize: '44px', letterSpacing: '-.4px' },
+		'.charts-description': { fontSize: '19px' },
 		'.archive-controls': { gap: '12px' },
 		'.archive-filters': { gap: '10px' },
 		'.sort-toggle': { padding: '0 16px', fontSize: '14px' },
@@ -302,6 +320,9 @@ export const injectGlobalStyles = globalCss({
 	},
 	'@media (max-width: 480px)': {
 		'.archive-page': { paddingTop: '32px' },
+		'.charts-page': { paddingTop: '32px' },
+		'.charts-title': { fontSize: '36px', letterSpacing: '-.3px' },
+		'.charts-description': { fontSize: '17px' },
 		'.archive-controls': { alignItems: 'flex-start', flexDirection: 'column' },
 		'.filter-row': { alignItems: 'flex-start', flexDirection: 'column', gap: '6px' },
 		'.filter-label': { minWidth: 0 },
@@ -313,17 +334,14 @@ export const injectGlobalStyles = globalCss({
 		'.article-title': { fontSize: '36px' },
 		'.article-summary': { fontSize: '17px' },
 		'.article-date': { marginBottom: '12px' },
-		'.site-brand': { fontSize: '15px' },
 		'.site-logo': { width: '24px', height: '24px' },
+		'.site-header-inner': { flexWrap: 'wrap', height: 'auto', gap: '0' },
+		'.site-brand': { fontSize: '15px', height: '44px' },
+		'.header-actions': { width: '100%', justifyContent: 'space-between' },
 	},
 	'@media (max-width: 380px)': {
-		'.site-header-inner': { gap: '6px' },
+		'.site-header-inner': { gap: '0' },
 		'.language-switch a': { padding: '0 4px' },
-	},
-	'@media (max-width: 351px)': {
-		'.site-header-inner': { flexWrap: 'wrap', height: 'auto', gap: '0' },
-		'.site-brand': { height: '44px' },
-		'.header-actions': { width: '100%', justifyContent: 'space-between' },
 	},
 	'@media (prefers-reduced-motion: reduce)': {
 		'html': { scrollBehavior: 'auto' },
