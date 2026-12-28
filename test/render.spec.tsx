@@ -179,8 +179,35 @@ describe("Kertin's blog pages", () => {
 		expect(shortList).not.toContain('class="load-status"');
 	});
 
+	it('searches within the current year and tag and keeps q in archive links', () => {
+		const html = renderToStaticMarkup(<HomePage locale="en" year={2026} query="OpenClaw" allEssays={essays} />);
+		expect(html).toContain('id="archive-search-input"');
+		expect(html).toContain('value="OpenClaw"');
+		expect(html).toContain('Search posts');
+		expect(html).toContain('Search titles, tags and text');
+		expect(html).toContain('1 post');
+		expect(html).toContain('AI Milestones Worth Remembering From 2026');
+		expect(html).not.toContain('Nasdaq 2026 Recap');
+		expect(html).toContain('year=2026&amp;q=OpenClaw');
+		expect(html).toContain('aria-label="Clear search"');
+
+		const wrongYear = renderToStaticMarkup(<HomePage locale="en" year={2024} query="OpenClaw" allEssays={essays} />);
+		expect(wrongYear).toContain('No matching posts.');
+		expect(wrongYear).toContain('0 posts');
+		expect(wrongYear).not.toContain('AI Milestones Worth Remembering From 2026');
+
+		const wrongTag = renderToStaticMarkup(<HomePage locale="en" year={2026} tag="investment" query="OpenClaw" allEssays={essays} />);
+		expect(wrongTag).toContain('No matching posts.');
+		expect(wrongTag).toContain('0 posts');
+
+		const chinese = renderToStaticMarkup(<HomePage locale="zh" year={2026} query="不存在的关键词" allEssays={essays} />);
+		expect(chinese).toContain('placeholder="搜索标题、摘要、标签和正文"');
+		expect(chinese).toContain('aria-label="清除搜索"');
+		expect(chinese).toContain('没有找到匹配的文章。');
+	});
+
 	it('renders an article with its chart, caption and next post', () => {
-		const html = renderToStaticMarkup(<EssayPage locale="zh" slug="before-the-storm" />);
+		const html = renderToStaticMarkup(<EssayPage locale="zh" slug="before-the-storm" allEssays={essays} />);
 		expect(html).toContain('山雨欲来风满楼');
 		expect(html).toContain('2022年1月25日');
 		expect(html).toContain('class="article-figure"');
@@ -197,7 +224,7 @@ describe("Kertin's blog pages", () => {
 		expect(year2023).toContain('verdict-note verdict-wrong post-verdict');
 		expect(year2023).toContain('Author’s note: this article’s view was later proven wrong.');
 
-		const article = renderToStaticMarkup(<EssayPage locale="zh" slug="when-will-the-us-enter-a-recession" />);
+		const article = renderToStaticMarkup(<EssayPage locale="zh" slug="when-will-the-us-enter-a-recession" allEssays={essays} />);
 		expect(article).toContain('<h1 class="article-title">美国何时陷入衰退？</h1>');
 		expect(article).toContain('作者注：本文观点后来被证实为错误。');
 		expect(article).toContain('class="verdict-note verdict-wrong article-verdict"');
@@ -211,11 +238,11 @@ describe("Kertin's blog pages", () => {
 		expect(correct).toContain('verdict-note verdict-correct');
 		expect(correct).toContain('proven right');
 
-		const wrong2023 = renderToStaticMarkup(<EssayPage locale="zh" slug="market-is-still-in-lalaland" />);
+		const wrong2023 = renderToStaticMarkup(<EssayPage locale="zh" slug="market-is-still-in-lalaland" allEssays={essays} />);
 		expect(wrong2023).toContain('作者注：本文观点后来被证实为错误。');
 		expect(wrong2023).toContain('class="verdict-note verdict-wrong article-verdict"');
 
-		const right2025 = renderToStaticMarkup(<EssayPage locale="zh" slug="after-the-capitulation" />);
+		const right2025 = renderToStaticMarkup(<EssayPage locale="zh" slug="after-the-capitulation" allEssays={essays} />);
 		expect(right2025).toContain('作者注：本文观点后来被证实为正确。');
 		expect(right2025).toContain('class="verdict-note verdict-correct article-verdict"');
 	});
@@ -265,6 +292,11 @@ describe("Kertin's blog pages", () => {
 			expect(page).toContain(chartTitle);
 			expect(page).toContain(openFullSize);
 			expect(page).toContain('href="/charts/qqq-price-events-2026-12-28.png"');
+			expect(page).toContain('<picture>');
+			expect(page).toContain('type="image/avif"');
+			expect(page).toContain('type="image/webp"');
+			expect(page).toContain('-1200.avif 1200w');
+			expect(page).toContain('sizes="(max-width: 1012px) calc(100vw - 32px), 980px"');
 			expect(page).not.toContain('vgt-2022-01-25');
 			expect(page).not.toContain('fed-probabilities-2022');
 
@@ -299,7 +331,7 @@ describe("Kertin's blog pages", () => {
 		expect(footerJa).toContain('AIとの共同執筆');
 		expect(footerJa).toContain('投資助言ではなく');
 
-		const article = renderToStaticMarkup(<EssayPage locale="en" slug="before-the-storm" />);
+		const article = renderToStaticMarkup(<EssayPage locale="en" slug="before-the-storm" allEssays={essays} />);
 		expect(article).toContain('Coauthored by AI.');
 		expect(article).toContain('Personal record, not investment advice.');
 	});

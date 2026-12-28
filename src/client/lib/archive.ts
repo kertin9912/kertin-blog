@@ -1,5 +1,5 @@
-import type { Essay, EssayTopic } from '../content';
-import { ESSAY_TOPICS, essays } from '../content';
+import type { EssayRecord, EssayTopic } from '../content/catalog';
+import { ESSAY_TOPICS, essays } from '../content/catalog';
 import type { Locale } from './locale';
 import { routePath } from './routes';
 
@@ -12,15 +12,15 @@ export function nextArchiveCount(visible: number, total: number) {
 	return Math.min(visible + ARCHIVE_PAGE_SIZE, total);
 }
 
-export function essayYear(essay: Pick<Essay, 'date'>) {
+export function essayYear(essay: Pick<EssayRecord, 'date'>) {
 	return Number(essay.date.slice(0, 4));
 }
 
-export function essaysInYear(year: number, source: Essay[] = essays) {
+export function essaysInYear(year: number, source: EssayRecord[] = essays) {
 	return source.filter((essay) => essayYear(essay) === year);
 }
 
-export function archivePosts(year: number | null, tag: EssayTopic | null, sort: SortOrder = 'desc', source: Essay[] = essays) {
+export function archivePosts(year: number | null, tag: EssayTopic | null, sort: SortOrder = 'desc', source: EssayRecord[] = essays) {
 	const filtered = source.filter((essay) => (year === null || essayYear(essay) === year) && (tag === null || essay.topics.includes(tag)));
 	return filtered.sort((left, right) => {
 		const chronological = left.date.localeCompare(right.date) || left.order - right.order;
@@ -28,17 +28,17 @@ export function archivePosts(year: number | null, tag: EssayTopic | null, sort: 
 	});
 }
 
-export function latestArchiveYear(source: Essay[] = essays) {
+export function latestArchiveYear(source: EssayRecord[] = essays) {
 	return Math.max(...source.map(essayYear));
 }
 
-export function archiveYears(nowYear = new Date().getFullYear(), source: Essay[] = essays) {
+export function archiveYears(nowYear = new Date().getFullYear(), source: EssayRecord[] = essays) {
 	const earliest = Math.min(...source.map(essayYear));
 	const latest = Math.max(nowYear, latestArchiveYear(source));
 	return Array.from({ length: latest - earliest + 1 }, (_, index) => latest - index);
 }
 
-export function resolveArchiveState(search: string, nowYear = new Date().getFullYear(), source: Essay[] = essays): ArchiveState {
+export function resolveArchiveState(search: string, nowYear = new Date().getFullYear(), source: EssayRecord[] = essays): ArchiveState {
 	const params = new URLSearchParams(search);
 	const requestedTag = params.get('tag');
 	const tag = requestedTag && (ESSAY_TOPICS as readonly string[]).includes(requestedTag) ? requestedTag as EssayTopic : null;

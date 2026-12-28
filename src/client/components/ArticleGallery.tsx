@@ -1,4 +1,4 @@
-import type { EssayGalleryImage } from '../content';
+import type { EssayGalleryImage } from '../content/catalog';
 import { getCopy } from '../lib/i18n';
 import type { Locale } from '../lib/locale';
 

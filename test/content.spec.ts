@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { ESSAY_TOPICS, essayNeighbours, essays, findEssay, mergeEssayLists, type Essay } from '../src/client/content';
+import { essays as catalogEssays } from '../src/client/content/catalog';
 import { LOCALES } from '../src/client/lib/locale';
 
 describe("Kertin's blog content", () => {
@@ -24,6 +25,15 @@ describe("Kertin's blog content", () => {
 			'2026-11-07', '2026-11-11', '2026-11-21', '2026-11-22',
 			'2026-12-27', '2026-12-31',
 		]);
+	});
+
+	it('keeps lightweight catalog reading times in sync without bundling article bodies', () => {
+		expect(catalogEssays).toHaveLength(28);
+		for (const essay of essays) {
+			const meta = catalogEssays.find((entry) => entry.slug === essay.slug);
+			expect(meta?.readingMinutes).toEqual(essay.readingMinutes);
+			expect(meta?.content).toBeUndefined();
+		}
 	});
 
 	it('has complete, non-empty copy in all four languages', () => {

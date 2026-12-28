@@ -1,4 +1,4 @@
-import type { Essay } from '../content';
+import type { EssayRecord } from '../content/catalog';
 import { HTML_LANG, type Locale } from './locale';
 import { routePath } from './routes';
 
@@ -8,7 +8,7 @@ export function articleMarkdownUrl(slug: string, locale: Locale) {
 	return `${SITE_URL}${routePath(locale, 'essay', slug)}.md`;
 }
 
-export function articleStructuredData(essay: Essay, locale: Locale) {
+export function articleStructuredData(essay: EssayRecord, locale: Locale) {
 	const url = `${SITE_URL}${routePath(locale, 'essay', essay.slug)}`;
 	return {
 		'@context': 'https://schema.org',

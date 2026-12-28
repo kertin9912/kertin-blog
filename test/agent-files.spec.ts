@@ -86,6 +86,12 @@ describe('agent-friendly site files', () => {
 		expect(llms).toContain('verdict: wrong');
 	});
 
+	it('caches fingerprinted assets for a year and keeps revalidation for other files', () => {
+		const headers = read('_headers');
+		expect(headers).toContain('/assets/*');
+		expect(headers).toContain('Cache-Control: public, max-age=31536000, immutable');
+	});
+
 	it('lists canonical pages for all four languages and advertises the LLM index', () => {
 		const sitemap = read('sitemap.xml');
 		const prefix = (locale: string) => (locale === 'en' ? '' : `/${locale}`);

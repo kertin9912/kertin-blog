@@ -13,11 +13,11 @@ npm run check
 npm run deploy
 ```
 
-English is the default at `/`, with articles at `/essays/:slug`. Chinese, French and Japanese live at `/zh`, `/fr` and `/ja` (articles at `/zh/essays/:slug`, `/fr/essays/:slug`, `/ja/essays/:slug`). Old `/en` links remain readable as aliases, but canonical English URLs have no prefix. The archive query string works in every locale, for example `/fr?year=2024`; the language switch is ordered **EN / 中文 / FR / 日本語**. With no query, the homepage opens on **Year 2026** with **Sort: Newest first**; add `?sort=asc` for oldest first.
+English is the default at `/`, with articles at `/essays/:slug`. Chinese, French and Japanese live at `/zh`, `/fr` and `/ja` (articles at `/zh/essays/:slug`, `/fr/essays/:slug`, `/ja/essays/:slug`). Old `/en` links remain readable as aliases, but canonical English URLs have no prefix. The archive query string works in every locale, for example `/fr?year=2024`; the language switch is ordered **EN / 中文 / FR / 日本語**. With no query, the homepage opens on **Year 2026** with **Sort: Newest first**; add `?sort=asc` for oldest first. The search box on the right of the archive heading filters the current year/tag selection by title, summary, tags and body text; `?q=<text>` persists it across filters, sorting and the language switch.
 
-The header also links to a **Charts** section at `/charts` (localized `/zh/charts`, `/fr/charts`, `/ja/charts`). It reads `src/client/content/charts.ts` and renders only the latest chart date — currently five charts dated `2026-12-28` — as a single-column gallery of large images with localized titles, descriptions and alt text. Each image opens at full size. Older chart images stay in articles and are not shown in this section. The page has its own title/description/canonical metadata and is included in the sitemap and agent index.
+The header also links to a **Charts** section at `/charts` (localized `/zh/charts`, `/fr/charts`, `/ja/charts`). It reads `src/client/content/charts.ts` and renders only the latest chart date — currently five charts dated `2026-12-28` — as a single-column gallery of large images with localized titles, descriptions and alt text. Each image opens at full size. The large images ship as 1200/2400 AVIF and WebP variants with a PNG fallback, selected responsively by `<picture>`. Older chart images stay in articles and are not shown in this section. The page has its own title/description/canonical metadata and is included in the sitemap and agent index.
 
-The archive renders at most **10 posts initially**. When the reader reaches the bottom, the next 10 are added (then another 10, and so on); a status line reports `Showing 10 of 28` and `All 28 posts shown`. Short result sets render at once with no status line.
+The archive renders at most **10 posts initially**. When the reader reaches the bottom, the next 10 are added (then another 10, and so on); a status line reports counts for the current selection (currently 28 static posts, or 30 after the two live synced posts load). Short result sets render at once with no status line.
 
 ## Agent-friendly access
 
@@ -32,7 +32,7 @@ Every footer also carries a visible localized **“This is an agent-friendly sit
 - `/api/posts` — live JSON list of static-compatible articles synced from Aside (including their images and all four locales);
 - `/sitemap.xml` and `/robots.txt` — canonical URLs and discovery hints.
 
-These files are generated from `content/essays.json` and the essay Markdown by `scripts/generate-agent-files.mjs`. Run `npm run agent:generate` after editing content; `predev`, `pretest` and `prebuild` also run it automatically. Do not hand-edit the generated files under `public/`.
+These files are generated from `content/essays.json` and the essay Markdown by `scripts/generate-agent-files.mjs`. The generator also writes `content/essay-stats.json` (catalog reading times) and the four lazy full-text search indexes in `content/search/`. Run `npm run agent:generate` after editing content; `predev`, `pretest` and `prebuild` also run it automatically. Do not hand-edit the generated files under `public/`, `content/search/` or `content/essay-stats.json`.
 
 ## Aside sync
 
@@ -54,6 +54,7 @@ Set `ASIDE_SYNC_SECRET` to the same value as Aside's `BLOG_SYNC_SECRET`. There i
 
 - `content/essays.json` — order, slug, date, four-language title/summary/tags, `topics` for archive filters (`investment`, `ai`), and an optional `verdict`.
 - `content/essays/<slug>.en.md`, `<slug>.zh.md`, `<slug>.fr.md`, `<slug>.ja.md` — article bodies.
+- `content/essay-stats.json` and `content/search/<locale>.json` — generated reading times and per-language searchable body text.
 - `public/charts/` — chart images used by the letters and the Charts section.
 
 To add a post, add an entry to `content/essays.json` and its four Markdown files (en/zh/fr/ja), plus all four localized titles, summaries and tags. `topics` controls the tag filter; adding a new topic also needs labels in `src/client/lib/i18n.ts` and in the generator's `topicLabels`, plus an addition to `ESSAY_TOPICS`. Years with no posts show an empty state; the year selector automatically covers the earliest post through the current year. Use the Markdown image `title` attribute for captions:
@@ -87,12 +88,14 @@ The interface follows the Apple design reference at `~/Desktop/apple.DESIGN.md`:
 
 ## Structure
 
-- `src/client/pages/HomePage.tsx` — year/tag switchers, post cards and scroll-triggered batches of 10; the page title is an accessible visually hidden `<h1>` (no visible title/count header).
-- `src/client/pages/ChartsPage.tsx` — the Charts gallery: latest charts as large cards with localized titles, descriptions and alt text; an empty state remains for an empty data set.
+- `src/client/pages/HomePage.tsx` — year/tag switchers, search box, post cards and IntersectionObserver-triggered batches of 10; the page title is an accessible visually hidden `<h1>` (no visible title/count header).
+- `src/client/pages/ChartsPage.tsx` — the Charts gallery: latest charts as responsive `<picture>` cards with localized titles, descriptions and alt text; an empty state remains for an empty data set.
 - `src/client/content/charts.ts` — chart metadata for the Charts section (localized title/description/alt, image dimensions and date); only the latest date is rendered.
 - `src/client/pages/EssayPage.tsx` — article reading page, including the optional verdict note.
 - `src/client/components/VerdictNote.tsx` — red/green dot plus localized author note.
 - `src/client/lib/archive.ts` — year + topic selection logic and `nextArchiveCount`.
+- `src/client/lib/search.ts` — normalized full-text matching and lazy loading of the per-language search index.
+- `src/client/content/catalog.ts` — lightweight client archive metadata (no article bodies); `src/client/content/bodies.ts` loads one body on demand and `schema.ts` owns shared types.
 - `src/client/lib/metadata.ts` — canonical Markdown URLs and BlogPosting JSON-LD.
 - `src/client/lib/routes.ts` — English-default routes with `/zh`, `/fr`, `/ja` prefixes.
 - `src/client/lib/locale.ts` — locale list (en/zh/fr/ja), HTML lang, OG locale and URL prefixes.
@@ -100,6 +103,7 @@ The interface follows the Apple design reference at `~/Desktop/apple.DESIGN.md`:
 - `src/client/lib/i18n.ts` — four-language interface dictionary and disclosure copy.
 - `src/client/lib/useSyncedPosts.ts` — fetches `/api/posts`; failures leave the static archive usable.
 - `src/client/components/ArticleGallery.tsx` — synced Rambling image gallery.
+- `public/_headers` — immutable one-year cache for hashed `/assets/*` files; HTML, JSON and search indexes keep revalidation.
 - `scripts/generate-agent-files.mjs` — LLM text, Markdown mirrors, JSON index, sitemap and robots generator.
 - `src/client/styles/` — theme tokens and global Stitches styles.
 - `src/server/index.ts` — Hono health, `/api/posts`, shared-secret rambling sync and `/media` routes; static assets are served by Cloudflare.

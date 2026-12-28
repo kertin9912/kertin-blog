@@ -31,6 +31,23 @@ describe('Charts section data', () => {
 		}
 	});
 
+	it('ships responsive AVIF, WebP and 1200px PNG fallbacks', () => {
+		for (const chart of latestCharts) {
+			const base = chart.image.replace(/\.png$/, '');
+			const originalSize = fs.statSync(path.join(process.cwd(), 'public', chart.image)).size;
+			for (const extension of ['avif', 'webp']) {
+				for (const width of [1200, 2400]) {
+					const file = path.join(process.cwd(), 'public', `${base}-${width}.${extension}`);
+					expect(fs.existsSync(file), file).toBe(true);
+					expect(fs.statSync(file).size).toBeLessThan(originalSize);
+				}
+			}
+			const fallback = path.join(process.cwd(), 'public', `${base}-1200.png`);
+			expect(fs.existsSync(fallback), fallback).toBe(true);
+			expect(fs.statSync(fallback).size).toBeLessThan(originalSize);
+		}
+	});
+
 	it('has unique ids and complete localized copy for every chart', () => {
 		expect(new Set(charts.map((chart) => chart.id)).size).toBe(charts.length);
 		for (const chart of charts) {

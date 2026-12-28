@@ -1,4 +1,4 @@
-import type { EssayVerdict } from '../content';
+import type { EssayVerdict } from '../content/catalog';
 import { getCopy } from '../lib/i18n';
 import type { Locale } from '../lib/locale';
 

@@ -1,31 +1,10 @@
 import essaysJson from '../../../content/essays.json';
 import { LOCALES, type Locale } from '../lib/locale';
 import { readingMinutes } from '../lib/reading';
+import type { Essay, EssayMeta, Localized } from './schema';
 
-type Localized<T> = Record<Locale, T>;
-
-export const ESSAY_TOPICS = ['investment', 'ai'] as const;
-export type EssayTopic = (typeof ESSAY_TOPICS)[number];
-export type EssayVerdict = 'correct' | 'wrong';
-export type EssayGalleryImage = { url: string; alt: Localized<string> };
-
-export type EssayMeta = {
-	slug: string;
-	date: string;
-	order: number;
-	topics: EssayTopic[];
-	title: Localized<string>;
-	summary: Localized<string>;
-	tags: Localized<string[]>;
-	verdict?: EssayVerdict;
-};
-
-export type Essay = Omit<EssayMeta, 'tags'> & {
-	tags: Localized<string[]>;
-	content: Localized<string>;
-	readingMinutes: Localized<number>;
-	gallery?: EssayGalleryImage[];
-};
+export { ESSAY_TOPICS } from './schema';
+export type { Essay, EssayGalleryImage, EssayMeta, EssayRecord, EssayTopic, EssayVerdict, Localized } from './schema';
 
 const bodies = import.meta.glob('../../../content/essays/*.md', {
 	query: '?raw',

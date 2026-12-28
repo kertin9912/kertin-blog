@@ -1,6 +1,7 @@
 import { mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { readingMinutes } from '../src/shared/reading.ts';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const publicDir = path.join(root, 'public');
@@ -50,6 +51,35 @@ const defaultLanguageLines = {
 
 const essays = JSON.parse(await readFile(path.join(root, 'content/essays.json'), 'utf8')).sort((a, b) => a.order - b.order);
 const newestFirst = [...essays].sort((a, b) => b.date.localeCompare(a.date) || b.order - a.order);
+
+const searchableText = (markdown) => markdown
+	.replace(/```[\s\S]*?```/g, ' ')
+	.replace(/!\[([^\]]*)\]\([^)]*\)/g, '$1 ')
+	.replace(/\[([^\]]+)\]\([^)]*\)/g, '$1 ')
+	.replace(/<[^>]+>/g, ' ')
+	.replace(/[#>*_`|]/g, ' ')
+	.normalize('NFKD')
+	.replace(/\p{M}+/gu, '')
+	.toLocaleLowerCase('en')
+	.replace(/[\p{P}\p{S}]+/gu, ' ')
+	.replace(/\s+/g, ' ')
+	.trim();
+
+// The archive renders every page from metadata only. Full text stays in per-article
+// chunks and the search index is fetched only after the reader focuses the search box.
+const readingStats = {};
+for (const locale of localeCodes) {
+	const index = {};
+	for (const essay of essays) {
+		const source = await readFile(path.join(root, `content/essays/${essay.slug}.${locale}.md`), 'utf8');
+		readingStats[essay.slug] ??= {};
+		readingStats[essay.slug][locale] = readingMinutes(source);
+		index[essay.slug] = searchableText(source);
+	}
+	await mkdir(path.join(root, 'content/search'), { recursive: true });
+	await writeFile(path.join(root, `content/search/${locale}.json`), JSON.stringify(index));
+}
+await writeFile(path.join(root, 'content/essay-stats.json'), `${JSON.stringify(readingStats, null, 2)}\n`);
 
 const pageUrl = (lang, slug) => `${siteUrl}${locales[lang].prefix}/essays/${slug}`;
 const markdownUrl = (lang, slug) => `${pageUrl(lang, slug)}.md`;

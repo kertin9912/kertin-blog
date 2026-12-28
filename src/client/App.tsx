@@ -1,17 +1,19 @@
-import { useEffect, useMemo } from 'react';
+import { lazy, Suspense, useEffect, useMemo, useState } from 'react';
 import SiteFooter from './components/SiteFooter';
 import SiteHeader from './components/SiteHeader';
-import { findEssay, mergeEssayLists } from './content';
+import { findEssay, mergeEssayLists } from './content/catalog';
 import { resolveArchiveState } from './lib/archive';
 import { getCopy } from './lib/i18n';
 import { articleMarkdownUrl, articleStructuredData, SITE_URL } from './lib/metadata';
 import { HTML_LANG, LOCALES, OG_LOCALE, type Locale } from './lib/locale';
 import { localizedRoute, parseRoute } from './lib/routes';
 import { useSyncedPosts } from './lib/useSyncedPosts';
-import ChartsPage from './pages/ChartsPage';
-import EssayPage from './pages/EssayPage';
 import HomePage from './pages/HomePage';
 import NotFoundPage from './pages/NotFoundPage';
+
+const ChartsPage = lazy(() => import('./pages/ChartsPage'));
+const loadEssayPage = () => import('./pages/EssayPage');
+const LazyEssayPage = lazy(loadEssayPage);
 
 function setMeta(selector: string, content: string) {
 	let element = document.head.querySelector<HTMLMetaElement>(selector);
@@ -96,13 +98,29 @@ export default function App() {
 	const route = parseRoute(window.location.pathname);
 	const { locale } = route;
 	const c = getCopy(locale);
-	const { posts: syncedPosts, loaded: syncedLoaded } = useSyncedPosts();
+	const { posts: syncedPosts, loaded: syncedLoaded } = useSyncedPosts(route.page === 'home' || route.page === 'essay');
 	const allEssays = useMemo(() => mergeEssayLists(syncedPosts), [syncedPosts]);
 	const essay = route.page === 'essay' && route.slug ? findEssay(route.slug, allEssays) : undefined;
 	const staticEssay = route.page === 'essay' && route.slug ? findEssay(route.slug) : undefined;
 	const pendingEssay = route.page === 'essay' && Boolean(route.slug) && !essay && !syncedLoaded;
-	const search = route.page === 'home' ? window.location.search : '';
+	const [locationSearch, setLocationSearch] = useState(() => (route.page === 'home' ? window.location.search : ''));
+	const search = route.page === 'home' ? locationSearch : '';
+	const query = route.page === 'home' ? new URLSearchParams(locationSearch).get('q') ?? '' : '';
 	const archive = route.page === 'home' ? resolveArchiveState(search, new Date().getFullYear(), allEssays) : { year: null, tag: null, sort: 'desc' as const };
+
+	const updateQuery = (nextQuery: string) => {
+		const params = new URLSearchParams(locationSearch);
+		if (nextQuery) params.set('q', nextQuery);
+		else params.delete('q');
+		const nextSearch = params.toString() ? `?${params.toString()}` : '';
+		window.history.replaceState(null, '', `${window.location.pathname}${nextSearch}${window.location.hash}`);
+		setLocationSearch(nextSearch);
+	};
+	const preloadEssayRoute = (slug: string, targetLocale: Locale) => {
+		void loadEssayPage()
+			.then((module) => module.preloadEssay(slug, targetLocale))
+			.catch(() => undefined);
+	};
 
 	useEffect(() => {
 		document.documentElement.lang = c.htmlLang;
@@ -134,11 +152,11 @@ export default function App() {
 	}, [locale, route.page, essay, staticEssay, pendingEssay, c]);
 
 	const page = route.page === 'home'
-		? <HomePage locale={locale} year={archive.year} tag={archive.tag} sort={archive.sort} allEssays={allEssays} />
+		? <HomePage locale={locale} year={archive.year} tag={archive.tag} sort={archive.sort} allEssays={allEssays} query={query} onQueryChange={updateQuery} preloadEssay={preloadEssayRoute} />
 		: route.page === 'charts'
 			? <ChartsPage locale={locale} />
 		: essay
-			? <EssayPage locale={locale} slug={essay.slug} allEssays={allEssays} />
+			? <LazyEssayPage locale={locale} slug={essay.slug} allEssays={allEssays} />
 			: pendingEssay
 				? (
 					<main id="main" className="archive-page">
@@ -155,7 +173,19 @@ export default function App() {
 		<div className="site-shell">
 			<a className="skip-link" href="#main">{c.skipToContent}</a>
 			<SiteHeader locale={locale} route={route} search={search} />
-			{page}
+			<Suspense
+				fallback={(
+					<main id="main" className="archive-page" aria-busy="true">
+						<div className="container">
+							<div className="empty-year">
+								<p className="empty-title">{route.page === 'charts' ? c.charts.title : c.article.loading}</p>
+							</div>
+						</div>
+					</main>
+				)}
+			>
+				{page}
+			</Suspense>
 			<SiteFooter locale={locale} />
 		</div>
 	);

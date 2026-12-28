@@ -1,18 +1,23 @@
 import { useEffect, useState } from 'react';
-import type { Essay } from '../content';
+import type { EssayRecord } from '../content/catalog';
 
 /** Loads articles published from Aside. The bundled archive stays usable if this API is unavailable. */
-export function useSyncedPosts() {
-	const [posts, setPosts] = useState<Essay[]>([]);
-	const [loaded, setLoaded] = useState(false);
+export function useSyncedPosts(enabled = true) {
+	const [posts, setPosts] = useState<EssayRecord[]>([]);
+	const [loaded, setLoaded] = useState(!enabled);
 
 	useEffect(() => {
+		if (!enabled) {
+			setLoaded(true);
+			return;
+		}
+		setLoaded(false);
 		const controller = new AbortController();
 		let active = true;
 		fetch('/api/posts', { headers: { Accept: 'application/json' }, signal: controller.signal })
 			.then((response) => {
 				if (!response.ok) throw new Error(`Posts request failed: ${response.status}`);
-				return response.json() as Promise<{ posts?: Essay[] }>;
+				return response.json() as Promise<{ posts?: EssayRecord[] }>;
 			})
 			.then((data) => {
 				if (active && Array.isArray(data.posts)) setPosts(data.posts);
@@ -27,7 +32,7 @@ export function useSyncedPosts() {
 			active = false;
 			controller.abort();
 		};
-	}, []);
+	}, [enabled]);
 
 	return { posts, loaded };
 }
