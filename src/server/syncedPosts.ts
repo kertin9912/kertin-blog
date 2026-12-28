@@ -148,7 +148,12 @@ export function parseSyncPost(body: unknown): SyncPostInput {
 		title: localizedMap(localizedSource.title, 'localized.title', (entry, label) => text(entry, label, TITLE_LIMIT)),
 		summary: localizedMap(localizedSource.summary, 'localized.summary', (entry, label) => text(entry, label, SUMMARY_LIMIT)),
 		tags: localizedMap(localizedSource.tags, 'localized.tags', tagList),
-		content: localizedMap(localizedSource.content, 'localized.content', (entry, label) => text(entry, label, CONTENT_LIMIT)),
+		content: localizedMap(localizedSource.content, 'localized.content', (entry, label) => {
+			if (typeof entry !== 'string') throw new SyncedPostError(400, `${label} must be text.`);
+			if (!entry.trim()) throw new SyncedPostError(400, `${label} is required.`);
+			if (entry.length > CONTENT_LIMIT) throw new SyncedPostError(400, `${label} is too long.`);
+			return entry;
+		}),
 	};
 	const rawImages = source.images ?? [];
 	if (!Array.isArray(rawImages)) throw new SyncedPostError(400, 'images must be a list.');

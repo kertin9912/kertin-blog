@@ -29,6 +29,16 @@ describe('synced rambling payloads', () => {
 		expect(parsed.images).toHaveLength(1);
 	});
 
+	it('keeps the body exactly as provided, including surrounding whitespace', () => {
+		const exact = '  ## Heading\r\n\r\nBody with trailing whitespace.  \r\n';
+		const parsed = parseSyncPost({
+			...base,
+			localized: { ...base.localized, content: { en: exact, zh: exact, fr: exact, ja: exact } },
+		});
+		expect(parsed.localized.content.en).toBe(exact);
+		expect(parsed.localized.content.ja).toBe(exact);
+	});
+
 	it('rejects incomplete or invalid sync payloads before storage', () => {
 		const expectStatus = (payload: unknown, status: number) => {
 			try {
