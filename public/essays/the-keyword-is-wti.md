@@ -12,7 +12,7 @@ summary: "If the recession arrives, oil will speak first. Three paths, three Nas
 
 ## What happens if the recession I expect does arrive?
 
-The Fed has turned dovish and the market has scaled back expectations for a September hike; the ECB, meanwhile, is expected to lift rates in July. The bottom for A-shares stands at April 27, the liquor index bottomed on March 28, and the US equity low was on May 20. My read is that US equities are still in the second rally of a bear market. The real question: what happens when a recession that I expect does arrive?
+The Fed has turned dovish and the market has scaled back expectations for a September hike; the ECB, meanwhile, is expected to lift rates in July. The US equity low was on May 20. My read is that US equities are still in the second rally of a bear market. The real question: what happens when a recession that I expect does arrive?
 
 Demand falls sharply. Commodity prices collapse, oil in particular.
 

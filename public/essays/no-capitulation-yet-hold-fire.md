@@ -27,7 +27,7 @@ US crude oil fell below $80; gold hit a more than two-year low.
 
 ## Stocks
 
-The S&P 500 and Nasdaq 100 are already close to their June lows, while the Dow has already broken below its late-June level. But the most resilient stocks still haven't collapsed: Apple and Tesla in the US, and Moutai and BYD in A-shares, remain high up; Bitcoin is still hovering around $19,000.
+The S&P 500 and Nasdaq 100 are already close to their June lows, while the Dow has already broken below its late-June level. But the most resilient stocks still haven't collapsed: Apple and Tesla in the US remain high up; Bitcoin is still hovering around $19,000.
 
 So far, I think this US stock decline is just a normal adjustment brought on by changes in the rate environment; the panic selling I've been waiting for hasn't appeared yet. 2020 was the largest liquidity injection in human history, and the tightening so far is still not enough to drain the water.
 

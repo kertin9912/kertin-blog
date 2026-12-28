@@ -8,7 +8,7 @@ Le rendement des TIPS à cinq ans s’était légèrement tendu. Celui des bons 
 
 Les actions américaines perdaient de l’élan depuis un sommet fin novembre 2021. Début janvier, le compte rendu de la réunion de décembre de la Fed a viré faucon. Au cours des douze premières séances de bourse de l’année, les actions américaines avaient déjà chuté de plus de 10 %. Hier soir, elles ont clôturé en hausse, mais le Nasdaq a cédé jusqu’à 4,9 % en séance.
 
-Cette semaine, Microsoft et Apple publient leurs résultats, tandis que la Fed et la Banque du Canada se réunissent. Les marchés d’Asie-Pacifique sont globalement en baisse aujourd’hui, et les actions A chinoises donnent déjà l’impression d’un véritable marché baissier.
+Cette semaine, Microsoft et Apple publient leurs résultats, tandis que la Fed et la Banque du Canada se réunissent. Les marchés d’Asie-Pacifique sont globalement en baisse aujourd’hui.
 
 ## Mon point de vue
 
@@ -28,33 +28,8 @@ Les actions américaines connaissent un marché haussier depuis treize ans, depu
 
 Mon scénario privilégié est le suivant : une chute brutale des actions américaines entraîne le reste du monde à la baisse, l’inflation et le pétrole s’effondrent, et la Fed est contrainte de suspendre son resserrement et de revenir au QE avec des taux à zéro.
 
-### Marché chinois
-
-Les valorisations des actions de croissance dites de qualité restent élevées. Leur baisse est tout à fait normale.
-
-Comparées aux entreprises américaines, la qualité des sociétés du marché des actions A est remarquablement médiocre :
-
-1. Les attentes de croissance des bénéfices des fameux « chevaux blancs » restent peu élevées ;
-2. Il n’y a pour ainsi dire aucune technologie clé ;
-3. Les employés et les investisseurs sont maltraités ;
-4. La plupart des sociétés cotées jouent chacune leur propre partition, leurs dirigeants rêvant de monétiser leur participation après l’introduction en bourse et de s’acheter un manoir.
-
-Les rachats d’actions destinés à soutenir les cours sont rares sur le marché des actions A. Ping An et Midea rachètent bien des titres, mais leurs cours restent mous.
-
-Pourquoi Moutai est-elle si résiliente ? C’est la meilleure entreprise du marché des actions A en termes de qualité : des marges brutes extrêmement élevées, des perspectives de croissance stables et, en tant qu’entreprise d’État du Guizhou, aucun risque existentiel pour ses fondamentaux.
-
-Sur l’ensemble du marché des actions A, seuls deux secteurs méritent l’attention : la santé et la consommation. Ce sont les deux seuls marchés haussiers séculaires et, au sein de la consommation, le baijiu en est la colonne vertébrale.
-
-![Indice CSI Liquor (399997.SZ)](/charts/csi-liquor-2022-01-25.png "Indice CSI Liquor (399997.SZ) · 2015–2022")
-
-![Indice CSI Health Care (399933.SZ)](/charts/csi-healthcare-2022-01-25.png "Indice CSI Health Care (399933.SZ) · 2009–2022")
-
 ### Liste de suivi
 
 | Indice | Depuis le début de l’année |
 | :--- | ---: |
 | NDX · Nasdaq 100 | −11,09 % |
-| 399997.SZ · CSI Liquor | −8,81 % |
-| 399933.SZ · CSI Health Care | −12,29 % |
-
-*Remarque : les indices CSI Health Care et CSI Medical ne sont pas construits de la même manière ; [le CSI Medical est davantage axé sur les services de santé](https://finance.sina.com.cn/money/fund/jjxylc/2019-12-30/doc-iihnzhfz9196077.shtml).*

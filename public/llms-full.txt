@@ -26,7 +26,7 @@ The five-year TIPS yield had edged higher. The ten-year Treasury yield had risen
 
 US equities had been losing momentum since a late-November 2021 high. In early January, the Fed’s December minutes turned hawkish. Within the first dozen trading sessions of the year, US stocks had fallen more than 10%. Last night they closed higher, but the Nasdaq was down as much as 4.9% intraday.
 
-This week Microsoft and Apple report earnings, while the Fed and the Bank of Canada meet. Asia-Pacific markets are broadly lower today, and A-shares already feel like a full-blown bear market.
+This week Microsoft and Apple report earnings, while the Fed and the Bank of Canada meet. Asia-Pacific markets are broadly lower today.
 
 ## My view
 
@@ -46,36 +46,11 @@ US equities have had a thirteen-year bull run since 2009. On P/E and P/S, there 
 
 My preferred outcome is this: a steep US sell-off drags the rest of the world lower, inflation and oil collapse, and the Fed is forced to pause tightening and return to QE at zero rates.
 
-### China Market
-
-The valuations of the so-called quality growth stocks are still high. Their decline is entirely normal.
-
-Compared with US companies, the quality of A-share companies is remarkably poor:
-
-1. Earnings-growth expectations for the so-called white horses are still not high;
-2. There is essentially no core technology;
-3. Employees and investors are treated poorly;
-4. Most listed companies are playing their own game, with executives dreaming of cashing out after the IPO and buying a mansion.
-
-Share buybacks to support prices are rare in the A-share market. Ping An and Midea do buy back stock, but their shares remain sluggish.
-
-Why is Moutai so resilient? It is the best-quality company in the A-share market: extremely high gross margins, stable growth expectations, and, as a Guizhou state-owned enterprise, no existential risk in its fundamentals.
-
-Only two sectors in the entire A-share market deserve attention: healthcare and consumer. They are the only two secular bull markets, and within consumer, baijiu is the backbone.
-
-![CSI Liquor Index (399997.SZ)](/charts/csi-liquor-2022-01-25.png "CSI Liquor Index (399997.SZ) · 2015–2022")
-
-![CSI Health Care Index (399933.SZ)](/charts/csi-healthcare-2022-01-25.png "CSI Health Care Index (399933.SZ) · 2009–2022")
-
 ### Watch list
 
 | Index | Year to date |
 | :--- | ---: |
 | NDX · Nasdaq 100 | −11.09% |
-| 399997.SZ · CSI Liquor | −8.81% |
-| 399933.SZ · CSI Health Care | −12.29% |
-
-*Note: the CSI Health Care and CSI Medical indices are constructed differently; [CSI Medical is more focused on healthcare services](https://finance.sina.com.cn/money/fund/jjxylc/2019-12-30/doc-iihnzhfz9196077.shtml).*
 
 ---
 
@@ -157,9 +132,6 @@ The table compares the extremes of the previous tightening cycle with the March 
 | US 10-year yield | 3.261% (Oct 9, 2018) | 2.153% | — |
 | China 10-year minus US 10-year spread | 21.2 bp (Nov 9, 2018) | 63.7 bp | — |
 | Fed balance sheet | −$0.675T (Oct 1, 2017–Jul 31, 2019; QT) | $8.954T | — |
-| CSI 300 | 2935.83 (Jan 4, 2019) | 4265.90 | <3000 |
-| Kweichow Moutai P/E | 20.68x (Oct 30, 2018) | 42.79x | 1707.79 × (20.68 / 42.79) = 825.36 |
-| CNT | 1184.91 (Oct 19, 2018) | 2713.79 | — |
 
 ---
 
@@ -173,7 +145,7 @@ The table compares the extremes of the previous tightening cycle with the March 
 
 ## What happens if the recession I expect does arrive?
 
-The Fed has turned dovish and the market has scaled back expectations for a September hike; the ECB, meanwhile, is expected to lift rates in July. The bottom for A-shares stands at April 27, the liquor index bottomed on March 28, and the US equity low was on May 20. My read is that US equities are still in the second rally of a bear market. The real question: what happens when a recession that I expect does arrive?
+The Fed has turned dovish and the market has scaled back expectations for a September hike; the ECB, meanwhile, is expected to lift rates in July. The US equity low was on May 20. My read is that US equities are still in the second rally of a bear market. The real question: what happens when a recession that I expect does arrive?
 
 Demand falls sharply. Commodity prices collapse, oil in particular.
 
@@ -209,8 +181,6 @@ It is hard to say. The one thing I am fairly sure of is that, from today’s lev
 
 ## Equities
 
-In China, the market bottomed on April 27 and rallied to a high on July 5: the CSI 300 fell to 3,757.09 on April 27 and reached 4,530.32 on July 5, **+20.58%**.
-
 In the US, the Nasdaq has bounced more than 20% from its June 16 low: the Nasdaq 100 fell to 11,037.24 on June 16 and reached 13,555.02 on August 11, **+22.81%**.
 
 US stocks surged after the August 10 inflation print came in at 8.5% against 8.7% expected. The idea that inflation had peaked became the market’s mainstream view.
@@ -245,7 +215,7 @@ According to new BOE projections, CPI inflation is expected to rise to 13.3% in 
 
 ## My view
 
-Let the bullets fly a little longer. We are still some way from the tightest point in global liquidity. I think the rallies in both A-shares and US equities in recent months are bear-market rallies.
+Let the bullets fly a little longer. We are still some way from the tightest point in global liquidity. I think the rally in US equities in recent months is a bear-market rally.
 
 ---
 
@@ -274,7 +244,7 @@ US crude oil fell below $80; gold hit a more than two-year low.
 
 ## Stocks
 
-The S&P 500 and Nasdaq 100 are already close to their June lows, while the Dow has already broken below its late-June level. But the most resilient stocks still haven't collapsed: Apple and Tesla in the US, and Moutai and BYD in A-shares, remain high up; Bitcoin is still hovering around $19,000.
+The S&P 500 and Nasdaq 100 are already close to their June lows, while the Dow has already broken below its late-June level. But the most resilient stocks still haven't collapsed: Apple and Tesla in the US remain high up; Bitcoin is still hovering around $19,000.
 
 So far, I think this US stock decline is just a normal adjustment brought on by changes in the rate environment; the panic selling I've been waiting for hasn't appeared yet. 2020 was the largest liquidity injection in human history, and the tightening so far is still not enough to drain the water.
 
@@ -397,7 +367,7 @@ To look for opportunities to buy US stocks.
 
 ## The 2023 script ended in March
 
-At the end of 2022, the consensus for 2023 was a Chinese recovery and a US recession. That script ended abruptly in March, after Silicon Valley Bank: the Fed stepped in quickly and extinguished the recession; the US economy kept growing strongly, while China’s property market stayed weak and China fell into what is effectively a deflationary recession. The CSI 300 fell for the first time in three consecutive years. US equities, meanwhile, had an excellent year on strong earnings and the AI theme.
+At the end of 2022, the consensus for 2023 was a Chinese recovery and a US recession. That script ended abruptly in March, after Silicon Valley Bank: the Fed stepped in quickly and extinguished the recession; the US economy kept growing strongly, while China’s property market stayed weak and China fell into what is effectively a deflationary recession. US equities, meanwhile, had an excellent year on strong earnings and the AI theme.
 
 ## US equities in 2024
 
@@ -405,13 +375,11 @@ If unemployment still does not rise and earnings remain strong after ON RRP and 
 
 ## China in 2024
 
-The government still does not take the property downturn seriously enough. I expect real estate to fall another 10% in 2024. Small rate cuts and relaxed purchase limits in second-tier cities are “adding oil” tactics; they cannot reverse the trend. Policies such as “recognise the house, not the loan” and lower down payments simply hope households will take on more leverage and carry the market. Judging by the experience of exiting zero-COVID, the habit is to turn completely once the data can no longer hold the line. When GDP and other macro data stop supporting the economy, expect large rate cuts, a sweeping relaxation of purchase limits in first-tier cities, and a large Pledged Supplementary Lending (PSL) programme. For A-shares, however, I cannot make a call.
+The government still does not take the property downturn seriously enough. I expect real estate to fall another 10% in 2024. Small rate cuts and relaxed purchase limits in second-tier cities are “adding oil” tactics; they cannot reverse the trend. Policies such as “recognise the house, not the loan” and lower down payments simply hope households will take on more leverage and carry the market. Judging by the experience of exiting zero-COVID, the habit is to turn completely once the data can no longer hold the line. When GDP and other macro data stop supporting the economy, expect large rate cuts, a sweeping relaxation of purchase limits in first-tier cities, and a large Pledged Supplementary Lending (PSL) programme.
 
 ## The biggest lesson
 
-I was completely wrong about US equities. I was right about the A-share bear market, but A-shares are simply too hard to make money in: the market makers, large shareholders and the exchange are three sickles. Trading a pile of junk companies, even at a very low entry point, you can still get buried. US equities are the light of humanity.
-
-In the future, US equities should be the base position — S&P healthcare, US consumer and Nasdaq products.
+I was completely wrong about US equities. US equities are the light of humanity.
 
 ---
 
@@ -504,15 +472,13 @@ SPDR splits the S&P 500 into eleven sector ETFs. The best-known include:
 - Markdown file: https://kertin-blog.kkertin1214.workers.dev/essays/2024-market-review.md
 - Published: 2024-12-31
 - Topics: investment
-- Summary: Two A-share crashes, a forceful policy response, and a US bull market that would not quit. My 2024 review and 2025 targets.
+- Summary: The US bull market did not quit. My 2024 review and 2025 targets.
 
 ## 2024 in review
 
-One-line summary: after two crashes, policy set the A-share market alight; the US bull market carried on.
+One-line summary: the US bull market carried on.
 
-Year-end levels: CSI Free Float Index 5,042.39 (+7.69%); S&P 500 5,881.62 (+23.31%).
-
-A-shares suffered a broad crash in early February. Mass purchases by the national team and a change of leadership at the CSRC lifted the market into March, after which it ground lower until September. In late September, a window of large policy support triggered an epic melt-up — and a trap for late buyers. The market staggered through the rest of 2024.
+Year-end levels: S&P 500 5,881.62 (+23.31%).
 
 The defining feature of US markets in 2024 was that the economy stood rock-solid and the bull market kept going. Bitcoin crossed $100,000. Nvidia briefly became the most valuable company. After Trump’s election win, Tesla became the flagship MAGA stock and surged. The Nasdaq crossed 20,000, the Dow touched 45,000, and the S&P 500 briefly rose above 6,000.
 
@@ -544,8 +510,6 @@ There are also national-cornerstone companies I have not listed, including JPM, 
 
 During the 2022 bear market, the two companies I understood least were META and NFLX. One ran an old-fashioned social app and looked like it was being destroyed by TikTok. The other sold streaming subscriptions around the world and did not look particularly profitable. Yet those are exactly the two that embarrassed me most. They, too, are “animal spirits” stocks certified by a bear market.
 
-As a partial industry insider, I should have gone all-in on NVDA the day ChatGPT launched. At the time, I simply did not have that understanding.
-
 What should one buy during the next US bear market? **Leveraged long ETFs** — TQQQ, NVDL, TSLL, FBL and the like.
 
 ## Companies certified by the bear market
@@ -557,7 +521,7 @@ TSLA, NVDA, NFLX, META, BRK.A, AVGO — you need to look at these great companie
 - META offered only two crisis entry points: its IPO and 2022;
 - AVGO has had no major setback since listing — it has simply gone straight up.
 
-I believe that, as technology develops, new giants like TSLA and NVDA will emerge and join the MEGA ranks. Those opportunities need to be seized. Before 2024 I had no US brokerage account; in the A-share mire there was no hope. Now I believe I can capture them.
+I believe that, as technology develops, new giants like TSLA and NVDA will emerge and join the MEGA ranks. Those opportunities need to be seized. Now I believe I can capture them.
 
 ## Stock notes
 

@@ -16,10 +16,10 @@
 			"ja": "FRBはインフレが高進するなかでも流動性を供給し続けていた。この市場が2018年12月と異なっていた理由。"
 		},
 		"tags": {
-			"zh": ["美联储", "美股", "A 股"],
-			"en": ["Federal Reserve", "US equities", "China"],
-			"fr": ["Réserve fédérale", "Actions américaines", "Chine"],
-			"ja": ["FRB", "米国株", "中国"]
+			"zh": ["美联储", "美股"],
+			"en": ["Federal Reserve", "US equities"],
+			"fr": ["Réserve fédérale", "Actions américaines"],
+			"ja": ["FRB", "米国株"]
 		},
 		"topics": ["investment"]
 	},
@@ -276,16 +276,16 @@
 			"ja": "2024年市場総括"
 		},
 		"summary": {
-			"zh": "A 股两次股灾后迎来政策强刺激，美股牛市仍在继续。我的 2024 复盘与 2025 点位预测。",
-			"en": "Two A-share crashes, a forceful policy response, and a US bull market that would not quit. My 2024 review and 2025 targets.",
-			"fr": "Deux krachs des actions A, une réponse politique vigoureuse et un marché haussier américain qui n’a rien lâché. Mon bilan 2024 et mes objectifs pour 2025.",
-			"ja": "A 株の2度の暴落、強力な政策対応、そして止まらなかった米国の強気相場。私の2024年総括と2025年の予想水準。"
+			"zh": "美股牛市仍在继续。我的 2024 复盘与 2025 点位预测。",
+			"en": "The US bull market did not quit. My 2024 review and 2025 targets.",
+			"fr": "Le marché haussier américain n’a rien lâché. Mon bilan 2024 et mes objectifs pour 2025.",
+			"ja": "米国の強気相場は止まらなかった。私の2024年総括と2025年の予想水準。"
 		},
 		"tags": {
-			"zh": ["年度总结", "美股", "A 股"],
-			"en": ["Annual review", "US equities", "China"],
-			"fr": ["Bilan annuel", "Actions américaines", "Chine"],
-			"ja": ["年次総括", "米国株", "中国"]
+			"zh": ["年度总结", "美股"],
+			"en": ["Annual review", "US equities"],
+			"fr": ["Bilan annuel", "Actions américaines"],
+			"ja": ["年次総括", "米国株"]
 		},
 		"topics": ["investment"]
 	},

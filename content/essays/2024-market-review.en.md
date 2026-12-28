@@ -1,10 +1,8 @@
 ## 2024 in review
 
-One-line summary: after two crashes, policy set the A-share market alight; the US bull market carried on.
+One-line summary: the US bull market carried on.
 
-Year-end levels: CSI Free Float Index 5,042.39 (+7.69%); S&P 500 5,881.62 (+23.31%).
-
-A-shares suffered a broad crash in early February. Mass purchases by the national team and a change of leadership at the CSRC lifted the market into March, after which it ground lower until September. In late September, a window of large policy support triggered an epic melt-up — and a trap for late buyers. The market staggered through the rest of 2024.
+Year-end levels: S&P 500 5,881.62 (+23.31%).
 
 The defining feature of US markets in 2024 was that the economy stood rock-solid and the bull market kept going. Bitcoin crossed $100,000. Nvidia briefly became the most valuable company. After Trump’s election win, Tesla became the flagship MAGA stock and surged. The Nasdaq crossed 20,000, the Dow touched 45,000, and the S&P 500 briefly rose above 6,000.
 

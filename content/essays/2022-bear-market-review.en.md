@@ -10,8 +10,6 @@ There are also national-cornerstone companies I have not listed, including JPM, 
 
 During the 2022 bear market, the two companies I understood least were META and NFLX. One ran an old-fashioned social app and looked like it was being destroyed by TikTok. The other sold streaming subscriptions around the world and did not look particularly profitable. Yet those are exactly the two that embarrassed me most. They, too, are “animal spirits” stocks certified by a bear market.
 
-As a partial industry insider, I should have gone all-in on NVDA the day ChatGPT launched. At the time, I simply did not have that understanding.
-
 What should one buy during the next US bear market? **Leveraged long ETFs** — TQQQ, NVDL, TSLL, FBL and the like.
 
 ## Companies certified by the bear market
@@ -23,7 +21,7 @@ TSLA, NVDA, NFLX, META, BRK.A, AVGO — you need to look at these great companie
 - META offered only two crisis entry points: its IPO and 2022;
 - AVGO has had no major setback since listing — it has simply gone straight up.
 
-I believe that, as technology develops, new giants like TSLA and NVDA will emerge and join the MEGA ranks. Those opportunities need to be seized. Before 2024 I had no US brokerage account; in the A-share mire there was no hope. Now I believe I can capture them.
+I believe that, as technology develops, new giants like TSLA and NVDA will emerge and join the MEGA ranks. Those opportunities need to be seized. Now I believe I can capture them.
 
 ## Stock notes
 

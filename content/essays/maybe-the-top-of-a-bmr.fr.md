@@ -2,8 +2,6 @@
 
 ## Actions
 
-En Chine, le marché a touché son point bas le 27 avril et a rebondi jusqu'à un sommet le 5 juillet : le CSI 300 est tombé à 3 757,09 points le 27 avril et a atteint 4 530,32 points le 5 juillet, **+20,58 %**.
-
 Aux États-Unis, le Nasdaq a rebondi de plus de 20 % depuis son point bas du 16 juin : le Nasdaq 100 est descendu à 11 037,24 points le 16 juin et a atteint 13 555,02 points le 11 août, **+22,81 %**.
 
 Les actions américaines ont bondi après la publication, le 10 août, d'une inflation à 8,5 %, contre 8,7 % attendus. L'idée que l'inflation avait atteint son pic s'est imposée comme le point de vue dominant sur le marché.
@@ -38,4 +36,4 @@ Selon les nouvelles projections de la BoE, l'inflation IPC devrait monter à 13,
 
 ## Mon point de vue
 
-Laissez les balles voler encore un peu. Nous sommes encore loin du point le plus tendu des liquidités mondiales. Je pense que les rebonds des actions A et des actions américaines de ces derniers mois sont des rebonds de marché baissier.
+Laissez les balles voler encore un peu. Nous sommes encore loin du point le plus tendu des liquidités mondiales. Je pense que le rebond des actions américaines de ces derniers mois est un rebond de marché baissier.

@@ -22,8 +22,6 @@ Il y a aussi des entreprises qui sont des piliers de la nation et que je n’ai 
 
 Pendant le marché baissier de 2022, les deux entreprises que je comprenais le moins étaient META et NFLX. L’une exploitait une application sociale à l’ancienne et semblait taillée en pièces par TikTok. L’autre vendait des abonnements de streaming dans le monde entier et ne paraissait pas particulièrement rentable. Ce sont pourtant précisément ces deux-là qui m’ont infligé les démentis les plus cuisants. Elles aussi sont des actions à « esprits animaux » certifiées par le marché baissier.
 
-En tant qu’initié partiel du secteur, j’aurais dû tout miser sur NVDA le jour même du lancement de ChatGPT. À l’époque, je n’avais tout simplement pas encore cette compréhension.
-
 Que faut-il acheter lors du prochain marché baissier américain ? **Des ETF long à effet de levier** — TQQQ, NVDL, TSLL, FBL et autres.
 
 ## Les entreprises certifiées par le marché baissier
@@ -35,7 +33,7 @@ TSLA, NVDA, NFLX, META, BRK.A, AVGO — il faut regarder ces grandes entreprises
 - META n’a offert que deux points d’entrée en période de crise : son introduction en bourse et 2022 ;
 - AVGO n’a connu aucun revers majeur depuis sa cotation — elle n’a fait que monter, tout droit.
 
-Je crois qu’à mesure que la technologie progressera, de nouveaux géants comme TSLA et NVDA émergeront et rejoindront les rangs des MEGA. Il faudra saisir ces occasions. Avant 2024, je n’avais pas de compte de courtage américain ; dans le bourbier des actions A, il n’y avait aucun espoir. Aujourd’hui, je crois pouvoir les saisir.
+Je crois qu’à mesure que la technologie progressera, de nouveaux géants comme TSLA et NVDA émergeront et rejoindront les rangs des MEGA. Il faudra saisir ces occasions. Aujourd’hui, je crois pouvoir les saisir.
 
 ## Fiches actions
 

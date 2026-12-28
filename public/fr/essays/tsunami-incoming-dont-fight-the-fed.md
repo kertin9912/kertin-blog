@@ -30,6 +30,3 @@ Le tableau compare les extrêmes du cycle de resserrement précédent avec les n
 | Rendement américain à 10 ans | 3,261 % (9 oct. 2018) | 2,153 % | — |
 | Écart entre le 10 ans chinois et le 10 ans américain | 21,2 pb (9 nov. 2018) | 63,7 pb | — |
 | Bilan de la Fed | −0,675 T$ (1er oct. 2017–31 juil. 2019 ; QT) | 8,954 T$ | — |
-| CSI 300 | 2935,83 (4 janv. 2019) | 4265,90 | <3000 |
-| P/E de Kweichow Moutai | 20,68x (30 oct. 2018) | 42,79x | 1707,79 × (20,68 / 42,79) = 825,36 |
-| CNT | 1184,91 (19 oct. 2018) | 2713,79 | — |

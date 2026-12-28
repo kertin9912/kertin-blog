@@ -14,8 +14,6 @@ summary: "As the market celebrated peak inflation, the Nasdaq was already up mor
 
 ## Equities
 
-In China, the market bottomed on April 27 and rallied to a high on July 5: the CSI 300 fell to 3,757.09 on April 27 and reached 4,530.32 on July 5, **+20.58%**.
-
 In the US, the Nasdaq has bounced more than 20% from its June 16 low: the Nasdaq 100 fell to 11,037.24 on June 16 and reached 13,555.02 on August 11, **+22.81%**.
 
 US stocks surged after the August 10 inflation print came in at 8.5% against 8.7% expected. The idea that inflation had peaked became the market’s mainstream view.
@@ -50,4 +48,4 @@ According to new BOE projections, CPI inflation is expected to rise to 13.3% in 
 
 ## My view
 
-Let the bullets fly a little longer. We are still some way from the tightest point in global liquidity. I think the rallies in both A-shares and US equities in recent months are bear-market rallies.
+Let the bullets fly a little longer. We are still some way from the tightest point in global liquidity. I think the rally in US equities in recent months is a bear-market rally.

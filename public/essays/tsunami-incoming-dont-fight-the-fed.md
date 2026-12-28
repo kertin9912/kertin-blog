@@ -30,6 +30,3 @@ The table compares the extremes of the previous tightening cycle with the March 
 | US 10-year yield | 3.261% (Oct 9, 2018) | 2.153% | — |
 | China 10-year minus US 10-year spread | 21.2 bp (Nov 9, 2018) | 63.7 bp | — |
 | Fed balance sheet | −$0.675T (Oct 1, 2017–Jul 31, 2019; QT) | $8.954T | — |
-| CSI 300 | 2935.83 (Jan 4, 2019) | 4265.90 | <3000 |
-| Kweichow Moutai P/E | 20.68x (Oct 30, 2018) | 42.79x | 1707.79 × (20.68 / 42.79) = 825.36 |
-| CNT | 1184.91 (Oct 19, 2018) | 2713.79 | — |

@@ -38,8 +38,8 @@ describe("Kertin's blog content", () => {
 	it('keeps the source figures and follow-up links with the letters', () => {
 		const first = findEssay('before-the-storm');
 		expect(first?.content.zh).toContain('/charts/vgt-2022-01-25.png');
-		expect(first?.content.zh).toContain('/charts/csi-liquor-2022-01-25.png');
-		expect(first?.content.en).toContain('/charts/csi-healthcare-2022-01-25.png');
+		expect(first?.content.zh).not.toContain('/charts/csi-liquor-2022-01-25.png');
+		expect(first?.content.en).not.toContain('/charts/csi-healthcare-2022-01-25.png');
 		expect(findEssay('maybe-the-top-of-a-bmr')?.content.zh).toContain('/charts/fed-probabilities-2022-08-12.png');
 	});
 
@@ -63,7 +63,8 @@ describe("Kertin's blog content", () => {
 				expect(essay?.content[locale].match(/!\[/g) ?? []).toHaveLength(imageCount);
 			}
 		}
-		expect(findEssay('tsunami-incoming-dont-fight-the-fed')?.content.en).toContain('| Kweichow Moutai P/E |');
+		expect(findEssay('tsunami-incoming-dont-fight-the-fed')?.content.en).not.toContain('Kweichow Moutai');
+		expect(findEssay('tsunami-incoming-dont-fight-the-fed')?.content.en).not.toContain('| CNT |');
 		expect(findEssay('no-capitulation-yet-hold-fire')?.content.zh).toContain('/charts/fed-probabilities-2022-09-24.png');
 		for (const slug of ['fed-funds-rate', 'fed-balance-sheet', 'reverse-repo', 'bitcoin', 'spx']) {
 			expect(findEssay('market-is-still-in-lalaland')?.content.fr).toContain(`/charts/${slug}-2023-05-11.png`);
@@ -94,6 +95,26 @@ describe("Kertin's blog content", () => {
 			expect(review?.content[locale]).not.toMatch(/个人操作方面|On my own trading|Pour ce qui est de mes propres opérations|私自身の取引について/);
 			expect(review?.content[locale]).not.toMatch(/China is in deep trouble|La Chine connaît de graves difficultés|中国は深刻な窮地|中国经济面临大麻烦/);
 		}
+	});
+
+	it('keeps A-share and personal-position content out of every static post except the Fed Put letter', () => {
+		const aShare = /\bA[ -]?shares?\b|A 股|A股|actions? A\b|A株|\bCSI\b|沪深\s*300|中证|上证|创业板|科创板|贵州茅台|茅台|Moutai|比亚迪|BYD|China Market|中国市场|Chinese (?:equities|stocks|market)|中国股市|A股市场/u;
+		const personalPosition = /\bmy (?:own )?(?:portfolio|position|positions|holdings|account|net worth|trades?|allocation|brokerage)|I (?:am|was|have been|am now|'m) (?:all-in|long|short|fully invested|heavy in)|I (?:bought|sold|owned|hold|traded|rotated|went all-in)|all-in|net worth|brokerage account|\bbase position\b|我的?(?:仓位|持仓|投资组合|账户|净值|持股)|我个人(?:持有|仓位)|个人操作|满仓|全仓|重仓|割肉|换仓|底仓|美股账户|A 股账户|我的美股账户/i;
+		for (const essay of essays) {
+			if (essay.slug === 'fed-put-and-the-fsdc-put') continue;
+			for (const locale of LOCALES) {
+				expect(essay.content[locale], `${essay.slug}.${locale}`).not.toMatch(aShare);
+				expect(essay.content[locale], `${essay.slug}.${locale}`).not.toMatch(personalPosition);
+				expect(essay.summary[locale], `${essay.slug}.${locale} summary`).not.toMatch(aShare);
+				expect(essay.summary[locale], `${essay.slug}.${locale} summary`).not.toMatch(personalPosition);
+				expect(essay.tags[locale].join(' '), `${essay.slug}.${locale} tags`).not.toMatch(aShare);
+			}
+		}
+		const exception = findEssay('fed-put-and-the-fsdc-put');
+		expect(exception?.content.en).toContain('What broke the Chinese market:');
+		expect(exception?.content.zh).toContain('中国市场下跌的原因：');
+		expect(findEssay('2023-market-review')?.content.en).toContain('## China in 2024');
+		expect(findEssay('2023-market-review')?.content.en).not.toContain('base position');
 	});
 
 	it('files every post under exactly one archive topic', () => {

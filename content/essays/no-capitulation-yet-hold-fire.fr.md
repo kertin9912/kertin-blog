@@ -15,7 +15,7 @@ Le pétrole brut américain est passé sous 80 dollars ; l'or a atteint son plus
 
 ## Actions
 
-Le S&P 500 et le Nasdaq 100 approchent de leurs points bas de juin, tandis que le Dow Jones est déjà passé sous son niveau de fin juin. Mais les actions les plus solides ne se sont toujours pas effondrées : Apple et Tesla aux États-Unis, ainsi que Moutai et BYD en Chine, restent perchées en haut ; le bitcoin oscille toujours autour de 19 000 dollars.
+Le S&P 500 et le Nasdaq 100 approchent de leurs points bas de juin, tandis que le Dow Jones est déjà passé sous son niveau de fin juin. Mais les actions les plus solides ne se sont toujours pas effondrées : Apple et Tesla aux États-Unis restent perchées en haut ; le bitcoin oscille toujours autour de 19 000 dollars.
 
 Jusqu'à présent, je considère que cette baisse des actions américaines n'est qu'un ajustement normal lié à l'évolution de l'environnement de taux ; la vente panique que j'attends n'est pas encore apparue. 2020 a été la plus grande injection de liquidités de l'histoire de l'humanité, et le resserrement opéré jusqu'ici ne suffit pas encore à assécher l'eau.
 

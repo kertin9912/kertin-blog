@@ -1,6 +1,6 @@
 ## Que se passe-t-il si la récession que j'attends finit par arriver ?
 
-La Fed a adopté un ton plus accommodant et le marché a revu à la baisse ses attentes de hausse en septembre ; la BCE, elle, devrait relever ses taux en juillet. Le point bas des actions A chinoises date du 27 avril, l'indice des spiritueux a touché son plus bas le 28 mars, et celui des actions américaines le 20 mai. Mon interprétation est que les actions américaines sont toujours dans le deuxième rebond d'un marché baissier. La vraie question : que se passe-t-il quand la récession que j'attends finira par arriver ?
+La Fed a adopté un ton plus accommodant et le marché a revu à la baisse ses attentes de hausse en septembre ; la BCE, elle, devrait relever ses taux en juillet. Le point bas des actions américaines date du 20 mai. Mon interprétation est que les actions américaines sont toujours dans le deuxième rebond d'un marché baissier. La vraie question : que se passe-t-il quand la récession que j'attends finira par arriver ?
 
 La demande recule fortement. Les prix des matières premières s'effondrent, ceux du pétrole en particulier.
 

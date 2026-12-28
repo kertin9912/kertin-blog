@@ -26,7 +26,7 @@ Le rendement des TIPS à cinq ans s’était légèrement tendu. Celui des bons 
 
 Les actions américaines perdaient de l’élan depuis un sommet fin novembre 2021. Début janvier, le compte rendu de la réunion de décembre de la Fed a viré faucon. Au cours des douze premières séances de bourse de l’année, les actions américaines avaient déjà chuté de plus de 10 %. Hier soir, elles ont clôturé en hausse, mais le Nasdaq a cédé jusqu’à 4,9 % en séance.
 
-Cette semaine, Microsoft et Apple publient leurs résultats, tandis que la Fed et la Banque du Canada se réunissent. Les marchés d’Asie-Pacifique sont globalement en baisse aujourd’hui, et les actions A chinoises donnent déjà l’impression d’un véritable marché baissier.
+Cette semaine, Microsoft et Apple publient leurs résultats, tandis que la Fed et la Banque du Canada se réunissent. Les marchés d’Asie-Pacifique sont globalement en baisse aujourd’hui.
 
 ## Mon point de vue
 
@@ -46,36 +46,11 @@ Les actions américaines connaissent un marché haussier depuis treize ans, depu
 
 Mon scénario privilégié est le suivant : une chute brutale des actions américaines entraîne le reste du monde à la baisse, l’inflation et le pétrole s’effondrent, et la Fed est contrainte de suspendre son resserrement et de revenir au QE avec des taux à zéro.
 
-### Marché chinois
-
-Les valorisations des actions de croissance dites de qualité restent élevées. Leur baisse est tout à fait normale.
-
-Comparées aux entreprises américaines, la qualité des sociétés du marché des actions A est remarquablement médiocre :
-
-1. Les attentes de croissance des bénéfices des fameux « chevaux blancs » restent peu élevées ;
-2. Il n’y a pour ainsi dire aucune technologie clé ;
-3. Les employés et les investisseurs sont maltraités ;
-4. La plupart des sociétés cotées jouent chacune leur propre partition, leurs dirigeants rêvant de monétiser leur participation après l’introduction en bourse et de s’acheter un manoir.
-
-Les rachats d’actions destinés à soutenir les cours sont rares sur le marché des actions A. Ping An et Midea rachètent bien des titres, mais leurs cours restent mous.
-
-Pourquoi Moutai est-elle si résiliente ? C’est la meilleure entreprise du marché des actions A en termes de qualité : des marges brutes extrêmement élevées, des perspectives de croissance stables et, en tant qu’entreprise d’État du Guizhou, aucun risque existentiel pour ses fondamentaux.
-
-Sur l’ensemble du marché des actions A, seuls deux secteurs méritent l’attention : la santé et la consommation. Ce sont les deux seuls marchés haussiers séculaires et, au sein de la consommation, le baijiu en est la colonne vertébrale.
-
-![Indice CSI Liquor (399997.SZ)](/charts/csi-liquor-2022-01-25.png "Indice CSI Liquor (399997.SZ) · 2015–2022")
-
-![Indice CSI Health Care (399933.SZ)](/charts/csi-healthcare-2022-01-25.png "Indice CSI Health Care (399933.SZ) · 2009–2022")
-
 ### Liste de suivi
 
 | Indice | Depuis le début de l’année |
 | :--- | ---: |
 | NDX · Nasdaq 100 | −11,09 % |
-| 399997.SZ · CSI Liquor | −8,81 % |
-| 399933.SZ · CSI Health Care | −12,29 % |
-
-*Remarque : les indices CSI Health Care et CSI Medical ne sont pas construits de la même manière ; [le CSI Medical est davantage axé sur les services de santé](https://finance.sina.com.cn/money/fund/jjxylc/2019-12-30/doc-iihnzhfz9196077.shtml).*
 
 ---
 
@@ -157,9 +132,6 @@ Le tableau compare les extrêmes du cycle de resserrement précédent avec les n
 | Rendement américain à 10 ans | 3,261 % (9 oct. 2018) | 2,153 % | — |
 | Écart entre le 10 ans chinois et le 10 ans américain | 21,2 pb (9 nov. 2018) | 63,7 pb | — |
 | Bilan de la Fed | −0,675 T$ (1er oct. 2017–31 juil. 2019 ; QT) | 8,954 T$ | — |
-| CSI 300 | 2935,83 (4 janv. 2019) | 4265,90 | <3000 |
-| P/E de Kweichow Moutai | 20,68x (30 oct. 2018) | 42,79x | 1707,79 × (20,68 / 42,79) = 825,36 |
-| CNT | 1184,91 (19 oct. 2018) | 2713,79 | — |
 
 ---
 
@@ -173,7 +145,7 @@ Le tableau compare les extrêmes du cycle de resserrement précédent avec les n
 
 ## Que se passe-t-il si la récession que j'attends finit par arriver ?
 
-La Fed a adopté un ton plus accommodant et le marché a revu à la baisse ses attentes de hausse en septembre ; la BCE, elle, devrait relever ses taux en juillet. Le point bas des actions A chinoises date du 27 avril, l'indice des spiritueux a touché son plus bas le 28 mars, et celui des actions américaines le 20 mai. Mon interprétation est que les actions américaines sont toujours dans le deuxième rebond d'un marché baissier. La vraie question : que se passe-t-il quand la récession que j'attends finira par arriver ?
+La Fed a adopté un ton plus accommodant et le marché a revu à la baisse ses attentes de hausse en septembre ; la BCE, elle, devrait relever ses taux en juillet. Le point bas des actions américaines date du 20 mai. Mon interprétation est que les actions américaines sont toujours dans le deuxième rebond d'un marché baissier. La vraie question : que se passe-t-il quand la récession que j'attends finira par arriver ?
 
 La demande recule fortement. Les prix des matières premières s'effondrent, ceux du pétrole en particulier.
 
@@ -209,8 +181,6 @@ C'est difficile à dire. La seule chose dont je sois à peu près sûr, c'est qu
 
 ## Actions
 
-En Chine, le marché a touché son point bas le 27 avril et a rebondi jusqu'à un sommet le 5 juillet : le CSI 300 est tombé à 3 757,09 points le 27 avril et a atteint 4 530,32 points le 5 juillet, **+20,58 %**.
-
 Aux États-Unis, le Nasdaq a rebondi de plus de 20 % depuis son point bas du 16 juin : le Nasdaq 100 est descendu à 11 037,24 points le 16 juin et a atteint 13 555,02 points le 11 août, **+22,81 %**.
 
 Les actions américaines ont bondi après la publication, le 10 août, d'une inflation à 8,5 %, contre 8,7 % attendus. L'idée que l'inflation avait atteint son pic s'est imposée comme le point de vue dominant sur le marché.
@@ -245,7 +215,7 @@ Selon les nouvelles projections de la BoE, l'inflation IPC devrait monter à 13,
 
 ## Mon point de vue
 
-Laissez les balles voler encore un peu. Nous sommes encore loin du point le plus tendu des liquidités mondiales. Je pense que les rebonds des actions A et des actions américaines de ces derniers mois sont des rebonds de marché baissier.
+Laissez les balles voler encore un peu. Nous sommes encore loin du point le plus tendu des liquidités mondiales. Je pense que le rebond des actions américaines de ces derniers mois est un rebond de marché baissier.
 
 ---
 
@@ -274,7 +244,7 @@ Le pétrole brut américain est passé sous 80 dollars ; l'or a atteint son plus
 
 ## Actions
 
-Le S&P 500 et le Nasdaq 100 approchent de leurs points bas de juin, tandis que le Dow Jones est déjà passé sous son niveau de fin juin. Mais les actions les plus solides ne se sont toujours pas effondrées : Apple et Tesla aux États-Unis, ainsi que Moutai et BYD en Chine, restent perchées en haut ; le bitcoin oscille toujours autour de 19 000 dollars.
+Le S&P 500 et le Nasdaq 100 approchent de leurs points bas de juin, tandis que le Dow Jones est déjà passé sous son niveau de fin juin. Mais les actions les plus solides ne se sont toujours pas effondrées : Apple et Tesla aux États-Unis restent perchées en haut ; le bitcoin oscille toujours autour de 19 000 dollars.
 
 Jusqu'à présent, je considère que cette baisse des actions américaines n'est qu'un ajustement normal lié à l'évolution de l'environnement de taux ; la vente panique que j'attends n'est pas encore apparue. 2020 a été la plus grande injection de liquidités de l'histoire de l'humanité, et le resserrement opéré jusqu'ici ne suffit pas encore à assécher l'eau.
 
@@ -397,7 +367,7 @@ Pour chercher des occasions d’acheter des actions américaines.
 
 ## Le scénario de 2023 s'est arrêté en mars
 
-À la fin de 2022, le consensus pour 2023 était une reprise chinoise et une récession américaine. Ce scénario a brusquement pris fin en mars, après Silicon Valley Bank : la Fed est rapidement intervenue et a étouffé la récession dans l'œuf ; l'économie américaine a continué de croître à un rythme soutenu, tandis que le marché immobilier chinois est resté faible et que la Chine a basculé dans ce qui est en pratique une récession déflationniste. Le CSI 300 a enchaîné une troisième année consécutive de baisse, une première. Les actions américaines, elles, ont connu une excellente année, portées par de solides bénéfices et par le thème de l'IA.
+À la fin de 2022, le consensus pour 2023 était une reprise chinoise et une récession américaine. Ce scénario a brusquement pris fin en mars, après Silicon Valley Bank : la Fed est rapidement intervenue et a étouffé la récession dans l'œuf ; l'économie américaine a continué de croître à un rythme soutenu, tandis que le marché immobilier chinois est resté faible et que la Chine a basculé dans ce qui est en pratique une récession déflationniste. Les actions américaines, elles, ont connu une excellente année, portées par de solides bénéfices et par le thème de l'IA.
 
 ## Les actions américaines en 2024
 
@@ -405,13 +375,11 @@ Si, une fois l'ON RRP et l'épargne dite excédentaire épuisés, le chômage ne
 
 ## La Chine en 2024
 
-Le gouvernement ne prend toujours pas suffisamment au sérieux le retournement du marché immobilier. Je m'attends à ce que l'immobilier recule encore de 10 % en 2024. Les petites baisses de taux et l'assouplissement des limites d'achat dans les villes de deuxième rang relèvent d'une tactique de renforcement au goutte-à-goutte : elles ne peuvent pas inverser la tendance. Des mesures comme « reconnaître le logement, pas le prêt » et la baisse des apports initiaux se contentent d'espérer que les ménages s'endetteront davantage et porteront le marché. À en juger par l'expérience de la sortie du zéro-COVID, le réflexe est de faire complètement volte-face dès que les chiffres ne permettent plus de tenir. Quand le PIB et les autres données macroéconomiques cesseront de soutenir l'économie, attendez-vous à de fortes baisses de taux, à un assouplissement général des limites d'achat dans les villes de premier rang et à un vaste programme de prêts complémentaires gagés (PSL, Pledged Supplementary Lending). Pour les actions A, en revanche, je ne peux pas me prononcer.
+Le gouvernement ne prend toujours pas suffisamment au sérieux le retournement du marché immobilier. Je m'attends à ce que l'immobilier recule encore de 10 % en 2024. Les petites baisses de taux et l'assouplissement des limites d'achat dans les villes de deuxième rang relèvent d'une tactique de renforcement au goutte-à-goutte : elles ne peuvent pas inverser la tendance. Des mesures comme « reconnaître le logement, pas le prêt » et la baisse des apports initiaux se contentent d'espérer que les ménages s'endetteront davantage et porteront le marché. À en juger par l'expérience de la sortie du zéro-COVID, le réflexe est de faire complètement volte-face dès que les chiffres ne permettent plus de tenir. Quand le PIB et les autres données macroéconomiques cesseront de soutenir l'économie, attendez-vous à de fortes baisses de taux, à un assouplissement général des limites d'achat dans les villes de premier rang et à un vaste programme de prêts complémentaires gagés (PSL, Pledged Supplementary Lending).
 
 ## La plus grande leçon
 
-Je me suis complètement trompé sur les actions américaines. J'avais raison sur le marché baissier des actions A, mais il est tout simplement trop difficile d'y gagner de l'argent : les teneurs de marché, les grands actionnaires et la Bourse sont trois faucilles. En négociant un tas de sociétés pourries, même à un point d'entrée très bas, on peut encore se retrouver enterré. Les actions américaines sont la lumière de l'humanité.
-
-À l'avenir, les actions américaines devraient constituer la position de base — les produits S&P santé, consommation américaine et Nasdaq.
+Je me suis complètement trompé sur les actions américaines. Les actions américaines sont la lumière de l'humanité.
 
 ---
 
@@ -504,15 +472,13 @@ SPDR décompose le S&P 500 en onze ETF sectoriels. Parmi les plus connus :
 - Markdown file: https://kertin-blog.kkertin1214.workers.dev/fr/essays/2024-market-review.md
 - Published: 2024-12-31
 - Topics: investment
-- Summary: Deux krachs des actions A, une réponse politique vigoureuse et un marché haussier américain qui n’a rien lâché. Mon bilan 2024 et mes objectifs pour 2025.
+- Summary: Le marché haussier américain n’a rien lâché. Mon bilan 2024 et mes objectifs pour 2025.
 
 ## Rétrospective 2024
 
-Résumé en une phrase : après deux krachs, la politique a enflammé le marché des actions A ; le marché haussier américain a poursuivi sa course.
+Résumé en une phrase : le marché haussier américain a poursuivi sa course.
 
-Niveaux de fin d’année : CSI Free Float Index 5 042,39 (+7,69 %) ; S&P 500 5 881,62 (+23,31 %).
-
-Les actions A ont subi un krach généralisé début février. Les achats massifs de l’équipe nationale et un changement de direction à la CSRC ont fait remonter le marché jusqu’en mars ; il a ensuite glissé lentement jusqu’en septembre. Fin septembre, une fenêtre de mesures de soutien de grande ampleur a déclenché une flambée épique — et un piège pour les acheteurs tardifs. Le marché a traversé le reste de l’année 2024 en titubant.
+Niveaux de fin d’année : S&P 500 5 881,62 (+23,31 %).
 
 Le trait marquant des marchés américains en 2024 a été une économie d’une solidité à toute épreuve et un marché haussier qui a poursuivi son ascension. Le Bitcoin a franchi la barre des 100 000 dollars. Nvidia a brièvement été l’entreprise la plus valorisée. Après la victoire électorale de Trump, Tesla est devenue la valeur phare du camp MAGA et a bondi. Le Nasdaq a franchi les 20 000 points, le Dow Jones a touché les 45 000 points et le S&P 500 a brièvement dépassé les 6 000 points.
 
@@ -544,8 +510,6 @@ Il y a aussi des entreprises qui sont des piliers de la nation et que je n’ai 
 
 Pendant le marché baissier de 2022, les deux entreprises que je comprenais le moins étaient META et NFLX. L’une exploitait une application sociale à l’ancienne et semblait taillée en pièces par TikTok. L’autre vendait des abonnements de streaming dans le monde entier et ne paraissait pas particulièrement rentable. Ce sont pourtant précisément ces deux-là qui m’ont infligé les démentis les plus cuisants. Elles aussi sont des actions à « esprits animaux » certifiées par le marché baissier.
 
-En tant qu’initié partiel du secteur, j’aurais dû tout miser sur NVDA le jour même du lancement de ChatGPT. À l’époque, je n’avais tout simplement pas encore cette compréhension.
-
 Que faut-il acheter lors du prochain marché baissier américain ? **Des ETF long à effet de levier** — TQQQ, NVDL, TSLL, FBL et autres.
 
 ## Les entreprises certifiées par le marché baissier
@@ -557,7 +521,7 @@ TSLA, NVDA, NFLX, META, BRK.A, AVGO — il faut regarder ces grandes entreprises
 - META n’a offert que deux points d’entrée en période de crise : son introduction en bourse et 2022 ;
 - AVGO n’a connu aucun revers majeur depuis sa cotation — elle n’a fait que monter, tout droit.
 
-Je crois qu’à mesure que la technologie progressera, de nouveaux géants comme TSLA et NVDA émergeront et rejoindront les rangs des MEGA. Il faudra saisir ces occasions. Avant 2024, je n’avais pas de compte de courtage américain ; dans le bourbier des actions A, il n’y avait aucun espoir. Aujourd’hui, je crois pouvoir les saisir.
+Je crois qu’à mesure que la technologie progressera, de nouveaux géants comme TSLA et NVDA émergeront et rejoindront les rangs des MEGA. Il faudra saisir ces occasions. Aujourd’hui, je crois pouvoir les saisir.
 
 ## Fiches actions
 

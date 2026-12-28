@@ -68,7 +68,7 @@ Listed newest first. Links: English · 中文 · Français · 日本語. The sum
 ### 2024
 
 - [2024 Market Review](https://kertin-blog.kkertin1214.workers.dev/essays/2024-market-review.md) · [2024 年度市场总结](https://kertin-blog.kkertin1214.workers.dev/zh/essays/2024-market-review.md) · [Rétrospective des marchés 2024](https://kertin-blog.kkertin1214.workers.dev/fr/essays/2024-market-review.md) · [2024年市場総括](https://kertin-blog.kkertin1214.workers.dev/ja/essays/2024-market-review.md) — 2024-12-31 · investment
-  Two A-share crashes, a forceful policy response, and a US bull market that would not quit. My 2024 review and 2025 targets.
+  The US bull market did not quit. My 2024 review and 2025 targets.
 - [The Giants of US ETF Issuers](https://kertin-blog.kkertin1214.workers.dev/essays/us-etf-issuers.md) · [美国大型 ETF 发行商研究](https://kertin-blog.kkertin1214.workers.dev/zh/essays/us-etf-issuers.md) · [Les géants des émetteurs d’ETF américains](https://kertin-blog.kkertin1214.workers.dev/fr/essays/us-etf-issuers.md) · [米国 ETF 発行会社の巨人たち](https://kertin-blog.kkertin1214.workers.dev/ja/essays/us-etf-issuers.md) — 2024-08-20 · investment
   BlackRock, Vanguard, State Street, Schwab, Invesco and Fidelity — the issuers behind America’s largest ETFs, and the products that define them.
 - [This Is Not 2000](https://kertin-blog.kkertin1214.workers.dev/essays/this-is-not-2000.md) · [这次不是 2000 年](https://kertin-blog.kkertin1214.workers.dev/zh/essays/this-is-not-2000.md) · [Ce n’est pas 2000](https://kertin-blog.kkertin1214.workers.dev/fr/essays/this-is-not-2000.md) · [今回は2000年ではない](https://kertin-blog.kkertin1214.workers.dev/ja/essays/this-is-not-2000.md) — 2024-08-15 · investment
