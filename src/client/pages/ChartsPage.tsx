@@ -1,9 +1,12 @@
-import { ArrowUpRight } from 'lucide-react';
+import { useEffect, useRef, useState, type KeyboardEvent } from 'react';
+import { ArrowLeft, ArrowRight, ArrowUpRight } from 'lucide-react';
 import { latestCharts } from '../content/charts';
 import { formatListDate } from '../lib/format';
 import { getCopy } from '../lib/i18n';
 import type { Locale } from '../lib/locale';
 import { routePath } from '../lib/routes';
+
+const CHART_SIZES = '(max-width: 907px) calc(100vw - 88px), 820px';
 
 function chartVariant(image: string, width: 1200 | 2400, extension: string) {
 	return `${image.replace(/\.png$/, '')}-${width}.${extension} ${width}w`;
@@ -11,6 +14,68 @@ function chartVariant(image: string, width: 1200 | 2400, extension: string) {
 
 export default function ChartsPage({ locale }: { locale: Locale }) {
 	const c = getCopy(locale);
+	const total = latestCharts.length;
+	const [activeIndex, setActiveIndex] = useState(0);
+	const railRef = useRef<HTMLOListElement | null>(null);
+	const slideRefs = useRef<Array<HTMLLIElement | null>>([]);
+	const frameRef = useRef<number | null>(null);
+
+	useEffect(() => {
+		const rail = railRef.current;
+		if (!rail || total === 0) return;
+		const update = () => {
+			frameRef.current = null;
+			const center = rail.scrollLeft + rail.clientWidth / 2;
+			let nearest = 0;
+			let nearestDistance = Number.POSITIVE_INFINITY;
+			for (let index = 0; index < total; index += 1) {
+				const slide = slideRefs.current[index];
+				if (!slide) continue;
+				const distance = Math.abs(slide.offsetLeft + slide.offsetWidth / 2 - center);
+				if (distance < nearestDistance) {
+					nearest = index;
+					nearestDistance = distance;
+				}
+			}
+			setActiveIndex((current) => (current === nearest ? current : nearest));
+		};
+		const onScroll = () => {
+			if (frameRef.current !== null) return;
+			frameRef.current = requestAnimationFrame(update);
+		};
+		rail.addEventListener('scroll', onScroll, { passive: true });
+		const observer = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(onScroll);
+		observer?.observe(rail);
+		update();
+		return () => {
+			rail.removeEventListener('scroll', onScroll);
+			observer?.disconnect();
+			if (frameRef.current !== null) cancelAnimationFrame(frameRef.current);
+		};
+	}, [total]);
+
+	const goToChart = (index: number) => {
+		const rail = railRef.current;
+		const slide = slideRefs.current[index];
+		if (!rail || !slide) return;
+		const reduceMotion = typeof window.matchMedia === 'function'
+			&& window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+		rail.scrollTo({
+			left: slide.offsetLeft - (rail.clientWidth - slide.offsetWidth) / 2,
+			behavior: reduceMotion ? 'auto' : 'smooth',
+		});
+	};
+
+	const onRailKeyDown = (event: KeyboardEvent<HTMLOListElement>) => {
+		if (event.target !== event.currentTarget) return;
+		if (event.key === 'ArrowLeft') {
+			event.preventDefault();
+			goToChart(Math.max(0, activeIndex - 1));
+		} else if (event.key === 'ArrowRight') {
+			event.preventDefault();
+			goToChart(Math.min(total - 1, activeIndex + 1));
+		}
+	};
 
 	return (
 		<main id="main" className="charts-page" aria-labelledby="charts-title">
@@ -19,61 +84,124 @@ export default function ChartsPage({ locale }: { locale: Locale }) {
 					<h1 id="charts-title" className="charts-title">{c.charts.title}</h1>
 					<p className="charts-description">{c.charts.description}</p>
 				</header>
-				{latestCharts.length > 0 ? (
-					<ol className="chart-list">
-						{latestCharts.map((chart, index) => {
-							const title = chart.title[locale];
-							return (
-								<li key={chart.id}>
-									<figure className="chart-entry">
-										<a
-											className="chart-frame"
-											href={chart.image}
-											target="_blank"
-											rel="noopener noreferrer"
-											aria-label={`${c.charts.openFullSize}: ${title}`}
-										>
-											<picture>
-												<source
-													type="image/avif"
-													srcSet={`${chartVariant(chart.image, 1200, 'avif')}, ${chartVariant(chart.image, 2400, 'avif')}`}
-													sizes="(max-width: 1012px) calc(100vw - 32px), 980px"
-												/>
-												<source
-													type="image/webp"
-													srcSet={`${chartVariant(chart.image, 1200, 'webp')}, ${chartVariant(chart.image, 2400, 'webp')}`}
-													sizes="(max-width: 1012px) calc(100vw - 32px), 980px"
-												/>
-												<img
-													src={chart.image}
-													srcSet={`${chartVariant(chart.image, 1200, 'png')}, ${chart.image} 2400w`}
-													sizes="(max-width: 1012px) calc(100vw - 32px), 980px"
-													alt={chart.alt[locale]}
-													width={chart.width}
-													height={chart.height}
-													loading={index === 0 ? 'eager' : 'lazy'}
-													decoding="async"
-													fetchPriority={index === 0 ? 'high' : undefined}
-												/>
-											</picture>
-										</a>
-										<figcaption className="chart-copy">
-											<div className="chart-eyebrow">
-												<span className="chart-index" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
-												<time dateTime={chart.date}>{formatListDate(chart.date, locale)}</time>
-											</div>
-											<h2 className="chart-title">{title}</h2>
-											<p className="chart-description">{chart.description[locale]}</p>
-											<a className="chart-open-link" href={chart.image} target="_blank" rel="noopener noreferrer">
-												{c.charts.openFullSize}
-												<ArrowUpRight size={15} aria-hidden="true" />
+				{total > 0 ? (
+					<section className="chart-carousel" role="region" aria-roledescription="carousel" aria-label={c.charts.title}>
+						<ol
+							id="chart-rail"
+							ref={railRef}
+							className="chart-list"
+							tabIndex={0}
+							onKeyDown={onRailKeyDown}
+						>
+							{latestCharts.map((chart, index) => {
+								const title = chart.title[locale];
+								return (
+									<li
+										key={chart.id}
+										ref={(node) => { slideRefs.current[index] = node; }}
+										className="chart-slide"
+										data-active={index === activeIndex}
+										data-position={index < activeIndex ? 'before' : index > activeIndex ? 'after' : 'active'}
+										aria-setsize={total}
+										aria-posinset={index + 1}
+									>
+										<figure className="chart-entry">
+											<a
+												className="chart-frame"
+												href={chart.image}
+												target="_blank"
+												rel="noopener noreferrer"
+												aria-label={`${c.charts.openFullSize}: ${title}`}
+												onClick={(event) => {
+													if (index === activeIndex) return;
+													event.preventDefault();
+													goToChart(index);
+												}}
+											>
+												<picture>
+													<source
+														type="image/avif"
+														srcSet={`${chartVariant(chart.image, 1200, 'avif')}, ${chartVariant(chart.image, 2400, 'avif')}`}
+														sizes={CHART_SIZES}
+													/>
+													<source
+														type="image/webp"
+														srcSet={`${chartVariant(chart.image, 1200, 'webp')}, ${chartVariant(chart.image, 2400, 'webp')}`}
+														sizes={CHART_SIZES}
+													/>
+													<img
+														src={chart.image}
+														srcSet={`${chartVariant(chart.image, 1200, 'png')}, ${chart.image} 2400w`}
+														sizes={CHART_SIZES}
+														alt={chart.alt[locale]}
+														width={chart.width}
+														height={chart.height}
+														loading={index === 0 ? 'eager' : 'lazy'}
+														decoding="async"
+														fetchPriority={index === 0 ? 'high' : undefined}
+													/>
+												</picture>
 											</a>
-										</figcaption>
-									</figure>
-								</li>
-							);
-						})}
-					</ol>
+											<figcaption className="chart-copy">
+												<div className="chart-eyebrow">
+													<span className="chart-index" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+													<time dateTime={chart.date}>{formatListDate(chart.date, locale)}</time>
+												</div>
+												<h2 className="chart-title">{title}</h2>
+												<p className="chart-description">{chart.description[locale]}</p>
+												<a className="chart-open-link" href={chart.image} target="_blank" rel="noopener noreferrer">
+													{c.charts.openFullSize}
+													<ArrowUpRight size={15} aria-hidden="true" />
+												</a>
+											</figcaption>
+										</figure>
+									</li>
+								);
+							})}
+						</ol>
+						<div className="chart-navigation">
+							<div className="chart-dots">
+								{latestCharts.map((chart, index) => (
+									<button
+										key={chart.id}
+										type="button"
+										className="chart-dot"
+										aria-label={c.charts.showChart.replace('{n}', String(index + 1)).replace('{title}', chart.title[locale])}
+										aria-current={index === activeIndex ? 'true' : undefined}
+										aria-controls="chart-rail"
+										onClick={() => goToChart(index)}
+									>
+										<span aria-hidden="true" />
+									</button>
+								))}
+							</div>
+							<div className="chart-controls">
+								<span className="chart-counter" aria-live="polite" aria-atomic="true">
+									{String(activeIndex + 1).padStart(2, '0')} / {String(total).padStart(2, '0')}
+								</span>
+								<button
+									type="button"
+									className="chart-step"
+									aria-label={c.charts.previousChart}
+									aria-controls="chart-rail"
+									disabled={activeIndex === 0}
+									onClick={() => goToChart(activeIndex - 1)}
+								>
+									<ArrowLeft size={18} aria-hidden="true" />
+								</button>
+								<button
+									type="button"
+									className="chart-step"
+									aria-label={c.charts.nextChart}
+									aria-controls="chart-rail"
+									disabled={activeIndex === total - 1}
+									onClick={() => goToChart(activeIndex + 1)}
+								>
+									<ArrowRight size={18} aria-hidden="true" />
+								</button>
+							</div>
+						</div>
+					</section>
 				) : (
 					<section className="empty-year charts-empty" aria-labelledby="charts-empty-title">
 						<h2 id="charts-empty-title" className="empty-title">{c.charts.emptyTitle}</h2>

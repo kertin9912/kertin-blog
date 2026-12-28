@@ -17,6 +17,9 @@ export const copy = {
 			emptyBody: 'New charts will appear here as they are made.',
 			archiveLink: 'Browse the writing',
 			openFullSize: 'Open full size',
+			previousChart: 'Previous chart',
+			nextChart: 'Next chart',
+			showChart: 'Show chart {n}: {title}',
 		},
 		archive: {
 			title: 'Writing',
@@ -73,6 +76,9 @@ export const copy = {
 			emptyBody: '新的图表会陆续出现在这里。',
 			archiveLink: '阅读文章',
 			openFullSize: '查看大图',
+			previousChart: '上一张图表',
+			nextChart: '下一张图表',
+			showChart: '查看第 {n} 张图表：{title}',
 		},
 		archive: {
 			title: '文章',
@@ -129,6 +135,9 @@ export const copy = {
 			emptyBody: 'De nouveaux graphiques apparaîtront ici au fil du temps.',
 			archiveLink: 'Lire les articles',
 			openFullSize: 'Voir en grand',
+			previousChart: 'Graphique précédent',
+			nextChart: 'Graphique suivant',
+			showChart: 'Afficher le graphique {n} : {title}',
 		},
 		archive: {
 			title: 'Articles',
@@ -185,6 +194,9 @@ export const copy = {
 			emptyBody: '新しいチャートがここに追加されていきます。',
 			archiveLink: '記事を読む',
 			openFullSize: '拡大して見る',
+			previousChart: '前のチャート',
+			nextChart: '次のチャート',
+			showChart: 'チャート {n}「{title}」を表示',
 		},
 		archive: {
 			title: '記事',

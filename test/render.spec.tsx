@@ -280,12 +280,12 @@ describe("Kertin's blog pages", () => {
 
 	it('renders the five latest localized charts and marks Charts current in the header', () => {
 		const expected = [
-			['en', 'Charts', 'QQQ: Price and the Events That Shaped the Cycle', 'Open full size', '/charts'],
-			['zh', '图表', 'QQQ：走势与塑造周期的事件', '查看大图', '/zh/charts'],
-			['fr', 'Graphiques', 'QQQ : le cours et les événements qui ont façonné le cycle', 'Voir en grand', '/fr/charts'],
-			['ja', 'チャート', 'QQQ：価格とサイクルを形づくった出来事', '拡大して見る', '/ja/charts'],
+			['en', 'Charts', 'QQQ: Price and the Events That Shaped the Cycle', 'Open full size', 'Previous chart', 'Next chart', '/charts'],
+			['zh', '图表', 'QQQ：走势与塑造周期的事件', '查看大图', '上一张图表', '下一张图表', '/zh/charts'],
+			['fr', 'Graphiques', 'QQQ : le cours et les événements qui ont façonné le cycle', 'Voir en grand', 'Graphique précédent', 'Graphique suivant', '/fr/charts'],
+			['ja', 'チャート', 'QQQ：価格とサイクルを形づくった出来事', '拡大して見る', '前のチャート', '次のチャート', '/ja/charts'],
 		] as const;
-		for (const [locale, title, chartTitle, openFullSize, href] of expected) {
+		for (const [locale, title, chartTitle, openFullSize, previousChart, nextChart, href] of expected) {
 			const page = renderToStaticMarkup(<ChartsPage locale={locale} />);
 			expect(page).toContain(`<h1 id="charts-title" class="charts-title">${title}</h1>`);
 			expect(page.match(/<figure class="chart-entry">/g)).toHaveLength(5);
@@ -296,7 +296,14 @@ describe("Kertin's blog pages", () => {
 			expect(page).toContain('type="image/avif"');
 			expect(page).toContain('type="image/webp"');
 			expect(page).toContain('-1200.avif 1200w');
-			expect(page).toContain('sizes="(max-width: 1012px) calc(100vw - 32px), 980px"');
+			expect(page).toContain('sizes="(max-width: 907px) calc(100vw - 88px), 820px"');
+			expect(page).toContain('aria-roledescription="carousel"');
+			expect(page.match(/class="chart-slide"/g)).toHaveLength(5);
+			expect(page.match(/data-active="true"/g)).toHaveLength(1);
+			expect(page.match(/data-active="false"/g)).toHaveLength(4);
+			expect(page).toContain(`aria-label="${previousChart}"`);
+			expect(page).toContain(`aria-label="${nextChart}"`);
+			expect(page).toContain('class="chart-dots"');
 			expect(page).not.toContain('vgt-2022-01-25');
 			expect(page).not.toContain('fed-probabilities-2022');
 
