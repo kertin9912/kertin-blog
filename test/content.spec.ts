@@ -70,6 +70,18 @@ describe("Kertin's blog content", () => {
 		}
 	});
 
+	it('keeps the removed bear-market banner and leveraged-ETF promise out of the 2022 review', () => {
+		const review = findEssay('2022-bear-market-review');
+		expect(review?.summary.zh).toBe('2022 年的熊市教会我的事：真正有动物精神的公司，会在废墟里重新站起来。');
+		for (const locale of LOCALES) {
+			expect(review?.summary[locale].toLowerCase()).not.toMatch(/leveraged|effet de levier|レバレッジ|杠杆/);
+			expect(review?.content[locale]).not.toMatch(/Never miss a bear market|Ne manquez jamais|永远不要错过|弱気相場を決して/);
+			expect(review?.content[locale]).not.toMatch(/ETFs save the world|L’ETF sauve le monde|Les ETF sauvent le monde|ETF 拯救世界|ETFが世界を救う/);
+		}
+		expect(review?.content.en).toContain('**Leveraged long ETFs**');
+		expect(review?.content.zh).toContain('**杠杆做多 ETF**');
+	});
+
 	it('files every post under exactly one archive topic', () => {
 		const counts = Object.fromEntries(ESSAY_TOPICS.map((topic) => [topic, essays.filter((essay) => essay.topics.includes(topic)).length]));
 		expect(counts).toEqual({ investment: 20, ai: 1 });

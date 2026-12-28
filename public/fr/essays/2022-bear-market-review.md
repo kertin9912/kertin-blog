@@ -5,14 +5,10 @@ date: "2025-02-23"
 language: "fr"
 topics: [investment]
 canonical: "https://kertin-blog.kkertin1214.workers.dev/fr/essays/2022-bear-market-review"
-summary: "Ce que le marché baissier de 2022 m’a appris : les entreprises animées par les esprits animaux renaissent de leurs décombres — et la prochaine fois, je compte les retrouver avec des ETF à effet de levier."
+summary: "Ce que le marché baissier de 2022 m’a appris : les entreprises animées par les esprits animaux renaissent de leurs décombres."
 ---
 
 # Rétrospective du marché baissier de 2022
-
-> Ne manquez jamais un marché baissier !
->
-> Les ETF sauvent le monde !
 
 Le marché baissier de 2022 est survenu avec la vague d’inflation qui avait débuté fin 2021 ; au fond, c’était un choc pandémique. Les perturbations des chaînes d’approvisionnement, ajoutées à la monnaie hélicoptère des banques centrales des marchés développés en 2020–2021, ont produit la pire inflation depuis 40 ans. Au premier trimestre 2022, l’économie américaine s’est affaiblie de manière inattendue et la Russie a envahi l’Ukraine ; le récit de la stagflation s’est imposé.
 

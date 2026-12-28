@@ -5,16 +5,10 @@ date: "2025-02-23"
 language: "zh-CN"
 topics: [investment]
 canonical: "https://kertin-blog.kkertin1214.workers.dev/zh/essays/2022-bear-market-review"
-summary: "2022 年的熊市教会我的事：真正有动物精神的公司，会在废墟里重新站起来；而下一次危机，我会用杠杆 ETF 接住它们。"
+summary: "2022 年的熊市教会我的事：真正有动物精神的公司，会在废墟里重新站起来。"
 ---
 
 # 2022 熊市复盘
-
-> Ne manquez jamais un marché baissier !
->
-> L’ETF sauve le monde !
->
-> 永远不要错过一场熊市。ETF 拯救世界。
 
 2022 年的熊市，是伴随着 2021 年底来袭的通胀浪潮而来的，本质上还是疫情带来的扰动。疫情导致的供应链扰动，加上发达国家央行在 2020–2021 年的直升机撒钱，导致 2022 年出现了 40 年未见的大通胀。2022 年一季度，美国经济意外转弱、俄罗斯入侵乌克兰，“滞胀”的叙事开始萦绕市场。
 

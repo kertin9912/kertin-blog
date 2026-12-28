@@ -532,11 +532,7 @@ My guesses for 2025 year-end levels: CSI Free Float Index 4,200; S&P 500 7,000.
 - Markdown file: https://kertin-blog.kkertin1214.workers.dev/essays/2022-bear-market-review.md
 - Published: 2025-02-23
 - Topics: investment
-- Summary: What the 2022 bear market taught me: companies with animal spirits come back from the rubble — and next time I plan to meet them with leveraged ETFs.
-
-> Never miss a bear market!
->
-> ETFs save the world!
+- Summary: What the 2022 bear market taught me: companies with animal spirits come back from the rubble.
 
 The 2022 bear market arrived with the inflation wave that began in late 2021; at bottom, it was a pandemic shock. Supply-chain disruption plus the helicopter money from developed-market central banks in 2020–2021 produced the worst inflation in 40 years. In the first quarter of 2022, the US economy unexpectedly weakened and Russia invaded Ukraine; the stagflation narrative took hold.
 

@@ -1,7 +1,3 @@
-> Never miss a bear market!
->
-> ETFs save the world!
-
 The 2022 bear market arrived with the inflation wave that began in late 2021; at bottom, it was a pandemic shock. Supply-chain disruption plus the helicopter money from developed-market central banks in 2020–2021 produced the worst inflation in 40 years. In the first quarter of 2022, the US economy unexpectedly weakened and Russia invaded Ukraine; the stagflation narrative took hold.
 
 I thought then that this was the first year of the US equity bubble deflating. I never imagined that US equities would rebound strongly the very next year — or that the rebound would be so breathtaking. Even the Silicon Valley Bank crisis in March 2023 was quickly extinguished by the Fed.
@@ -37,3 +33,4 @@ I believe that, as technology develops, new giants like TSLA and NVDA will emerg
 - **Beyond traditional P/E, fond of a good story**: AMZN, TSLA
 - **Weight-loss drugs**: LLY, NVO
 - **US cornerstones**: BRK.A, JPM, GS, WMT, MCD, KO
+

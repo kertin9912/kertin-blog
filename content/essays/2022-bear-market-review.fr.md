@@ -1,7 +1,3 @@
-> Ne manquez jamais un marché baissier !
->
-> Les ETF sauvent le monde !
-
 Le marché baissier de 2022 est survenu avec la vague d’inflation qui avait débuté fin 2021 ; au fond, c’était un choc pandémique. Les perturbations des chaînes d’approvisionnement, ajoutées à la monnaie hélicoptère des banques centrales des marchés développés en 2020–2021, ont produit la pire inflation depuis 40 ans. Au premier trimestre 2022, l’économie américaine s’est affaiblie de manière inattendue et la Russie a envahi l’Ukraine ; le récit de la stagflation s’est imposé.
 
 Je pensais alors qu’il s’agissait de la première année de dégonflement de la bulle des actions américaines. Je n’aurais jamais imaginé que les actions américaines rebondiraient vigoureusement dès l’année suivante — ni que ce rebond serait à couper le souffle. Même la crise de la Silicon Valley Bank, en mars 2023, a été rapidement circonscrite par la Fed.
@@ -37,3 +33,4 @@ Je crois qu’à mesure que la technologie progressera, de nouveaux géants comm
 - **Au-delà du P/E traditionnel, amateurs de belles histoires** : AMZN, TSLA
 - **Médicaments amaigrissants** : LLY, NVO
 - **Piliers américains** : BRK.A, JPM, GS, WMT, MCD, KO
+

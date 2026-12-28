@@ -5,14 +5,10 @@ date: "2025-02-23"
 language: "en"
 topics: [investment]
 canonical: "https://kertin-blog.kkertin1214.workers.dev/essays/2022-bear-market-review"
-summary: "What the 2022 bear market taught me: companies with animal spirits come back from the rubble — and next time I plan to meet them with leveraged ETFs."
+summary: "What the 2022 bear market taught me: companies with animal spirits come back from the rubble."
 ---
 
 # 2022 Bear Market Review
-
-> Never miss a bear market!
->
-> ETFs save the world!
 
 The 2022 bear market arrived with the inflation wave that began in late 2021; at bottom, it was a pandemic shock. Supply-chain disruption plus the helicopter money from developed-market central banks in 2020–2021 produced the worst inflation in 40 years. In the first quarter of 2022, the US economy unexpectedly weakened and Russia invaded Ukraine; the stagflation narrative took hold.
 
