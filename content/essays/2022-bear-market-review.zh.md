@@ -33,4 +33,3 @@ TSLA、NVDA、NFLX、META、BRK.A、AVGO——看这些伟大公司的股价，�
 - **摆脱传统 PE 估值、喜欢讲故事**：AMZN、TSLA
 - **减肥药概念**：LLY、NVO
 - **美国基石股**：BRK.A、JPM、GS、WMT、MCD、KO
-

@@ -33,4 +33,3 @@ I believe that, as technology develops, new giants like TSLA and NVDA will emerg
 - **Beyond traditional P/E, fond of a good story**: AMZN, TSLA
 - **Weight-loss drugs**: LLY, NVO
 - **US cornerstones**: BRK.A, JPM, GS, WMT, MCD, KO
-

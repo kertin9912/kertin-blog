@@ -33,4 +33,3 @@ TSLA、NVDA、NFLX、META、BRK.A、AVGO——これらの偉大な企業の株�
 - **従来のPERを超えた、物語性で買われる銘柄**：AMZN、TSLA
 - **肥満症薬**：LLY、NVO
 - **米国の礎**：BRK.A、JPM、GS、WMT、MCD、KO
-

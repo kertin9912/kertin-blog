@@ -33,4 +33,3 @@ Je crois qu’à mesure que la technologie progressera, de nouveaux géants comm
 - **Au-delà du P/E traditionnel, amateurs de belles histoires** : AMZN, TSLA
 - **Médicaments amaigrissants** : LLY, NVO
 - **Piliers américains** : BRK.A, JPM, GS, WMT, MCD, KO
-
