@@ -16,6 +16,7 @@ export const copy = {
 			emptyTitle: 'Charts are coming soon.',
 			emptyBody: 'New charts will appear here as they are made.',
 			archiveLink: 'Browse the writing',
+			openFullSize: 'Open full size',
 		},
 		archive: {
 			title: 'Writing',
@@ -65,6 +66,7 @@ export const copy = {
 			emptyTitle: '图表即将上线。',
 			emptyBody: '新的图表会陆续出现在这里。',
 			archiveLink: '阅读文章',
+			openFullSize: '查看大图',
 		},
 		archive: {
 			title: '文章',
@@ -114,6 +116,7 @@ export const copy = {
 			emptyTitle: 'Les graphiques arrivent bientôt.',
 			emptyBody: 'De nouveaux graphiques apparaîtront ici au fil du temps.',
 			archiveLink: 'Lire les articles',
+			openFullSize: 'Voir en grand',
 		},
 		archive: {
 			title: 'Articles',
@@ -163,6 +166,7 @@ export const copy = {
 			emptyTitle: 'チャートは近日公開予定です。',
 			emptyBody: '新しいチャートがここに追加されていきます。',
 			archiveLink: '記事を読む',
+			openFullSize: '拡大して見る',
 		},
 		archive: {
 			title: '記事',

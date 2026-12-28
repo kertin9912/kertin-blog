@@ -15,7 +15,7 @@ npm run deploy
 
 English is the default at `/`, with articles at `/essays/:slug`. Chinese, French and Japanese live at `/zh`, `/fr` and `/ja` (articles at `/zh/essays/:slug`, `/fr/essays/:slug`, `/ja/essays/:slug`). Old `/en` links remain readable as aliases, but canonical English URLs have no prefix. The archive query string works in every locale, for example `/fr?year=2024`; the language switch is ordered **EN / 中文 / FR / 日本語**. Sorting is chronological ascending by default; add `?sort=desc` for newest first.
 
-The header also links to a **Charts** section at `/charts` (localized `/zh/charts`, `/fr/charts`, `/ja/charts`). Until charts are supplied, it shows a localized empty state with a link back to the writing. The page has its own title/description/canonical metadata and is included in the sitemap and agent index.
+The header also links to a **Charts** section at `/charts` (localized `/zh/charts`, `/fr/charts`, `/ja/charts`). It reads `src/client/content/charts.ts` and renders only the latest chart date — currently five charts dated `2026-12-28` — as a single-column gallery of large images with localized titles, descriptions and alt text. Each image opens at full size. Older chart images stay in articles and are not shown in this section. The page has its own title/description/canonical metadata and is included in the sitemap and agent index.
 
 The archive renders at most **10 posts initially**. When the reader reaches the bottom, the next 10 are added (then another 10, and so on); a status line reports `Showing 10 of 21` and `All 21 posts shown`. Short result sets render at once with no status line.
 
@@ -54,7 +54,7 @@ Set `ASIDE_SYNC_SECRET` to the same value as Aside's `BLOG_SYNC_SECRET`. There i
 
 - `content/essays.json` — order, slug, date, four-language title/summary/tags, `topics` for archive filters (`investment`, `ai`), and an optional `verdict`.
 - `content/essays/<slug>.en.md`, `<slug>.zh.md`, `<slug>.fr.md`, `<slug>.ja.md` — article bodies.
-- `public/charts/` — chart images used by the letters.
+- `public/charts/` — chart images used by the letters and the Charts section.
 
 To add a post, add an entry to `content/essays.json` and its four Markdown files (en/zh/fr/ja), plus all four localized titles, summaries and tags. `topics` controls the tag filter; adding a new topic also needs labels in `src/client/lib/i18n.ts` and in the generator's `topicLabels`, plus an addition to `ESSAY_TOPICS`. Years with no posts show an empty state; the year selector automatically covers the earliest post through the current year. Use the Markdown image `title` attribute for captions:
 
@@ -88,7 +88,8 @@ The interface follows the Apple design reference at `~/Desktop/apple.DESIGN.md`:
 ## Structure
 
 - `src/client/pages/HomePage.tsx` — year/tag switchers, post cards and scroll-triggered batches of 10; the page title is an accessible visually hidden `<h1>` (no visible title/count header).
-- `src/client/pages/ChartsPage.tsx` — the Charts section shell, with a localized empty state until charts are supplied.
+- `src/client/pages/ChartsPage.tsx` — the Charts gallery: latest charts as large cards with localized titles, descriptions and alt text; an empty state remains for an empty data set.
+- `src/client/content/charts.ts` — chart metadata for the Charts section (localized title/description/alt, image dimensions and date); only the latest date is rendered.
 - `src/client/pages/EssayPage.tsx` — article reading page, including the optional verdict note.
 - `src/client/components/VerdictNote.tsx` — red/green dot plus localized author note.
 - `src/client/lib/archive.ts` — year + topic selection logic and `nextArchiveCount`.

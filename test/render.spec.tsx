@@ -246,18 +246,22 @@ describe("Kertin's blog pages", () => {
 		expect(html).toContain('href="/?year=2022"');
 	});
 
-	it('renders the localized Charts section and marks it current in the header', () => {
+	it('renders the five latest localized charts and marks Charts current in the header', () => {
 		const expected = [
-			['en', 'Charts', 'Charts are coming soon.', '/charts'],
-			['zh', '图表', '图表即将上线。', '/zh/charts'],
-			['fr', 'Graphiques', 'Les graphiques arrivent bientôt.', '/fr/charts'],
-			['ja', 'チャート', 'チャートは近日公開予定です。', '/ja/charts'],
+			['en', 'Charts', 'QQQ: Price and the Events That Shaped the Cycle', 'Open full size', '/charts'],
+			['zh', '图表', 'QQQ：走势与塑造周期的事件', '查看大图', '/zh/charts'],
+			['fr', 'Graphiques', 'QQQ : le cours et les événements qui ont façonné le cycle', 'Voir en grand', '/fr/charts'],
+			['ja', 'チャート', 'QQQ：価格とサイクルを形づくった出来事', '拡大して見る', '/ja/charts'],
 		] as const;
-		for (const [locale, title, empty, href] of expected) {
+		for (const [locale, title, chartTitle, openFullSize, href] of expected) {
 			const page = renderToStaticMarkup(<ChartsPage locale={locale} />);
 			expect(page).toContain(`<h1 id="charts-title" class="charts-title">${title}</h1>`);
-			expect(page).toContain(empty);
-			expect(page).toContain(`href="${href.replace('/charts', '') || '/'}"`);
+			expect(page.match(/<figure class="chart-entry">/g)).toHaveLength(5);
+			expect(page).toContain(chartTitle);
+			expect(page).toContain(openFullSize);
+			expect(page).toContain('href="/charts/qqq-price-events-2026-12-28.png"');
+			expect(page).not.toContain('vgt-2022-01-25');
+			expect(page).not.toContain('fed-probabilities-2022');
 
 			const header = renderToStaticMarkup(<SiteHeader locale={locale} route={{ locale, page: 'charts' }} />);
 			expect(header).toContain(`href="${href}"`);
