@@ -287,7 +287,10 @@ describe("Kertin's blog pages", () => {
 		] as const;
 		for (const [locale, title, chartTitle, openFullSize, previousChart, nextChart, href] of expected) {
 			const page = renderToStaticMarkup(<ChartsPage locale={locale} />);
-			expect(page).toContain(`<h1 id="charts-title" class="charts-title">${title}</h1>`);
+			expect(page).toContain(`<h1 id="charts-title" class="sr-only">${title}</h1>`);
+			expect(page).not.toContain('charts-header');
+			expect(page).not.toContain('charts-description');
+			expect(page).not.toContain('A growing collection of charts');
 			expect(page.match(/<figure class="chart-entry">/g)).toHaveLength(5);
 			expect(page).toContain(chartTitle);
 			expect(page).toContain(openFullSize);

@@ -192,9 +192,6 @@ export const injectGlobalStyles = globalCss({
 
 	/* Charts */
 	'.charts-page': { flex: '1 0 auto', padding: '56px 0 80px' },
-	'.charts-header': { maxWidth: '760px', marginBottom: '36px' },
-	'.charts-title': { margin: '0 0 14px', color: 'var(--text)', fontSize: '56px', fontWeight: 600, lineHeight: '1.07', letterSpacing: '-.5px', textWrap: 'balance' },
-	'.charts-description': { maxWidth: '620px', margin: 0, color: 'var(--body)', fontSize: '21px', fontWeight: 400, lineHeight: '1.35', letterSpacing: '.1px', textWrap: 'pretty' },
 	'.charts-empty': { display: 'flex', flexDirection: 'column', alignItems: 'flex-start' },
 	'.charts-empty p': { maxWidth: '560px', margin: '0 0 22px' },
 	'.charts-archive-link': { gap: '8px' },
@@ -336,9 +333,6 @@ export const injectGlobalStyles = globalCss({
 		'.site-footer-inner': { alignItems: 'flex-start', flexDirection: 'column' },
 		'.archive-page': { padding: '40px 0 64px' },
 		'.charts-page': { padding: '40px 0 64px' },
-		'.charts-header': { marginBottom: '28px' },
-		'.charts-title': { fontSize: '44px', letterSpacing: '-.4px' },
-		'.charts-description': { fontSize: '19px' },
 		'.chart-list': { gap: '14px' },
 		'.chart-title': { fontSize: '25px' },
 		'.archive-controls': { gap: '12px' },
@@ -383,8 +377,6 @@ export const injectGlobalStyles = globalCss({
 	'@media (max-width: 480px)': {
 		'.archive-page': { paddingTop: '32px' },
 		'.charts-page': { paddingTop: '32px' },
-		'.charts-title': { fontSize: '36px', letterSpacing: '-.3px' },
-		'.charts-description': { fontSize: '17px' },
 		'.chart-list': { gap: '10px' },
 		'.chart-frame': { borderRadius: '18px' },
 		'.chart-title': { fontSize: '23px' },

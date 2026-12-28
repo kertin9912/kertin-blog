@@ -84,10 +84,7 @@ export default function ChartsPage({ locale }: { locale: Locale }) {
 	return (
 		<main id="main" className="charts-page" aria-labelledby="charts-title">
 			<div className="container">
-				<header className="charts-header">
-					<h1 id="charts-title" className="charts-title">{c.charts.title}</h1>
-					<p className="charts-description">{c.charts.description}</p>
-				</header>
+				<h1 id="charts-title" className="sr-only">{c.charts.title}</h1>
 				{total > 0 ? (
 					<section className="chart-carousel" role="region" aria-roledescription="carousel" aria-label={c.charts.title}>
 						<ol
