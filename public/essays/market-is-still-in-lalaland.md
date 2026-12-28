@@ -4,6 +4,7 @@ slug: "market-is-still-in-lalaland"
 date: "2023-05-11"
 language: "en"
 topics: [investment]
+verdict: "wrong"
 canonical: "https://kertin-blog.kkertin1214.workers.dev/essays/market-is-still-in-lalaland"
 summary: "The Fed's rate-hike cycle may be over, but QT continues after the Silicon Valley Bank episode. Reverse repos and Bitcoin show liquidity remains ample, while the market has held its October 2022 low."
 ---

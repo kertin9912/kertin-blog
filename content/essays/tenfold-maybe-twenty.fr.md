@@ -2,4 +2,4 @@ Les grandes chutes et les grands rebonds vont de pair. Je m’attends à au moin
 
 (J’ai dit la même chose en avril dernier, lors du « Liberation Day ». C’est la première de mes deux lois sur les actions américaines.)
 
-Traitez-moi de fou, mais je pense sincèrement que n’importe quelle position longue prise ici pourrait facilement rapporter 10 fois sa mise — voire 20 fois — en un an.
+Traitez-moi de fou, mais je pense sincèrement que n’importe quelle position longue à effet de levier prise ici pourrait facilement rapporter 10 fois sa mise — voire 20 fois — en un an.

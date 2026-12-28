@@ -4,6 +4,7 @@ slug: "market-is-still-in-lalaland"
 date: "2023-05-11"
 language: "ja"
 topics: [investment]
+verdict: "wrong"
 canonical: "https://kertin-blog.kkertin1214.workers.dev/ja/essays/market-is-still-in-lalaland"
 summary: "FRBの利上げサイクルはすでに終わったかもしれないが、QTはシリコンバレー銀行の事件後も続いている。逆レポとビットコインは流動性が依然として潤沢であることを示しており、市場は2022年10月の安値を守り抜いている。"
 ---

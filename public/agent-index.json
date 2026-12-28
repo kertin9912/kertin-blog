@@ -500,7 +500,7 @@
           "ビットコイン"
         ]
       },
-      "verdict": null,
+      "verdict": "wrong",
       "urls": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/market-is-still-in-lalaland",
         "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/market-is-still-in-lalaland",
@@ -892,7 +892,7 @@
           "市場心理"
         ]
       },
-      "verdict": null,
+      "verdict": "correct",
       "urls": {
         "en": "https://kertin-blog.kkertin1214.workers.dev/essays/after-the-capitulation",
         "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/after-the-capitulation",
@@ -1145,10 +1145,10 @@
         "ja": "10倍、あるいは20倍"
       },
       "summary": {
-        "zh": "大跌与大涨总是相互伴随。去年 4 月说过同样的话；这一次，现在的任何多头仓位都可能在一年内涨 10 倍，甚至 20 倍。",
-        "en": "Falls and rallies travel together. I said the same last April — and this time, any long position placed here could return 10x, maybe 20x, in a year.",
-        "fr": "Les chutes et les rebonds vont de pair. Je disais la même chose en avril dernier — et cette fois, toute position longue prise ici pourrait rapporter 10 fois sa mise, peut-être 20 fois, en un an.",
-        "ja": "下落と上昇はいつも一緒にやってくる。去年の4月にも同じことを言った――そして今回は、ここで建てるどんなロングポジションも、1年で10倍、もしかすると20倍のリターンを上げるかもしれない。"
+        "zh": "大跌与大涨总是相互伴随。去年 4 月说过同样的话；这一次，现在的任何杠杆多头仓位都可能在一年内涨 10 倍，甚至 20 倍。",
+        "en": "Falls and rallies travel together. I said the same last April — and this time, any leveraged long position placed here could return 10x, maybe 20x, in a year.",
+        "fr": "Les chutes et les rebonds vont de pair. Je disais la même chose en avril dernier — et cette fois, toute position longue à effet de levier prise ici pourrait rapporter 10 fois sa mise, peut-être 20 fois, en un an.",
+        "ja": "下落と上昇はいつも一緒にやってくる。去年の4月にも同じことを言った――そして今回は、ここで建てるどんなレバレッジをかけたロングポジションも、1年で10倍、もしかすると20倍のリターンを上げるかもしれない。"
       },
       "tags": {
         "zh": [

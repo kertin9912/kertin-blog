@@ -310,6 +310,7 @@ Quelques objectifs en cas de scénario extrême :
 - Markdown file: https://kertin-blog.kkertin1214.workers.dev/fr/essays/market-is-still-in-lalaland.md
 - Published: 2023-05-11
 - Topics: investment
+- Verdict: wrong
 - Summary: Le cycle de hausse des taux de la Fed est peut-être terminé, mais le QT se poursuit après l'affaire Silicon Valley Bank. Reverse repos et bitcoin montrent une liquidité encore abondante ; le marché a tenu son point bas d'octobre 2022.
 
 En mai 2023, le marché semble encore vivre dans un rêve.
@@ -581,6 +582,7 @@ Je crois qu’à mesure que la technologie progressera, de nouveaux géants comm
 - Markdown file: https://kertin-blog.kkertin1214.workers.dev/fr/essays/after-the-capitulation.md
 - Published: 2025-04-06
 - Topics: investment
+- Verdict: correct
 - Summary: Une nouvelle capitulation à inscrire dans les livres d’histoire, après 1987, 2008 et 2020. Après une chute aussi violente, au moins un rebond vigoureux devrait suivre.
 
 Les 3 et 4 avril ont été marqués par une capitulation historique. Les trois derniers épisodes comparables remontent à octobre 1987, novembre 2008 et mars 2020.
@@ -734,13 +736,13 @@ Départ du fondateur-CEO → vide de leadership → incertitude sur la successio
 - Markdown file: https://kertin-blog.kkertin1214.workers.dev/fr/essays/tenfold-maybe-twenty.md
 - Published: 2026-11-22
 - Topics: investment
-- Summary: Les chutes et les rebonds vont de pair. Je disais la même chose en avril dernier — et cette fois, toute position longue prise ici pourrait rapporter 10 fois sa mise, peut-être 20 fois, en un an.
+- Summary: Les chutes et les rebonds vont de pair. Je disais la même chose en avril dernier — et cette fois, toute position longue à effet de levier prise ici pourrait rapporter 10 fois sa mise, peut-être 20 fois, en un an.
 
 Les grandes chutes et les grands rebonds vont de pair. Je m’attends à au moins une journée de rebond violent la semaine prochaine après cette baisse épique : le marché ne peut pas continuer à chuter à un angle de 90 degrés.
 
 (J’ai dit la même chose en avril dernier, lors du « Liberation Day ». C’est la première de mes deux lois sur les actions américaines.)
 
-Traitez-moi de fou, mais je pense sincèrement que n’importe quelle position longue prise ici pourrait facilement rapporter 10 fois sa mise — voire 20 fois — en un an.
+Traitez-moi de fou, mais je pense sincèrement que n’importe quelle position longue à effet de levier prise ici pourrait facilement rapporter 10 fois sa mise — voire 20 fois — en un an.
 
 ---
 

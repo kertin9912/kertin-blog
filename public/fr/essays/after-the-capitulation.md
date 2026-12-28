@@ -4,6 +4,7 @@ slug: "after-the-capitulation"
 date: "2025-04-06"
 language: "fr"
 topics: [investment]
+verdict: "correct"
 canonical: "https://kertin-blog.kkertin1214.workers.dev/fr/essays/after-the-capitulation"
 summary: "Une nouvelle capitulation à inscrire dans les livres d’histoire, après 1987, 2008 et 2020. Après une chute aussi violente, au moins un rebond vigoureux devrait suivre."
 ---

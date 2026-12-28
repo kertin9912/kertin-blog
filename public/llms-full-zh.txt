@@ -312,6 +312,7 @@ According to new BOE projections, CPI inflation is expected to rise to 13.3% in 
 - Markdown file: https://kertin-blog.kkertin1214.workers.dev/zh/essays/market-is-still-in-lalaland.md
 - Published: 2023-05-11
 - Topics: investment
+- Verdict: wrong
 - Summary: 联储的加息周期或许已经结束，QT 却在硅谷银行事件后继续。逆回购和比特币显示流动性依然充裕，而市场已经守住 2022 年 10 月的低点。
 
 2023 年 5 月，市场看起来仍活在梦里。
@@ -585,6 +586,7 @@ TSLA、NVDA、NFLX、META、BRK.A、AVGO——看这些伟大公司的股价，�
 - Markdown file: https://kertin-blog.kkertin1214.workers.dev/zh/essays/after-the-capitulation.md
 - Published: 2025-04-06
 - Topics: investment
+- Verdict: correct
 - Summary: 1987、2008、2020 之后的又一次投降式抛售。大跌之后，至少会有一次暴涨。
 
 4 月 3–4 日，市场出现了历史性的投降式抛售。此前三次类似的场面，分别是 1987 年 10 月、2008 年 11 月和 2020 年 3 月。
@@ -738,13 +740,13 @@ TSLA、NVDA、NFLX、META、BRK.A、AVGO——看这些伟大公司的股价，�
 - Markdown file: https://kertin-blog.kkertin1214.workers.dev/zh/essays/tenfold-maybe-twenty.md
 - Published: 2026-11-22
 - Topics: investment
-- Summary: 大跌与大涨总是相互伴随。去年 4 月说过同样的话；这一次，现在的任何多头仓位都可能在一年内涨 10 倍，甚至 20 倍。
+- Summary: 大跌与大涨总是相互伴随。去年 4 月说过同样的话；这一次，现在的任何杠杆多头仓位都可能在一年内涨 10 倍，甚至 20 倍。
 
 大跌与大涨总是相互伴随。我预计，在这场史诗级的大跌之后，下周市场至少会出现一天暴涨——市场不可能一直以 90 度的斜率往下走。
 
 （去年 4 月 Liberation Day 时，我也说过这句话。这是我总结的美股两大定律中的第一条。）
 
-你也许会觉得我疯了，但我确实认为：现在建立的任何多头仓位，都可能在一年内轻松带来 10 倍，甚至 20 倍的回报。
+你也许会觉得我疯了，但我确实认为：现在建立的任何杠杆多头仓位，都可能在一年内轻松带来 10 倍，甚至 20 倍的回报。
 
 ---
 

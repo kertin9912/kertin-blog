@@ -204,6 +204,14 @@ describe("Kertin's blog pages", () => {
 		const correct = renderToStaticMarkup(<VerdictNote locale="en" verdict="correct" />);
 		expect(correct).toContain('verdict-note verdict-correct');
 		expect(correct).toContain('proven right');
+
+		const wrong2023 = renderToStaticMarkup(<EssayPage locale="zh" slug="market-is-still-in-lalaland" />);
+		expect(wrong2023).toContain('作者注：本文观点后来被证实为错误。');
+		expect(wrong2023).toContain('class="verdict-note verdict-wrong article-verdict"');
+
+		const right2025 = renderToStaticMarkup(<EssayPage locale="zh" slug="after-the-capitulation" />);
+		expect(right2025).toContain('作者注：本文观点后来被证实为正确。');
+		expect(right2025).toContain('class="verdict-note verdict-correct article-verdict"');
 	});
 
 	it('renders a synced article with its gallery in the archive and on its own page', () => {

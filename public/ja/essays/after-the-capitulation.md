@@ -4,6 +4,7 @@ slug: "after-the-capitulation"
 date: "2025-04-06"
 language: "ja"
 topics: [investment]
+verdict: "correct"
 canonical: "https://kertin-blog.kkertin1214.workers.dev/ja/essays/after-the-capitulation"
 summary: "1987年、2008年、2020年に続く、歴史に残る投げ売り。これほど激しい下落の後には、少なくとも1回は急激な反発が訪れるはずだ。"
 ---

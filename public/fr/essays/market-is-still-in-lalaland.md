@@ -4,6 +4,7 @@ slug: "market-is-still-in-lalaland"
 date: "2023-05-11"
 language: "fr"
 topics: [investment]
+verdict: "wrong"
 canonical: "https://kertin-blog.kkertin1214.workers.dev/fr/essays/market-is-still-in-lalaland"
 summary: "Le cycle de hausse des taux de la Fed est peut-être terminé, mais le QT se poursuit après l'affaire Silicon Valley Bank. Reverse repos et bitcoin montrent une liquidité encore abondante ; le marché a tenu son point bas d'octobre 2022."
 ---

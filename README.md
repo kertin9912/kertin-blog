@@ -66,7 +66,7 @@ Article Markdown highlights dollar-prefixed tickers such as `$CRWV`, `$MU`, `$SN
 
 ### Author notes
 
-An essay may carry `verdict: "wrong"` or `verdict: "correct"`. The homepage card and article header then show a red or green dot with a localized **Author’s note** that the view was later proven wrong or right. The current wrong call is `when-will-the-us-enter-a-recession` (2023-11-26). Keep the verdicts in `content/essays.json`; colors live in `--verdict-wrong` / `--verdict-correct` and the shared UI is `src/client/components/VerdictNote.tsx`. Add a verdict only when the owner supplies an assessment.
+An essay may carry `verdict: "wrong"` or `verdict: "correct"`. The homepage card and article header then show a red or green dot with a localized **Author’s note** that the view was later proven wrong or right. Current verdicts: `market-is-still-in-lalaland` (2023-05-11, wrong), `when-will-the-us-enter-a-recession` (2023-11-26, wrong), and `after-the-capitulation` (2025-04-06, correct). Keep the verdicts in `content/essays.json`; colors live in `--verdict-wrong` / `--verdict-correct` and the shared UI is `src/client/components/VerdictNote.tsx`. Add a verdict only when the owner supplies an assessment.
 
 ## Disclosure
 

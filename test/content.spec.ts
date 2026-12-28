@@ -92,7 +92,11 @@ describe("Kertin's blog content", () => {
 		expect(essay?.verdict).toBe('wrong');
 		expect(essayNeighbours(essay!).previous?.slug).toBe('market-is-still-in-lalaland');
 		expect(essayNeighbours(essay!).next?.slug).toBe('2023-market-review');
-		expect(essays.filter((entry) => entry.verdict).map((entry) => entry.slug)).toEqual(['when-will-the-us-enter-a-recession']);
+		expect(essays.filter((entry) => entry.verdict).map((entry) => [entry.slug, entry.verdict])).toEqual([
+			['market-is-still-in-lalaland', 'wrong'],
+			['when-will-the-us-enter-a-recession', 'wrong'],
+			['after-the-capitulation', 'correct'],
+		]);
 		for (const locale of LOCALES) {
 			expect(essay?.content[locale]).toContain('/charts/us-yield-curve-2023-11-26.png');
 			expect(essay?.content[locale]).toContain('/charts/fed-reverse-repo-2023-11-26.png');

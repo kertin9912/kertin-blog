@@ -4,6 +4,7 @@ slug: "after-the-capitulation"
 date: "2025-04-06"
 language: "zh-CN"
 topics: [investment]
+verdict: "correct"
 canonical: "https://kertin-blog.kkertin1214.workers.dev/zh/essays/after-the-capitulation"
 summary: "1987、2008、2020 之后的又一次投降式抛售。大跌之后，至少会有一次暴涨。"
 ---

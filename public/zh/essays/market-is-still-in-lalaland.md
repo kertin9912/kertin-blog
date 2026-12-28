@@ -4,6 +4,7 @@ slug: "market-is-still-in-lalaland"
 date: "2023-05-11"
 language: "zh-CN"
 topics: [investment]
+verdict: "wrong"
 canonical: "https://kertin-blog.kkertin1214.workers.dev/zh/essays/market-is-still-in-lalaland"
 summary: "联储的加息周期或许已经结束，QT 却在硅谷银行事件后继续。逆回购和比特币显示流动性依然充裕，而市场已经守住 2022 年 10 月的低点。"
 ---

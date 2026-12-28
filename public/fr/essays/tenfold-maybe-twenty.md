@@ -5,7 +5,7 @@ date: "2026-11-22"
 language: "fr"
 topics: [investment]
 canonical: "https://kertin-blog.kkertin1214.workers.dev/fr/essays/tenfold-maybe-twenty"
-summary: "Les chutes et les rebonds vont de pair. Je disais la même chose en avril dernier — et cette fois, toute position longue prise ici pourrait rapporter 10 fois sa mise, peut-être 20 fois, en un an."
+summary: "Les chutes et les rebonds vont de pair. Je disais la même chose en avril dernier — et cette fois, toute position longue à effet de levier prise ici pourrait rapporter 10 fois sa mise, peut-être 20 fois, en un an."
 ---
 
 # Dix fois, peut-être vingt fois
@@ -14,4 +14,4 @@ Les grandes chutes et les grands rebonds vont de pair. Je m’attends à au moin
 
 (J’ai dit la même chose en avril dernier, lors du « Liberation Day ». C’est la première de mes deux lois sur les actions américaines.)
 
-Traitez-moi de fou, mais je pense sincèrement que n’importe quelle position longue prise ici pourrait facilement rapporter 10 fois sa mise — voire 20 fois — en un an.
+Traitez-moi de fou, mais je pense sincèrement que n’importe quelle position longue à effet de levier prise ici pourrait facilement rapporter 10 fois sa mise — voire 20 fois — en un an.
