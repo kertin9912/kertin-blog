@@ -82,6 +82,20 @@ describe("Kertin's blog content", () => {
 		expect(review?.content.zh).toContain('**杠杆做多 ETF**');
 	});
 
+	it('keeps the removed China calls and personal rotation passage out of the 2024 review', () => {
+		const review = findEssay('2024-market-review');
+		expect(review?.content.zh).not.toContain('中国经济面临大麻烦');
+		expect(review?.content.zh).not.toContain('中证流通指数 4200 点');
+		expect(review?.content.zh).not.toContain('个人操作方面');
+		expect(review?.content.zh).toContain('美国经济继续稳健增长，美股涨势不减。');
+		expect(review?.content.zh).toContain('对 2025 年年终点位的猜测：标普 500 指数 7000 点。');
+		expect(review?.content.en).toContain('My guesses for 2025 year-end levels: S&P 500 7,000.');
+		for (const locale of LOCALES) {
+			expect(review?.content[locale]).not.toMatch(/个人操作方面|On my own trading|Pour ce qui est de mes propres opérations|私自身の取引について/);
+			expect(review?.content[locale]).not.toMatch(/China is in deep trouble|La Chine connaît de graves difficultés|中国は深刻な窮地|中国经济面临大麻烦/);
+		}
+	});
+
 	it('files every post under exactly one archive topic', () => {
 		const counts = Object.fromEntries(ESSAY_TOPICS.map((topic) => [topic, essays.filter((essay) => essay.topics.includes(topic)).length]));
 		expect(counts).toEqual({ investment: 20, ai: 1 });

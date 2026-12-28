@@ -8,10 +8,8 @@ A-shares suffered a broad crash in early February. Mass purchases by the nationa
 
 The defining feature of US markets in 2024 was that the economy stood rock-solid and the bull market kept going. Bitcoin crossed $100,000. Nvidia briefly became the most valuable company. After Trump’s election win, Tesla became the flagship MAGA stock and surged. The Nasdaq crossed 20,000, the Dow touched 45,000, and the S&P 500 briefly rose above 6,000.
 
-On my own trading: after cutting A-share losses in March, I rotated into US equities. I am now all-in on the US. That move rescued my net worth, and I will never again touch anything China-related.
-
 ## 2025 outlook
 
-China is in deep trouble: property keeps sliding, exports are under extreme pressure, and the RMB is drifting toward 7.5. The US economy should keep growing steadily and US equities should keep rising.
+The US economy should keep growing steadily and US equities should keep rising.
 
-My guesses for 2025 year-end levels: CSI Free Float Index 4,200; S&P 500 7,000.
+My guesses for 2025 year-end levels: S&P 500 7,000.
