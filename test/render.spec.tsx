@@ -71,11 +71,11 @@ describe("Kertin's blog pages", () => {
 		expect(html).toContain('史诗级抛售之后');
 	});
 
-	it('renders the newest year with 17 posts and newest-first order', () => {
+	it('renders the newest year with 18 posts and newest-first order', () => {
 		const html = renderToStaticMarkup(<HomePage locale="en" year={2026} />);
 		expect(html).toContain('<h2 id="year-heading">2026</h2>');
-		expect(html).toContain('17 posts');
-		expect(html).toContain('Showing 10 of 17');
+		expect(html).toContain('18 posts');
+		expect(html).toContain('Showing 10 of 18');
 		expect(html).toContain('November 5, 2026 — The Great AI Stock Massacre');
 		expect(html).toContain('The AI Bear Case');
 		expect(html).toContain('Tenfold, Maybe Twenty');
@@ -83,7 +83,8 @@ describe("Kertin's blog pages", () => {
 		expect(html).toContain('Nasdaq 2026 Recap');
 		expect(html).toContain('TRUMP 2.0: War, Tariffs, and Geopolitical Coercion');
 		expect(html).toContain('NV Is the Nasdaq, and the Nasdaq Is NV');
-		expect(html).toContain('NVDA Q2 Earnings Analysis: Quarterly Revenue Nears $100 Billion');
+		expect(html).toContain('Powell and Warsh: How the Two Fed Chairs Differ');
+		expect(html).not.toContain('NVDA Q2 Earnings Analysis: Quarterly Revenue Nears $100 Billion');
 		expect(html).not.toContain('My Two Baseline Investment Principles');
 		expect(html).not.toContain('TSM Q2: Earnings, Guidance, and CAPEX All Revised Upward');
 	});
@@ -106,9 +107,9 @@ describe("Kertin's blog pages", () => {
 
 		const investment = renderToStaticMarkup(<HomePage locale="zh" year={null} tag="investment" />);
 		expect(investment).toContain('<h2 id="year-heading">投资</h2>');
-		expect(investment).toContain('28 篇');
-		expect(investment).toContain('已显示 10 / 28 篇');
-		expect(investment).toContain('NVDA Q2财报解析：单季营收逼近千亿美元');
+		expect(investment).toContain('29 篇');
+		expect(investment).toContain('已显示 10 / 29 篇');
+		expect(investment).toContain('Powell 和 Warsh：两任 Fed Chair 的差异');
 		expect(investment).not.toContain('美国大型 ETF 发行商研究');
 		expect(investment).toContain('AI 的看空理由');
 
@@ -130,7 +131,7 @@ describe("Kertin's blog pages", () => {
 
 		const descending = renderToStaticMarkup(<HomePage locale="en" year={2026} tag="investment" sort="desc" />);
 		expect(descending).toContain('Sort: Newest first');
-		expect(descending.indexOf('Nasdaq 2026 Recap')).toBeLessThan(descending.indexOf('NVDA Q2 Earnings Analysis: Quarterly Revenue Nears $100 Billion'));
+		expect(descending.indexOf('Nasdaq 2026 Recap')).toBeLessThan(descending.indexOf('Powell and Warsh: How the Two Fed Chairs Differ'));
 		expect(descending).toContain('href="/?year=2026&amp;tag=investment&amp;sort=asc"');
 		expect(descending).not.toContain('TSM Q2: Earnings, Guidance, and CAPEX All Revised Upward');
 	});
@@ -163,7 +164,7 @@ describe("Kertin's blog pages", () => {
 	it('renders at most the first ten posts until the reader scrolls to the bottom', () => {
 		const allYears = renderToStaticMarkup(<HomePage locale="en" year={null} />);
 		expect(allYears.match(/class="post-card"/g)).toHaveLength(10);
-		expect(allYears).toContain('Showing 10 of 32');
+		expect(allYears).toContain('Showing 10 of 33');
 		expect(allYears).toContain('Nasdaq 2026 Recap');
 		expect(allYears).toContain('TRUMP 2.0: War, Tariffs, and Geopolitical Coercion');
 		expect(allYears).toContain('NV Is the Nasdaq, and the Nasdaq Is NV');

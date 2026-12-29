@@ -67,9 +67,9 @@ describe('agent-friendly site files', () => {
 			zh: 'https://kertin-blog.kkertin1214.workers.dev/zh/charts',
 			fr: 'https://kertin-blog.kkertin1214.workers.dev/fr/charts',
 		});
-		expect(index.essays).toHaveLength(32);
+		expect(index.essays).toHaveLength(33);
 		expect(index.archive.topics).toEqual([
-			{ id: 'investment', label: { en: 'Investment', zh: '投资', fr: 'Investissement' }, count: 28 },
+			{ id: 'investment', label: { en: 'Investment', zh: '投资', fr: 'Investissement' }, count: 29 },
 			{ id: 'ai', label: { en: 'AI', zh: 'AI', fr: 'IA' }, count: 1 },
 			{ id: 'trump', label: { en: 'Trump', zh: 'Trump', fr: 'Trump' }, count: 1 },
 			{ id: 'valuation', label: { en: 'Valuation', zh: '估值', fr: 'Valorisation' }, count: 1 },
@@ -107,7 +107,7 @@ describe('agent-friendly site files', () => {
 				expect(sitemap).toContain(`<loc>https://kertin-blog.kkertin1214.workers.dev${prefix(locale)}/essays/${essay.slug}</loc>`);
 			}
 		}
-		expect(sitemap.match(/<url>/g)).toHaveLength(105);
+		expect(sitemap.match(/<url>/g)).toHaveLength(108);
 		for (const code of ['en', 'zh-CN', 'fr']) expect(sitemap).toContain(`hreflang="${code}"`);
 		expect(sitemap).not.toContain('/ja');
 		expect(sitemap).not.toContain('hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/en');

@@ -11,7 +11,7 @@ describe('Hormuz oil shock article', () => {
 	it('is a dated post in the exclusive Oil topic with the requested date', () => {
 		const essay = findEssay(slug)!;
 		expect(essay.date).toBe('2026-12-01');
-		expect(essay.order).toBe(29);
+		expect(essay.order).toBe(30);
 		expect(essay.topics).toEqual(['oil']);
 		expect(essay.title.zh).toBe('霍尔木兹海峡没有把油价推到 200 美元：供应冲击、库存缓冲与 2027 年的过剩预期');
 		expect(essayNeighbours(essay).previous?.slug).toBe('tenfold-maybe-twenty');

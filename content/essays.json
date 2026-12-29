@@ -486,9 +486,30 @@
 		"topics": ["investment"]
 	},
 	{
+		"slug": "powell-and-warsh-two-fed-chairs",
+		"date": "2026-11-01",
+		"order": 24,
+		"title": {
+			"zh": "Powell 和 Warsh：两任 Fed Chair 的差异",
+			"en": "Powell and Warsh: How the Two Fed Chairs Differ",
+			"fr": "Powell et Warsh : les différences entre deux Fed Chair"
+		},
+		"summary": {
+			"zh": "Powell 任内既有 2020 年无限 QE 和 2022 年 Jackson Hole 的强硬，也有 2018 年过度紧缩和 2021 年“通胀是暂时的”误判。Warsh 接任后用五个特别工作组、FOMC 会议改革和减少前瞻指引重塑美联储的制度框架；由于任期尚短，暂不打分。",
+			"en": "Powell's tenure included both the 2020 unlimited QE and the tough stance at Jackson Hole in 2022, as well as the over-tightening of 2018 and the 2021 misjudgment that \"inflation is transitory.\" Since taking over, Warsh has reshaped the Fed's institutional framework through five task forces, FOMC meeting reforms, and reduced forward guidance; given his short tenure so far, no score is assigned yet.",
+			"fr": "Sous Powell, on trouve à la fois le QE illimité de 2020 et la fermeté de Jackson Hole en 2022, mais aussi le resserrement excessif de 2018 et l'erreur d'appréciation de 2021 selon laquelle « l'inflation est transitoire ». Après sa prise de fonction, Warsh a remodelé le cadre institutionnel de la Fed au moyen de cinq groupes de travail spéciaux, d'une réforme des réunions du FOMC et d'une réduction des indications prospectives ; son mandat étant encore court, il n'est pas encore noté."
+		},
+		"tags": {
+			"zh": ["美联储", "Powell", "Warsh", "货币政策"],
+			"en": ["Federal Reserve", "Powell", "Warsh", "Monetary Policy"],
+			"fr": ["Fed", "Powell", "Warsh", "Politique monétaire"]
+		},
+		"topics": ["investment"]
+	},
+	{
 		"slug": "the-great-ai-stock-massacre",
 		"date": "2026-11-07",
-		"order": 24,
+		"order": 25,
 		"title": {
 			"zh": "AI 股大屠杀：2026 年 11 月 5 日",
 			"en": "November 5, 2026 — The Great AI Stock Massacre",
@@ -509,7 +530,7 @@
 	{
 		"slug": "either-everyone-is-wrong",
 		"date": "2026-11-11",
-		"order": 25,
+		"order": 26,
 		"title": {
 			"zh": "要么全错了，要么这是 AI 牛市最大的买点",
 			"en": "Either Everyone Is Wrong, or This Is the Buy",
@@ -530,7 +551,7 @@
 	{
 		"slug": "nvda-is-nasdaq",
 		"date": "2026-11-13",
-		"order": 26,
+		"order": 27,
 		"title": {
 			"zh": "NV就是纳指，纳指就是NV",
 			"en": "NV Is the Nasdaq, and the Nasdaq Is NV",
@@ -551,7 +572,7 @@
 	{
 		"slug": "the-ai-bear-case",
 		"date": "2026-11-21",
-		"order": 27,
+		"order": 28,
 		"title": {
 			"zh": "AI 的看空理由",
 			"en": "The AI Bear Case",
@@ -572,7 +593,7 @@
 	{
 		"slug": "tenfold-maybe-twenty",
 		"date": "2026-11-22",
-		"order": 28,
+		"order": 29,
 		"title": {
 			"zh": "10 倍，或者 20 倍",
 			"en": "Tenfold, Maybe Twenty",
@@ -593,7 +614,7 @@
 	{
 		"slug": "hormuz-strait-oil-shock-and-2027-surplus",
 		"date": "2026-12-01",
-		"order": 29,
+		"order": 30,
 		"title": {
 			"zh": "霍尔木兹海峡没有把油价推到 200 美元：供应冲击、库存缓冲与 2027 年的过剩预期",
 			"en": "The Strait of Hormuz Has Not Pushed Oil to $200: Supply Shock, Inventory Buffers and the 2027 Surplus Outlook",
@@ -614,7 +635,7 @@
 	{
 		"slug": "ai-milestones-2026",
 		"date": "2026-12-27",
-		"order": 30,
+		"order": 31,
 		"title": {
 			"zh": "2026 年值得纪念的 AI 里程碑",
 			"en": "AI Milestones Worth Remembering From 2026",
@@ -635,7 +656,7 @@
 	{
 		"slug": "trump-2-0",
 		"date": "2026-12-28",
-		"order": 31,
+		"order": 32,
 		"title": {
 			"zh": "TRUMP 2.0：战争、关税与地缘政治胁迫",
 			"en": "TRUMP 2.0: War, Tariffs, and Geopolitical Coercion",
@@ -656,7 +677,7 @@
 	{
 		"slug": "nasdaq-2026-recap",
 		"date": "2026-12-31",
-		"order": 32,
+		"order": 33,
 		"title": {
 			"zh": "纳斯达克 2026 Recap",
 			"en": "Nasdaq 2026 Recap",

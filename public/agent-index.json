@@ -58,7 +58,7 @@
     "years": [
       {
         "year": "2026",
-        "count": 17
+        "count": 18
       },
       {
         "year": "2025",
@@ -85,7 +85,7 @@
           "zh": "投资",
           "fr": "Investissement"
         },
-        "count": 28
+        "count": 29
       },
       {
         "id": "ai",
@@ -1249,10 +1249,60 @@
       }
     },
     {
+      "slug": "powell-and-warsh-two-fed-chairs",
+      "date": "2026-11-01",
+      "year": 2026,
+      "order": 24,
+      "topics": [
+        "investment"
+      ],
+      "title": {
+        "zh": "Powell 和 Warsh：两任 Fed Chair 的差异",
+        "en": "Powell and Warsh: How the Two Fed Chairs Differ",
+        "fr": "Powell et Warsh : les différences entre deux Fed Chair"
+      },
+      "summary": {
+        "zh": "Powell 任内既有 2020 年无限 QE 和 2022 年 Jackson Hole 的强硬，也有 2018 年过度紧缩和 2021 年“通胀是暂时的”误判。Warsh 接任后用五个特别工作组、FOMC 会议改革和减少前瞻指引重塑美联储的制度框架；由于任期尚短，暂不打分。",
+        "en": "Powell's tenure included both the 2020 unlimited QE and the tough stance at Jackson Hole in 2022, as well as the over-tightening of 2018 and the 2021 misjudgment that \"inflation is transitory.\" Since taking over, Warsh has reshaped the Fed's institutional framework through five task forces, FOMC meeting reforms, and reduced forward guidance; given his short tenure so far, no score is assigned yet.",
+        "fr": "Sous Powell, on trouve à la fois le QE illimité de 2020 et la fermeté de Jackson Hole en 2022, mais aussi le resserrement excessif de 2018 et l'erreur d'appréciation de 2021 selon laquelle « l'inflation est transitoire ». Après sa prise de fonction, Warsh a remodelé le cadre institutionnel de la Fed au moyen de cinq groupes de travail spéciaux, d'une réforme des réunions du FOMC et d'une réduction des indications prospectives ; son mandat étant encore court, il n'est pas encore noté."
+      },
+      "tags": {
+        "zh": [
+          "美联储",
+          "Powell",
+          "Warsh",
+          "货币政策"
+        ],
+        "en": [
+          "Federal Reserve",
+          "Powell",
+          "Warsh",
+          "Monetary Policy"
+        ],
+        "fr": [
+          "Fed",
+          "Powell",
+          "Warsh",
+          "Politique monétaire"
+        ]
+      },
+      "verdict": null,
+      "urls": {
+        "en": "https://kertin-blog.kkertin1214.workers.dev/essays/powell-and-warsh-two-fed-chairs",
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/powell-and-warsh-two-fed-chairs",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/powell-and-warsh-two-fed-chairs"
+      },
+      "markdown": {
+        "en": "https://kertin-blog.kkertin1214.workers.dev/essays/powell-and-warsh-two-fed-chairs.md",
+        "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/essays/powell-and-warsh-two-fed-chairs.md",
+        "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/essays/powell-and-warsh-two-fed-chairs.md"
+      }
+    },
+    {
       "slug": "the-great-ai-stock-massacre",
       "date": "2026-11-07",
       "year": 2026,
-      "order": 24,
+      "order": 25,
       "topics": [
         "investment"
       ],
@@ -1299,7 +1349,7 @@
       "slug": "either-everyone-is-wrong",
       "date": "2026-11-11",
       "year": 2026,
-      "order": 25,
+      "order": 26,
       "topics": [
         "investment"
       ],
@@ -1346,7 +1396,7 @@
       "slug": "nvda-is-nasdaq",
       "date": "2026-11-13",
       "year": 2026,
-      "order": 26,
+      "order": 27,
       "topics": [
         "investment"
       ],
@@ -1396,7 +1446,7 @@
       "slug": "the-ai-bear-case",
       "date": "2026-11-21",
       "year": 2026,
-      "order": 27,
+      "order": 28,
       "topics": [
         "investment"
       ],
@@ -1443,7 +1493,7 @@
       "slug": "tenfold-maybe-twenty",
       "date": "2026-11-22",
       "year": 2026,
-      "order": 28,
+      "order": 29,
       "topics": [
         "investment"
       ],
@@ -1490,7 +1540,7 @@
       "slug": "hormuz-strait-oil-shock-and-2027-surplus",
       "date": "2026-12-01",
       "year": 2026,
-      "order": 29,
+      "order": 30,
       "topics": [
         "oil"
       ],
@@ -1540,7 +1590,7 @@
       "slug": "ai-milestones-2026",
       "date": "2026-12-27",
       "year": 2026,
-      "order": 30,
+      "order": 31,
       "topics": [
         "ai"
       ],
@@ -1587,7 +1637,7 @@
       "slug": "trump-2-0",
       "date": "2026-12-28",
       "year": 2026,
-      "order": 31,
+      "order": 32,
       "topics": [
         "trump"
       ],
@@ -1637,7 +1687,7 @@
       "slug": "nasdaq-2026-recap",
       "date": "2026-12-31",
       "year": 2026,
-      "order": 32,
+      "order": 33,
       "topics": [
         "investment"
       ],

@@ -19,7 +19,7 @@ The header links to **Markets** at `/markets` (localized `/zh/markets`, `/fr/mar
 
 **Market prices.** The live card on `/markets` shows daily closes for SPY, QQQ and NVDA from `/api/market/chart?symbol=...`. The blog Worker uses its `ASIDE` Service Binding to call Aside's `GET /api/internal/market-chart` with the shared `ASIDE_SYNC_SECRET`; Aside reads the same Twelve Data daily series as its Markets section and caches it for 30 minutes, while the blog caches for 10 minutes and can serve the last cached series as stale. The browser never receives the provider key. `MarketPriceChart` renders its own SVG line, grid, crosshair and HTML axis labels with 1M/6M/YTD/1Y/5Y ranges, pointer and keyboard inspection, light/dark tokens and localized copy. It does not use Zeact or another chart library.
 
-The archive renders at most **10 posts initially**. When the reader reaches the bottom, the next 10 are added (then another 10, and so on); a status line reports counts for the current selection (currently 32 static posts, or 34 after the two live synced posts load). Short result sets render at once with no status line.
+The archive renders at most **10 posts initially**. When the reader reaches the bottom, the next 10 are added (then another 10, and so on); a status line reports counts for the current selection (currently 33 static posts, or 35 after the two live synced posts load). Short result sets render at once with no status line.
 
 ## Agent-friendly access
 

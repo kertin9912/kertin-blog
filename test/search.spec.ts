@@ -31,7 +31,7 @@ describe('archive search', () => {
 	it('loads locale-specific full-text indexes and the lazy article body', async () => {
 		for (const locale of LOCALES) {
 			const index = await loadSearchIndex(locale);
-			expect(Object.keys(index), locale).toHaveLength(32);
+			expect(Object.keys(index), locale).toHaveLength(33);
 			expect(index['ai-milestones-2026'], locale).toContain('openclaw');
 		}
 		const en = await loadSearchIndex('en');

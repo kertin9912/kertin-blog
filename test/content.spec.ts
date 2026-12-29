@@ -4,7 +4,7 @@ import { essays as catalogEssays } from '../src/client/content/catalog';
 import { LOCALES } from '../src/client/lib/locale';
 
 describe("Kertin's blog content", () => {
-	it('publishes all thirty-two posts in chronological order', () => {
+	it('publishes all thirty-three posts in chronological order', () => {
 		expect(essays.map((essay) => essay.slug)).toEqual([
 			'before-the-storm', 'fed-put-and-the-fsdc-put', 'tsunami-incoming-dont-fight-the-fed', 'the-keyword-is-wti', 'maybe-the-top-of-a-bmr',
 			'no-capitulation-yet-hold-fire', 'market-is-still-in-lalaland', 'equity-valuation',
@@ -13,7 +13,7 @@ describe("Kertin's blog content", () => {
 			'two-investment-principles',
 			'tsm-q2-results-guidance-and-capex', 'google-26q2-search-cloud-and-capex', 'ai-capex-and-tech-buybacks',
 			'amzn-26q2-aws-accelerates', 'msft-fy26-q4-azure-accelerates', 'sndk-q4-growth-deceleration', 'nvda-q2-fy2027-results',
-			'the-great-ai-stock-massacre', 'either-everyone-is-wrong', 'nvda-is-nasdaq', 'the-ai-bear-case', 'tenfold-maybe-twenty',
+			'powell-and-warsh-two-fed-chairs', 'the-great-ai-stock-massacre', 'either-everyone-is-wrong', 'nvda-is-nasdaq', 'the-ai-bear-case', 'tenfold-maybe-twenty',
 			'hormuz-strait-oil-shock-and-2027-surplus', 'ai-milestones-2026', 'trump-2-0', 'nasdaq-2026-recap',
 		]);
 		expect(essays.map((essay) => essay.date)).toEqual([
@@ -22,13 +22,13 @@ describe("Kertin's blog content", () => {
 			'2023-12-31', '2024-08-15', '2024-08-20', '2024-12-31', '2025-02-23', '2025-04-06',
 			'2026-01-08',
 			'2026-07-16', '2026-07-23', '2026-07-27', '2026-07-30', '2026-07-30', '2026-08-06', '2026-08-27',
-			'2026-11-07', '2026-11-11', '2026-11-13', '2026-11-21', '2026-11-22',
+			'2026-11-01', '2026-11-07', '2026-11-11', '2026-11-13', '2026-11-21', '2026-11-22',
 			'2026-12-01', '2026-12-27', '2026-12-28', '2026-12-31',
 		]);
 	});
 
 	it('keeps lightweight catalog reading times in sync without bundling article bodies', () => {
-		expect(catalogEssays).toHaveLength(32);
+		expect(catalogEssays).toHaveLength(33);
 		for (const essay of essays) {
 			const meta = catalogEssays.find((entry) => entry.slug === essay.slug);
 			expect(meta?.readingMinutes).toEqual(essay.readingMinutes);
@@ -184,7 +184,7 @@ describe("Kertin's blog content", () => {
 
 	it('files every post under exactly one archive topic', () => {
 		const counts = Object.fromEntries(ESSAY_TOPICS.map((topic) => [topic, essays.filter((essay) => essay.topics.includes(topic)).length]));
-		expect(counts).toEqual({ investment: 28, ai: 1, trump: 1, valuation: 1, oil: 1 });
+		expect(counts).toEqual({ investment: 29, ai: 1, trump: 1, valuation: 1, oil: 1 });
 		expect(essays.every((essay) => essay.topics.length === 1)).toBe(true);
 	});
 
@@ -226,7 +226,7 @@ describe("Kertin's blog content", () => {
 			gallery: [{ url: '/media/ramblings/test/pixel.png', alt: { ...essays[0].title } }],
 		};
 		const merged = mergeEssayLists([remote, essays[0], remote]);
-		expect(merged).toHaveLength(33);
+		expect(merged).toHaveLength(34);
 		expect(findEssay('synced-remote-test', merged)).toBe(remote);
 		expect(findEssay('synced-remote-test')).toBeUndefined();
 		expect(merged.some((essay) => essay.slug === 'before-the-storm')).toBe(true);
