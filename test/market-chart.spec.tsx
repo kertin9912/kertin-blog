@@ -1,6 +1,7 @@
 import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, expect, it } from 'vitest';
 import ChartsPage from '../src/client/pages/ChartsPage';
+import MarketsPage from '../src/client/pages/MarketsPage';
 import type { MarketPricePoint } from '../src/shared/marketChart';
 import {
 	filterMarketRange,
@@ -55,14 +56,16 @@ describe('market price chart math', () => {
 });
 
 describe('market price chart UI', () => {
-	it('adds a localized price section above the static charts without Zeact', () => {
-		const expected: Array<[Locale, string, string]> = [
-			['en', 'Market prices', 'Loading prices…'],
-			['zh', '市场价格', '正在载入价格…'],
-			['fr', 'Cours du marché', 'Chargement des cours…'],
+	it('renders the localized price section on its own Markets page without Zeact', () => {
+		const expected: Array<[Locale, string, string, string]> = [
+			['en', 'Markets', 'Market prices', 'Loading prices…'],
+			['zh', '市场', '市场价格', '正在载入价格…'],
+			['fr', 'Marchés', 'Cours du marché', 'Chargement des cours…'],
 		];
-		for (const [locale, title, loading] of expected) {
-			const html = renderToStaticMarkup(<ChartsPage locale={locale} />);
+		for (const [locale, pageTitle, title, loading] of expected) {
+			const html = renderToStaticMarkup(<MarketsPage locale={locale} />);
+			expect(html).toContain('class="markets-page"');
+			expect(html).toContain(`<h1 id="markets-title" class="sr-only">${pageTitle}</h1>`);
 			expect(html).toContain('class="market-price"');
 			expect(html).toContain(`<h2 id="market-price-title">${title}</h2>`);
 			expect(html).toContain(loading);
@@ -71,7 +74,14 @@ describe('market price chart UI', () => {
 			expect(html).toContain('>NVDA</button>');
 			expect(html).toContain('aria-pressed="true"');
 			expect(html).not.toContain('zeact');
-			expect(html.match(/<figure class="chart-entry">/g)).toHaveLength(5);
+			expect(html).not.toContain('<figure class="chart-entry">');
 		}
+	});
+
+	it('keeps the static Charts page separate from Market prices', () => {
+		const html = renderToStaticMarkup(<ChartsPage locale="en" />);
+		expect(html).toContain('<h1 id="charts-title" class="sr-only">Charts</h1>');
+		expect(html).not.toContain('class="market-price"');
+		expect(html.match(/<figure class="chart-entry">/g)).toHaveLength(5);
 	});
 });

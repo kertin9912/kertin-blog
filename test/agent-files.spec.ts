@@ -18,6 +18,7 @@ describe('agent-friendly site files', () => {
 		expect(llms).toContain('sort=asc');
 		expect(llms).toContain('default newest-first order');
 		expect(llms).toContain('/fr');
+		expect(llms).toContain('/markets');
 		expect(llms).toContain('/api/posts');
 
 		for (const essay of essays) {
@@ -56,6 +57,11 @@ describe('agent-friendly site files', () => {
 			{ code: 'zh', htmlLang: 'zh-CN', home: 'https://kertin-blog.kkertin1214.workers.dev/zh' },
 			{ code: 'fr', htmlLang: 'fr', home: 'https://kertin-blog.kkertin1214.workers.dev/fr' },
 		]);
+		expect(index.sections.markets).toEqual({
+			en: 'https://kertin-blog.kkertin1214.workers.dev/markets',
+			zh: 'https://kertin-blog.kkertin1214.workers.dev/zh/markets',
+			fr: 'https://kertin-blog.kkertin1214.workers.dev/fr/markets',
+		});
 		expect(index.sections.charts).toEqual({
 			en: 'https://kertin-blog.kkertin1214.workers.dev/charts',
 			zh: 'https://kertin-blog.kkertin1214.workers.dev/zh/charts',
@@ -94,13 +100,14 @@ describe('agent-friendly site files', () => {
 		const prefix = (locale: string) => (locale === 'en' ? '' : `/${locale}`);
 		for (const locale of LOCALES) {
 			expect(sitemap).toContain(`<loc>https://kertin-blog.kkertin1214.workers.dev${prefix(locale) || '/'}</loc>`);
+			expect(sitemap).toContain(`<loc>https://kertin-blog.kkertin1214.workers.dev${prefix(locale)}/markets</loc>`);
 			expect(sitemap).toContain(`<loc>https://kertin-blog.kkertin1214.workers.dev${prefix(locale)}/essays/before-the-storm</loc>`);
 			expect(sitemap).toContain(`<loc>https://kertin-blog.kkertin1214.workers.dev${prefix(locale)}/charts</loc>`);
 			for (const essay of essays) {
 				expect(sitemap).toContain(`<loc>https://kertin-blog.kkertin1214.workers.dev${prefix(locale)}/essays/${essay.slug}</loc>`);
 			}
 		}
-		expect(sitemap.match(/<url>/g)).toHaveLength(102);
+		expect(sitemap.match(/<url>/g)).toHaveLength(105);
 		for (const code of ['en', 'zh-CN', 'fr']) expect(sitemap).toContain(`hreflang="${code}"`);
 		expect(sitemap).not.toContain('/ja');
 		expect(sitemap).not.toContain('hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/en');

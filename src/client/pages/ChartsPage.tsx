@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
 import { ArrowLeft, ArrowRight, ArrowUpRight } from 'lucide-react';
-import MarketPriceChart from '../components/MarketPriceChart';
 import { latestCharts } from '../content/charts';
 import { formatListDate } from '../lib/format';
 import { getCopy } from '../lib/i18n';
@@ -86,7 +85,6 @@ export default function ChartsPage({ locale }: { locale: Locale }) {
 		<main id="main" className="charts-page" aria-labelledby="charts-title">
 			<div className="container">
 				<h1 id="charts-title" className="sr-only">{c.charts.title}</h1>
-				<MarketPriceChart locale={locale} />
 				{total > 0 ? (
 					<section className="chart-carousel" role="region" aria-roledescription="carousel" aria-label={c.charts.title}>
 						<ol

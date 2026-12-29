@@ -192,6 +192,8 @@ export const injectGlobalStyles = globalCss({
 
 	/* Charts */
 	'.charts-page': { flex: '1 0 auto', padding: '56px 0 80px' },
+	'.markets-page': { flex: '1 0 auto', padding: '56px 0 80px' },
+	'.markets-page .market-price': { marginBottom: 0 },
 	'.charts-empty': { display: 'flex', flexDirection: 'column', alignItems: 'flex-start' },
 	'.charts-empty p': { maxWidth: '560px', margin: '0 0 22px' },
 	'.charts-archive-link': { gap: '8px' },
@@ -381,6 +383,7 @@ export const injectGlobalStyles = globalCss({
 		'.site-footer-inner': { alignItems: 'flex-start', flexDirection: 'column' },
 		'.archive-page': { padding: '40px 0 64px' },
 		'.charts-page': { padding: '40px 0 64px' },
+		'.markets-page': { padding: '40px 0 64px' },
 		'.chart-list': { gap: '14px' },
 		'.chart-title': { fontSize: '25px' },
 		'.market-price': { marginBottom: '44px' },
@@ -433,6 +436,7 @@ export const injectGlobalStyles = globalCss({
 	'@media (max-width: 480px)': {
 		'.archive-page': { paddingTop: '32px' },
 		'.charts-page': { paddingTop: '32px' },
+		'.markets-page': { paddingTop: '32px' },
 		'.chart-list': { gap: '10px' },
 		'.chart-frame': { borderRadius: '18px' },
 		'.chart-title': { fontSize: '23px' },

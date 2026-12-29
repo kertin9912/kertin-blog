@@ -13,12 +13,16 @@ describe("Kertin's blog routes", () => {
 		expect(parseRoute('/charts/')).toEqual({ locale: 'en', page: 'charts' });
 		expect(parseRoute('/zh/charts')).toEqual({ locale: 'zh', page: 'charts' });
 		expect(parseRoute('/fr/charts/')).toEqual({ locale: 'fr', page: 'charts' });
+		expect(parseRoute('/markets')).toEqual({ locale: 'en', page: 'markets' });
+		expect(parseRoute('/zh/markets')).toEqual({ locale: 'zh', page: 'markets' });
+		expect(parseRoute('/fr/markets/')).toEqual({ locale: 'fr', page: 'markets' });
 		expect(parseRoute('/about')).toEqual({ locale: 'en', page: 'not-found' });
 	});
 
 	it('no longer treats /ja as a locale', () => {
 		expect(parseRoute('/ja')).toEqual({ locale: 'en', page: 'not-found' });
 		expect(parseRoute('/ja/charts')).toEqual({ locale: 'en', page: 'not-found' });
+		expect(parseRoute('/ja/markets')).toEqual({ locale: 'en', page: 'not-found' });
 		expect(parseRoute('/ja/essays/before-the-storm')).toEqual({ locale: 'en', page: 'not-found' });
 		expect(parseRoute('/ja/about')).toEqual({ locale: 'en', page: 'not-found' });
 	});
@@ -37,6 +41,9 @@ describe("Kertin's blog routes", () => {
 		expect(routePath('en', 'charts')).toBe('/charts');
 		expect(routePath('zh', 'charts')).toBe('/zh/charts');
 		expect(routePath('fr', 'charts')).toBe('/fr/charts');
+		expect(routePath('en', 'markets')).toBe('/markets');
+		expect(routePath('zh', 'markets')).toBe('/zh/markets');
+		expect(routePath('fr', 'markets')).toBe('/fr/markets');
 		expect(routePath('en', 'essay', 'before-the-storm')).toBe('/essays/before-the-storm');
 		expect(routePath('zh', 'essay', 'before-the-storm')).toBe('/zh/essays/before-the-storm');
 		expect(routePath('fr', 'essay', 'before-the-storm')).toBe('/fr/essays/before-the-storm');
@@ -44,5 +51,6 @@ describe("Kertin's blog routes", () => {
 		expect(localizedRoute({ locale: 'zh', page: 'essay', slug: 'before-the-storm' }, 'en')).toBe('/essays/before-the-storm');
 		expect(localizedRoute({ locale: 'fr', page: 'home' }, 'zh')).toBe('/zh');
 		expect(localizedRoute({ locale: 'en', page: 'charts' }, 'fr')).toBe('/fr/charts');
+		expect(localizedRoute({ locale: 'en', page: 'markets' }, 'fr')).toBe('/fr/markets');
 	});
 });

@@ -1,0 +1,15 @@
+import MarketPriceChart from '../components/MarketPriceChart';
+import { getCopy } from '../lib/i18n';
+import type { Locale } from '../lib/locale';
+
+export default function MarketsPage({ locale }: { locale: Locale }) {
+	const c = getCopy(locale);
+	return (
+		<main id="main" className="markets-page" aria-labelledby="markets-title">
+			<div className="container">
+				<h1 id="markets-title" className="sr-only">{c.markets.title}</h1>
+				<MarketPriceChart locale={locale} />
+			</div>
+		</main>
+	);
+}

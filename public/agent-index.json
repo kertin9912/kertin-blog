@@ -26,6 +26,11 @@
     }
   ],
   "sections": {
+    "markets": {
+      "en": "https://kertin-blog.kkertin1214.workers.dev/markets",
+      "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/markets",
+      "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/markets"
+    },
     "charts": {
       "en": "https://kertin-blog.kkertin1214.workers.dev/charts",
       "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/charts",

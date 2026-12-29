@@ -8,6 +8,7 @@ export default function SiteHeader({ locale, route, search = '' }: { locale: Loc
 	const c = getCopy(locale);
 	const home = routePath(locale, 'home');
 	const brandHref = route.page === 'home' ? `${home}${search}` : home;
+	const blogActive = route.page === 'home' || route.page === 'essay';
 	return (
 		<header className="site-header">
 			<div className="container site-header-inner">
@@ -17,6 +18,20 @@ export default function SiteHeader({ locale, route, search = '' }: { locale: Loc
 						<span>{c.brand}</span>
 					</a>
 					<nav className="site-nav" aria-label={c.navigation.label}>
+						<a
+							className="site-nav-link"
+							href={brandHref}
+							aria-current={blogActive ? 'page' : undefined}
+						>
+							{c.navigation.blog}
+						</a>
+						<a
+							className="site-nav-link"
+							href={routePath(locale, 'markets')}
+							aria-current={route.page === 'markets' ? 'page' : undefined}
+						>
+							{c.navigation.markets}
+						</a>
 						<a
 							className="site-nav-link"
 							href={routePath(locale, 'charts')}

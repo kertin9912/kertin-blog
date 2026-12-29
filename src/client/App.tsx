@@ -11,6 +11,7 @@ import { useSyncedPosts } from './lib/useSyncedPosts';
 import HomePage from './pages/HomePage';
 import NotFoundPage from './pages/NotFoundPage';
 
+const MarketsPage = lazy(() => import('./pages/MarketsPage'));
 const ChartsPage = lazy(() => import('./pages/ChartsPage'));
 const loadEssayPage = () => import('./pages/EssayPage');
 const LazyEssayPage = lazy(loadEssayPage);
@@ -126,13 +127,15 @@ export default function App() {
 		document.documentElement.lang = c.htmlLang;
 		document.title = essay
 			? `${essay.title[locale]} — ${c.brand}`
+			: route.page === 'markets'
+				? `${c.markets.title} — ${c.brand}`
 			: route.page === 'charts'
 				? `${c.charts.title} — ${c.brand}`
 			: route.page === 'not-found'
 				? `404 — ${c.brand}`
 				: c.brand;
 		const description = essay?.summary[locale]
-			?? (route.page === 'not-found' ? c.notFound.body : route.page === 'charts' ? c.charts.description : c.archive.description);
+			?? (route.page === 'not-found' ? c.notFound.body : route.page === 'markets' ? c.market.description : route.page === 'charts' ? c.charts.description : c.archive.description);
 		setMeta('meta[name="description"]', description);
 		setMeta('meta[property="og:title"]', document.title);
 		setMeta('meta[property="og:description"]', description);
@@ -153,6 +156,8 @@ export default function App() {
 
 	const page = route.page === 'home'
 		? <HomePage locale={locale} year={archive.year} tag={archive.tag} sort={archive.sort} allEssays={allEssays} query={query} onQueryChange={updateQuery} preloadEssay={preloadEssayRoute} />
+		: route.page === 'markets'
+			? <MarketsPage locale={locale} />
 		: route.page === 'charts'
 			? <ChartsPage locale={locale} />
 		: essay
@@ -178,7 +183,7 @@ export default function App() {
 					<main id="main" className="archive-page" aria-busy="true">
 						<div className="container">
 							<div className="empty-year">
-								<p className="empty-title">{route.page === 'charts' ? c.charts.title : c.article.loading}</p>
+								<p className="empty-title">{route.page === 'markets' ? c.markets.title : route.page === 'charts' ? c.charts.title : c.article.loading}</p>
 							</div>
 						</div>
 					</main>

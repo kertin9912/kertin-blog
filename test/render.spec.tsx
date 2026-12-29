@@ -322,6 +322,33 @@ describe("Kertin's blog pages", () => {
 		expect(header).toContain('href="/fr/charts"');
 	});
 
+	it('orders the top navigation Blog, Markets, Charts and marks the active section', () => {
+		const cases = [
+			{ locale: 'en', labels: ['Blog', 'Markets', 'Charts'], home: '/', markets: '/markets', charts: '/charts' },
+			{ locale: 'zh', labels: ['博客', '市场', '图表'], home: '/zh', markets: '/zh/markets', charts: '/zh/charts' },
+			{ locale: 'fr', labels: ['Blog', 'Marchés', 'Graphiques'], home: '/fr', markets: '/fr/markets', charts: '/fr/charts' },
+		] as const;
+		for (const { locale, labels, home, markets, charts } of cases) {
+			const homeHeader = renderToStaticMarkup(<SiteHeader locale={locale} route={{ locale, page: 'home' }} />);
+			const blogAt = homeHeader.indexOf(`>${labels[0]}</a>`);
+			const marketsAt = homeHeader.indexOf(`>${labels[1]}</a>`);
+			const chartsAt = homeHeader.indexOf(`>${labels[2]}</a>`);
+			expect(blogAt).toBeGreaterThan(-1);
+			expect(blogAt).toBeLessThan(marketsAt);
+			expect(marketsAt).toBeLessThan(chartsAt);
+			expect(homeHeader).toContain(`href="${home}"`);
+			expect(homeHeader).toContain(`href="${markets}"`);
+			expect(homeHeader).toContain(`href="${charts}"`);
+			expect(homeHeader).toContain(`aria-current="page">${labels[0]}</a>`);
+			const essayHeader = renderToStaticMarkup(<SiteHeader locale={locale} route={{ locale, page: 'essay', slug: 'before-the-storm' }} />);
+			expect(essayHeader).toContain(`aria-current="page">${labels[0]}</a>`);
+			const marketsHeader = renderToStaticMarkup(<SiteHeader locale={locale} route={{ locale, page: 'markets' }} />);
+			expect(marketsHeader).toContain(`aria-current="page">${labels[1]}</a>`);
+			const chartsHeader = renderToStaticMarkup(<SiteHeader locale={locale} route={{ locale, page: 'charts' }} />);
+			expect(chartsHeader).toContain(`aria-current="page">${labels[2]}</a>`);
+		}
+	});
+
 	it("capitalizes Kertin in the footer copyright", () => {
 		const html = renderToStaticMarkup(<SiteFooter locale="en" />);
 		expect(html).toContain('Kertin');

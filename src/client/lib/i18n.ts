@@ -9,7 +9,7 @@ export const copy = {
 		agentFriendly: { title: 'This is an agent-friendly site.', body: 'LLMs and agents can read the plain-text guide or the machine-readable index:' },
 		language: { label: 'Language', zh: '中文', en: 'EN', fr: 'FR' },
 		theme: { toDark: 'Switch to dark mode', toLight: 'Switch to light mode' },
-		navigation: { label: 'Sections', charts: 'Charts' },
+		navigation: { label: 'Sections', blog: 'Blog', markets: 'Markets', charts: 'Charts' },
 		charts: {
 			title: 'Charts',
 			description: 'A growing collection of charts on markets, cycles and long-term value.',
@@ -21,6 +21,7 @@ export const copy = {
 			nextChart: 'Next chart',
 			showChart: 'Show chart {n}: {title}',
 		},
+		markets: { title: 'Markets' },
 		market: {
 			title: 'Market prices',
 			description: 'Daily closes for SPY, QQQ and NVDA, from the same Twelve Data feed as Aside Markets.',
@@ -85,7 +86,7 @@ export const copy = {
 		agentFriendly: { title: '这是一个 agent-friendly 站点。', body: 'LLM 与 Agent 可以从这里读取纯文本指南或机器可读索引：' },
 		language: { label: '语言', zh: '中文', en: 'EN', fr: 'FR' },
 		theme: { toDark: '切换到深色模式', toLight: '切换到浅色模式' },
-		navigation: { label: '站点分区', charts: '图表' },
+		navigation: { label: '站点分区', blog: '博客', markets: '市场', charts: '图表' },
 		charts: {
 			title: '图表',
 			description: '关于市场、周期与长期价值的图表合集。',
@@ -97,6 +98,7 @@ export const copy = {
 			nextChart: '下一张图表',
 			showChart: '查看第 {n} 张图表：{title}',
 		},
+		markets: { title: '市场' },
 		market: {
 			title: '市场价格',
 			description: 'SPY、QQQ、NVDA 的每日收盘价，数据来自与 Aside Markets 相同的 Twelve Data。',
@@ -161,7 +163,7 @@ export const copy = {
 		agentFriendly: { title: 'Ce site est agent-friendly.', body: 'Les LLM et les agents peuvent lire le guide en texte brut ou l’index lisible par machine :' },
 		language: { label: 'Langue', zh: '中文', en: 'EN', fr: 'FR' },
 		theme: { toDark: 'Passer en mode sombre', toLight: 'Passer en mode clair' },
-		navigation: { label: 'Sections', charts: 'Graphiques' },
+		navigation: { label: 'Sections', blog: 'Blog', markets: 'Marchés', charts: 'Graphiques' },
 		charts: {
 			title: 'Graphiques',
 			description: 'Une collection de graphiques sur les marchés, les cycles et la valeur à long terme.',
@@ -173,6 +175,7 @@ export const copy = {
 			nextChart: 'Graphique suivant',
 			showChart: 'Afficher le graphique {n} : {title}',
 		},
+		markets: { title: 'Marchés' },
 		market: {
 			title: 'Cours du marché',
 			description: 'Clôtures quotidiennes de SPY, QQQ et NVDA, issues du même flux Twelve Data que les marchés d’Aside.',
