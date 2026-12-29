@@ -478,6 +478,8 @@ export const injectGlobalStyles = globalCss({
 	'@media (max-width: 380px)': {
 		'.site-header-inner': { gap: '0' },
 		'.language-switch a': { padding: '0 4px' },
+		'.site-brand-group': { flexWrap: 'wrap', width: '100%', rowGap: '0' },
+		'.site-nav': { flex: '1 1 100%' },
 	},
 	'@media (prefers-reduced-motion: reduce)': {
 		'html': { scrollBehavior: 'auto' },
