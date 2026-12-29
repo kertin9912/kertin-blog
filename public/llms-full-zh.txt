@@ -4,7 +4,7 @@
 
 默认语言：英文（https://kertin-blog.kkertin1214.workers.dev/）。中文首页：https://kertin-blog.kkertin1214.workers.dev/zh。
 Machine-readable index: https://kertin-blog.kkertin1214.workers.dev/agent-index.json
-Full texts: English: https://kertin-blog.kkertin1214.workers.dev/llms-full.txt · 中文: https://kertin-blog.kkertin1214.workers.dev/llms-full-zh.txt · Français: https://kertin-blog.kkertin1214.workers.dev/llms-full-fr.txt · 日本語: https://kertin-blog.kkertin1214.workers.dev/llms-full-ja.txt
+Full texts: English: https://kertin-blog.kkertin1214.workers.dev/llms-full.txt · 中文: https://kertin-blog.kkertin1214.workers.dev/llms-full-zh.txt · Français: https://kertin-blog.kkertin1214.workers.dev/llms-full-fr.txt
 
 ---
 

@@ -7,10 +7,10 @@ const base = {
 	sourceUpdatedAt: '2026-12-27T16:30:00.000Z',
 	topic: 'investment',
 	localized: {
-		title: { en: 'A slower market', zh: '慢下来的市场', fr: 'Un marché plus calme', ja: '落ち着いた市場' },
-		summary: { en: 'A short summary.', zh: '一段简短摘要。', fr: 'Un court résumé.', ja: '短い要約です。' },
-		tags: { en: ['Markets'], zh: ['市场'], fr: ['Marchés'], ja: ['市場'] },
-		content: { en: 'Body text.', zh: '正文。', fr: 'Texte du corps.', ja: '本文です。' },
+		title: { en: 'A slower market', zh: '慢下来的市场', fr: 'Un marché plus calme' },
+		summary: { en: 'A short summary.', zh: '一段简短摘要。', fr: 'Un court résumé.' },
+		tags: { en: ['Markets'], zh: ['市场'], fr: ['Marchés'] },
+		content: { en: 'Body text.', zh: '正文。', fr: 'Texte du corps.' },
 	},
 	images: [{
 		fileName: 'chart.png',
@@ -20,23 +20,34 @@ const base = {
 };
 
 describe('synced rambling payloads', () => {
-	it('normalizes a complete four-language payload', () => {
+	it('normalizes a complete three-language payload', () => {
 		const parsed = parseSyncPost(base);
 		expect(parsed.sourcePostId).toBe(base.sourcePostId);
 		expect(parsed.topic).toBe('investment');
-		expect(parsed.localized.title.ja).toBe('落ち着いた市場');
 		expect(parsed.localized.tags.fr).toEqual(['Marchés']);
 		expect(parsed.images).toHaveLength(1);
+	});
+
+	it('ignores legacy Japanese fields from older sync clients', () => {
+		const parsed = parseSyncPost({
+			...base,
+			localized: {
+				...base.localized,
+				title: { ...base.localized.title, ja: 'Legacy title' },
+				content: { ...base.localized.content, ja: 'Legacy body' },
+			},
+		});
+		expect(parsed.localized.title).toEqual(base.localized.title);
+		expect('ja' in parsed.localized.content).toBe(false);
 	});
 
 	it('keeps the body exactly as provided, including surrounding whitespace', () => {
 		const exact = '  ## Heading\r\n\r\nBody with trailing whitespace.  \r\n';
 		const parsed = parseSyncPost({
 			...base,
-			localized: { ...base.localized, content: { en: exact, zh: exact, fr: exact, ja: exact } },
+			localized: { ...base.localized, content: { en: exact, zh: exact, fr: exact } },
 		});
 		expect(parsed.localized.content.en).toBe(exact);
-		expect(parsed.localized.content.ja).toBe(exact);
 	});
 
 	it('rejects incomplete or invalid sync payloads before storage', () => {
@@ -66,7 +77,7 @@ describe('synced rambling payloads', () => {
 
 	it('turns stored rows into complete article DTOs with gallery and reading time', async () => {
 		const payload = {
-			title: base.localized.title,
+			title: { ...base.localized.title, ja: 'Legacy title' },
 			summary: base.localized.summary,
 			tags: base.localized.tags,
 			content: base.localized.content,
@@ -75,7 +86,7 @@ describe('synced rambling payloads', () => {
 				fileName: 'chart.png',
 				contentType: 'image/png',
 				byteSize: 68,
-				alt: { en: 'Chart', zh: '图表', fr: 'Graphique', ja: 'チャート' },
+				alt: { en: 'Chart', zh: '图表', fr: 'Graphique', ja: 'Legacy chart' },
 			}],
 		};
 		const row = {
@@ -93,9 +104,10 @@ describe('synced rambling payloads', () => {
 		const [post] = await listSyncedPosts(db);
 		expect(post.slug).toBe('a-slower-market');
 		expect(post.topics).toEqual(['investment']);
-		expect(post.title.ja).toBe('落ち着いた市場');
+		expect('ja' in post.title).toBe(false);
 		expect(post.readingMinutes.en).toBe(1);
 		expect(post.gallery[0].url).toBe('/media/ramblings/22222222/pixel.png');
+		expect('ja' in post.gallery[0].alt).toBe(false);
 		expect(post.gallery[0].alt.fr).toBe('Graphique');
 	});
 });

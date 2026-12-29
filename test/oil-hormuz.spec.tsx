@@ -27,7 +27,7 @@ describe('Hormuz oil shock article', () => {
 	});
 
 	it('loads the full four-language body with the attribution and source data intact', async () => {
-		const attribution = { en: 'Written by ChatGPT', zh: 'Written by ChatGPT', fr: 'Rédigé par ChatGPT', ja: 'ChatGPT 執筆' };
+		const attribution = { en: 'Written by ChatGPT', zh: 'Written by ChatGPT', fr: 'Rédigé par ChatGPT' };
 		for (const locale of LOCALES) {
 			const content = await loadEssayBody(slug, locale);
 			expect(content.match(/^## /gm), locale).toHaveLength(7);
@@ -42,7 +42,6 @@ describe('Hormuz oil shock article', () => {
 				expect(content, locale).not.toMatch(/[\u4e00-\u9fff]/u);
 				expect(content).toContain(locale === 'en' ? '170 million barrels' : '170 millions de barils');
 			}
-			if (locale === 'ja') expect(content).toContain('1億7,000万バレル');
 		}
 	});
 });

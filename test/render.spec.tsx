@@ -37,7 +37,7 @@ describe("Kertin's blog pages", () => {
 		expect(html).toContain('href="/essays/before-the-storm"');
 	});
 
-	it('renders the French and Japanese archive chrome', () => {
+	it('renders the French archive chrome', () => {
 		const french = renderToStaticMarkup(<HomePage locale="fr" year={2022} />);
 		expect(french).toContain('<h1 class="sr-only">Articles</h1>');
 		expect(french).toContain('6 articles');
@@ -46,15 +46,6 @@ describe("Kertin's blog pages", () => {
 		expect(french).toContain('Plus récents d’abord');
 		expect(french).toContain('/fr/essays/before-the-storm');
 		expect(french).toContain('<time class="post-date" dateTime="2022-01-25">25 janv. 2022</time>');
-
-		const japanese = renderToStaticMarkup(<HomePage locale="ja" year={2022} />);
-		expect(japanese).toContain('<h1 class="sr-only">記事</h1>');
-		expect(japanese).toContain('6 記事');
-		expect(japanese).toContain('年');
-		expect(japanese).toContain('タグ');
-		expect(japanese).toContain('新しい順');
-		expect(japanese).toContain('/ja/essays/before-the-storm');
-		expect(japanese).toContain('<time class="post-date" dateTime="2022-01-25">2022年1月25日</time>');
 	});
 
 	it('shows a quiet empty state for a year without posts', () => {
@@ -144,15 +135,13 @@ describe("Kertin's blog pages", () => {
 		expect(descending).not.toContain('TSM Q2: Earnings, Guidance, and CAPEX All Revised Upward');
 	});
 
-	it('shows all four languages in the agreed switch order', () => {
+	it('shows all three languages in the agreed switch order', () => {
 		const html = renderToStaticMarkup(<LanguageSwitch locale="en" route={{ locale: 'en', page: 'home' }} search="?sort=desc" />);
 		expect(html.indexOf('>EN</a>')).toBeLessThan(html.indexOf('>中文</a>'));
 		expect(html.indexOf('>中文</a>')).toBeLessThan(html.indexOf('>FR</a>'));
-		expect(html.indexOf('>FR</a>')).toBeLessThan(html.indexOf('>日本語</a>'));
 		expect(html).toContain('href="/?sort=desc"');
 		expect(html).toContain('href="/zh?sort=desc"');
 		expect(html).toContain('href="/fr?sort=desc"');
-		expect(html).toContain('href="/ja?sort=desc"');
 	});
 
 	it('shows one complete date with the year on each card instead of a large day number', () => {
@@ -267,8 +256,8 @@ describe("Kertin's blog pages", () => {
 			slug: 'synced-remote-test',
 			date: '2027-01-02',
 			order: 2_000_000_000,
-			title: { en: 'Synced from Aside', zh: '来自 Aside 的同步文章', fr: 'Synchronisé depuis Aside', ja: 'Aside から同期した記事' },
-			gallery: [{ url: '/media/ramblings/test/pixel.png', alt: { en: 'A chart', zh: '图表', fr: 'Un graphique', ja: 'チャート' } }],
+			title: { en: 'Synced from Aside', zh: '来自 Aside 的同步文章', fr: 'Synchronisé depuis Aside' },
+			gallery: [{ url: '/media/ramblings/test/pixel.png', alt: { en: 'A chart', zh: '图表', fr: 'Un graphique' } }],
 		};
 		const archive = renderToStaticMarkup(<HomePage locale="en" year={2027} allEssays={[...essays, remote]} />);
 		expect(archive).toContain('Synced from Aside');
@@ -297,7 +286,6 @@ describe("Kertin's blog pages", () => {
 			['en', 'Charts', 'QQQ: Price and the Events That Shaped the Cycle', 'Open full size', 'Previous chart', 'Next chart', '/charts'],
 			['zh', '图表', 'QQQ：走势与塑造周期的事件', '查看大图', '上一张图表', '下一张图表', '/zh/charts'],
 			['fr', 'Graphiques', 'QQQ : le cours et les événements qui ont façonné le cycle', 'Voir en grand', 'Graphique précédent', 'Graphique suivant', '/fr/charts'],
-			['ja', 'チャート', 'QQQ：価格とサイクルを形づくった出来事', '拡大して見る', '前のチャート', '次のチャート', '/ja/charts'],
 		] as const;
 		for (const [locale, title, chartTitle, openFullSize, previousChart, nextChart, href] of expected) {
 			const page = renderToStaticMarkup(<ChartsPage locale={locale} />);
@@ -332,7 +320,6 @@ describe("Kertin's blog pages", () => {
 		const header = renderToStaticMarkup(<SiteHeader locale="en" route={{ locale: 'en', page: 'charts' }} />);
 		expect(header).toContain('href="/zh/charts"');
 		expect(header).toContain('href="/fr/charts"');
-		expect(header).toContain('href="/ja/charts"');
 	});
 
 	it("capitalizes Kertin in the footer copyright", () => {
@@ -351,10 +338,6 @@ describe("Kertin's blog pages", () => {
 		const footerFr = renderToStaticMarkup(<SiteFooter locale="fr" />);
 		expect(footerFr).toContain('co-écrits avec l’IA');
 		expect(footerFr).toContain('conseils d’investissement');
-		const footerJa = renderToStaticMarkup(<SiteFooter locale="ja" />);
-		expect(footerJa).toContain('AIとの共同執筆');
-		expect(footerJa).toContain('投資助言ではなく');
-
 		const article = renderToStaticMarkup(<EssayPage locale="en" slug="before-the-storm" allEssays={essays} />);
 		expect(article).toContain('Coauthored by AI.');
 		expect(article).toContain('Personal record, not investment advice.');
@@ -367,6 +350,5 @@ describe("Kertin's blog pages", () => {
 		expect(english).toContain('href="/agent-index.json"');
 		expect(renderToStaticMarkup(<SiteFooter locale="zh" />)).toContain('这是一个 agent-friendly 站点。');
 		expect(renderToStaticMarkup(<SiteFooter locale="fr" />)).toContain('Ce site est agent-friendly.');
-		expect(renderToStaticMarkup(<SiteFooter locale="ja" />)).toContain('このサイトは agent-friendly です。');
 	});
 });

@@ -1,7 +1,7 @@
 import essayMeta from '../../content/essays.json';
 import { readingMinutes } from '../shared/reading';
 
-export const SYNC_LOCALES = ['en', 'zh', 'fr', 'ja'] as const;
+export const SYNC_LOCALES = ['en', 'zh', 'fr'] as const;
 export type SyncLocale = (typeof SYNC_LOCALES)[number];
 export const SYNC_TOPICS = ['investment', 'ai'] as const;
 export type SyncTopic = (typeof SYNC_TOPICS)[number];
@@ -122,6 +122,10 @@ function localizedMap<T>(value: unknown, name: string, read: (entry: unknown, la
 	return Object.fromEntries(SYNC_LOCALES.map((locale) => [locale, read(source[locale], `${name}.${locale}`)])) as Localized<T>;
 }
 
+function pickLocalized<T>(value: Record<string, T>): Localized<T> {
+	return { en: value.en, zh: value.zh, fr: value.fr };
+}
+
 function tagList(value: unknown, name: string) {
 	if (!Array.isArray(value)) throw new SyncedPostError(400, `${name} must be a list.`);
 	const tags = value.map((tag, index) => text(tag, `${name}[${index}]`, 60)).filter(Boolean);
@@ -220,7 +224,7 @@ function decodeImage(image: SyncImageInput, index: number): PreparedImage {
 		fileName: image.fileName.slice(0, 255),
 		contentType: type.contentType,
 		byteSize: bytes.byteLength,
-		alt: { en: '', zh: '', fr: '', ja: '' },
+		alt: { en: '', zh: '', fr: '' },
 		bytes,
 		extension: type.extension,
 	};
@@ -237,7 +241,6 @@ function prepareImages(images: SyncImageInput[], title: Localized<string>): Prep
 			en: `${title.en} — image ${number}`,
 			zh: `${title.zh} — 第 ${number} 张图片`,
 			fr: `${title.fr} — image ${number}`,
-			ja: `${title.ja} — 画像 ${number}`,
 		};
 		return decoded;
 	});
@@ -249,16 +252,16 @@ function mediaUrl(key: string) {
 }
 
 function toDto(row: SyncedPostRow, payload: StoredPayload): SyncedPostDto {
-	const content = payload.content;
-	const gallery: SyncedGalleryImage[] = payload.images.map((image) => ({ url: mediaUrl(image.key), alt: image.alt }));
+	const content = pickLocalized(payload.content);
+	const gallery: SyncedGalleryImage[] = payload.images.map((image) => ({ url: mediaUrl(image.key), alt: pickLocalized(image.alt) }));
 	return {
 		slug: row.slug,
 		date: row.date,
 		order: 1_000_000 + (Number.isFinite(Date.parse(row.published_at)) ? Math.floor(Date.parse(row.published_at) / 1000) : 0),
 		topics: [row.topic as SyncTopic],
-		title: payload.title,
-		summary: payload.summary,
-		tags: payload.tags,
+		title: pickLocalized(payload.title),
+		summary: pickLocalized(payload.summary),
+		tags: pickLocalized(payload.tags),
 		content,
 		readingMinutes: Object.fromEntries(SYNC_LOCALES.map((locale) => [locale, readingMinutes(content[locale])])) as Localized<number>,
 		gallery,

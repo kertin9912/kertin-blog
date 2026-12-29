@@ -1,4 +1,6 @@
 import { Hono } from 'hono';
+import { isMarketSymbol, MARKET_SYMBOLS } from '../shared/marketChart';
+import { loadMarketChart } from './marketChart';
 import { listSyncedPosts, parseSyncPost, SyncedPostError, upsertSyncedPost } from './syncedPosts';
 
 const app = new Hono<{ Bindings: Env }>();
@@ -23,6 +25,20 @@ app.get('/api/posts', async (c) => {
 	} catch (error) {
 		console.error(JSON.stringify({ event: 'synced_posts_list_failed', error: String(error) }));
 		return c.json({ error: 'Could not load synced posts.', posts: [] }, 500);
+	}
+});
+
+app.get('/api/market/chart', async (c) => {
+	const requested = (c.req.query('symbol') ?? 'QQQ').toUpperCase();
+	if (!isMarketSymbol(requested)) return c.json({ error: `Choose one of ${MARKET_SYMBOLS.join(', ')}.` }, 400);
+	c.header('Cache-Control', 'public, max-age=300, stale-while-revalidate=300');
+	try {
+		return c.json(await loadMarketChart(c.env, requested));
+	} catch (error) {
+		console.error(JSON.stringify({ event: 'market_chart_failed', symbol: requested, error: String(error) }));
+		c.header('Cache-Control', 'no-store');
+		c.header('Retry-After', '120');
+		return c.json({ error: 'Prices are temporarily unavailable.' }, 503);
 	}
 });
 

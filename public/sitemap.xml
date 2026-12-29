@@ -6,7 +6,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/" />
   </url>
   <url>
@@ -15,7 +14,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/charts" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/charts" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/charts" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/charts" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/charts" />
   </url>
   <url>
@@ -24,7 +22,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/" />
   </url>
   <url>
@@ -33,7 +30,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/charts" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/charts" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/charts" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/charts" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/charts" />
   </url>
   <url>
@@ -42,7 +38,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/" />
   </url>
   <url>
@@ -51,25 +46,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/charts" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/charts" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/charts" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/charts" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/charts" />
-  </url>
-  <url>
-    <loc>https://kertin-blog.kkertin1214.workers.dev/ja</loc>
-    <lastmod>2026-12-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/" />
-  </url>
-  <url>
-    <loc>https://kertin-blog.kkertin1214.workers.dev/ja/charts</loc>
-    <lastmod>2026-12-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/charts" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/charts" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/charts" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/charts" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/charts" />
   </url>
   <url>
@@ -78,7 +54,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/before-the-storm" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/before-the-storm" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/before-the-storm" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/before-the-storm" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/before-the-storm" />
   </url>
   <url>
@@ -87,7 +62,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/before-the-storm" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/before-the-storm" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/before-the-storm" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/before-the-storm" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/before-the-storm" />
   </url>
   <url>
@@ -96,16 +70,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/before-the-storm" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/before-the-storm" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/before-the-storm" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/before-the-storm" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/before-the-storm" />
-  </url>
-  <url>
-    <loc>https://kertin-blog.kkertin1214.workers.dev/ja/essays/before-the-storm</loc>
-    <lastmod>2022-01-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/before-the-storm" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/before-the-storm" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/before-the-storm" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/before-the-storm" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/before-the-storm" />
   </url>
   <url>
@@ -114,7 +78,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/fed-put-and-the-fsdc-put" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/fed-put-and-the-fsdc-put" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/fed-put-and-the-fsdc-put" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/fed-put-and-the-fsdc-put" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/fed-put-and-the-fsdc-put" />
   </url>
   <url>
@@ -123,7 +86,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/fed-put-and-the-fsdc-put" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/fed-put-and-the-fsdc-put" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/fed-put-and-the-fsdc-put" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/fed-put-and-the-fsdc-put" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/fed-put-and-the-fsdc-put" />
   </url>
   <url>
@@ -132,16 +94,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/fed-put-and-the-fsdc-put" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/fed-put-and-the-fsdc-put" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/fed-put-and-the-fsdc-put" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/fed-put-and-the-fsdc-put" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/fed-put-and-the-fsdc-put" />
-  </url>
-  <url>
-    <loc>https://kertin-blog.kkertin1214.workers.dev/ja/essays/fed-put-and-the-fsdc-put</loc>
-    <lastmod>2022-03-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/fed-put-and-the-fsdc-put" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/fed-put-and-the-fsdc-put" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/fed-put-and-the-fsdc-put" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/fed-put-and-the-fsdc-put" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/fed-put-and-the-fsdc-put" />
   </url>
   <url>
@@ -150,7 +102,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/tsunami-incoming-dont-fight-the-fed" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/tsunami-incoming-dont-fight-the-fed" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/tsunami-incoming-dont-fight-the-fed" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/tsunami-incoming-dont-fight-the-fed" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/tsunami-incoming-dont-fight-the-fed" />
   </url>
   <url>
@@ -159,7 +110,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/tsunami-incoming-dont-fight-the-fed" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/tsunami-incoming-dont-fight-the-fed" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/tsunami-incoming-dont-fight-the-fed" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/tsunami-incoming-dont-fight-the-fed" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/tsunami-incoming-dont-fight-the-fed" />
   </url>
   <url>
@@ -168,16 +118,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/tsunami-incoming-dont-fight-the-fed" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/tsunami-incoming-dont-fight-the-fed" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/tsunami-incoming-dont-fight-the-fed" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/tsunami-incoming-dont-fight-the-fed" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/tsunami-incoming-dont-fight-the-fed" />
-  </url>
-  <url>
-    <loc>https://kertin-blog.kkertin1214.workers.dev/ja/essays/tsunami-incoming-dont-fight-the-fed</loc>
-    <lastmod>2022-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/tsunami-incoming-dont-fight-the-fed" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/tsunami-incoming-dont-fight-the-fed" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/tsunami-incoming-dont-fight-the-fed" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/tsunami-incoming-dont-fight-the-fed" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/tsunami-incoming-dont-fight-the-fed" />
   </url>
   <url>
@@ -186,7 +126,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/the-keyword-is-wti" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/the-keyword-is-wti" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/the-keyword-is-wti" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/the-keyword-is-wti" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/the-keyword-is-wti" />
   </url>
   <url>
@@ -195,7 +134,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/the-keyword-is-wti" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/the-keyword-is-wti" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/the-keyword-is-wti" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/the-keyword-is-wti" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/the-keyword-is-wti" />
   </url>
   <url>
@@ -204,16 +142,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/the-keyword-is-wti" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/the-keyword-is-wti" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/the-keyword-is-wti" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/the-keyword-is-wti" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/the-keyword-is-wti" />
-  </url>
-  <url>
-    <loc>https://kertin-blog.kkertin1214.workers.dev/ja/essays/the-keyword-is-wti</loc>
-    <lastmod>2022-06-01</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/the-keyword-is-wti" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/the-keyword-is-wti" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/the-keyword-is-wti" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/the-keyword-is-wti" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/the-keyword-is-wti" />
   </url>
   <url>
@@ -222,7 +150,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/maybe-the-top-of-a-bmr" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/maybe-the-top-of-a-bmr" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/maybe-the-top-of-a-bmr" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/maybe-the-top-of-a-bmr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/maybe-the-top-of-a-bmr" />
   </url>
   <url>
@@ -231,7 +158,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/maybe-the-top-of-a-bmr" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/maybe-the-top-of-a-bmr" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/maybe-the-top-of-a-bmr" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/maybe-the-top-of-a-bmr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/maybe-the-top-of-a-bmr" />
   </url>
   <url>
@@ -240,16 +166,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/maybe-the-top-of-a-bmr" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/maybe-the-top-of-a-bmr" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/maybe-the-top-of-a-bmr" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/maybe-the-top-of-a-bmr" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/maybe-the-top-of-a-bmr" />
-  </url>
-  <url>
-    <loc>https://kertin-blog.kkertin1214.workers.dev/ja/essays/maybe-the-top-of-a-bmr</loc>
-    <lastmod>2022-08-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/maybe-the-top-of-a-bmr" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/maybe-the-top-of-a-bmr" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/maybe-the-top-of-a-bmr" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/maybe-the-top-of-a-bmr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/maybe-the-top-of-a-bmr" />
   </url>
   <url>
@@ -258,7 +174,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/no-capitulation-yet-hold-fire" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/no-capitulation-yet-hold-fire" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/no-capitulation-yet-hold-fire" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/no-capitulation-yet-hold-fire" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/no-capitulation-yet-hold-fire" />
   </url>
   <url>
@@ -267,7 +182,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/no-capitulation-yet-hold-fire" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/no-capitulation-yet-hold-fire" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/no-capitulation-yet-hold-fire" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/no-capitulation-yet-hold-fire" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/no-capitulation-yet-hold-fire" />
   </url>
   <url>
@@ -276,16 +190,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/no-capitulation-yet-hold-fire" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/no-capitulation-yet-hold-fire" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/no-capitulation-yet-hold-fire" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/no-capitulation-yet-hold-fire" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/no-capitulation-yet-hold-fire" />
-  </url>
-  <url>
-    <loc>https://kertin-blog.kkertin1214.workers.dev/ja/essays/no-capitulation-yet-hold-fire</loc>
-    <lastmod>2022-09-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/no-capitulation-yet-hold-fire" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/no-capitulation-yet-hold-fire" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/no-capitulation-yet-hold-fire" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/no-capitulation-yet-hold-fire" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/no-capitulation-yet-hold-fire" />
   </url>
   <url>
@@ -294,7 +198,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/market-is-still-in-lalaland" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/market-is-still-in-lalaland" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/market-is-still-in-lalaland" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/market-is-still-in-lalaland" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/market-is-still-in-lalaland" />
   </url>
   <url>
@@ -303,7 +206,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/market-is-still-in-lalaland" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/market-is-still-in-lalaland" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/market-is-still-in-lalaland" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/market-is-still-in-lalaland" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/market-is-still-in-lalaland" />
   </url>
   <url>
@@ -312,16 +214,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/market-is-still-in-lalaland" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/market-is-still-in-lalaland" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/market-is-still-in-lalaland" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/market-is-still-in-lalaland" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/market-is-still-in-lalaland" />
-  </url>
-  <url>
-    <loc>https://kertin-blog.kkertin1214.workers.dev/ja/essays/market-is-still-in-lalaland</loc>
-    <lastmod>2023-05-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/market-is-still-in-lalaland" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/market-is-still-in-lalaland" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/market-is-still-in-lalaland" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/market-is-still-in-lalaland" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/market-is-still-in-lalaland" />
   </url>
   <url>
@@ -330,7 +222,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/equity-valuation" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/equity-valuation" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/equity-valuation" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/equity-valuation" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/equity-valuation" />
   </url>
   <url>
@@ -339,7 +230,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/equity-valuation" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/equity-valuation" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/equity-valuation" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/equity-valuation" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/equity-valuation" />
   </url>
   <url>
@@ -348,16 +238,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/equity-valuation" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/equity-valuation" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/equity-valuation" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/equity-valuation" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/equity-valuation" />
-  </url>
-  <url>
-    <loc>https://kertin-blog.kkertin1214.workers.dev/ja/essays/equity-valuation</loc>
-    <lastmod>2023-06-01</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/equity-valuation" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/equity-valuation" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/equity-valuation" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/equity-valuation" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/equity-valuation" />
   </url>
   <url>
@@ -366,7 +246,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/when-will-the-us-enter-a-recession" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/when-will-the-us-enter-a-recession" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/when-will-the-us-enter-a-recession" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/when-will-the-us-enter-a-recession" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/when-will-the-us-enter-a-recession" />
   </url>
   <url>
@@ -375,7 +254,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/when-will-the-us-enter-a-recession" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/when-will-the-us-enter-a-recession" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/when-will-the-us-enter-a-recession" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/when-will-the-us-enter-a-recession" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/when-will-the-us-enter-a-recession" />
   </url>
   <url>
@@ -384,16 +262,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/when-will-the-us-enter-a-recession" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/when-will-the-us-enter-a-recession" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/when-will-the-us-enter-a-recession" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/when-will-the-us-enter-a-recession" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/when-will-the-us-enter-a-recession" />
-  </url>
-  <url>
-    <loc>https://kertin-blog.kkertin1214.workers.dev/ja/essays/when-will-the-us-enter-a-recession</loc>
-    <lastmod>2023-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/when-will-the-us-enter-a-recession" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/when-will-the-us-enter-a-recession" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/when-will-the-us-enter-a-recession" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/when-will-the-us-enter-a-recession" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/when-will-the-us-enter-a-recession" />
   </url>
   <url>
@@ -402,7 +270,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/2023-market-review" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/2023-market-review" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/2023-market-review" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/2023-market-review" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/2023-market-review" />
   </url>
   <url>
@@ -411,7 +278,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/2023-market-review" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/2023-market-review" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/2023-market-review" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/2023-market-review" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/2023-market-review" />
   </url>
   <url>
@@ -420,16 +286,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/2023-market-review" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/2023-market-review" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/2023-market-review" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/2023-market-review" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/2023-market-review" />
-  </url>
-  <url>
-    <loc>https://kertin-blog.kkertin1214.workers.dev/ja/essays/2023-market-review</loc>
-    <lastmod>2023-12-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/2023-market-review" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/2023-market-review" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/2023-market-review" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/2023-market-review" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/2023-market-review" />
   </url>
   <url>
@@ -438,7 +294,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/this-is-not-2000" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/this-is-not-2000" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/this-is-not-2000" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/this-is-not-2000" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/this-is-not-2000" />
   </url>
   <url>
@@ -447,7 +302,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/this-is-not-2000" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/this-is-not-2000" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/this-is-not-2000" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/this-is-not-2000" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/this-is-not-2000" />
   </url>
   <url>
@@ -456,16 +310,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/this-is-not-2000" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/this-is-not-2000" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/this-is-not-2000" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/this-is-not-2000" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/this-is-not-2000" />
-  </url>
-  <url>
-    <loc>https://kertin-blog.kkertin1214.workers.dev/ja/essays/this-is-not-2000</loc>
-    <lastmod>2024-08-15</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/this-is-not-2000" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/this-is-not-2000" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/this-is-not-2000" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/this-is-not-2000" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/this-is-not-2000" />
   </url>
   <url>
@@ -474,7 +318,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/us-etf-issuers" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/us-etf-issuers" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/us-etf-issuers" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/us-etf-issuers" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/us-etf-issuers" />
   </url>
   <url>
@@ -483,7 +326,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/us-etf-issuers" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/us-etf-issuers" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/us-etf-issuers" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/us-etf-issuers" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/us-etf-issuers" />
   </url>
   <url>
@@ -492,16 +334,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/us-etf-issuers" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/us-etf-issuers" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/us-etf-issuers" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/us-etf-issuers" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/us-etf-issuers" />
-  </url>
-  <url>
-    <loc>https://kertin-blog.kkertin1214.workers.dev/ja/essays/us-etf-issuers</loc>
-    <lastmod>2024-08-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/us-etf-issuers" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/us-etf-issuers" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/us-etf-issuers" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/us-etf-issuers" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/us-etf-issuers" />
   </url>
   <url>
@@ -510,7 +342,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/2024-market-review" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/2024-market-review" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/2024-market-review" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/2024-market-review" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/2024-market-review" />
   </url>
   <url>
@@ -519,7 +350,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/2024-market-review" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/2024-market-review" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/2024-market-review" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/2024-market-review" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/2024-market-review" />
   </url>
   <url>
@@ -528,16 +358,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/2024-market-review" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/2024-market-review" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/2024-market-review" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/2024-market-review" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/2024-market-review" />
-  </url>
-  <url>
-    <loc>https://kertin-blog.kkertin1214.workers.dev/ja/essays/2024-market-review</loc>
-    <lastmod>2024-12-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/2024-market-review" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/2024-market-review" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/2024-market-review" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/2024-market-review" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/2024-market-review" />
   </url>
   <url>
@@ -546,7 +366,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/2022-bear-market-review" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/2022-bear-market-review" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/2022-bear-market-review" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/2022-bear-market-review" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/2022-bear-market-review" />
   </url>
   <url>
@@ -555,7 +374,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/2022-bear-market-review" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/2022-bear-market-review" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/2022-bear-market-review" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/2022-bear-market-review" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/2022-bear-market-review" />
   </url>
   <url>
@@ -564,16 +382,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/2022-bear-market-review" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/2022-bear-market-review" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/2022-bear-market-review" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/2022-bear-market-review" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/2022-bear-market-review" />
-  </url>
-  <url>
-    <loc>https://kertin-blog.kkertin1214.workers.dev/ja/essays/2022-bear-market-review</loc>
-    <lastmod>2025-02-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/2022-bear-market-review" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/2022-bear-market-review" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/2022-bear-market-review" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/2022-bear-market-review" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/2022-bear-market-review" />
   </url>
   <url>
@@ -582,7 +390,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/after-the-capitulation" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/after-the-capitulation" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/after-the-capitulation" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/after-the-capitulation" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/after-the-capitulation" />
   </url>
   <url>
@@ -591,7 +398,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/after-the-capitulation" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/after-the-capitulation" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/after-the-capitulation" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/after-the-capitulation" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/after-the-capitulation" />
   </url>
   <url>
@@ -600,16 +406,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/after-the-capitulation" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/after-the-capitulation" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/after-the-capitulation" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/after-the-capitulation" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/after-the-capitulation" />
-  </url>
-  <url>
-    <loc>https://kertin-blog.kkertin1214.workers.dev/ja/essays/after-the-capitulation</loc>
-    <lastmod>2025-04-06</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/after-the-capitulation" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/after-the-capitulation" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/after-the-capitulation" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/after-the-capitulation" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/after-the-capitulation" />
   </url>
   <url>
@@ -618,7 +414,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/two-investment-principles" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/two-investment-principles" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/two-investment-principles" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/two-investment-principles" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/two-investment-principles" />
   </url>
   <url>
@@ -627,7 +422,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/two-investment-principles" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/two-investment-principles" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/two-investment-principles" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/two-investment-principles" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/two-investment-principles" />
   </url>
   <url>
@@ -636,16 +430,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/two-investment-principles" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/two-investment-principles" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/two-investment-principles" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/two-investment-principles" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/two-investment-principles" />
-  </url>
-  <url>
-    <loc>https://kertin-blog.kkertin1214.workers.dev/ja/essays/two-investment-principles</loc>
-    <lastmod>2026-01-08</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/two-investment-principles" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/two-investment-principles" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/two-investment-principles" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/two-investment-principles" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/two-investment-principles" />
   </url>
   <url>
@@ -654,7 +438,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/tsm-q2-results-guidance-and-capex" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/tsm-q2-results-guidance-and-capex" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/tsm-q2-results-guidance-and-capex" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/tsm-q2-results-guidance-and-capex" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/tsm-q2-results-guidance-and-capex" />
   </url>
   <url>
@@ -663,7 +446,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/tsm-q2-results-guidance-and-capex" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/tsm-q2-results-guidance-and-capex" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/tsm-q2-results-guidance-and-capex" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/tsm-q2-results-guidance-and-capex" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/tsm-q2-results-guidance-and-capex" />
   </url>
   <url>
@@ -672,16 +454,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/tsm-q2-results-guidance-and-capex" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/tsm-q2-results-guidance-and-capex" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/tsm-q2-results-guidance-and-capex" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/tsm-q2-results-guidance-and-capex" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/tsm-q2-results-guidance-and-capex" />
-  </url>
-  <url>
-    <loc>https://kertin-blog.kkertin1214.workers.dev/ja/essays/tsm-q2-results-guidance-and-capex</loc>
-    <lastmod>2026-07-16</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/tsm-q2-results-guidance-and-capex" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/tsm-q2-results-guidance-and-capex" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/tsm-q2-results-guidance-and-capex" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/tsm-q2-results-guidance-and-capex" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/tsm-q2-results-guidance-and-capex" />
   </url>
   <url>
@@ -690,7 +462,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/google-26q2-search-cloud-and-capex" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/google-26q2-search-cloud-and-capex" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/google-26q2-search-cloud-and-capex" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/google-26q2-search-cloud-and-capex" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/google-26q2-search-cloud-and-capex" />
   </url>
   <url>
@@ -699,7 +470,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/google-26q2-search-cloud-and-capex" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/google-26q2-search-cloud-and-capex" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/google-26q2-search-cloud-and-capex" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/google-26q2-search-cloud-and-capex" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/google-26q2-search-cloud-and-capex" />
   </url>
   <url>
@@ -708,16 +478,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/google-26q2-search-cloud-and-capex" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/google-26q2-search-cloud-and-capex" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/google-26q2-search-cloud-and-capex" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/google-26q2-search-cloud-and-capex" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/google-26q2-search-cloud-and-capex" />
-  </url>
-  <url>
-    <loc>https://kertin-blog.kkertin1214.workers.dev/ja/essays/google-26q2-search-cloud-and-capex</loc>
-    <lastmod>2026-07-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/google-26q2-search-cloud-and-capex" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/google-26q2-search-cloud-and-capex" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/google-26q2-search-cloud-and-capex" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/google-26q2-search-cloud-and-capex" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/google-26q2-search-cloud-and-capex" />
   </url>
   <url>
@@ -726,7 +486,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/ai-capex-and-tech-buybacks" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/ai-capex-and-tech-buybacks" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/ai-capex-and-tech-buybacks" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/ai-capex-and-tech-buybacks" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/ai-capex-and-tech-buybacks" />
   </url>
   <url>
@@ -735,7 +494,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/ai-capex-and-tech-buybacks" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/ai-capex-and-tech-buybacks" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/ai-capex-and-tech-buybacks" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/ai-capex-and-tech-buybacks" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/ai-capex-and-tech-buybacks" />
   </url>
   <url>
@@ -744,16 +502,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/ai-capex-and-tech-buybacks" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/ai-capex-and-tech-buybacks" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/ai-capex-and-tech-buybacks" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/ai-capex-and-tech-buybacks" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/ai-capex-and-tech-buybacks" />
-  </url>
-  <url>
-    <loc>https://kertin-blog.kkertin1214.workers.dev/ja/essays/ai-capex-and-tech-buybacks</loc>
-    <lastmod>2026-07-27</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/ai-capex-and-tech-buybacks" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/ai-capex-and-tech-buybacks" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/ai-capex-and-tech-buybacks" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/ai-capex-and-tech-buybacks" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/ai-capex-and-tech-buybacks" />
   </url>
   <url>
@@ -762,7 +510,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/amzn-26q2-aws-accelerates" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/amzn-26q2-aws-accelerates" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/amzn-26q2-aws-accelerates" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/amzn-26q2-aws-accelerates" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/amzn-26q2-aws-accelerates" />
   </url>
   <url>
@@ -771,7 +518,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/amzn-26q2-aws-accelerates" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/amzn-26q2-aws-accelerates" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/amzn-26q2-aws-accelerates" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/amzn-26q2-aws-accelerates" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/amzn-26q2-aws-accelerates" />
   </url>
   <url>
@@ -780,16 +526,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/amzn-26q2-aws-accelerates" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/amzn-26q2-aws-accelerates" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/amzn-26q2-aws-accelerates" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/amzn-26q2-aws-accelerates" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/amzn-26q2-aws-accelerates" />
-  </url>
-  <url>
-    <loc>https://kertin-blog.kkertin1214.workers.dev/ja/essays/amzn-26q2-aws-accelerates</loc>
-    <lastmod>2026-07-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/amzn-26q2-aws-accelerates" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/amzn-26q2-aws-accelerates" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/amzn-26q2-aws-accelerates" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/amzn-26q2-aws-accelerates" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/amzn-26q2-aws-accelerates" />
   </url>
   <url>
@@ -798,7 +534,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/msft-fy26-q4-azure-accelerates" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/msft-fy26-q4-azure-accelerates" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/msft-fy26-q4-azure-accelerates" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/msft-fy26-q4-azure-accelerates" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/msft-fy26-q4-azure-accelerates" />
   </url>
   <url>
@@ -807,7 +542,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/msft-fy26-q4-azure-accelerates" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/msft-fy26-q4-azure-accelerates" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/msft-fy26-q4-azure-accelerates" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/msft-fy26-q4-azure-accelerates" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/msft-fy26-q4-azure-accelerates" />
   </url>
   <url>
@@ -816,16 +550,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/msft-fy26-q4-azure-accelerates" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/msft-fy26-q4-azure-accelerates" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/msft-fy26-q4-azure-accelerates" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/msft-fy26-q4-azure-accelerates" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/msft-fy26-q4-azure-accelerates" />
-  </url>
-  <url>
-    <loc>https://kertin-blog.kkertin1214.workers.dev/ja/essays/msft-fy26-q4-azure-accelerates</loc>
-    <lastmod>2026-07-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/msft-fy26-q4-azure-accelerates" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/msft-fy26-q4-azure-accelerates" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/msft-fy26-q4-azure-accelerates" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/msft-fy26-q4-azure-accelerates" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/msft-fy26-q4-azure-accelerates" />
   </url>
   <url>
@@ -834,7 +558,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/sndk-q4-growth-deceleration" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/sndk-q4-growth-deceleration" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/sndk-q4-growth-deceleration" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/sndk-q4-growth-deceleration" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/sndk-q4-growth-deceleration" />
   </url>
   <url>
@@ -843,7 +566,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/sndk-q4-growth-deceleration" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/sndk-q4-growth-deceleration" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/sndk-q4-growth-deceleration" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/sndk-q4-growth-deceleration" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/sndk-q4-growth-deceleration" />
   </url>
   <url>
@@ -852,16 +574,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/sndk-q4-growth-deceleration" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/sndk-q4-growth-deceleration" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/sndk-q4-growth-deceleration" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/sndk-q4-growth-deceleration" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/sndk-q4-growth-deceleration" />
-  </url>
-  <url>
-    <loc>https://kertin-blog.kkertin1214.workers.dev/ja/essays/sndk-q4-growth-deceleration</loc>
-    <lastmod>2026-08-06</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/sndk-q4-growth-deceleration" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/sndk-q4-growth-deceleration" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/sndk-q4-growth-deceleration" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/sndk-q4-growth-deceleration" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/sndk-q4-growth-deceleration" />
   </url>
   <url>
@@ -870,7 +582,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/nvda-q2-fy2027-results" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/nvda-q2-fy2027-results" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/nvda-q2-fy2027-results" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/nvda-q2-fy2027-results" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/nvda-q2-fy2027-results" />
   </url>
   <url>
@@ -879,7 +590,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/nvda-q2-fy2027-results" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/nvda-q2-fy2027-results" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/nvda-q2-fy2027-results" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/nvda-q2-fy2027-results" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/nvda-q2-fy2027-results" />
   </url>
   <url>
@@ -888,16 +598,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/nvda-q2-fy2027-results" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/nvda-q2-fy2027-results" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/nvda-q2-fy2027-results" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/nvda-q2-fy2027-results" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/nvda-q2-fy2027-results" />
-  </url>
-  <url>
-    <loc>https://kertin-blog.kkertin1214.workers.dev/ja/essays/nvda-q2-fy2027-results</loc>
-    <lastmod>2026-08-27</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/nvda-q2-fy2027-results" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/nvda-q2-fy2027-results" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/nvda-q2-fy2027-results" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/nvda-q2-fy2027-results" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/nvda-q2-fy2027-results" />
   </url>
   <url>
@@ -906,7 +606,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/the-great-ai-stock-massacre" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/the-great-ai-stock-massacre" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/the-great-ai-stock-massacre" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/the-great-ai-stock-massacre" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/the-great-ai-stock-massacre" />
   </url>
   <url>
@@ -915,7 +614,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/the-great-ai-stock-massacre" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/the-great-ai-stock-massacre" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/the-great-ai-stock-massacre" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/the-great-ai-stock-massacre" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/the-great-ai-stock-massacre" />
   </url>
   <url>
@@ -924,16 +622,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/the-great-ai-stock-massacre" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/the-great-ai-stock-massacre" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/the-great-ai-stock-massacre" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/the-great-ai-stock-massacre" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/the-great-ai-stock-massacre" />
-  </url>
-  <url>
-    <loc>https://kertin-blog.kkertin1214.workers.dev/ja/essays/the-great-ai-stock-massacre</loc>
-    <lastmod>2026-11-07</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/the-great-ai-stock-massacre" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/the-great-ai-stock-massacre" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/the-great-ai-stock-massacre" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/the-great-ai-stock-massacre" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/the-great-ai-stock-massacre" />
   </url>
   <url>
@@ -942,7 +630,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/either-everyone-is-wrong" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/either-everyone-is-wrong" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/either-everyone-is-wrong" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/either-everyone-is-wrong" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/either-everyone-is-wrong" />
   </url>
   <url>
@@ -951,7 +638,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/either-everyone-is-wrong" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/either-everyone-is-wrong" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/either-everyone-is-wrong" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/either-everyone-is-wrong" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/either-everyone-is-wrong" />
   </url>
   <url>
@@ -960,16 +646,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/either-everyone-is-wrong" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/either-everyone-is-wrong" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/either-everyone-is-wrong" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/either-everyone-is-wrong" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/either-everyone-is-wrong" />
-  </url>
-  <url>
-    <loc>https://kertin-blog.kkertin1214.workers.dev/ja/essays/either-everyone-is-wrong</loc>
-    <lastmod>2026-11-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/either-everyone-is-wrong" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/either-everyone-is-wrong" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/either-everyone-is-wrong" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/either-everyone-is-wrong" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/either-everyone-is-wrong" />
   </url>
   <url>
@@ -978,7 +654,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/nvda-is-nasdaq" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/nvda-is-nasdaq" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/nvda-is-nasdaq" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/nvda-is-nasdaq" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/nvda-is-nasdaq" />
   </url>
   <url>
@@ -987,7 +662,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/nvda-is-nasdaq" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/nvda-is-nasdaq" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/nvda-is-nasdaq" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/nvda-is-nasdaq" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/nvda-is-nasdaq" />
   </url>
   <url>
@@ -996,16 +670,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/nvda-is-nasdaq" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/nvda-is-nasdaq" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/nvda-is-nasdaq" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/nvda-is-nasdaq" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/nvda-is-nasdaq" />
-  </url>
-  <url>
-    <loc>https://kertin-blog.kkertin1214.workers.dev/ja/essays/nvda-is-nasdaq</loc>
-    <lastmod>2026-11-13</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/nvda-is-nasdaq" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/nvda-is-nasdaq" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/nvda-is-nasdaq" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/nvda-is-nasdaq" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/nvda-is-nasdaq" />
   </url>
   <url>
@@ -1014,7 +678,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/the-ai-bear-case" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/the-ai-bear-case" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/the-ai-bear-case" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/the-ai-bear-case" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/the-ai-bear-case" />
   </url>
   <url>
@@ -1023,7 +686,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/the-ai-bear-case" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/the-ai-bear-case" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/the-ai-bear-case" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/the-ai-bear-case" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/the-ai-bear-case" />
   </url>
   <url>
@@ -1032,16 +694,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/the-ai-bear-case" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/the-ai-bear-case" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/the-ai-bear-case" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/the-ai-bear-case" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/the-ai-bear-case" />
-  </url>
-  <url>
-    <loc>https://kertin-blog.kkertin1214.workers.dev/ja/essays/the-ai-bear-case</loc>
-    <lastmod>2026-11-21</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/the-ai-bear-case" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/the-ai-bear-case" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/the-ai-bear-case" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/the-ai-bear-case" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/the-ai-bear-case" />
   </url>
   <url>
@@ -1050,7 +702,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/tenfold-maybe-twenty" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/tenfold-maybe-twenty" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/tenfold-maybe-twenty" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/tenfold-maybe-twenty" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/tenfold-maybe-twenty" />
   </url>
   <url>
@@ -1059,7 +710,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/tenfold-maybe-twenty" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/tenfold-maybe-twenty" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/tenfold-maybe-twenty" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/tenfold-maybe-twenty" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/tenfold-maybe-twenty" />
   </url>
   <url>
@@ -1068,16 +718,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/tenfold-maybe-twenty" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/tenfold-maybe-twenty" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/tenfold-maybe-twenty" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/tenfold-maybe-twenty" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/tenfold-maybe-twenty" />
-  </url>
-  <url>
-    <loc>https://kertin-blog.kkertin1214.workers.dev/ja/essays/tenfold-maybe-twenty</loc>
-    <lastmod>2026-11-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/tenfold-maybe-twenty" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/tenfold-maybe-twenty" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/tenfold-maybe-twenty" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/tenfold-maybe-twenty" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/tenfold-maybe-twenty" />
   </url>
   <url>
@@ -1086,7 +726,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/hormuz-strait-oil-shock-and-2027-surplus" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/hormuz-strait-oil-shock-and-2027-surplus" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/hormuz-strait-oil-shock-and-2027-surplus" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/hormuz-strait-oil-shock-and-2027-surplus" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/hormuz-strait-oil-shock-and-2027-surplus" />
   </url>
   <url>
@@ -1095,7 +734,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/hormuz-strait-oil-shock-and-2027-surplus" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/hormuz-strait-oil-shock-and-2027-surplus" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/hormuz-strait-oil-shock-and-2027-surplus" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/hormuz-strait-oil-shock-and-2027-surplus" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/hormuz-strait-oil-shock-and-2027-surplus" />
   </url>
   <url>
@@ -1104,16 +742,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/hormuz-strait-oil-shock-and-2027-surplus" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/hormuz-strait-oil-shock-and-2027-surplus" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/hormuz-strait-oil-shock-and-2027-surplus" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/hormuz-strait-oil-shock-and-2027-surplus" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/hormuz-strait-oil-shock-and-2027-surplus" />
-  </url>
-  <url>
-    <loc>https://kertin-blog.kkertin1214.workers.dev/ja/essays/hormuz-strait-oil-shock-and-2027-surplus</loc>
-    <lastmod>2026-12-01</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/hormuz-strait-oil-shock-and-2027-surplus" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/hormuz-strait-oil-shock-and-2027-surplus" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/hormuz-strait-oil-shock-and-2027-surplus" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/hormuz-strait-oil-shock-and-2027-surplus" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/hormuz-strait-oil-shock-and-2027-surplus" />
   </url>
   <url>
@@ -1122,7 +750,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/ai-milestones-2026" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/ai-milestones-2026" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/ai-milestones-2026" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/ai-milestones-2026" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/ai-milestones-2026" />
   </url>
   <url>
@@ -1131,7 +758,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/ai-milestones-2026" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/ai-milestones-2026" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/ai-milestones-2026" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/ai-milestones-2026" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/ai-milestones-2026" />
   </url>
   <url>
@@ -1140,16 +766,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/ai-milestones-2026" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/ai-milestones-2026" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/ai-milestones-2026" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/ai-milestones-2026" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/ai-milestones-2026" />
-  </url>
-  <url>
-    <loc>https://kertin-blog.kkertin1214.workers.dev/ja/essays/ai-milestones-2026</loc>
-    <lastmod>2026-12-27</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/ai-milestones-2026" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/ai-milestones-2026" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/ai-milestones-2026" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/ai-milestones-2026" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/ai-milestones-2026" />
   </url>
   <url>
@@ -1158,7 +774,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/trump-2-0" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/trump-2-0" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/trump-2-0" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/trump-2-0" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/trump-2-0" />
   </url>
   <url>
@@ -1167,7 +782,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/trump-2-0" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/trump-2-0" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/trump-2-0" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/trump-2-0" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/trump-2-0" />
   </url>
   <url>
@@ -1176,16 +790,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/trump-2-0" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/trump-2-0" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/trump-2-0" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/trump-2-0" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/trump-2-0" />
-  </url>
-  <url>
-    <loc>https://kertin-blog.kkertin1214.workers.dev/ja/essays/trump-2-0</loc>
-    <lastmod>2026-12-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/trump-2-0" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/trump-2-0" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/trump-2-0" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/trump-2-0" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/trump-2-0" />
   </url>
   <url>
@@ -1194,7 +798,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/nasdaq-2026-recap" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/nasdaq-2026-recap" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/nasdaq-2026-recap" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/nasdaq-2026-recap" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/nasdaq-2026-recap" />
   </url>
   <url>
@@ -1203,7 +806,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/nasdaq-2026-recap" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/nasdaq-2026-recap" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/nasdaq-2026-recap" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/nasdaq-2026-recap" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/nasdaq-2026-recap" />
   </url>
   <url>
@@ -1212,16 +814,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/nasdaq-2026-recap" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/nasdaq-2026-recap" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/nasdaq-2026-recap" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/nasdaq-2026-recap" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/nasdaq-2026-recap" />
-  </url>
-  <url>
-    <loc>https://kertin-blog.kkertin1214.workers.dev/ja/essays/nasdaq-2026-recap</loc>
-    <lastmod>2026-12-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/essays/nasdaq-2026-recap" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/essays/nasdaq-2026-recap" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/essays/nasdaq-2026-recap" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://kertin-blog.kkertin1214.workers.dev/ja/essays/nasdaq-2026-recap" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/essays/nasdaq-2026-recap" />
   </url>
 </urlset>

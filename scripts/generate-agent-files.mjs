@@ -11,45 +11,39 @@ const locales = {
 	en: { prefix: '', htmlLang: 'en', label: 'English' },
 	zh: { prefix: '/zh', htmlLang: 'zh-CN', label: '中文' },
 	fr: { prefix: '/fr', htmlLang: 'fr', label: 'Français' },
-	ja: { prefix: '/ja', htmlLang: 'ja', label: '日本語' },
 };
 const localeCodes = Object.keys(locales);
 const description = {
 	en: 'A multilingual personal blog by Kertin — notes on markets, AI and other ideas, arranged by year and tag.',
 	zh: 'Kertin 的多语言博客，收录市场、AI 与其他主题的笔记，按年份与标签浏览。',
 	fr: 'Un blog personnel multilingue de Kertin — notes sur les marchés, l’IA et d’autres idées, classées par année et par thème.',
-	ja: 'Kertin による多言語の個人ブログ。市場、AI、その他のアイデアについてのノートを年別・タグ別に。',
 };
 const topicLabels = {
-	investment: { en: 'Investment', zh: '投资', fr: 'Investissement', ja: '投資' },
-	ai: { en: 'AI', zh: 'AI', fr: 'IA', ja: 'AI' },
-	trump: { en: 'Trump', zh: 'Trump', fr: 'Trump', ja: 'Trump' },
-	valuation: { en: 'Valuation', zh: '估值', fr: 'Valorisation', ja: 'バリュエーション' },
-	oil: { en: 'Oil', zh: '原油', fr: 'Pétrole', ja: '原油' },
+	investment: { en: 'Investment', zh: '投资', fr: 'Investissement' },
+	ai: { en: 'AI', zh: 'AI', fr: 'IA' },
+	trump: { en: 'Trump', zh: 'Trump', fr: 'Trump' },
+	valuation: { en: 'Valuation', zh: '估值', fr: 'Valorisation' },
+	oil: { en: 'Oil', zh: '原油', fr: 'Pétrole' },
 };
 const fullTextFiles = {
 	en: 'llms-full.txt',
 	zh: 'llms-full-zh.txt',
 	fr: 'llms-full-fr.txt',
-	ja: 'llms-full-ja.txt',
 };
 const fullTextTitles = {
 	en: 'Full text (English)',
 	zh: '全文（中文）',
 	fr: 'Texte intégral (français)',
-	ja: '全文（日本語）',
 };
 const fullTextLeads = {
 	en: "> Complete English text of Kertin's blog. Each article keeps its Markdown structure, publication date, topics and canonical links.",
 	zh: '> Kertin 的多语言博客完整中文文本。每篇文章保留 Markdown 结构、发布日期、主题与规范链接。',
 	fr: "> Texte intégral français du blog de Kertin. Chaque article conserve sa structure Markdown, sa date de publication, ses thèmes et ses liens canoniques.",
-	ja: '> Kertin のブログの日本語全文です。各記事は Markdown の構成、公開日、トピック、正規 URL を保持しています。',
 };
 const defaultLanguageLines = {
 	en: `Default language: English (${siteUrl}/).`,
 	zh: `默认语言：英文（${siteUrl}/）。中文首页：${siteUrl}/zh。`,
 	fr: `Langue par défaut : anglais (${siteUrl}/). Page française : ${siteUrl}/fr.`,
-	ja: `既定の言語：英語（${siteUrl}/）。日本語ページ：${siteUrl}/ja。`,
 };
 
 const essays = JSON.parse(await readFile(path.join(root, 'content/essays.json'), 'utf8')).sort((a, b) => a.order - b.order);
@@ -136,7 +130,7 @@ const llms = [
 	'This is an agent-friendly website. Prefer the Markdown files below for reading and citation.',
 	'All posts are coauthored by AI and are personal records, not investment advice.',
 	'',
-	'Default language: English (`/`). Chinese: `/zh`. French: `/fr`. Japanese: `/ja`.',
+	'Default language: English (`/`). Chinese: `/zh`. French: `/fr`.',
 	'Every static essay has a Markdown mirror at its canonical URL with `.md` appended. Synced Ramblings and their edits are listed at /api/posts.',
 	'',
 	'## Agent resources',
@@ -158,14 +152,14 @@ const llms = [
 	`- Combined: \`${siteUrl}/?year=2026&tag=investment\``,
 	`- All years: \`${siteUrl}/?year=all\``,
 	'- Oldest first: add `sort=asc` to any year or tag URL; omit it for the default newest-first order.',
-	'- French and Japanese use the same paths: `/fr`, `/ja`.',
+	'- French uses `/fr`; Chinese uses `/zh`.',
 	'',
 	`Topics: ${topicCounts.map(({ id, label, count }) => `\`${id}\` (${Object.values(label).join(' / ')}, ${count} ${count === 1 ? 'essay' : 'essays'})`).join('; ')}.`,
 	'A tag without a `year` parameter lists all years.',
 	'',
 	'## Essays',
 	'',
-	'Listed newest first. Links: English · 中文 · Français · 日本語. The summary is in English. `verdict: wrong` or `verdict: correct` marks an author note added later.',
+	'Listed newest first. Links: English · 中文 · Français. The summary is in English. `verdict: wrong` or `verdict: correct` marks an author note added later.',
 	'',
 ];
 for (const year of [...new Set(newestFirst.map((essay) => essay.date.slice(0, 4)))]) {
@@ -182,7 +176,7 @@ llms.push(
 	'',
 	'Canonical HTML pages are linked inside the JSON index. Cite the essay title, publication date and canonical URL.',
 	'Each Markdown file starts with YAML front matter (title, slug, date, language, topics, canonical, summary).',
-	'Prefer `llms-full.txt` (English), `llms-full-zh.txt` (Chinese), `llms-full-fr.txt` (French), or `llms-full-ja.txt` (Japanese) when you need every article in one request.',
+	'Prefer `llms-full.txt` (English), `llms-full-zh.txt` (Chinese), or `llms-full-fr.txt` (French) when you need every article in one request.',
 	'',
 );
 await writeFile(path.join(publicDir, 'llms.txt'), llms.join('\n'));
@@ -265,7 +259,7 @@ const agentIndex = {
 };
 await writeFile(path.join(publicDir, 'agent-index.json'), `${JSON.stringify(agentIndex, null, 2)}\n`);
 
-// Canonical sitemap: English URLs are unprefixed; other locales use /zh, /fr and /ja.
+// Canonical sitemap: English URLs are unprefixed; other locales use /zh and /fr.
 const latestDate = newestFirst[0].date;
 const alternateLinks = (slug, charts = false) => {
 	const url = (code) => (charts ? chartsUrl(code) : slug ? pageUrl(code, slug) : homeUrl(code));

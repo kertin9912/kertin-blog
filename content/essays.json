@@ -6,20 +6,17 @@
 		"title": {
 			"zh": "山雨欲来风满楼",
 			"en": "Before the Storm",
-			"fr": "Avant la tempête",
-			"ja": "嵐の前"
+			"fr": "Avant la tempête"
 		},
 		"summary": {
 			"zh": "美联储还在放水，通胀已经失控。为什么这一次的市场不像 2018 年 12 月。",
 			"en": "The Fed was still adding liquidity while inflation ran hot. Why this market was not December 2018.",
-			"fr": "La Fed injectait encore des liquidités alors que l’inflation s’emballait. Pourquoi ce marché n’était pas celui de décembre 2018.",
-			"ja": "FRBはインフレが高進するなかでも流動性を供給し続けていた。この市場が2018年12月と異なっていた理由。"
+			"fr": "La Fed injectait encore des liquidités alors que l’inflation s’emballait. Pourquoi ce marché n’était pas celui de décembre 2018."
 		},
 		"tags": {
 			"zh": ["美联储", "美股"],
 			"en": ["Federal Reserve", "US equities"],
-			"fr": ["Réserve fédérale", "Actions américaines"],
-			"ja": ["FRB", "米国株"]
+			"fr": ["Réserve fédérale", "Actions américaines"]
 		},
 		"topics": ["investment"]
 	},
@@ -30,20 +27,17 @@
 		"title": {
 			"zh": "Fed Put 与“金委会看跌期权”保护",
 			"en": "The Fed Put and the FSDC Put",
-			"fr": "Le put de la Fed et le put du FSDC",
-			"ja": "FRBプットとFSDCプット"
+			"fr": "Le put de la Fed et le put du FSDC"
 		},
 		"summary": {
 			"zh": "从 2020 年的无限量 QE，到 2022 年 3 月来自北京的“看跌期权”——两种截然不同的托底。",
 			"en": "From QE infinity in 2020 to a policy put from Beijing in March 2022: two very different backstops.",
-			"fr": "Du QE illimité de 2020 au put politique venu de Pékin en mars 2022 : deux filets de sécurité très différents.",
-			"ja": "2020年の無制限QEから、2022年3月に北京が示した政策プットまで——まったく異なる二つの下支え。"
+			"fr": "Du QE illimité de 2020 au put politique venu de Pékin en mars 2022 : deux filets de sécurité très différents."
 		},
 		"tags": {
 			"zh": ["美联储", "政策底", "中国市场"],
 			"en": ["Federal Reserve", "Policy put", "China"],
-			"fr": ["Réserve fédérale", "Put politique", "Chine"],
-			"ja": ["FRB", "政策プット", "中国"]
+			"fr": ["Réserve fédérale", "Put politique", "Chine"]
 		},
 		"topics": ["investment"]
 	},
@@ -54,20 +48,17 @@
 		"title": {
 			"zh": "海啸将至：不要与美联储作对",
 			"en": "Tsunami Incoming: Don’t Fight the Fed",
-			"fr": "Tsunami en approche : ne luttez pas contre la Fed",
-			"ja": "津波襲来：FRBに逆らうな"
+			"fr": "Tsunami en approche : ne luttez pas contre la Fed"
 		},
 		"summary": {
 			"zh": "美联储才刚刚开始。加息和缩表可能比市场预期的更具破坏性，而我对2022年最坏情况的设想是通缩性萧条。",
 			"en": "The Fed has barely begun. Rate hikes and balance-sheet runoff could be more destructive than the market expects, and my worst case for 2022 is a deflationary bust.",
-			"fr": "La Fed n’a fait que commencer. Les hausses de taux et la réduction du bilan pourraient être plus destructrices que le marché ne l’anticipe, et mon pire scénario pour 2022 est une crise déflationniste.",
-			"ja": "FRBはまだ始まったばかりだ。利上げとバランスシート縮小は市場の予想以上に破壊的になり得る。2022年の私の最悪シナリオはデフレ的な破綻だ。"
+			"fr": "La Fed n’a fait que commencer. Les hausses de taux et la réduction du bilan pourraient être plus destructrices que le marché ne l’anticipe, et mon pire scénario pour 2022 est une crise déflationniste."
 		},
 		"tags": {
 			"zh": ["美联储", "美股", "加息", "量化紧缩"],
 			"en": ["Federal Reserve", "US equities", "Rate hikes", "Quantitative tightening"],
-			"fr": ["Réserve fédérale", "Actions américaines", "Hausses de taux", "Resserrement quantitatif"],
-			"ja": ["連邦準備制度", "米国株", "利上げ", "量的引き締め"]
+			"fr": ["Réserve fédérale", "Actions américaines", "Hausses de taux", "Resserrement quantitatif"]
 		},
 		"topics": ["investment"]
 	},
@@ -78,20 +69,17 @@
 		"title": {
 			"zh": "关键词是 WTI",
 			"en": "The Keyword Is WTI",
-			"fr": "Le mot-clé, c'est le WTI",
-			"ja": "キーワードはWTI"
+			"fr": "Le mot-clé, c'est le WTI"
 		},
 		"summary": {
 			"zh": "如果衰退真的到来，油价会先说话。三条路径，三种纳斯达克目标位。",
 			"en": "If the recession arrives, oil will speak first. Three paths, three Nasdaq targets.",
-			"fr": "Si la récession arrive, le pétrole parlera en premier. Trois trajectoires, trois objectifs pour le Nasdaq.",
-			"ja": "景気後退が到来すれば、最初に語り出すのは原油だ。三つの道筋、三つのナスダック目標値。"
+			"fr": "Si la récession arrive, le pétrole parlera en premier. Trois trajectoires, trois objectifs pour le Nasdaq."
 		},
 		"tags": {
 			"zh": ["油价", "衰退", "预测"],
 			"en": ["Oil", "Recession", "Forecast"],
-			"fr": ["Pétrole", "Récession", "Prévision"],
-			"ja": ["原油", "景気後退", "予測"]
+			"fr": ["Pétrole", "Récession", "Prévision"]
 		},
 		"topics": ["investment"]
 	},
@@ -102,20 +90,17 @@
 		"title": {
 			"zh": "也许，这只是熊市反弹的顶部",
 			"en": "Maybe the Top of a BMR",
-			"fr": "Peut-être le sommet d'un BMR",
-			"ja": "もしかすると、弱気相場の反発はここが天井"
+			"fr": "Peut-être le sommet d'un BMR"
 		},
 		"summary": {
 			"zh": "通胀见顶的欢呼声中，纳斯达克已从低点反弹逾 20%。但流动性最紧的时刻，还没有到。",
 			"en": "As the market celebrated peak inflation, the Nasdaq was already up more than 20% from its low. The tightest liquidity was still ahead.",
-			"fr": "Alors que le marché célébrait le pic de l'inflation, le Nasdaq avait déjà rebondi de plus de 20 % depuis son point bas. Le point le plus tendu des liquidités restait à venir.",
-			"ja": "インフレがピークを打ったと市場が沸くなか、ナスダックはすでに安値から20%超上昇していた。だが、流動性が最も逼迫する時はまだ先だった。"
+			"fr": "Alors que le marché célébrait le pic de l'inflation, le Nasdaq avait déjà rebondi de plus de 20 % depuis son point bas. Le point le plus tendu des liquidités restait à venir."
 		},
 		"tags": {
 			"zh": ["熊市反弹", "宏观", "油价"],
 			"en": ["Bear market rally", "Macro", "Oil"],
-			"fr": ["Rebond de marché baissier", "Macro", "Pétrole"],
-			"ja": ["弱気相場の反発", "マクロ", "原油"]
+			"fr": ["Rebond de marché baissier", "Macro", "Pétrole"]
 		},
 		"topics": ["investment"]
 	},
@@ -126,20 +111,17 @@
 		"title": {
 			"zh": "尚未投降：先按兵不动",
 			"en": "Not Yet Capitulated: Holding Fire for Now",
-			"fr": "Pas encore capitulé : attendre sans bouger",
-			"ja": "まだ降伏せず：まず様子見"
+			"fr": "Pas encore capitulé : attendre sans bouger"
 		},
 		"summary": {
 			"zh": "美元与利率仍在狂奔，但真正的投降式抛售尚未出现。美股目前的下跌更像折现率变化带来的正常调整，我在等待下一个恐慌时刻。",
 			"en": "The dollar and rates are still surging, but true capitulation selling has yet to appear. The current US stock decline looks more like a normal adjustment from discount-rate changes; I'm waiting for the next moment of panic.",
-			"fr": "Le dollar et les taux continuent de s'emballer, mais la capitulation n'a pas encore eu lieu. La baisse actuelle des actions américaines ressemble à un ajustement normal lié au taux d'actualisation ; j'attends le prochain moment de panique.",
-			"ja": "ドルと金利は依然として急騰しているが、本当の降伏売りはまだ現れていない。米国株の現在の下落は割引率の変化による正常な調整に見え、私は次のパニックの瞬間を待っている。"
+			"fr": "Le dollar et les taux continuent de s'emballer, mais la capitulation n'a pas encore eu lieu. La baisse actuelle des actions américaines ressemble à un ajustement normal lié au taux d'actualisation ; j'attends le prochain moment de panique."
 		},
 		"tags": {
 			"zh": ["美元", "美联储", "美股", "大宗商品"],
 			"en": ["US Dollar", "Federal Reserve", "US Stocks", "Commodities"],
-			"fr": ["Dollar", "Fed", "Actions américaines", "Matières premières"],
-			"ja": ["ドル", "FRB", "米国株", "コモディティ"]
+			"fr": ["Dollar", "Fed", "Actions américaines", "Matières premières"]
 		},
 		"topics": ["investment"]
 	},
@@ -150,20 +132,17 @@
 		"title": {
 			"zh": "市场还在梦里",
 			"en": "The Market Is Still Dreaming",
-			"fr": "Le marché vit encore dans un rêve",
-			"ja": "市場はまだ夢の中にいる"
+			"fr": "Le marché vit encore dans un rêve"
 		},
 		"summary": {
 			"zh": "联储的加息周期或许已经结束，QT 却在硅谷银行事件后继续。逆回购和比特币显示流动性依然充裕，而市场已经守住 2022 年 10 月的低点。",
 			"en": "The Fed's rate-hike cycle may be over, but QT continues after the Silicon Valley Bank episode. Reverse repos and Bitcoin show liquidity remains ample, while the market has held its October 2022 low.",
-			"fr": "Le cycle de hausse des taux de la Fed est peut-être terminé, mais le QT se poursuit après l'affaire Silicon Valley Bank. Reverse repos et bitcoin montrent une liquidité encore abondante ; le marché a tenu son point bas d'octobre 2022.",
-			"ja": "FRBの利上げサイクルはすでに終わったかもしれないが、QTはシリコンバレー銀行の事件後も続いている。逆レポとビットコインは流動性が依然として潤沢であることを示しており、市場は2022年10月の安値を守り抜いている。"
+			"fr": "Le cycle de hausse des taux de la Fed est peut-être terminé, mais le QT se poursuit après l'affaire Silicon Valley Bank. Reverse repos et bitcoin montrent une liquidité encore abondante ; le marché a tenu son point bas d'octobre 2022."
 		},
 		"tags": {
 			"zh": ["美联储", "量化紧缩", "美股", "比特币"],
 			"en": ["Federal Reserve", "Quantitative Tightening", "US Stocks", "Bitcoin"],
-			"fr": ["Réserve fédérale", "Resserrement quantitatif", "Actions américaines", "Bitcoin"],
-			"ja": ["FRB", "量的引き締め", "米国株", "ビットコイン"]
+			"fr": ["Réserve fédérale", "Resserrement quantitatif", "Actions américaines", "Bitcoin"]
 		},
 		"topics": ["investment"],
 		"verdict": "wrong"
@@ -175,20 +154,17 @@
 		"title": {
 			"zh": "股价估值：如何判断一家公司的股票究竟值多少钱？",
 			"en": "Stock Valuation: How Do You Determine What a Company's Shares Are Really Worth?",
-			"fr": "Valorisation des actions : comment savoir combien vaut vraiment une action ?",
-			"ja": "株価バリュエーション：ある企業の株は本当はいくらなのか？"
+			"fr": "Valorisation des actions : comment savoir combien vaut vraiment une action ?"
 		},
 		"summary": {
 			"zh": "Understanding Equity Valuation — From Discounted Cash Flow to Free Cash Flow",
 			"en": "Understanding Equity Valuation — From Discounted Cash Flow to Free Cash Flow",
-			"fr": "Comprendre la valorisation des actions — des flux de trésorerie actualisés aux flux de trésorerie disponibles",
-			"ja": "株式バリュエーションの理解 — 割引キャッシュフローからフリーキャッシュフローまで"
+			"fr": "Comprendre la valorisation des actions — des flux de trésorerie actualisés aux flux de trésorerie disponibles"
 		},
 		"tags": {
 			"zh": ["估值", "DCF", "自由现金流", "投资指南"],
 			"en": ["Valuation", "DCF", "Free Cash Flow", "Investing Guide"],
-			"fr": ["Valorisation", "DCF", "Flux de trésorerie disponibles", "Guide d’investissement"],
-			"ja": ["バリュエーション", "DCF", "フリーキャッシュフロー", "投資ガイド"]
+			"fr": ["Valorisation", "DCF", "Flux de trésorerie disponibles", "Guide d’investissement"]
 		},
 		"topics": ["valuation"]
 	},
@@ -199,20 +175,17 @@
 		"title": {
 			"zh": "美国何时陷入衰退？",
 			"en": "When Will the US Enter a Recession?",
-			"fr": "Quand les États-Unis entreront-ils en récession ?",
-			"ja": "米国はいつ景気後退に入るのか？"
+			"fr": "Quand les États-Unis entreront-ils en récession ?"
 		},
 		"summary": {
 			"zh": "2022 年最大的误判是以为 2023 年美国会衰退。超额储蓄和逆回购余额即将耗尽——我预计美国经济将在 2024 年底前陷入衰退。",
 			"en": "The biggest misjudgment of 2022 was expecting a US recession in 2023. With excess savings and the reverse repo balance running out, I expected the US economy to fall into recession before the end of 2024.",
-			"fr": "La plus grande erreur d’appréciation de 2022 a été de prévoir une récession américaine en 2023. Avec l’épuisement de l’épargne excédentaire et du solde des reverse repos, je m’attendais à une récession américaine avant la fin de 2024.",
-			"ja": "2022年の最大の誤算は、2023年に米国が景気後退に陥ると見ていたことだった。超過貯蓄と逆リポ残高が尽きるとして、私は2024年末までに米国経済が景気後退に入ると予想した。"
+			"fr": "La plus grande erreur d’appréciation de 2022 a été de prévoir une récession américaine en 2023. Avec l’épuisement de l’épargne excédentaire et du solde des reverse repos, je m’attendais à une récession américaine avant la fin de 2024."
 		},
 		"tags": {
 			"zh": ["美国经济", "衰退", "美联储"],
 			"en": ["US economy", "Recession", "Federal Reserve"],
-			"fr": ["Économie américaine", "Récession", "Réserve fédérale"],
-			"ja": ["米国経済", "景気後退", "FRB"]
+			"fr": ["Économie américaine", "Récession", "Réserve fédérale"]
 		},
 		"topics": ["investment"],
 		"verdict": "wrong"
@@ -224,20 +197,17 @@
 		"title": {
 			"zh": "2023 年度市场总结",
 			"en": "2023 Market Review",
-			"fr": "Bilan des marchés 2023",
-			"ja": "2023年の市場を振り返る"
+			"fr": "Bilan des marchés 2023"
 		},
 		"summary": {
 			"zh": "2023 年的共识被硅谷银行事件打断：美国没有衰退，中国没有复苏。对 2024 年的美股与地产，我分别押注什么。",
 			"en": "The 2023 consensus was interrupted by Silicon Valley Bank: no US recession, no Chinese recovery. Where I stand on US equities and Chinese property for 2024.",
-			"fr": "Le consensus de 2023 a été interrompu par Silicon Valley Bank : pas de récession américaine, pas de reprise chinoise. Ma position sur les actions américaines et l'immobilier chinois pour 2024.",
-			"ja": "2023年のコンセンサスはシリコンバレー銀行の破綻によって断ち切られた。米国に景気後退はなく、中国に回復はなかった。2024年の米国株と中国不動産についての私の見方。"
+			"fr": "Le consensus de 2023 a été interrompu par Silicon Valley Bank : pas de récession américaine, pas de reprise chinoise. Ma position sur les actions américaines et l'immobilier chinois pour 2024."
 		},
 		"tags": {
 			"zh": ["年度总结", "美股", "中国经济"],
 			"en": ["Annual review", "US equities", "China"],
-			"fr": ["Bilan annuel", "Actions américaines", "Chine"],
-			"ja": ["年次総括", "米国株", "中国"]
+			"fr": ["Bilan annuel", "Actions américaines", "Chine"]
 		},
 		"topics": ["investment"]
 	},
@@ -248,20 +218,17 @@
 		"title": {
 			"zh": "这次不是 2000 年",
 			"en": "This Is Not 2000",
-			"fr": "Ce n’est pas 2000",
-			"ja": "今回は2000年ではない"
+			"fr": "Ce n’est pas 2000"
 		},
 		"summary": {
 			"zh": "QE、回购和有韧性的经济：为什么今天的科技股牛市，还不是 2000 年。",
 			"en": "QE, buybacks and a resilient economy: why today’s tech rally is not the dot-com bubble.",
-			"fr": "Le QE, les rachats d’actions et une économie résiliente : pourquoi la hausse actuelle des valeurs technologiques n’est pas la bulle dot-com.",
-			"ja": "QE、自社株買い、そして底堅い経済：今日のテクノロジー株高がドットコム・バブルではない理由。"
+			"fr": "Le QE, les rachats d’actions et une économie résiliente : pourquoi la hausse actuelle des valeurs technologiques n’est pas la bulle dot-com."
 		},
 		"tags": {
 			"zh": ["美股", "科技股", "QE"],
 			"en": ["US equities", "Technology", "QE"],
-			"fr": ["Actions américaines", "Technologie", "QE"],
-			"ja": ["米国株", "テクノロジー", "QE"]
+			"fr": ["Actions américaines", "Technologie", "QE"]
 		},
 		"topics": ["investment"]
 	},
@@ -272,20 +239,17 @@
 		"title": {
 			"zh": "美国大型 ETF 发行商研究",
 			"en": "The Giants of US ETF Issuers",
-			"fr": "Les géants des émetteurs d’ETF américains",
-			"ja": "米国 ETF 発行会社の巨人たち"
+			"fr": "Les géants des émetteurs d’ETF américains"
 		},
 		"summary": {
 			"zh": "BlackRock、Vanguard、State Street、Schwab、Invesco 与 Fidelity：美国 ETF 市场的几张重要面孔，以及它们最有代表性的产品。",
 			"en": "BlackRock, Vanguard, State Street, Schwab, Invesco and Fidelity — the issuers behind America’s largest ETFs, and the products that define them.",
-			"fr": "BlackRock, Vanguard, State Street, Schwab, Invesco et Fidelity — les émetteurs des plus grands ETF américains, et les produits qui les définissent.",
-			"ja": "BlackRock、Vanguard、State Street、Schwab、Invesco、Fidelity——米国最大級の ETF を支える発行会社と、その看板商品を紹介する。"
+			"fr": "BlackRock, Vanguard, State Street, Schwab, Invesco et Fidelity — les émetteurs des plus grands ETF américains, et les produits qui les définissent."
 		},
 		"tags": {
 			"zh": ["ETF", "美国市场", "基金公司"],
 			"en": ["ETFs", "US markets", "Asset managers"],
-			"fr": ["ETF", "Marchés américains", "Gestion d’actifs"],
-			"ja": ["ETF", "米国市場", "資産運用会社"]
+			"fr": ["ETF", "Marchés américains", "Gestion d’actifs"]
 		},
 		"topics": ["investment"]
 	},
@@ -296,20 +260,17 @@
 		"title": {
 			"zh": "2024 年度市场总结",
 			"en": "2024 Market Review",
-			"fr": "Rétrospective des marchés 2024",
-			"ja": "2024年市場総括"
+			"fr": "Rétrospective des marchés 2024"
 		},
 		"summary": {
 			"zh": "美股牛市仍在继续。我的 2024 复盘与 2025 点位预测。",
 			"en": "The US bull market did not quit. My 2024 review and 2025 targets.",
-			"fr": "Le marché haussier américain n’a rien lâché. Mon bilan 2024 et mes objectifs pour 2025.",
-			"ja": "米国の強気相場は止まらなかった。私の2024年総括と2025年の予想水準。"
+			"fr": "Le marché haussier américain n’a rien lâché. Mon bilan 2024 et mes objectifs pour 2025."
 		},
 		"tags": {
 			"zh": ["年度总结", "美股"],
 			"en": ["Annual review", "US equities"],
-			"fr": ["Bilan annuel", "Actions américaines"],
-			"ja": ["年次総括", "米国株"]
+			"fr": ["Bilan annuel", "Actions américaines"]
 		},
 		"topics": ["investment"]
 	},
@@ -320,20 +281,17 @@
 		"title": {
 			"zh": "2022 熊市复盘",
 			"en": "2022 Bear Market Review",
-			"fr": "Rétrospective du marché baissier de 2022",
-			"ja": "2022年弱気相場の振り返り"
+			"fr": "Rétrospective du marché baissier de 2022"
 		},
 		"summary": {
 			"zh": "2022 年的熊市教会我的事：真正有动物精神的公司，会在废墟里重新站起来。",
 			"en": "What the 2022 bear market taught me: companies with animal spirits come back from the rubble.",
-			"fr": "Ce que le marché baissier de 2022 m’a appris : les entreprises animées par les esprits animaux renaissent de leurs décombres.",
-			"ja": "2022年の弱気相場が教えてくれたこと。アニマルスピリッツを持つ企業は瓦礫の中から立ち上がる。"
+			"fr": "Ce que le marché baissier de 2022 m’a appris : les entreprises animées par les esprits animaux renaissent de leurs décombres."
 		},
 		"tags": {
 			"zh": ["熊市复盘", "美股", "科技股"],
 			"en": ["Bear market", "US equities", "Technology"],
-			"fr": ["Marché baissier", "Actions américaines", "Technologie"],
-			"ja": ["弱気相場", "米国株", "テクノロジー"]
+			"fr": ["Marché baissier", "Actions américaines", "Technologie"]
 		},
 		"topics": ["investment"]
 	},
@@ -344,20 +302,17 @@
 		"title": {
 			"zh": "史诗级抛售之后",
 			"en": "After the Capitulation",
-			"fr": "Après la capitulation",
-			"ja": "投げ売りの後で"
+			"fr": "Après la capitulation"
 		},
 		"summary": {
 			"zh": "1987、2008、2020 之后的又一次投降式抛售。大跌之后，至少会有一次暴涨。",
 			"en": "Another capitulation for the history books, after 1987, 2008 and 2020. After a fall this violent, at least one sharp rally should follow.",
-			"fr": "Une nouvelle capitulation à inscrire dans les livres d’histoire, après 1987, 2008 et 2020. Après une chute aussi violente, au moins un rebond vigoureux devrait suivre.",
-			"ja": "1987年、2008年、2020年に続く、歴史に残る投げ売り。これほど激しい下落の後には、少なくとも1回は急激な反発が訪れるはずだ。"
+			"fr": "Une nouvelle capitulation à inscrire dans les livres d’histoire, après 1987, 2008 et 2020. Après une chute aussi violente, au moins un rebond vigoureux devrait suivre."
 		},
 		"tags": {
 			"zh": ["美股", "波动率", "市场情绪"],
 			"en": ["US equities", "Volatility", "Market psychology"],
-			"fr": ["Actions américaines", "Volatilité", "Psychologie des marchés"],
-			"ja": ["米国株", "ボラティリティ", "市場心理"]
+			"fr": ["Actions américaines", "Volatilité", "Psychologie des marchés"]
 		},
 		"topics": ["investment"],
 		"verdict": "correct"
@@ -369,20 +324,17 @@
 		"title": {
 			"zh": "我的两大基准投资理念",
 			"en": "My Two Baseline Investment Principles",
-			"fr": "Mes deux principes d’investissement de référence",
-			"ja": "私の投資における2つの基本原則"
+			"fr": "Mes deux principes d’investissement de référence"
 		},
 		"summary": {
 			"zh": "恐慌时押注均值回归，逆境中相信动物精神：我的两条投资基准，以及截至今日的获准公司名单。",
 			"en": "Buy mean reversion in a panic, back animal spirits in adversity: the two ideas I measure every trade against — and the companies that qualify.",
-			"fr": "Jouer le retour à la moyenne dans la panique, parier sur les esprits animaux dans l’adversité : les deux idées auxquelles je mesure chaque opération — et les entreprises éligibles.",
-			"ja": "パニックでは平均回帰に賭け、逆境ではアニマル・スピリッツを信じる。すべての取引を測る2つの物差しと、基準を満たす企業。"
+			"fr": "Jouer le retour à la moyenne dans la panique, parier sur les esprits animaux dans l’adversité : les deux idées auxquelles je mesure chaque opération — et les entreprises éligibles."
 		},
 		"tags": {
 			"zh": ["投资理念", "美股", "纳斯达克"],
 			"en": ["Investment framework", "US equities", "Nasdaq"],
-			"fr": ["Cadre d’investissement", "Actions américaines", "Nasdaq"],
-			"ja": ["投資フレームワーク", "米国株", "ナスダック"]
+			"fr": ["Cadre d’investissement", "Actions américaines", "Nasdaq"]
 		},
 		"topics": ["investment"]
 	},
@@ -393,20 +345,17 @@
 		"title": {
 			"zh": "TSM Q2：业绩、指引、CAPEX全面上修",
 			"en": "TSM Q2: Earnings, Guidance, and CAPEX All Revised Upward",
-			"fr": "TSM T2 : résultats, prévisions et CAPEX revus à la hausse",
-			"ja": "TSM Q2：業績、ガイダンス、CAPEXを全面的に上方修正"
+			"fr": "TSM T2 : résultats, prévisions et CAPEX revus à la hausse"
 		},
 		"summary": {
 			"zh": "台积电 Q2 营收、EPS 与毛利率均超预期，Q3 指引和全年营收增速上调；AI 订单仍强，但 2nm 爬坡与高额 CAPEX 将压制短期毛利率和自由现金流。",
 			"en": "TSMC's Q2 revenue, EPS, and gross margin all beat expectations, with Q3 guidance and full-year revenue growth raised; AI orders remain strong, but the 2nm ramp and high CAPEX will weigh on near-term gross margin and free cash flow.",
-			"fr": "TSMC dépasse les attentes au T2 et relève ses prévisions. Les commandes IA restent solides, mais le démarrage du 2 nm et un CAPEX élevé pèseront sur les marges.",
-			"ja": "TSMCのQ2売上高、EPS、粗利益率はいずれも予想を上回り、Q3ガイダンスと通年売上高成長率が引き上げられた。AI受注は依然として強く、2nmの立ち上げと高額なCAPEXが短期的な粗利益率とフリーキャッシュフローを圧迫する見通し。"
+			"fr": "TSMC dépasse les attentes au T2 et relève ses prévisions. Les commandes IA restent solides, mais le démarrage du 2 nm et un CAPEX élevé pèseront sur les marges."
 		},
 		"tags": {
 			"zh": ["台积电", "财报", "AI", "资本开支"],
 			"en": ["TSMC", "Earnings", "AI", "Capital Expenditure"],
-			"fr": ["TSMC", "résultats financiers", "IA", "dépenses d'investissement"],
-			"ja": ["TSMC", "決算", "AI", "設備投資"]
+			"fr": ["TSMC", "résultats financiers", "IA", "dépenses d'investissement"]
 		},
 		"topics": ["investment"]
 	},
@@ -417,20 +366,17 @@
 		"title": {
 			"zh": "Google 26Q2：搜索稳健、云业务爆发，CAPEX再度上修",
 			"en": "Google 26Q2: Steady Search, Cloud Explosion, CAPEX Raised Again",
-			"fr": "Google 26T2 : recherche solide, explosion du cloud, CAPEX relevé à nouveau",
-			"ja": "Google 26Q2：検索は堅調、クラウドは急成長、CAPEXは再び上方修正"
+			"fr": "Google 26T2 : recherche solide, explosion du cloud, CAPEX relevé à nouveau"
 		},
 		"summary": {
 			"zh": "Google Q2 营收和营业利润超预期，Cloud 增速加速至 82%，Gemini 月活达 9.5 亿；但资本开支再创新高、自由现金流转负，AI 投入的回报成为下一道考题。",
 			"en": "Google Q2 revenue and operating income beat expectations, Cloud growth accelerated to 82%, Gemini MAU reached 950 million; but capex hit a new high and free cash flow turned negative, making AI returns the next test.",
-			"fr": "Google dépasse les attentes au T2 : le Cloud accélère à 82 %, Gemini atteint 950 M d'utilisateurs mensuels. Mais les capex atteignent un record et le flux de trésorerie devient négatif.",
-			"ja": "GoogleのQ2売上高と営業利益は予想を上回り、Cloudの成長率は82%に加速、Geminiの月間アクティブユーザーは9.5億人に達した。一方で設備投資は過去最高を更新し、フリーキャッシュフローはマイナスに転じた。AI投資のリターンが次の課題となる。"
+			"fr": "Google dépasse les attentes au T2 : le Cloud accélère à 82 %, Gemini atteint 950 M d'utilisateurs mensuels. Mais les capex atteignent un record et le flux de trésorerie devient négatif."
 		},
 		"tags": {
 			"zh": ["谷歌", "财报", "云业务", "AI资本开支"],
 			"en": ["Google", "Earnings", "Cloud Business", "AI Capex"],
-			"fr": ["Google", "résultats financiers", "cloud", "capex IA"],
-			"ja": ["グーグル", "決算", "クラウド事業", "AI設備投資"]
+			"fr": ["Google", "résultats financiers", "cloud", "capex IA"]
 		},
 		"topics": ["investment"]
 	},
@@ -441,20 +387,17 @@
 		"title": {
 			"zh": "AI CAPEX正在吞噬科技巨头的股票回购吗？",
 			"en": "Is AI CAPEX Eating Into Big Tech's Share Buybacks?",
-			"fr": "Les CAPEX liés à l’IA dévorent-ils les rachats d’actions des géants technologiques ?",
-			"ja": "AI CAPEXはテック大手の自社株買いを飲み込んでいるのか？"
+			"fr": "Les CAPEX liés à l’IA dévorent-ils les rachats d’actions des géants technologiques ?"
 		},
 		"summary": {
 			"zh": "当 AI 资本开支陡然上升，科技巨头先保分红、压缩回购。最新季度数据说明，现金流越紧，回购越像资本配置中的缓冲垫。",
 			"en": "When AI capital spending surges, Big Tech protects dividends first and trims buybacks. The latest quarterly data shows that the tighter cash flow gets, the more buybacks act as a buffer in capital allocation.",
-			"fr": "Quand les capex liés à l’IA bondissent, les géants technologiques préservent d’abord les dividendes et réduisent les rachats d’actions. Plus la trésorerie est tendue, plus le rachat devient un amortisseur.",
-			"ja": "AI設備投資が急増すると、テック大手はまず配当を守り、自社株買いを圧縮する。最新四半期のデータは、キャッシュフローが逼迫するほど自社株買いが資本配分のクッションのようになることを示している。"
+			"fr": "Quand les capex liés à l’IA bondissent, les géants technologiques préservent d’abord les dividendes et réduisent les rachats d’actions. Plus la trésorerie est tendue, plus le rachat devient un amortisseur."
 		},
 		"tags": {
 			"zh": ["AI", "资本开支", "股票回购", "大型科技股"],
 			"en": ["AI", "Capital Expenditure", "Share Buybacks", "Big Tech"],
-			"fr": ["IA", "dépenses d’investissement", "rachats d’actions", "grandes valeurs technologiques"],
-			"ja": ["AI", "設備投資", "自社株買い", "大手テック株"]
+			"fr": ["IA", "dépenses d’investissement", "rachats d’actions", "grandes valeurs technologiques"]
 		},
 		"topics": ["investment"]
 	},
@@ -465,20 +408,17 @@
 		"title": {
 			"zh": "AMZN 26Q2：AWS加速至37%，AI CAPEX上调至2200亿美元",
 			"en": "AMZN 26Q2: AWS Accelerates to 37%, AI CAPEX Raised to $220B",
-			"fr": "AMZN 26T2 : AWS accélère à 37 %, CAPEX IA relevé à 220 milliards de dollars",
-			"ja": "AMZN 26Q2：AWSが37%へ加速、AI CAPEXを2200億ドルに引き上げ"
+			"fr": "AMZN 26T2 : AWS accélère à 37 %, CAPEX IA relevé à 220 milliards de dollars"
 		},
 		"summary": {
 			"zh": "AWS 收入增速从 28% 加速至 37%、经营利润率升至 39.4%，AI 业务年化收入已超过 250 亿美元；但资本开支上调至 2200 亿美元，自由现金流转负。",
 			"en": "AWS revenue growth accelerated from 28% to 37% and operating margin rose to 39.4%, with AI business annualized revenue now over $25B; but capex was raised to $220B and free cash flow turned negative.",
-			"fr": "AWS accélère de 28 % à 37 %, avec une marge opérationnelle de 39,4 % et plus de 25 milliards de dollars de revenus IA annualisés. Mais le capex monte à 220 milliards et le flux de trésorerie devient négatif.",
-			"ja": "AWSの売上成長率は28%から37%へ加速し、営業利益率は39.4%に上昇。AI事業の年換算売上高は250億ドルを超えた。一方、設備投資は2200億ドルに引き上げられ、フリーキャッシュフローはマイナスに転じた。"
+			"fr": "AWS accélère de 28 % à 37 %, avec une marge opérationnelle de 39,4 % et plus de 25 milliards de dollars de revenus IA annualisés. Mais le capex monte à 220 milliards et le flux de trésorerie devient négatif."
 		},
 		"tags": {
 			"zh": ["亚马逊", "AWS", "财报", "AI资本开支"],
 			"en": ["Amazon", "AWS", "Earnings", "AI Capex"],
-			"fr": ["Amazon", "AWS", "résultats financiers", "CAPEX IA"],
-			"ja": ["アマゾン", "AWS", "決算", "AI設備投資"]
+			"fr": ["Amazon", "AWS", "résultats financiers", "CAPEX IA"]
 		},
 		"topics": ["investment"]
 	},
@@ -489,20 +429,17 @@
 		"title": {
 			"zh": "MSFT FY26 Q4：Azure加速至43%，AI投入继续兑现",
 			"en": "MSFT FY26 Q4: Azure Accelerates to 43%, AI Investment Continues to Pay Off",
-			"fr": "MSFT FY26 Q4 : Azure accélère à 43 %, les investissements dans l'IA continuent de porter leurs fruits",
-			"ja": "MSFT FY26 Q4：Azureが43%へ加速、AI投資が引き続き成果を実現"
+			"fr": "MSFT FY26 Q4 : Azure accélère à 43 %, les investissements dans l'IA continuent de porter leurs fruits"
 		},
 		"summary": {
 			"zh": "微软 FY26 Q4 的营收、利润、Azure 增速与下季指引全面超预期，Azure 增长 43%、Copilot 付费席位突破 3000 万；AI 投入终于转化为收入回应，但资本开支压力仍在。",
 			"en": "Microsoft beat expectations in FY26 Q4, with Azure up 43% and more than 30 million paid Copilot seats. AI investment is finally translating into revenue, though capex pressure remains.",
-			"fr": "Microsoft dépasse les attentes au T4 FY26 : Azure progresse de 43 % et Copilot dépasse 30 millions de sièges payants. Les investissements IA portent enfin leurs fruits, mais le capex pèse encore.",
-			"ja": "マイクロソフトのFY26 Q4は売上高、利益、Azure成長率、来期ガイダンスがすべて市場予想を上回り、Azureは43%成長、Copilot有料シートは3000万を突破。AI投資がついに収益面で応答したが、設備投資の圧力は依然残る。"
+			"fr": "Microsoft dépasse les attentes au T4 FY26 : Azure progresse de 43 % et Copilot dépasse 30 millions de sièges payants. Les investissements IA portent enfin leurs fruits, mais le capex pèse encore."
 		},
 		"tags": {
 			"zh": ["微软", "Azure", "财报", "AI资本开支"],
 			"en": ["Microsoft", "Azure", "Earnings", "AI Capex"],
-			"fr": ["Microsoft", "Azure", "résultats financiers", "capex IA"],
-			"ja": ["マイクロソフト", "Azure", "決算", "AI設備投資"]
+			"fr": ["Microsoft", "Azure", "résultats financiers", "capex IA"]
 		},
 		"topics": ["investment"]
 	},
@@ -513,20 +450,17 @@
 		"title": {
 			"zh": "SNDK Q4：营收、利润再超预期，市场开始担心增长降速",
 			"en": "SNDK Q4: Revenue and Profit Beat Again, but the Market Is Starting to Worry About Slowing Growth",
-			"fr": "SNDK T4 : chiffre d'affaires et bénéfices au-dessus des attentes, le marché craint un ralentissement de la croissance",
-			"ja": "SNDK Q4：売上・利益が再び予想超え、市場は成長減速を懸念し始める"
+			"fr": "SNDK T4 : chiffre d'affaires et bénéfices au-dessus des attentes, le marché craint un ralentissement de la croissance"
 		},
 		"summary": {
 			"zh": "Sandisk 的营收、毛利率和 EPS 均超预期，数据中心收入翻倍；但 NAND 涨价红利已被提前定价，而季度增速将从 51% 降至约 18%，盘后股价下跌。",
 			"en": "Sandisk beat on revenue, gross margin and EPS, with data center revenue doubling; but the NAND price-hike gains were priced in early, and quarterly growth will slow from 51% to about 18%, sending shares lower after hours.",
-			"fr": "Sandisk dépasse les attentes, avec des revenus datacenter qui doublent ; mais la hausse des prix NAND est déjà intégrée et la croissance trimestrielle passera de 51 % à environ 18 %.",
-			"ja": "Sandiskの売上、粗利率、EPSはいずれも予想を上回り、データセンター収入は倍増した。しかしNAND値上げの恩恵はすでに先に織り込まれており、四半期成長率は51%から約18%へ減速する見通しで、時間外株価は下落した。"
+			"fr": "Sandisk dépasse les attentes, avec des revenus datacenter qui doublent ; mais la hausse des prix NAND est déjà intégrée et la croissance trimestrielle passera de 51 % à environ 18 %."
 		},
 		"tags": {
 			"zh": ["闪迪", "NAND", "财报", "数据中心"],
 			"en": ["SanDisk", "NAND", "Earnings", "Data Center"],
-			"fr": ["Sandisk", "NAND", "résultats", "datacenter"],
-			"ja": ["サンディスク", "NAND", "決算", "データセンター"]
+			"fr": ["Sandisk", "NAND", "résultats", "datacenter"]
 		},
 		"topics": ["investment"]
 	},
@@ -537,20 +471,17 @@
 		"title": {
 			"zh": "NVDA Q2财报解析：单季营收逼近千亿美元",
 			"en": "NVDA Q2 Earnings Analysis: Quarterly Revenue Nears $100 Billion",
-			"fr": "Analyse des résultats du T2 de NVDA : un chiffre d'affaires trimestriel proche de 100 milliards de dollars",
-			"ja": "NVDA Q2決算分析：四半期売上高が1000億ドルに迫る"
+			"fr": "Analyse des résultats du T2 de NVDA : un chiffre d'affaires trimestriel proche de 100 milliards de dollars"
 		},
 		"summary": {
 			"zh": "英伟达单季营收 962 亿美元、同比增长 106%，下季指引首次指向千亿美元；增长依然强劲，但应收账款、库存和担保敞口让现金流质量成为新考题。",
 			"en": "Nvidia reported $96.2 billion in quarterly revenue, up 106% year on year, with guidance pointing to $100 billion. Growth remains strong, but receivables, inventory and guarantees put cash-flow quality in focus.",
-			"fr": "Nvidia a réalisé 96,2 milliards de dollars de chiffre d’affaires, en hausse de 106 % sur un an, et vise 100 milliards au trimestre prochain. La croissance reste forte, mais créances, stocks et garanties pèsent sur le cash-flow.",
-			"ja": "エヌビディアの四半期売上高は962億ドル、前年同期比106%増。次四半期のガイダンスは初めて1000億ドル台を指し示した。成長は依然として力強いが、売掛金、在庫、保証エクスポージャーによりキャッシュフローの質が新たな課題となっている。"
+			"fr": "Nvidia a réalisé 96,2 milliards de dollars de chiffre d’affaires, en hausse de 106 % sur un an, et vise 100 milliards au trimestre prochain. La croissance reste forte, mais créances, stocks et garanties pèsent sur le cash-flow."
 		},
 		"tags": {
 			"zh": ["英伟达", "财报", "AI基础设施", "数据中心"],
 			"en": ["Nvidia", "Earnings", "AI Infrastructure", "Data Center"],
-			"fr": ["Nvidia", "Résultats financiers", "Infrastructure IA", "Centres de données"],
-			"ja": ["エヌビディア", "決算", "AIインフラ", "データセンター"]
+			"fr": ["Nvidia", "Résultats financiers", "Infrastructure IA", "Centres de données"]
 		},
 		"topics": ["investment"]
 	},
@@ -561,20 +492,17 @@
 		"title": {
 			"zh": "AI 股大屠杀：2026 年 11 月 5 日",
 			"en": "November 5, 2026 — The Great AI Stock Massacre",
-			"fr": "5 novembre 2026 — Le grand massacre des valeurs de l’IA",
-			"ja": "2026年11月5日——AI 株の大虐殺"
+			"fr": "5 novembre 2026 — Le grand massacre des valeurs de l’IA"
 		},
 		"summary": {
 			"zh": "一天之内，纳指跌逾 5%，费城半导体指数重挫 12.2%，约 2 万亿美元市值蒸发。AI 交易为何突然崩塌？",
 			"en": "The Nasdaq fell more than 5%, the SOX lost 12.2%, and roughly $2 trillion of market value evaporated in a day. Why the AI trade suddenly cracked.",
-			"fr": "Le Nasdaq a chuté de plus de 5 %, le SOX a perdu 12,2 %, et environ 2 000 milliards de dollars de capitalisation boursière se sont évaporés en une seule journée. Pourquoi le trade de l’IA a brusquement craqué.",
-			"ja": "ナスダックは5%超下落し、SOX は12.2%安、約2兆ドルの時価総額が1日で消え去った。AI トレードはなぜ突然ひび割れたのか。"
+			"fr": "Le Nasdaq a chuté de plus de 5 %, le SOX a perdu 12,2 %, et environ 2 000 milliards de dollars de capitalisation boursière se sont évaporés en une seule journée. Pourquoi le trade de l’IA a brusquement craqué."
 		},
 		"tags": {
 			"zh": ["AI", "美股", "暴跌"],
 			"en": ["AI", "US equities", "Selloff"],
-			"fr": ["IA", "Actions américaines", "Vague de ventes"],
-			"ja": ["AI", "米国株", "暴落"]
+			"fr": ["IA", "Actions américaines", "Vague de ventes"]
 		},
 		"topics": ["investment"]
 	},
@@ -585,20 +513,17 @@
 		"title": {
 			"zh": "要么全错了，要么这是 AI 牛市最大的买点",
 			"en": "Either Everyone Is Wrong, or This Is the Buy",
-			"fr": "Soit tout le monde se trompe, soit c’est le moment d’acheter",
-			"ja": "全員が間違っているか、それともこれが買い場か"
+			"fr": "Soit tout le monde se trompe, soit c’est le moment d’acheter"
 		},
 		"summary": {
 			"zh": "英伟达像明天就要破产一样被交易。要么整个 AI 产业和政府都错了，要么这是 AI 牛市里最大的一次买点。",
 			"en": "Nvidia is trading as if it goes bankrupt tomorrow. Either the entire AI industry and its governments are wrong — or this is the buy of the cycle.",
-			"fr": "Nvidia se négocie comme si elle devait faire faillite demain. Soit toute l’industrie de l’IA et ses gouvernements se trompent — soit c’est l’achat du cycle.",
-			"ja": "Nvidiaは明日にも倒産するかのように取引されている。AI業界全体と各国政府が誤っているのか、それともこれがこのサイクル最大の買い場なのか。"
+			"fr": "Nvidia se négocie comme si elle devait faire faillite demain. Soit toute l’industrie de l’IA et ses gouvernements se trompent — soit c’est l’achat du cycle."
 		},
 		"tags": {
 			"zh": ["英伟达", "AI", "美股"],
 			"en": ["Nvidia", "AI", "US equities"],
-			"fr": ["Nvidia", "IA", "Actions américaines"],
-			"ja": ["Nvidia", "AI", "米国株"]
+			"fr": ["Nvidia", "IA", "Actions américaines"]
 		},
 		"topics": ["investment"]
 	},
@@ -609,20 +534,17 @@
 		"title": {
 			"zh": "NV就是纳指，纳指就是NV",
 			"en": "NV Is the Nasdaq, and the Nasdaq Is NV",
-			"fr": "NV, c'est le Nasdaq ; le Nasdaq, c'est NV",
-			"ja": "NVはナスダック、ナスダックはNV"
+			"fr": "NV, c'est le Nasdaq ; le Nasdaq, c'est NV"
 		},
 		"summary": {
 			"zh": "英伟达带领纳指走出 2022 年熊市，成为史上首家 5 万亿美元市值公司；黄仁勋事件则让 AI 牛市迎来 ChatGPT 推出以来最大危机，市场都在等待他回归。",
 			"en": "Nvidia led the Nasdaq out of the 2022 bear market and became the first $5 trillion company; the Jensen Huang incident has brought the AI bull market its biggest crisis since ChatGPT, and the market is waiting for his return.",
-			"fr": "Nvidia a sorti le Nasdaq du marché baissier de 2022 et atteint 5 000 milliards de dollars ; l’affaire Jensen Huang plonge l’IA dans sa plus grande crise depuis ChatGPT, et le marché attend son retour.",
-			"ja": "エヌビディアがナスダックを2022年の弱気相場から導き出し、史上初の5兆ドル時価総額企業となった。一方、ジェンスン・フアン氏の一件はAI強気相場にChatGPT登場以来最大の危機をもたらし、市場は彼の復帰を待っている。"
+			"fr": "Nvidia a sorti le Nasdaq du marché baissier de 2022 et atteint 5 000 milliards de dollars ; l’affaire Jensen Huang plonge l’IA dans sa plus grande crise depuis ChatGPT, et le marché attend son retour."
 		},
 		"tags": {
 			"zh": ["英伟达", "纳指", "AI牛市", "黄仁勋"],
 			"en": ["Nvidia", "Nasdaq", "AI bull market", "Jensen Huang"],
-			"fr": ["Nvidia", "Nasdaq", "marché haussier de l'IA", "Jensen Huang"],
-			"ja": ["エヌビディア", "ナスダック", "AI強気相場", "ジェンスン・フアン"]
+			"fr": ["Nvidia", "Nasdaq", "marché haussier de l'IA", "Jensen Huang"]
 		},
 		"topics": ["investment"]
 	},
@@ -633,20 +555,17 @@
 		"title": {
 			"zh": "AI 的看空理由",
 			"en": "The AI Bear Case",
-			"fr": "La thèse baissière sur l'IA",
-			"ja": "AIの弱気シナリオ"
+			"fr": "La thèse baissière sur l'IA"
 		},
 		"summary": {
 			"zh": "从地缘政治、内存超级周期到黄仁勋辞职：10 月 6 日至 11 月 21 日，压垮 AI 板块的八个理由。",
 			"en": "From geopolitics and the memory supercycle to Jensen Huang’s resignation: eight reasons the AI trade came under siege between October 6 and November 21.",
-			"fr": "De la géopolitique et du supercycle des mémoires à la démission de Jensen Huang : huit raisons qui ont ébranlé le pari sur l'IA entre le 6 octobre et le 21 novembre.",
-			"ja": "地政学、メモリーのスーパーサイクル、そしてジェンスン・フアンの辞任まで。10月6日から11月21日にかけて、AIトレードを襲った八つの理由。"
+			"fr": "De la géopolitique et du supercycle des mémoires à la démission de Jensen Huang : huit raisons qui ont ébranlé le pari sur l'IA entre le 6 octobre et le 21 novembre."
 		},
 		"tags": {
 			"zh": ["AI", "美股", "看空"],
 			"en": ["AI", "US equities", "Bear case"],
-			"fr": ["IA", "Actions américaines", "Thèse baissière"],
-			"ja": ["AI", "米国株", "弱気シナリオ"]
+			"fr": ["IA", "Actions américaines", "Thèse baissière"]
 		},
 		"topics": ["investment"]
 	},
@@ -657,20 +576,17 @@
 		"title": {
 			"zh": "10 倍，或者 20 倍",
 			"en": "Tenfold, Maybe Twenty",
-			"fr": "Dix fois, peut-être vingt fois",
-			"ja": "10倍、あるいは20倍"
+			"fr": "Dix fois, peut-être vingt fois"
 		},
 		"summary": {
 			"zh": "大跌与大涨总是相互伴随。去年 4 月说过同样的话；这一次，现在的任何杠杆多头仓位都可能在一年内涨 10 倍，甚至 20 倍。",
 			"en": "Falls and rallies travel together. I said the same last April — and this time, any leveraged long position placed here could return 10x, maybe 20x, in a year.",
-			"fr": "Les chutes et les rebonds vont de pair. Je disais la même chose en avril dernier — et cette fois, toute position longue à effet de levier prise ici pourrait rapporter 10 fois sa mise, peut-être 20 fois, en un an.",
-			"ja": "下落と上昇はいつも一緒にやってくる。去年の4月にも同じことを言った――そして今回は、ここで建てるどんなレバレッジをかけたロングポジションも、1年で10倍、もしかすると20倍のリターンを上げるかもしれない。"
+			"fr": "Les chutes et les rebonds vont de pair. Je disais la même chose en avril dernier — et cette fois, toute position longue à effet de levier prise ici pourrait rapporter 10 fois sa mise, peut-être 20 fois, en un an."
 		},
 		"tags": {
 			"zh": ["美股", "波动率", "市场情绪"],
 			"en": ["US equities", "Volatility", "Market psychology"],
-			"fr": ["Actions américaines", "Volatilité", "Psychologie des marchés"],
-			"ja": ["米国株", "ボラティリティ", "市場心理"]
+			"fr": ["Actions américaines", "Volatilité", "Psychologie des marchés"]
 		},
 		"topics": ["investment"]
 	},
@@ -681,20 +597,17 @@
 		"title": {
 			"zh": "霍尔木兹海峡没有把油价推到 200 美元：供应冲击、库存缓冲与 2027 年的过剩预期",
 			"en": "The Strait of Hormuz Has Not Pushed Oil to $200: Supply Shock, Inventory Buffers and the 2027 Surplus Outlook",
-			"fr": "Le détroit d'Ormuz n'a pas poussé le prix du pétrole à 200 dollars : choc d'offre, réserves tampons et perspectives de surplus en 2027",
-			"ja": "ホルムズ海峡は原油価格を200ドルに押し上げなかった：供給ショック、在庫バッファー、そして2027年の過剰見通し"
+			"fr": "Le détroit d'Ormuz n'a pas poussé le prix du pétrole à 200 dollars : choc d'offre, réserves tampons et perspectives de surplus en 2027"
 		},
 		"summary": {
 			"zh": "霍尔木兹海峡的石油流量仍远低于战前，海湾出口下降 28%，但替代管道、全球库存、需求收缩和期货市场的未来预期让油价没有冲向 200 美元。IEA 与 EIA 同时预警，2027 年市场可能从短缺转向供应过剩。",
 			"en": "Oil flows through the Strait of Hormuz remain far below pre-war levels and Gulf exports are down 28%, but alternative pipelines, global inventories, demand contraction and futures-market expectations for the future have kept oil from surging to $200. The IEA and EIA both warn that the market could shift from shortage to oversupply in 2027.",
-			"fr": "Les flux pétroliers dans le détroit d'Ormuz restent bien inférieurs à leur niveau d'avant-guerre et les exportations du Golfe ont chuté de 28 %, mais les pipelines alternatifs, les stocks mondiaux, la contraction de la demande et les anticipations des marchés à terme empêchent le prix du pétrole de s'envoler vers 200 dollars. L'AIE et l'EIA alertent simultanément : en 2027, le marché pourrait passer de la pénurie à un excédent d'offre.",
-			"ja": "ホルムズ海峡の石油流量は依然として戦前を大きく下回り、湾岸の輸出は28%減少しているが、代替パイプライン、世界の在庫、需要の縮小、そして先物市場の将来見通しにより、原油価格は200ドルへと急騰しなかった。IEAとEIAは同時に警告しており、2027年には市場が不足から供給過剰へ転じる可能性がある。"
+			"fr": "Les flux pétroliers dans le détroit d'Ormuz restent bien inférieurs à leur niveau d'avant-guerre et les exportations du Golfe ont chuté de 28 %, mais les pipelines alternatifs, les stocks mondiaux, la contraction de la demande et les anticipations des marchés à terme empêchent le prix du pétrole de s'envoler vers 200 dollars. L'AIE et l'EIA alertent simultanément : en 2027, le marché pourrait passer de la pénurie à un excédent d'offre."
 		},
 		"tags": {
 			"zh": ["原油", "霍尔木兹海峡", "供应冲击", "2027 年展望"],
 			"en": ["Crude Oil", "Strait of Hormuz", "Supply Shock", "2027 Outlook"],
-			"fr": ["Pétrole brut", "Détroit d'Ormuz", "Choc d'offre", "Perspectives 2027"],
-			"ja": ["原油", "ホルムズ海峡", "供給ショック", "2027年見通し"]
+			"fr": ["Pétrole brut", "Détroit d'Ormuz", "Choc d'offre", "Perspectives 2027"]
 		},
 		"topics": ["oil"]
 	},
@@ -705,20 +618,17 @@
 		"title": {
 			"zh": "2026 年值得纪念的 AI 里程碑",
 			"en": "AI Milestones Worth Remembering From 2026",
-			"fr": "Les jalons de l’IA à retenir de 2026",
-			"ja": "2026年に覚えておきたい AI マイルストーン"
+			"fr": "Les jalons de l’IA à retenir de 2026"
 		},
 		"summary": {
 			"zh": "从 Claude Opus 4.6、GPT-6 Astra 到 AI 数学家证明黎曼猜想：一份 2026 年的 AI 里程碑时间线，以及贯穿全年的三条主线。",
 			"en": "From Claude Opus 4.6 and GPT-6 Astra to an AI-assisted Riemann hypothesis proof: the milestones that defined AI in 2026.",
-			"fr": "De Claude Opus 4.6 et GPT-6 Astra à une preuve de l’hypothèse de Riemann assistée par l’IA : les jalons qui ont défini l’IA en 2026.",
-			"ja": "Claude Opus 4.6 や GPT-6 Astra から、AI が支援したリーマン予想の証明まで。2026年の AI を定義したマイルストーンを振り返る。"
+			"fr": "De Claude Opus 4.6 et GPT-6 Astra à une preuve de l’hypothèse de Riemann assistée par l’IA : les jalons qui ont défini l’IA en 2026."
 		},
 		"tags": {
 			"zh": ["AI", "大模型", "2026 回顾"],
 			"en": ["AI", "Frontier models", "2026 in review"],
-			"fr": ["IA", "Modèles d’avant-garde", "Rétrospective 2026"],
-			"ja": ["AI", "フロンティアモデル", "2026年振り返り"]
+			"fr": ["IA", "Modèles d’avant-garde", "Rétrospective 2026"]
 		},
 		"topics": ["ai"]
 	},
@@ -729,20 +639,17 @@
 		"title": {
 			"zh": "TRUMP 2.0：战争、关税与地缘政治胁迫",
 			"en": "TRUMP 2.0: War, Tariffs, and Geopolitical Coercion",
-			"fr": "TRUMP 2.0 : guerre, tarifs douaniers et coercition géopolitique",
-			"ja": "TRUMP 2.0：戦争、関税、地政学的強制"
+			"fr": "TRUMP 2.0 : guerre, tarifs douaniers et coercition géopolitique"
 		},
 		"summary": {
 			"zh": "梳理 Trump 2.0 自 2025 年 1 月至 2026 年 12 月的经济战、军事行动与地缘政治施压，以及三者如何相互配合。",
 			"en": "A review of Trump 2.0's economic warfare, military operations, and geopolitical pressure from January 2025 to December 2026, and how the three work together.",
-			"fr": "Analyse de la guerre économique, des actions militaires et de la pression géopolitique de Trump 2.0 de janvier 2025 à décembre 2026, et de la manière dont ces trois volets se coordonnent.",
-			"ja": "Trump 2.0の2025年1月から2026年12月までの経済戦、軍事行動、地政学的圧力、そして三者がいかに連携しているかを整理する。"
+			"fr": "Analyse de la guerre économique, des actions militaires et de la pression géopolitique de Trump 2.0 de janvier 2025 à décembre 2026, et de la manière dont ces trois volets se coordonnent."
 		},
 		"tags": {
 			"zh": ["特朗普", "关税", "地缘政治", "军事行动"],
 			"en": ["Trump", "tariffs", "geopolitics", "military operations"],
-			"fr": ["Trump", "tarifs douaniers", "géopolitique", "actions militaires"],
-			"ja": ["トランプ", "関税", "地政学", "軍事行動"]
+			"fr": ["Trump", "tarifs douaniers", "géopolitique", "actions militaires"]
 		},
 		"topics": ["trump"]
 	},
@@ -753,20 +660,17 @@
 		"title": {
 			"zh": "纳斯达克 2026 Recap",
 			"en": "Nasdaq 2026 Recap",
-			"fr": "Rétrospective Nasdaq 2026",
-			"ja": "ナスダック 2026年総括"
+			"fr": "Rétrospective Nasdaq 2026"
 		},
 		"summary": {
 			"zh": "这一年，纳斯达克经历了战争、通胀、加息与 AI 信仰危机：Q1 漫长消耗，Q2 越过忧虑之墙，Q3 最后狂欢，Q4 估值坍缩。",
 			"en": "War, inflation, rate hikes and an AI crisis of faith: Nasdaq's year in four quarters — the long grind, the melt-up, the last dance and the nightmare.",
-			"fr": "Guerre, inflation, hausses de taux et crise de foi dans l’IA : l’année du Nasdaq en quatre trimestres — la longue érosion, l’emballement, la dernière danse et le cauchemar.",
-			"ja": "戦争、インフレ、利上げ、そしてAIへの信仰の危機。ナスダックの一年を四つの四半期で辿る――長い消耗戦、大いなるメルトアップ、最後のダンス、終わりなき悪夢。"
+			"fr": "Guerre, inflation, hausses de taux et crise de foi dans l’IA : l’année du Nasdaq en quatre trimestres — la longue érosion, l’emballement, la dernière danse et le cauchemar."
 		},
 		"tags": {
 			"zh": ["纳斯达克", "AI", "2026 年度回顾"],
 			"en": ["Nasdaq", "AI", "2026 review"],
-			"fr": ["Nasdaq", "IA", "Bilan 2026"],
-			"ja": ["ナスダック", "AI", "2026年総括"]
+			"fr": ["Nasdaq", "IA", "Bilan 2026"]
 		},
 		"topics": ["investment"]
 	}

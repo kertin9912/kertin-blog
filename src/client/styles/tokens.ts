@@ -16,6 +16,8 @@ export const lightTheme = {
 	'--badge': '#B64400',
 	'--verdict-wrong': '#D70015',
 	'--verdict-correct': '#248A3D',
+	'--market-up': '#248A3D',
+	'--market-down': '#D70015',
 };
 
 export const darkTheme = {
@@ -36,4 +38,6 @@ export const darkTheme = {
 	'--badge': '#B64400',
 	'--verdict-wrong': '#FF453A',
 	'--verdict-correct': '#30D158',
+	'--market-up': '#30D158',
+	'--market-down': '#FF453A',
 };

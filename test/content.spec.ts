@@ -150,14 +150,13 @@ describe("Kertin's blog content", () => {
 		expect(trump?.content.en).toContain('## 1. Economic Warfare');
 	});
 
-	it('starts the AI Milestones timeline with the Clawdbot-to-OpenClaw milestone in four languages', () => {
+	it('starts the AI Milestones timeline with the Clawdbot-to-OpenClaw milestone in three languages', () => {
 		const content = findEssay('ai-milestones-2026')?.content;
 		if (!content) throw new Error('AI Milestones essay is missing');
 		expect(content.en).toContain('| January 30 | Peter Steinberger officially renames Clawdbot to OpenClaw; the open-source personal AI agent goes viral |\n| February 5 |');
 		expect(content.zh).toContain('| 1 月 30 日 | Peter Steinberger 正式将 Clawdbot 更名为 OpenClaw');
 		expect(content.fr).toContain('| 30 janvier | Peter Steinberger renomme officiellement Clawdbot en OpenClaw');
-		expect(content.ja).toContain('| 1月30日 | Peter Steinberger、Clawdbot を OpenClaw に正式に改名');
-		const nextDates = { en: 'February 5', zh: '2 月 5 日', fr: '5 février', ja: '2月5日' };
+		const nextDates = { en: 'February 5', zh: '2 月 5 日', fr: '5 février' };
 		for (const locale of LOCALES) {
 			expect(content[locale].indexOf('OpenClaw')).toBeLessThan(content[locale].indexOf(nextDates[locale]));
 		}

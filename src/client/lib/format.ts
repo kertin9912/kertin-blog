@@ -23,7 +23,7 @@ export function formatListDate(isoDate: string, locale: Locale) {
 
 export function formatMonthDay(isoDate: string, locale: Locale) {
 	return new Intl.DateTimeFormat(HTML_LANG[locale], {
-		month: locale === 'zh' || locale === 'ja' ? 'numeric' : 'short',
+		month: locale === 'zh' ? 'numeric' : 'short',
 		day: 'numeric',
 		timeZone: 'UTC',
 	}).format(new Date(`${isoDate}T00:00:00Z`));
@@ -36,13 +36,11 @@ export function formatNumber(value: number, minimumIntegerDigits = 2) {
 export function readingLabel(minutes: number, locale: Locale) {
 	if (locale === 'zh') return `${minutes} 分钟`;
 	if (locale === 'fr') return `${minutes} min de lecture`;
-	if (locale === 'ja') return `${minutes} 分で読めます`;
 	return `${minutes} min read`;
 }
 
 export function postCountLabel(count: number, locale: Locale) {
 	if (locale === 'zh') return `${count} 篇`;
 	if (locale === 'fr') return `${count} ${count > 1 ? 'articles' : 'article'}`;
-	if (locale === 'ja') return `${count} 記事`;
 	return `${count} ${count === 1 ? 'post' : 'posts'}`;
 }
