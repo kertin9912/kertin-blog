@@ -6,6 +6,7 @@ import { FINANCE_MEDIA_SYNC_MAX_BATCH, loadFinanceMedia, syncFinanceMedia } from
 import { loadInflationNowcast } from './inflationNowcast';
 import { loadMarketChart } from './marketChart';
 import { listSyncedPosts, parseSyncPost, SyncedPostError, upsertSyncedPost } from './syncedPosts';
+import { loadUsMacroDashboard } from './usMacro';
 
 const app = new Hono<{ Bindings: Env }>();
 const MAX_SYNC_REQUEST_BYTES = 45_000_000;
@@ -69,6 +70,18 @@ app.get('/api/market/gdpnow', async (c) => {
 		c.header('Cache-Control', 'no-store');
 		c.header('Retry-After', '120');
 		return c.json({ error: 'The GDPNow nowcast is temporarily unavailable.' }, 503);
+	}
+});
+
+app.get('/api/market/us-macro', async (c) => {
+	c.header('Cache-Control', 'public, max-age=300, stale-while-revalidate=300');
+	try {
+		return c.json(await loadUsMacroDashboard());
+	} catch (error) {
+		console.error(JSON.stringify({ event: 'us_macro_dashboard_failed', error: String(error) }));
+		c.header('Cache-Control', 'no-store');
+		c.header('Retry-After', '120');
+		return c.json({ error: 'The U.S. macro dashboard is temporarily unavailable.' }, 503);
 	}
 });
 

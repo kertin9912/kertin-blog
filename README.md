@@ -25,6 +25,8 @@ The header links to **Markets** at `/markets` (localized `/zh/markets`, `/fr/mar
 
 **Macro nowcasts.** Below the price chart, `/markets` shows two rounded cards in the same Apple-style surface language. **Inflation nowcast** reads `/api/market/inflation?mode=year|month|quarter` and displays Cleveland Fed daily CPI, Core CPI, PCE and Core PCE estimates for the latest target period, with YoY/MoM/QoQ controls, selectable measures and a small revision path. **GDPNow estimate** reads `/api/market/gdpnow` and shows the Atlanta Fed's latest annualized real GDP estimate, quarter, update dates, latest revision and current-quarter forecast path. The blog Worker fetches the public official sources server-side, validates the parsed snapshot, caches it in the `kertin-resource` Cache API namespace for 30 minutes, retries stale snapshots at most every two minutes and serves the last validated snapshot with an explicit stale label when upstream fails. The cards use hand-built SVG sparklines and localized copy; they do not call Aside's owner-protected macro routes and expose no secrets.
 
+**U.S. macro dashboard.** The Markets page then moves from nowcasts to released hard data with a larger `UsMacroDashboard`, extending the 2026 Annual Report's four-panel U.S. macro layout into **22 indicators and five transmission blocks**: demand and output → labor and income → inflation → policy and financial conditions → households and housing, which feeds back into demand. Four headline readings (real GDP, unemployment, CPI and the effective fed funds rate) frame the cycle at the top. Each tile shows its latest observation, the change from the prior observation, a 2021-or-first-available-to-latest bar or line path, its actual observation date and a link to the underlying FRED series; a collapsible method section states every transformation. `UsMacroDashboard` reads `/api/market/us-macro`. The Worker fetches 22 public FRED CSV series, validates and transforms them server-side, caches the normalized result in `kertin-resource` for 30 minutes and serves the last validated snapshot as stale on failure. It uses no API key and exposes no secrets. The metric registry, units, precision, chart type, frequency and FRED IDs live in `src/shared/usMacro.ts`; server-only fetch and transform rules live in `src/server/usMacro.ts`.
+
 The archive renders at most **10 posts initially**. When the reader reaches the bottom, the next 10 are added (then another 10, and so on); a status line reports counts for the current selection (currently 33 static posts, or 35 after the two live synced posts load). Short result sets render at once with no status line.
 
 ## Agent-friendly access
@@ -105,14 +107,17 @@ The interface follows the Apple design reference at `~/Desktop/apple.DESIGN.md`:
 
 - `src/client/pages/HomePage.tsx` — year/tag switchers, search box, post cards and IntersectionObserver-triggered batches of 10; the page title is an accessible visually hidden `<h1>` (no visible title/count header).
 - `src/client/pages/ChartsPage.tsx` — the two-module Charts page, imported into the shell rather than as a lazy chunk: a smaller self-made chart carousel and the `FinanceMediaGallery`; an empty state remains for an empty chart data set.
-- `src/client/pages/MarketsPage.tsx` — the standalone Markets page containing the live `MarketPriceChart` and the `MacroCards` stack.
+- `src/client/pages/MarketsPage.tsx` — the standalone Markets page containing the live `MarketPriceChart`, the `MacroCards` nowcast stack and the `UsMacroDashboard`.
 - `src/client/components/MarketPriceChart.tsx` — hand-built SVG/HTML price chart with SPY/QQQ/NVDA and 1M/6M/YTD/1Y/5Y controls; no Zeact dependency.
 - `src/client/lib/marketChart.ts` and `useMarketChart.ts` — price-range math, formatting and the `/api/market/chart` client hook.
 - `src/shared/marketChart.ts` — shared market symbol and chart response types.
 - `src/client/components/InflationNowcastCard.tsx`, `GdpNowCard.tsx`, `MacroCards.tsx` and `MacroSparkline.tsx` — the two macro cards and their hand-built revision sparkline.
-- `src/client/lib/macro.ts`, `useInflationNowcast.ts` and `useGdpNow.ts` — macro formatting, localized labels and client fetch hooks.
+- `src/client/components/UsMacroDashboard.tsx` and `UsMacroMiniChart.tsx` — the 22-indicator hard-data dashboard, its cycle read-through, five transmission blocks, method disclosure and hand-built bar/line mini charts.
+- `src/client/lib/macro.ts`, `usMacro.ts`, `useInflationNowcast.ts`, `useGdpNow.ts` and `useUsMacroDashboard.ts` — macro formatting, localized labels and client fetch hooks.
 - `src/shared/macro.ts` — shared inflation/GDPNow types, allowed modes and official source URLs.
+- `src/shared/usMacro.ts` — single source for the 22 dashboard metric IDs, groups, units, precision, frequencies, chart kinds and FRED series IDs.
 - `src/server/inflationNowcast.ts`, `gdpNow.ts` and `resourceCache.ts` — server-side source fetch, validation and the shared cache/stale helper.
+- `src/server/usMacro.ts` — FRED CSV fetch, validation, exact YoY/monthly/four-week transformations, 2021 window and stale-capable cache wrapper.
 - `src/server/financeMedia.ts`, `src/shared/financeMedia.ts` and `src/client/lib/useFinanceMedia.ts` — Aside allowlist validation, complete D1/R2 mirror sync, blog-only public reads and the client hook.
 - `src/client/components/FinanceMediaGallery.tsx` — the responsive, lazy-loaded finance image gallery with staged "show more" and localized loading/error/stale states.
 - `src/client/content/charts.ts` — chart metadata for the Charts section (localized title/description/alt, image dimensions and date); only the latest date is rendered.
@@ -136,7 +141,7 @@ The interface follows the Apple design reference at `~/Desktop/apple.DESIGN.md`:
 - `scripts/sync-finance-media.mjs` — loops the protected finance-media sync endpoint until the complete allowlist is mirrored.
 - `skills/` — authoritative source for the five Agent Skills, shared install guide and MIT license.
 - `src/client/styles/` — theme tokens and global Stitches styles.
-- `src/server/index.ts` — Hono health, `/api/posts`, `/api/market/chart`, `/api/market/inflation`, `/api/market/gdpnow`, `/api/charts/finance-media`, shared-secret rambling and finance-media sync, and blog-only `/media` routes; static assets are served by Cloudflare.
+- `src/server/index.ts` — Hono health, `/api/posts`, `/api/market/chart`, `/api/market/inflation`, `/api/market/gdpnow`, `/api/market/us-macro`, `/api/charts/finance-media`, shared-secret rambling and finance-media sync, and blog-only `/media` routes; static assets are served by Cloudflare.
 - `src/server/marketChart.ts` — server-side market-chart proxy and cache.
 - `src/server/syncedPosts.ts` — sync payload validation, slug generation, D1/R2 persistence and public DTOs.
 
