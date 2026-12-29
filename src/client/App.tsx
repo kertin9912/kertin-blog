@@ -13,6 +13,7 @@ import NotFoundPage from './pages/NotFoundPage';
 
 const MarketsPage = lazy(() => import('./pages/MarketsPage'));
 const ChartsPage = lazy(() => import('./pages/ChartsPage'));
+const AboutPage = lazy(() => import('./pages/AboutPage'));
 const loadEssayPage = () => import('./pages/EssayPage');
 const LazyEssayPage = lazy(loadEssayPage);
 
@@ -131,11 +132,13 @@ export default function App() {
 				? `${c.markets.title} — ${c.brand}`
 			: route.page === 'charts'
 				? `${c.charts.title} — ${c.brand}`
+			: route.page === 'about'
+				? `${c.about.title} — ${c.brand}`
 			: route.page === 'not-found'
 				? `404 — ${c.brand}`
 				: c.brand;
 		const description = essay?.summary[locale]
-			?? (route.page === 'not-found' ? c.notFound.body : route.page === 'markets' ? c.market.description : route.page === 'charts' ? c.charts.description : c.archive.description);
+			?? (route.page === 'not-found' ? c.notFound.body : route.page === 'markets' ? c.market.description : route.page === 'charts' ? c.charts.description : route.page === 'about' ? c.about.description : c.archive.description);
 		setMeta('meta[name="description"]', description);
 		setMeta('meta[property="og:title"]', document.title);
 		setMeta('meta[property="og:description"]', description);
@@ -160,6 +163,8 @@ export default function App() {
 			? <MarketsPage locale={locale} />
 		: route.page === 'charts'
 			? <ChartsPage locale={locale} />
+		: route.page === 'about'
+			? <AboutPage locale={locale} />
 		: essay
 			? <LazyEssayPage locale={locale} slug={essay.slug} allEssays={allEssays} />
 			: pendingEssay
@@ -183,7 +188,7 @@ export default function App() {
 					<main id="main" className="archive-page" aria-busy="true">
 						<div className="container">
 							<div className="empty-year">
-								<p className="empty-title">{route.page === 'markets' ? c.markets.title : route.page === 'charts' ? c.charts.title : c.article.loading}</p>
+								<p className="empty-title">{route.page === 'markets' ? c.markets.title : route.page === 'charts' ? c.charts.title : route.page === 'about' ? c.about.title : c.article.loading}</p>
 							</div>
 						</div>
 					</main>

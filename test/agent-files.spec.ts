@@ -19,6 +19,7 @@ describe('agent-friendly site files', () => {
 		expect(llms).toContain('default newest-first order');
 		expect(llms).toContain('/fr');
 		expect(llms).toContain('/markets');
+		expect(llms).toContain('/about');
 		expect(llms).toContain('/api/posts');
 
 		for (const essay of essays) {
@@ -67,6 +68,11 @@ describe('agent-friendly site files', () => {
 			zh: 'https://kertin-blog.kkertin1214.workers.dev/zh/charts',
 			fr: 'https://kertin-blog.kkertin1214.workers.dev/fr/charts',
 		});
+		expect(index.sections.about).toEqual({
+			en: 'https://kertin-blog.kkertin1214.workers.dev/about',
+			zh: 'https://kertin-blog.kkertin1214.workers.dev/zh/about',
+			fr: 'https://kertin-blog.kkertin1214.workers.dev/fr/about',
+		});
 		expect(index.essays).toHaveLength(33);
 		expect(index.archive.topics).toEqual([
 			{ id: 'investment', label: { en: 'Investment', zh: '投资', fr: 'Investissement' }, count: 28 },
@@ -104,11 +110,12 @@ describe('agent-friendly site files', () => {
 			expect(sitemap).toContain(`<loc>https://kertin-blog.kkertin1214.workers.dev${prefix(locale)}/markets</loc>`);
 			expect(sitemap).toContain(`<loc>https://kertin-blog.kkertin1214.workers.dev${prefix(locale)}/essays/before-the-storm</loc>`);
 			expect(sitemap).toContain(`<loc>https://kertin-blog.kkertin1214.workers.dev${prefix(locale)}/charts</loc>`);
+			expect(sitemap).toContain(`<loc>https://kertin-blog.kkertin1214.workers.dev${prefix(locale)}/about</loc>`);
 			for (const essay of essays) {
 				expect(sitemap).toContain(`<loc>https://kertin-blog.kkertin1214.workers.dev${prefix(locale)}/essays/${essay.slug}</loc>`);
 			}
 		}
-		expect(sitemap.match(/<url>/g)).toHaveLength(108);
+		expect(sitemap.match(/<url>/g)).toHaveLength(111);
 		for (const code of ['en', 'zh-CN', 'fr']) expect(sitemap).toContain(`hreflang="${code}"`);
 		expect(sitemap).not.toContain('/ja');
 		expect(sitemap).not.toContain('hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/en');

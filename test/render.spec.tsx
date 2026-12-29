@@ -328,23 +328,26 @@ describe("Kertin's blog pages", () => {
 		expect(header).toContain('href="/fr/charts"');
 	});
 
-	it('orders the top navigation Blog, Markets, Charts and marks the active section', () => {
+	it('orders the top navigation Blog, Markets, Charts, About me and marks the active section', () => {
 		const cases = [
-			{ locale: 'en', labels: ['Blog', 'Markets', 'Charts'], home: '/', markets: '/markets', charts: '/charts' },
-			{ locale: 'zh', labels: ['博客', '市场', '图表'], home: '/zh', markets: '/zh/markets', charts: '/zh/charts' },
-			{ locale: 'fr', labels: ['Blog', 'Marchés', 'Graphiques'], home: '/fr', markets: '/fr/markets', charts: '/fr/charts' },
+			{ locale: 'en', labels: ['Blog', 'Markets', 'Charts', 'About me'], home: '/', markets: '/markets', charts: '/charts', about: '/about' },
+			{ locale: 'zh', labels: ['博客', '市场', '图表', '关于我'], home: '/zh', markets: '/zh/markets', charts: '/zh/charts', about: '/zh/about' },
+			{ locale: 'fr', labels: ['Blog', 'Marchés', 'Graphiques', 'À propos'], home: '/fr', markets: '/fr/markets', charts: '/fr/charts', about: '/fr/about' },
 		] as const;
-		for (const { locale, labels, home, markets, charts } of cases) {
+		for (const { locale, labels, home, markets, charts, about } of cases) {
 			const homeHeader = renderToStaticMarkup(<SiteHeader locale={locale} route={{ locale, page: 'home' }} />);
 			const blogAt = homeHeader.indexOf(`>${labels[0]}</a>`);
 			const marketsAt = homeHeader.indexOf(`>${labels[1]}</a>`);
 			const chartsAt = homeHeader.indexOf(`>${labels[2]}</a>`);
+			const aboutAt = homeHeader.indexOf(`>${labels[3]}</a>`);
 			expect(blogAt).toBeGreaterThan(-1);
 			expect(blogAt).toBeLessThan(marketsAt);
 			expect(marketsAt).toBeLessThan(chartsAt);
+			expect(chartsAt).toBeLessThan(aboutAt);
 			expect(homeHeader).toContain(`href="${home}"`);
 			expect(homeHeader).toContain(`href="${markets}"`);
 			expect(homeHeader).toContain(`href="${charts}"`);
+			expect(homeHeader).toContain(`href="${about}"`);
 			expect(homeHeader).toContain(`aria-current="page">${labels[0]}</a>`);
 			const essayHeader = renderToStaticMarkup(<SiteHeader locale={locale} route={{ locale, page: 'essay', slug: 'before-the-storm' }} />);
 			expect(essayHeader).toContain(`aria-current="page">${labels[0]}</a>`);
@@ -352,6 +355,8 @@ describe("Kertin's blog pages", () => {
 			expect(marketsHeader).toContain(`aria-current="page">${labels[1]}</a>`);
 			const chartsHeader = renderToStaticMarkup(<SiteHeader locale={locale} route={{ locale, page: 'charts' }} />);
 			expect(chartsHeader).toContain(`aria-current="page">${labels[2]}</a>`);
+			const aboutHeader = renderToStaticMarkup(<SiteHeader locale={locale} route={{ locale, page: 'about' }} />);
+			expect(aboutHeader).toContain(`aria-current="page">${labels[3]}</a>`);
 		}
 	});
 

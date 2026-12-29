@@ -16,7 +16,10 @@ describe("Kertin's blog routes", () => {
 		expect(parseRoute('/markets')).toEqual({ locale: 'en', page: 'markets' });
 		expect(parseRoute('/zh/markets')).toEqual({ locale: 'zh', page: 'markets' });
 		expect(parseRoute('/fr/markets/')).toEqual({ locale: 'fr', page: 'markets' });
-		expect(parseRoute('/about')).toEqual({ locale: 'en', page: 'not-found' });
+		expect(parseRoute('/about')).toEqual({ locale: 'en', page: 'about' });
+		expect(parseRoute('/about/')).toEqual({ locale: 'en', page: 'about' });
+		expect(parseRoute('/zh/about')).toEqual({ locale: 'zh', page: 'about' });
+		expect(parseRoute('/fr/about/')).toEqual({ locale: 'fr', page: 'about' });
 	});
 
 	it('no longer treats /ja as a locale', () => {
@@ -31,6 +34,7 @@ describe("Kertin's blog routes", () => {
 		expect(parseRoute('/en')).toEqual({ locale: 'en', page: 'home' });
 		expect(parseRoute('/en/essays/before-the-storm')).toEqual({ locale: 'en', page: 'essay', slug: 'before-the-storm' });
 		expect(parseRoute('/en/charts')).toEqual({ locale: 'en', page: 'charts' });
+		expect(parseRoute('/en/about')).toEqual({ locale: 'en', page: 'about' });
 		expect(parseRoute('/en/whatever')).toEqual({ locale: 'en', page: 'not-found' });
 	});
 
@@ -44,6 +48,9 @@ describe("Kertin's blog routes", () => {
 		expect(routePath('en', 'markets')).toBe('/markets');
 		expect(routePath('zh', 'markets')).toBe('/zh/markets');
 		expect(routePath('fr', 'markets')).toBe('/fr/markets');
+		expect(routePath('en', 'about')).toBe('/about');
+		expect(routePath('zh', 'about')).toBe('/zh/about');
+		expect(routePath('fr', 'about')).toBe('/fr/about');
 		expect(routePath('en', 'essay', 'before-the-storm')).toBe('/essays/before-the-storm');
 		expect(routePath('zh', 'essay', 'before-the-storm')).toBe('/zh/essays/before-the-storm');
 		expect(routePath('fr', 'essay', 'before-the-storm')).toBe('/fr/essays/before-the-storm');
@@ -52,5 +59,6 @@ describe("Kertin's blog routes", () => {
 		expect(localizedRoute({ locale: 'fr', page: 'home' }, 'zh')).toBe('/zh');
 		expect(localizedRoute({ locale: 'en', page: 'charts' }, 'fr')).toBe('/fr/charts');
 		expect(localizedRoute({ locale: 'en', page: 'markets' }, 'fr')).toBe('/fr/markets');
+		expect(localizedRoute({ locale: 'en', page: 'about' }, 'fr')).toBe('/fr/about');
 	});
 });

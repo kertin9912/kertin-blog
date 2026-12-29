@@ -35,6 +35,11 @@
       "en": "https://kertin-blog.kkertin1214.workers.dev/charts",
       "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/charts",
       "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/charts"
+    },
+    "about": {
+      "en": "https://kertin-blog.kkertin1214.workers.dev/about",
+      "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/about",
+      "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/about"
     }
   },
   "author": {

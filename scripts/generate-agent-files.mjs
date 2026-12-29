@@ -84,6 +84,7 @@ const markdownUrl = (lang, slug) => `${pageUrl(lang, slug)}.md`;
 const homeUrl = (lang) => (lang === 'en' ? `${siteUrl}/` : `${siteUrl}${locales[lang].prefix}`);
 const marketsUrl = (lang) => `${siteUrl}${locales[lang].prefix}/markets`;
 const chartsUrl = (lang) => `${siteUrl}${locales[lang].prefix}/charts`;
+const aboutUrl = (lang) => `${siteUrl}${locales[lang].prefix}/about`;
 const linkText = (text) => text.replace(/([\\[\]])/g, '\\$1');
 const escapeXml = (value) => String(value).replace(/[<>&'"]/g, (char) => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;', "'": '&apos;', '"': '&quot;' })[char]);
 
@@ -140,6 +141,7 @@ const llms = [
 	...localeCodes.map((code) => `- [Site (${locales[code].label})](${homeUrl(code)})`),
 	...localeCodes.map((code) => `- [Markets — ${locales[code].label}](${marketsUrl(code)})`),
 	...localeCodes.map((code) => `- [Charts — ${locales[code].label}](${chartsUrl(code)})`),
+	...localeCodes.map((code) => `- [About me — ${locales[code].label}](${aboutUrl(code)})`),
 	`- [Agent index (JSON)](${siteUrl}/agent-index.json)`,
 	`- [Synced posts (JSON)](${siteUrl}/api/posts)`,
 	...localeCodes.map((code) => `- [Full text — ${locales[code].label}](${siteUrl}/${fullTextFiles[code]})`),
@@ -228,6 +230,7 @@ const agentIndex = {
 	sections: {
 		markets: Object.fromEntries(localeCodes.map((code) => [code, marketsUrl(code)])),
 		charts: Object.fromEntries(localeCodes.map((code) => [code, chartsUrl(code)])),
+		about: Object.fromEntries(localeCodes.map((code) => [code, aboutUrl(code)])),
 	},
 	author: { '@type': 'Person', name: 'Kertin', url: 'https://github.com/kertin9912' },
 	repository: 'https://github.com/kertin9912/kertin-blog',
@@ -267,8 +270,8 @@ await writeFile(path.join(publicDir, 'agent-index.json'), `${JSON.stringify(agen
 
 // Canonical sitemap: English URLs are unprefixed; other locales use /zh and /fr.
 const latestDate = newestFirst[0].date;
-const alternateLinks = (slug, charts = false, markets = false) => {
-	const url = (code) => (markets ? marketsUrl(code) : charts ? chartsUrl(code) : slug ? pageUrl(code, slug) : homeUrl(code));
+const alternateLinks = (slug, charts = false, markets = false, about = false) => {
+	const url = (code) => (about ? aboutUrl(code) : markets ? marketsUrl(code) : charts ? chartsUrl(code) : slug ? pageUrl(code, slug) : homeUrl(code));
 	return [
 		...localeCodes.map((code) => `<xhtml:link rel="alternate" hreflang="${locales[code].htmlLang}" href="${escapeXml(url(code))}" />`),
 		`<xhtml:link rel="alternate" hreflang="x-default" href="${escapeXml(url('en'))}" />`,
@@ -279,6 +282,7 @@ for (const locale of localeCodes) {
 	sitemapEntries.push({ loc: homeUrl(locale), lastmod: latestDate, slug: null });
 	sitemapEntries.push({ loc: marketsUrl(locale), lastmod: latestDate, slug: null, markets: true });
 	sitemapEntries.push({ loc: chartsUrl(locale), lastmod: latestDate, slug: null, charts: true });
+	sitemapEntries.push({ loc: aboutUrl(locale), lastmod: latestDate, slug: null, about: true });
 }
 for (const essay of essays) {
 	for (const locale of localeCodes) {
@@ -292,7 +296,7 @@ const sitemap = [
 		'  <url>',
 		`    <loc>${escapeXml(entry.loc)}</loc>`,
 		`    <lastmod>${entry.lastmod}</lastmod>`,
-		...alternateLinks(entry.slug, entry.charts, entry.markets).split('\n').map((line) => `    ${line.trim()}`),
+		...alternateLinks(entry.slug, entry.charts, entry.markets, entry.about).split('\n').map((line) => `    ${line.trim()}`),
 		'  </url>',
 	].join('\n')),
 	'</urlset>',
