@@ -74,6 +74,8 @@ describe('market price chart UI', () => {
 			expect(html).toContain('>NVDA</button>');
 			expect(html).toContain('aria-pressed="true"');
 			expect(html).not.toContain('zeact');
+			expect(html).not.toContain('Aside Markets');
+			expect(html).not.toContain('Daily closes for SPY');
 			expect(html).not.toContain('<figure class="chart-entry">');
 		}
 	});

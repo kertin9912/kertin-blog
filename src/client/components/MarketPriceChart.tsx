@@ -104,7 +104,6 @@ export default function MarketPriceChart({ locale }: { locale: Locale }) {
 			<div className="market-heading">
 				<div className="market-heading-copy">
 					<h2 id="market-price-title">{c.title}</h2>
-					<p>{c.description}</p>
 				</div>
 				<div className="market-symbols" role="group" aria-label={c.symbolLabel}>
 					{MARKET_SYMBOLS.map((code) => (

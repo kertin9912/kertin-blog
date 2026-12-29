@@ -1,21 +1,27 @@
-import { ArrowRight, ArrowUpRight, BookOpen, Code2, FileText, Landmark, Mail, Network, RotateCcw } from 'lucide-react';
+import { ArrowUpRight } from 'lucide-react';
+import RoleTypewriter from '../components/RoleTypewriter';
 import { essays } from '../content/catalog';
+import { formatListDate } from '../lib/format';
 import { getCopy } from '../lib/i18n';
 import type { Locale } from '../lib/locale';
 import { routePath } from '../lib/routes';
 
-const RECORD_KEYS = ['essays', 'charts', 'filings', 'verdicts'] as const;
 const FOUNDATION_ORDER = ['blog', 'rewind', 'rivo'] as const;
 const AGENT_ORDER = ['earnings', 'fed'] as const;
-
-const FOUNDATION_ICONS = { blog: BookOpen, rewind: RotateCcw, rivo: Network };
 const FOUNDATION_HREFS = {
 	blog: null,
 	rewind: 'https://kertin9912.github.io/rewind',
 	rivo: 'https://github.com/Jiupeidun/Rivo',
 } as const;
-const AGENT_ICONS = { earnings: FileText, fed: Landmark };
 const STATUS_TONES = { blog: 'live', rewind: 'neutral', rivo: 'neutral', earnings: 'next', fed: 'next' } as const;
+const SELECTED_ESSAYS = [
+	'ai-milestones-2026',
+	'trump-2-0',
+	'hormuz-strait-oil-shock-and-2027-surplus',
+	'powell-and-warsh-two-fed-chairs',
+	'nvda-q2-fy2027-results',
+	'equity-valuation',
+];
 
 export default function AboutPage({ locale }: { locale: Locale }) {
 	const c = getCopy(locale);
@@ -25,144 +31,125 @@ export default function AboutPage({ locale }: { locale: Locale }) {
 		if (essay.verdict === 'correct') counts.correct += 1;
 		return counts;
 	}, { wrong: 0, correct: 0 });
-	const values = {
-		essays: essays.length,
-		charts: 16,
-		filings: 6,
-		wrong: verdicts.wrong,
-		correct: verdicts.correct,
-		verdicts: verdicts.wrong + verdicts.correct,
-	};
+	const values = { essays: essays.length, charts: 16, wrong: verdicts.wrong, correct: verdicts.correct };
 	type Token = keyof typeof values;
 	const fill = (text: string) => (Object.keys(values) as Token[]).reduce(
 		(result, token) => result.split(`{${token}}`).join(String(values[token])),
 		text,
 	);
 	const home = routePath(locale, 'home');
+	const selectedEssays = essays
+		.filter((essay) => SELECTED_ESSAYS.includes(essay.slug))
+		.sort((left, right) => right.date.localeCompare(left.date));
 
 	return (
 		<main id="main" className="about-page" aria-labelledby="about-title">
-			<div className="container">
-				<header className="about-hero">
-					<div className="about-hero-copy">
-						<p className="about-eyebrow">{about.eyebrow}</p>
+			<div className="container about-container">
+				<header className="scholar-profile">
+					<div className="scholar-profile-main">
 						<h1 id="about-title">{about.heading}</h1>
-						<p className="about-lede">{about.lede}</p>
-						<div className="about-links">
-							<a className="about-link about-link-primary" href={home}>{about.links.blog}<ArrowRight size={16} aria-hidden="true" /></a>
-							<a className="about-link" href="https://github.com/kertin9912" target="_blank" rel="noreferrer"><Code2 size={16} aria-hidden="true" />{about.links.github}</a>
-							<a className="about-link" href="mailto:kkertin1214@gmail.com"><Mail size={16} aria-hidden="true" />{about.links.email}</a>
-						</div>
+						<RoleTypewriter words={about.roles} label={about.typewriterLabel} />
+						<p className="scholar-summary">{about.lede}</p>
+						<p className="scholar-contact-links">
+							<a href={home}>{about.links.blog}</a>
+							<span aria-hidden="true">·</span>
+							<a href="https://github.com/kertin9912" target="_blank" rel="noreferrer">{about.links.github}</a>
+							<span aria-hidden="true">·</span>
+							<a href="mailto:kkertin1214@gmail.com">{about.links.email}</a>
+						</p>
 					</div>
-					<aside className="about-record" aria-label={about.record.label}>
-						<p className="about-record-label">{about.record.label}</p>
-						<dl className="about-record-grid">
-							{RECORD_KEYS.map((key) => (
-								<div key={key}>
-									<dt>{about.record.stats[key]}</dt>
-									<dd>{values[key]}</dd>
-								</div>
-							))}
-						</dl>
-						<p className="about-record-note">{fill(about.record.note)}</p>
+					<aside className="scholar-interests" aria-labelledby="scholar-interests-title">
+						<h2 id="scholar-interests-title">{about.interests.label}</h2>
+						<p>{about.interests.items.join(' · ')}</p>
 					</aside>
 				</header>
 
-				<section className="about-story" aria-labelledby="about-story-title">
-					<div>
-						<p className="about-section-label">{about.story.label}</p>
-						<h2 id="about-story-title">{about.story.title}</h2>
-					</div>
-					<div className="about-story-copy">
+				<section className="scholar-section" aria-labelledby="scholar-profile-title">
+					<h2 id="scholar-profile-title" className="scholar-section-title">{about.story.label}</h2>
+					<div className="scholar-prose">
 						{about.story.paragraphs.map((paragraph) => <p key={paragraph}>{fill(paragraph)}</p>)}
 					</div>
 				</section>
 
-				<section className="about-research" aria-labelledby="about-research-title">
-					<header className="about-research-header">
-						<div>
-							<p className="about-research-eyebrow">{about.research.eyebrow}</p>
-							<h2 id="about-research-title">{about.research.title}</h2>
-							<p className="about-research-heading">{about.research.heading}</p>
-						</div>
-						<div className="about-research-context">
-							<p className="about-research-description">{fill(about.research.description)}</p>
-							<p className="about-toolchain"><span>{about.research.toolchainLabel}</span>{about.research.toolchain}</p>
-						</div>
-					</header>
+				<section className="scholar-section" aria-labelledby="about-research-title">
+					<div className="scholar-project-head">
+						<p className="scholar-kicker">{about.research.eyebrow}</p>
+						<h2 id="about-research-title" className="scholar-project-title">{about.research.title}</h2>
+						<p className="scholar-project-subtitle">{about.research.heading}</p>
+					</div>
+					<p className="scholar-project-description">{fill(about.research.description)}</p>
+					<p className="scholar-toolchain"><span>{about.research.toolchainLabel}</span>{about.research.toolchain}</p>
 
-					<section className="about-group" aria-labelledby="about-foundation-title">
-						<div className="about-group-heading">
-							<p className="about-group-label">{about.research.foundationLabel}</p>
-							<h3 id="about-foundation-title">{about.research.foundationTitle}</h3>
+					<section className="scholar-group" aria-labelledby="scholar-foundation-title">
+						<div className="scholar-group-heading">
+							<h3 id="scholar-foundation-title">{about.research.foundationLabel}</h3>
 							<p>{about.research.foundationIntro}</p>
 						</div>
-						<div className="about-foundation-grid">
-							{FOUNDATION_ORDER.map((id) => {
+						<ol className="scholar-entries">
+							{FOUNDATION_ORDER.map((id, index) => {
 								const item = about.foundation[id];
-								const Icon = FOUNDATION_ICONS[id];
 								const externalHref = FOUNDATION_HREFS[id];
 								const href = externalHref ?? home;
 								return (
-									<article key={id} className="about-card">
-										<div className="about-card-top">
-											<span className="about-card-icon"><Icon size={21} aria-hidden="true" /></span>
-											<span className={`about-status about-status-${STATUS_TONES[id]}`}>{item.status}</span>
+									<li key={id} className="scholar-entry">
+										<span className="scholar-entry-index" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+										<div className="scholar-entry-body">
+											<div className="scholar-entry-heading">
+												<h4 className="scholar-entry-title">
+													<a href={href} {...(externalHref ? { target: '_blank', rel: 'noreferrer' } : {})}>
+														{item.title}
+														{externalHref ? <ArrowUpRight size={13} aria-hidden="true" /> : null}
+													</a>
+												</h4>
+												<span className={`scholar-status scholar-status-${STATUS_TONES[id]}`}>{item.status}</span>
+											</div>
+											<p className="scholar-entry-meta">{item.kind}</p>
+											<p className="scholar-entry-description">{fill(item.description)}</p>
 										</div>
-										<p className="about-card-kind">{item.kind}</p>
-										<h4 className="about-card-title">{item.title}</h4>
-										<p className="about-card-description">{fill(item.description)}</p>
-										<a className="about-card-link" href={href} {...(externalHref ? { target: '_blank', rel: 'noreferrer' } : {})}>
-											{item.linkLabel}
-											{externalHref ? <ArrowUpRight size={15} aria-hidden="true" /> : <ArrowRight size={15} aria-hidden="true" />}
-										</a>
-									</article>
+									</li>
 								);
 							})}
-						</div>
+						</ol>
 					</section>
 
-					<section className="about-group" aria-labelledby="about-agents-title">
-						<div className="about-group-heading">
-							<p className="about-group-label">{about.research.agentsLabel}</p>
-							<h3 id="about-agents-title">{about.research.agentsTitle}</h3>
+					<section className="scholar-group" aria-labelledby="scholar-agents-title">
+						<div className="scholar-group-heading">
+							<h3 id="scholar-agents-title">{about.research.agentsLabel}</h3>
 							<p>{about.research.agentsIntro}</p>
 						</div>
-						<div className="about-agents-grid">
-							{AGENT_ORDER.map((id) => {
+						<ol className="scholar-entries">
+							{AGENT_ORDER.map((id, index) => {
 								const item = about.agents[id];
-								const Icon = AGENT_ICONS[id];
 								return (
-									<article key={id} className="about-card about-agent-card">
-										<div className="about-card-top">
-											<span className="about-card-icon"><Icon size={21} aria-hidden="true" /></span>
-											<span className={`about-status about-status-${STATUS_TONES[id]}`}>{item.status}</span>
+									<li key={id} className="scholar-entry">
+										<span className="scholar-entry-index" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+										<div className="scholar-entry-body">
+											<div className="scholar-entry-heading">
+												<h4 className="scholar-entry-title">{item.title}</h4>
+												<span className={`scholar-status scholar-status-${STATUS_TONES[id]}`}>{item.status}</span>
+											</div>
+											<p className="scholar-entry-meta">{item.eyebrow}</p>
+											<p className="scholar-entry-description">{item.description}</p>
+											<p className="scholar-tags">{item.tags.join(' · ')}</p>
 										</div>
-										<p className="about-card-kind">{item.eyebrow}</p>
-										<h4 className="about-card-title">{item.title}</h4>
-										<p className="about-card-description">{item.description}</p>
-										<ul className="about-tags">
-											{item.tags.map((tag) => <li key={tag} className="about-tag">{tag}</li>)}
-										</ul>
-									</article>
+									</li>
 								);
 							})}
-						</div>
+						</ol>
 					</section>
 
-					<section className="about-group" aria-labelledby="about-skills-title">
-						<div className="about-group-heading">
-							<p className="about-group-label">{about.research.skillsLabel}</p>
-							<h3 id="about-skills-title">{about.research.skillsTitle}</h3>
+					<section className="scholar-group" aria-labelledby="scholar-skills-title">
+						<div className="scholar-group-heading">
+							<h3 id="scholar-skills-title">{about.research.skillsLabel}</h3>
 							<p>{about.research.skillsIntro}</p>
 						</div>
-						<ol className="about-skills-grid">
+						<ol className="scholar-skills">
 							{about.skills.map((skill, index) => (
-								<li key={skill.title} className="about-skill">
-									<span className="about-skill-index" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+								<li key={skill.title} className="scholar-skill">
+									<span className="scholar-entry-index" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
 									<div>
-										<h4 className="about-skill-title">{skill.title}</h4>
-										<p className="about-skill-description">{skill.description}</p>
+										<h4 className="scholar-skill-title">{skill.title}</h4>
+										<p className="scholar-skill-description">{skill.description}</p>
 									</div>
 								</li>
 							))}
@@ -170,13 +157,25 @@ export default function AboutPage({ locale }: { locale: Locale }) {
 					</section>
 				</section>
 
-				<section className="about-closing" aria-labelledby="about-closing-title">
-					<div>
-						<p className="about-section-label">{about.closing.eyebrow}</p>
-						<h2 id="about-closing-title">{about.closing.title}</h2>
-						<p>{about.closing.body}</p>
+				<section className="scholar-section" aria-labelledby="scholar-writing-title">
+					<div className="scholar-writing-heading">
+						<div>
+							<p className="scholar-kicker">{about.writing.label}</p>
+							<h2 id="scholar-writing-title" className="scholar-section-title">{about.writing.title}</h2>
+						</div>
+						<a className="scholar-all-link" href={home}>{fill(about.writing.all)}</a>
 					</div>
-					<a className="about-link about-link-primary" href={home}>{about.closing.link}<ArrowRight size={16} aria-hidden="true" /></a>
+					<ol className="scholar-papers">
+						{selectedEssays.map((essay, index) => (
+							<li key={essay.slug} className="scholar-paper">
+								<span className="scholar-entry-index" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+								<div>
+									<h3 className="scholar-paper-title"><a href={routePath(locale, 'essay', essay.slug)}>{essay.title[locale]}</a></h3>
+									<p className="scholar-paper-meta">{formatListDate(essay.date, locale)} · {c.archive.tags[essay.topics[0]]}</p>
+								</div>
+							</li>
+						))}
+					</ol>
 				</section>
 			</div>
 		</main>

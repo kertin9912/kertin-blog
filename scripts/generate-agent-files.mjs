@@ -141,7 +141,7 @@ const llms = [
 	...localeCodes.map((code) => `- [Site (${locales[code].label})](${homeUrl(code)})`),
 	...localeCodes.map((code) => `- [Markets — ${locales[code].label}](${marketsUrl(code)})`),
 	...localeCodes.map((code) => `- [Charts — ${locales[code].label}](${chartsUrl(code)})`),
-	...localeCodes.map((code) => `- [About me — ${locales[code].label}](${aboutUrl(code)})`),
+	...localeCodes.map((code) => `- [About — ${locales[code].label}](${aboutUrl(code)})`),
 	`- [Agent index (JSON)](${siteUrl}/agent-index.json)`,
 	`- [Synced posts (JSON)](${siteUrl}/api/posts)`,
 	...localeCodes.map((code) => `- [Full text — ${locales[code].label}](${siteUrl}/${fullTextFiles[code]})`),

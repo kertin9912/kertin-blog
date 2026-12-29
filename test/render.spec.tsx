@@ -328,10 +328,10 @@ describe("Kertin's blog pages", () => {
 		expect(header).toContain('href="/fr/charts"');
 	});
 
-	it('orders the top navigation Blog, Markets, Charts, About me and marks the active section', () => {
+	it('orders the top navigation Blog, Markets, Charts, About and marks the active section', () => {
 		const cases = [
-			{ locale: 'en', labels: ['Blog', 'Markets', 'Charts', 'About me'], home: '/', markets: '/markets', charts: '/charts', about: '/about' },
-			{ locale: 'zh', labels: ['博客', '市场', '图表', '关于我'], home: '/zh', markets: '/zh/markets', charts: '/zh/charts', about: '/zh/about' },
+			{ locale: 'en', labels: ['Blog', 'Markets', 'Charts', 'About'], home: '/', markets: '/markets', charts: '/charts', about: '/about' },
+			{ locale: 'zh', labels: ['博客', '市场', '图表', '关于'], home: '/zh', markets: '/zh/markets', charts: '/zh/charts', about: '/zh/about' },
 			{ locale: 'fr', labels: ['Blog', 'Marchés', 'Graphiques', 'À propos'], home: '/fr', markets: '/fr/markets', charts: '/fr/charts', about: '/fr/about' },
 		] as const;
 		for (const { locale, labels, home, markets, charts, about } of cases) {

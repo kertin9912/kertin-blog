@@ -138,7 +138,7 @@ export default function App() {
 				? `404 — ${c.brand}`
 				: c.brand;
 		const description = essay?.summary[locale]
-			?? (route.page === 'not-found' ? c.notFound.body : route.page === 'markets' ? c.market.description : route.page === 'charts' ? c.charts.description : route.page === 'about' ? c.about.description : c.archive.description);
+			?? (route.page === 'not-found' ? c.notFound.body : route.page === 'markets' ? c.market.title : route.page === 'charts' ? c.charts.description : route.page === 'about' ? c.about.description : c.archive.description);
 		setMeta('meta[name="description"]', description);
 		setMeta('meta[property="og:title"]', document.title);
 		setMeta('meta[property="og:description"]', description);
