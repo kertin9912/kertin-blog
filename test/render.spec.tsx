@@ -307,7 +307,9 @@ describe("Kertin's blog pages", () => {
 			expect(page).toContain('type="image/avif"');
 			expect(page).toContain('type="image/webp"');
 			expect(page).toContain('-1200.avif 1200w');
-			expect(page).toContain('sizes="(max-width: 907px) calc(100vw - 88px), 820px"');
+			expect(page).toContain('sizes="(max-width: 588px) calc(100vw - 88px), 500px"');
+			expect(page).toContain('class="charts-own-section"');
+			expect(page).toContain('class="finance-media-section"');
 			expect(page).toContain('aria-roledescription="carousel"');
 			expect(page.match(/class="chart-slide"/g)).toHaveLength(5);
 			expect(page.match(/data-active="true"/g)).toHaveLength(1);

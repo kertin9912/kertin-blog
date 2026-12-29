@@ -1,5 +1,5 @@
 import type { GdpNowData, MacroPoint } from '../shared/macro';
-import { loadCachedMacro, readTextLimited } from './macroCache';
+import { loadCachedResource, readTextLimited } from './resourceCache';
 
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 const CACHE_SECONDS = 30 * 60;
@@ -122,7 +122,7 @@ export function parseGdpNow(html: string): ParsedGdpNow {
 }
 
 export async function loadGdpNow(): Promise<GdpNowData> {
-	return loadCachedMacro<GdpNowData>('gdpnow/v1', CACHE_SECONDS, async () => {
+	return loadCachedResource<GdpNowData>('gdpnow/v1', CACHE_SECONDS, async () => {
 		const response = await fetch(SOURCE_URL, {
 			headers: { Accept: 'text/html' },
 			signal: AbortSignal.timeout(25_000),

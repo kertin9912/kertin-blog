@@ -53,6 +53,9 @@ describe('agent-friendly site files', () => {
 		const llms = read('llms.txt');
 		expect(index.defaultLanguage).toBe('en');
 		expect(index.resources.syncedPosts).toBe('https://kertin-blog.kkertin1214.workers.dev/api/posts');
+		expect(index.resources.skills).toBe('https://kertin-blog.kkertin1214.workers.dev/skills/manifest.json');
+		expect(index.resources.skillsGuide).toBe('https://kertin-blog.kkertin1214.workers.dev/skills/README.md');
+		expect(llms).toContain('/skills/manifest.json');
 		expect(index.languages).toEqual([
 			{ code: 'en', htmlLang: 'en', home: 'https://kertin-blog.kkertin1214.workers.dev/' },
 			{ code: 'zh', htmlLang: 'zh-CN', home: 'https://kertin-blog.kkertin1214.workers.dev/zh' },

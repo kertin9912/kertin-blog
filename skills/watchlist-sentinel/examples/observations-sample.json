@@ -1,0 +1,83 @@
+{
+  "sample": true,
+  "as_of": "2026-12-31",
+  "companies": [
+    {
+      "ticker": "NVDA",
+      "as_of": "2026-12-31",
+      "metrics": { "revenue_yoy": 0.28, "gross_margin": 0.72, "fcf_margin": 0.31, "net_debt_to_ebitda": -0.4 },
+      "notes": "Illustrative sample values — replace with sourced latest-quarter data.",
+      "sources": [{ "title": "Sample input", "url": "https://example.com/sample/NVDA", "date": "2026-12-31" }]
+    },
+    {
+      "ticker": "GOOG",
+      "as_of": "2026-12-31",
+      "metrics": { "revenue_yoy": 0.12, "operating_margin": 0.30, "fcf_margin": 0.18, "net_debt_to_ebitda": 0.1 },
+      "notes": "Illustrative sample values — replace with sourced latest-quarter data.",
+      "sources": [{ "title": "Sample input", "url": "https://example.com/sample/GOOG", "date": "2026-12-31" }]
+    },
+    {
+      "ticker": "AMZN",
+      "as_of": "2026-12-31",
+      "metrics": { "revenue_yoy": 0.10, "operating_margin": 0.10, "fcf_margin": 0.01, "net_debt_to_ebitda": 0.4 },
+      "notes": "Illustrative sample values — the 1.0% FCF margin is below both the 2.0% watch band and the 3.0% threshold.",
+      "sources": [{ "title": "Sample input", "url": "https://example.com/sample/AMZN", "date": "2026-12-31" }]
+    },
+    {
+      "ticker": "MSFT",
+      "as_of": "2026-12-31",
+      "metrics": { "revenue_yoy": 0.15, "operating_margin": 0.40, "fcf_margin": 0.22, "net_debt_to_ebitda": 0.0 },
+      "notes": "Illustrative sample values — replace with sourced latest-quarter data.",
+      "sources": [{ "title": "Sample input", "url": "https://example.com/sample/MSFT", "date": "2026-12-31" }]
+    },
+    {
+      "ticker": "META",
+      "as_of": "2026-12-31",
+      "metrics": { "revenue_yoy": 0.15, "operating_margin": 0.32, "fcf_margin": 0.24, "net_debt_to_ebitda": -0.1 },
+      "notes": "Illustrative sample values — replace with sourced latest-quarter data.",
+      "sources": [{ "title": "Sample input", "url": "https://example.com/sample/META", "date": "2026-12-31" }]
+    },
+    {
+      "ticker": "AAPL",
+      "as_of": "2026-12-31",
+      "metrics": { "revenue_yoy": 0.04, "gross_margin": 0.45, "fcf_margin": 0.24, "net_debt_to_ebitda": 1.2 },
+      "notes": "Illustrative sample values — replace with sourced latest-quarter data.",
+      "sources": [{ "title": "Sample input", "url": "https://example.com/sample/AAPL", "date": "2026-12-31" }]
+    },
+    {
+      "ticker": "LLY",
+      "as_of": "2026-12-31",
+      "metrics": { "revenue_yoy": 0.18, "gross_margin": 0.78, "operating_margin": 0.30, "net_debt_to_ebitda": 1.2 },
+      "notes": "Illustrative sample values — replace with sourced latest-quarter data.",
+      "sources": [{ "title": "Sample input", "url": "https://example.com/sample/LLY", "date": "2026-12-31" }]
+    },
+    {
+      "ticker": "BRK.B",
+      "as_of": "2026-12-31",
+      "metrics": { "book_value_yoy": 0.06, "insurance_combined_ratio": 1.02, "net_debt_to_ebitda": 2.5 },
+      "notes": "Illustrative sample values — the combined ratio sits in the watch band.",
+      "sources": [{ "title": "Sample input", "url": "https://example.com/sample/BRK.B", "date": "2026-12-31" }]
+    },
+    {
+      "ticker": "AVGO",
+      "as_of": "2026-12-31",
+      "metrics": { "revenue_yoy": 0.12, "operating_margin": 0.40, "fcf_margin": 0.26, "net_debt_to_ebitda": 2.8 },
+      "notes": "Illustrative sample values — replace with sourced latest-quarter data.",
+      "sources": [{ "title": "Sample input", "url": "https://example.com/sample/AVGO", "date": "2026-12-31" }]
+    },
+    {
+      "ticker": "TSM",
+      "as_of": "2026-12-31",
+      "metrics": { "revenue_yoy": 0.16, "gross_margin": 0.55, "fcf_margin": 0.17, "net_debt_to_ebitda": 0.0 },
+      "notes": "Illustrative sample values — replace with sourced latest-quarter data.",
+      "sources": [{ "title": "Sample input", "url": "https://example.com/sample/TSM", "date": "2026-12-31" }]
+    },
+    {
+      "ticker": "AMD",
+      "as_of": "2026-12-31",
+      "metrics": { "revenue_yoy": 0.07, "gross_margin": 0.44, "fcf_margin": 0.08, "net_debt_to_ebitda": 0.8 },
+      "notes": "Illustrative sample values — growth and margins sit in watch bands.",
+      "sources": [{ "title": "Sample input", "url": "https://example.com/sample/AMD", "date": "2026-12-31" }]
+    }
+  ]
+}

@@ -7,17 +7,17 @@ import { LOCALES } from '../src/client/lib/locale';
 const localeCopy = {
 	en: {
 		prefix: 'Hi, I’m',
-		words: ['Kertin', 'AI full-stack engineer', 'Investment researcher', 'Markets & AI writer'],
+		words: ['Kertin', 'an AI full-stack engineer', 'an investment researcher', 'a Markets & AI writer'],
 		status: 'Next build',
 	},
 	zh: {
 		prefix: '你好，我是',
-		words: ['Kertin', 'AI 全栈工程师', '投资研究者', '市场与 AI 写作者'],
+		words: ['Kertin', '一名 AI 全栈工程师', '一名投资研究者', '一名市场与 AI 写作者'],
 		status: '下一步',
 	},
 	fr: {
 		prefix: 'Bonjour, je suis',
-		words: ['Kertin', 'ingénieur full-stack IA', 'chercheur en investissement', 'auteur sur les marchés et l’IA'],
+		words: ['Kertin', 'un ingénieur full-stack IA', 'un chercheur en investissement', 'un auteur sur les marchés et l’IA'],
 		status: 'À venir',
 	},
 } as const;
@@ -30,7 +30,7 @@ describe('About page', () => {
 			const html = renderToStaticMarkup(<AboutPage locale={locale} />);
 			expect(html).toContain('<h1 id="about-title" class="about-typewriter-heading">');
 			expect(html).toContain(`<span>${expected.prefix}</span> <span class="about-typewriter-slot">`);
-			expect(html).toContain(`<span class="sr-only">${c.about.typewriterLabel}</span>`);
+			expect(html).toContain(renderToStaticMarkup(<span className="sr-only">{c.about.typewriterLabel}</span>));
 			expect(html).toContain(`<span class="about-typewriter" aria-hidden="true"><span>${expected.words[0]}</span></span>`);
 			expect(html).not.toContain('about-typewriter-cursor');
 			expect(c.about.headingPrefix).toBe(expected.prefix);
@@ -40,6 +40,9 @@ describe('About page', () => {
 		}
 		expect(getCopy('zh').about.typewriterLabel).toContain('AI 全栈工程师');
 		expect(getCopy('fr').about.typewriterLabel).toContain('chercheur en investissement');
+		expect(getCopy('en').about.typewriterWords.slice(1).every((word) => /^(?:a|an) /u.test(word))).toBe(true);
+		expect(getCopy('zh').about.typewriterWords.slice(1).every((word) => word.startsWith('一名'))).toBe(true);
+		expect(getCopy('fr').about.typewriterWords.slice(1).every((word) => word.startsWith('un '))).toBe(true);
 	});
 
 	it('keeps the short summary and links, then lists two agents and five Skills', () => {
@@ -53,6 +56,7 @@ describe('About page', () => {
 			expect(html).toContain('href="mailto:kkertin1214@gmail.com"');
 			expect(html).toContain(c.about.interests.label);
 			expect(html).toContain(c.about.interests.items.join(' · '));
+			expect(html).toContain(c.about.skillsIntro);
 			expect(html.match(/<h1\b/gu)).toHaveLength(1);
 			expect(html.match(/<h2\b/gu)).toHaveLength(3);
 			expect(html.match(/class="about-agent"/gu)).toHaveLength(2);
@@ -67,7 +71,17 @@ describe('About page', () => {
 			for (const skill of c.about.skills) {
 				expect(html).toContain(skill.title);
 				expect(html).toContain(skill.description);
+				expect(html).toContain(`href="/skills/${skill.title}.zip"`);
+				expect(html).toContain(`download="${skill.title}.zip"`);
+				expect(html).toContain(c.about.downloadSkill);
 			}
+			expect(html).toContain('href="/skills/kertin-skills.zip"');
+			expect(html).toContain(c.about.downloadAll);
+			expect(html).toContain(c.about.skillsInstallLabel.replaceAll('&', '&amp;'));
+			expect(html).toContain('~/.claude/skills/');
+			expect(html).toContain('~/.agents/skills/');
+			expect(html).toContain('$DSH_HOME/skills/');
+			if (locale === 'en') expect(html).not.toContain('Planned next');
 			expect(html).not.toContain('Kertin Research OS');
 			expect(html).not.toContain('Selected essays');
 			expect(html).not.toContain('THE PUBLIC RECORD');

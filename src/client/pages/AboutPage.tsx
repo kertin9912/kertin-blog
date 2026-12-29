@@ -1,3 +1,4 @@
+import { Download } from 'lucide-react';
 import RoleTypewriter from '../components/RoleTypewriter';
 import { getCopy } from '../lib/i18n';
 import type { Locale } from '../lib/locale';
@@ -68,11 +69,36 @@ export default function AboutPage({ locale }: { locale: Locale }) {
 						<ol className="about-skill-list">
 							{about.skills.map((skill) => (
 								<li key={skill.title} className="about-skill">
-									<h3 className="about-skill-title">{skill.title}</h3>
+									<div className="about-skill-title-row">
+										<h3 className="about-skill-title">{skill.title}</h3>
+										<a className="about-skill-download" href={`/skills/${skill.title}.zip`} download={`${skill.title}.zip`}>
+											<Download size={13} aria-hidden="true" />
+											{about.downloadSkill}
+										</a>
+									</div>
 									<p className="about-skill-description">{skill.description}</p>
 								</li>
 							))}
 						</ol>
+						<div className="about-skills-footer">
+							<a className="about-skill-bundle" href="/skills/kertin-skills.zip" download="kertin-skills.zip">
+								<Download size={14} aria-hidden="true" />
+								{about.downloadAll}
+							</a>
+							<a className="about-skill-guide" href="https://github.com/kertin9912/kertin-blog/blob/main/skills/INSTALL.md" target="_blank" rel="noreferrer">
+								{about.skillsReadme}
+							</a>
+						</div>
+						<details className="about-skill-install">
+							<summary>{about.skillsInstallLabel}</summary>
+							<p>{about.skillsInstallIntro}</p>
+							<ul>
+								<li><code>Claude Code</code>: <code>~/.claude/skills/</code> · <code>.claude/skills/</code></li>
+								<li><code>Codex</code>: <code>~/.agents/skills/</code> · <code>.agents/skills/</code></li>
+								<li><code>DeepSeek Harness</code>: <code>$DSH_HOME/skills/</code> · <code>.dsh/skills/</code></li>
+							</ul>
+							<p>{about.skillsInstallNote}</p>
+						</details>
 					</section>
 				</div>
 			</div>

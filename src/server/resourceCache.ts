@@ -1,4 +1,4 @@
-const CACHE_NAME = 'kertin-macro';
+const CACHE_NAME = 'kertin-resource';
 const STALE_RETRY_MS = 2 * 60 * 1000;
 const CACHE_RETENTION_SECONDS = 7 * 24 * 60 * 60;
 
@@ -28,17 +28,17 @@ async function putEnvelope<T>(cache: Cache | null, request: Request, envelope: C
 }
 
 /**
- * Serves a validated macro snapshot from the Worker cache. Fresh entries are
+ * Serves a validated remote snapshot from the Worker cache. Fresh entries are
  * returned directly. If the upstream fails, the last entry is retained with
  * `stale: true`, and retries are throttled so an outage does not hammer the source.
  */
-export async function loadCachedMacro<T extends { stale?: boolean }>(
+export async function loadCachedResource<T extends { stale?: boolean }>(
 	key: string,
 	freshSeconds: number,
 	load: () => Promise<T>,
 ): Promise<T> {
 	const cache = await openMacroCache();
-	const request = new Request(`https://kertin-blog.invalid/macro/${key}`);
+	const request = new Request(`https://kertin-blog.invalid/resource/${key}`);
 	let entry: CacheEnvelope<T> | null = null;
 	if (cache) {
 		try {

@@ -1,12 +1,13 @@
 import { useEffect, useRef, useState } from 'react';
 import { ArrowLeft, ArrowRight, ArrowUpRight } from 'lucide-react';
+import FinanceMediaGallery from '../components/FinanceMediaGallery';
 import { latestCharts } from '../content/charts';
 import { formatListDate } from '../lib/format';
 import { getCopy } from '../lib/i18n';
 import type { Locale } from '../lib/locale';
 import { routePath } from '../lib/routes';
 
-const CHART_SIZES = '(max-width: 907px) calc(100vw - 88px), 820px';
+const CHART_SIZES = '(max-width: 588px) calc(100vw - 88px), 500px';
 
 function chartVariant(image: string, width: 1200 | 2400, extension: string) {
 	return `${image.replace(/\.png$/, '')}-${width}.${extension} ${width}w`;
@@ -72,6 +73,7 @@ export default function ChartsPage({ locale }: { locale: Locale }) {
 			if (event.defaultPrevented || event.isComposing || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
 			const target = event.target;
 			if (target instanceof HTMLElement && (target.isContentEditable || ['INPUT', 'TEXTAREA', 'SELECT'].includes(target.tagName))) return;
+			if (target instanceof Element && target.closest('.finance-media-section')) return;
 			if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
 			event.preventDefault();
 			const next = event.key === 'ArrowLeft' ? Math.max(0, activeIndex - 1) : Math.min(total - 1, activeIndex + 1);
@@ -85,8 +87,13 @@ export default function ChartsPage({ locale }: { locale: Locale }) {
 		<main id="main" className="charts-page" aria-labelledby="charts-title">
 			<div className="container">
 				<h1 id="charts-title" className="sr-only">{c.charts.title}</h1>
-				{total > 0 ? (
-					<section className="chart-carousel" role="region" aria-roledescription="carousel" aria-label={c.charts.title}>
+				<section className="charts-own-section" aria-labelledby="own-charts-title">
+					<div className="charts-section-heading">
+						<h2 id="own-charts-title">{c.charts.ownTitle}</h2>
+						<p>{c.charts.ownIntro}</p>
+					</div>
+					{total > 0 ? (
+					<div className="chart-carousel" role="region" aria-roledescription="carousel" aria-label={c.charts.ownTitle}>
 						<ol
 							id="chart-rail"
 							ref={railRef}
@@ -146,7 +153,7 @@ export default function ChartsPage({ locale }: { locale: Locale }) {
 													<span className="chart-index" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
 													<time dateTime={chart.date}>{formatListDate(chart.date, locale)}</time>
 												</div>
-												<h2 className="chart-title">{title}</h2>
+												<h3 className="chart-title">{title}</h3>
 												<p className="chart-description">{chart.description[locale]}</p>
 												<a className="chart-open-link" href={chart.image} target="_blank" rel="noopener noreferrer">
 													{c.charts.openFullSize}
@@ -200,17 +207,19 @@ export default function ChartsPage({ locale }: { locale: Locale }) {
 								</button>
 							</div>
 						</div>
-					</section>
-				) : (
-					<section className="empty-year charts-empty" aria-labelledby="charts-empty-title">
-						<h2 id="charts-empty-title" className="empty-title">{c.charts.emptyTitle}</h2>
-						<p>{c.charts.emptyBody}</p>
-						<a className="pill-link charts-archive-link" href={routePath(locale, 'home')}>
-							{c.charts.archiveLink}
-							<ArrowUpRight size={16} aria-hidden="true" />
-						</a>
-					</section>
-				)}
+					</div>
+					) : (
+						<section className="empty-year charts-empty" aria-labelledby="charts-empty-title">
+							<h2 id="charts-empty-title" className="empty-title">{c.charts.emptyTitle}</h2>
+							<p>{c.charts.emptyBody}</p>
+							<a className="pill-link charts-archive-link" href={routePath(locale, 'home')}>
+								{c.charts.archiveLink}
+								<ArrowUpRight size={16} aria-hidden="true" />
+							</a>
+						</section>
+					)}
+				</section>
+				<FinanceMediaGallery locale={locale} />
 			</div>
 		</main>
 	);

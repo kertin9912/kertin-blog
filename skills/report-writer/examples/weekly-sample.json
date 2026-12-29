@@ -1,0 +1,96 @@
+{
+  "sample": true,
+  "cadence": "weekly",
+  "language": "en",
+  "title": "The Week AI Capex Had to Show Its Receipts",
+  "standfirst": "Capex is still rising. The question is how much of it is reaching free cash flow.",
+  "period": { "start": "2026-12-21", "end": "2026-12-27" },
+  "sources": [
+    {
+      "id": "fed",
+      "title": "Federal Reserve issues FOMC statement",
+      "publisher": "Federal Reserve",
+      "date": "2026-12-09",
+      "url": "https://example.com/sample/fomc-statement"
+    },
+    {
+      "id": "msft",
+      "title": "Microsoft FY26 Q4 earnings release",
+      "publisher": "Microsoft Investor Relations",
+      "date": "2026-07-30",
+      "url": "https://example.com/sample/msft-results"
+    },
+    {
+      "id": "goog",
+      "title": "Alphabet Q2 2026 results",
+      "publisher": "Alphabet Investor Relations",
+      "date": "2026-07-23",
+      "url": "https://example.com/sample/alphabet-results"
+    },
+    {
+      "id": "bls",
+      "title": "Consumer Price Index — November 2026",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "date": "2026-12-10",
+      "url": "https://example.com/sample/cpi-november"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What changed",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The policy rate was left unchanged at the December meeting, while the statement kept the door open to further tightening if inflation does not continue to cool.",
+          "sources": ["fed"]
+        },
+        {
+          "type": "paragraph",
+          "text": "That matters for AI infrastructure because the market has been paying for long-duration capex with today's cash flow. When the discount rate stops falling, the burden shifts from the income statement to the cash-flow statement.",
+          "analysis": true
+        }
+      ]
+    },
+    {
+      "heading": "The evidence",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            { "text": "Microsoft said Azure growth accelerated again and that AI investment continues to translate into customer demand.", "sources": ["msft"] },
+            { "text": "Alphabet raised its capital-expenditure plan again while reporting steady search and cloud growth.", "sources": ["goog"] },
+            { "text": "The November CPI report showed inflation still above the Fed's longer-run target.", "sources": ["bls"] }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What it means",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The large platforms can fund a high capex year from operating cash flow. The harder question is whether the incremental spend is producing enough revenue and earnings to protect the cash returned to shareholders.",
+          "sources": ["msft", "goog"]
+        },
+        {
+          "type": "paragraph",
+          "text": "I am not treating the capex line as automatically bullish or bearish. A company that earns a high return on incremental invested capital should spend; one that is buying growth at a low return is diluting the owners.",
+          "analysis": true
+        }
+      ]
+    },
+    {
+      "heading": "What would change my mind",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            { "text": "Capex guidance rising while revenue guidance and free cash flow fail to follow.", "sources": ["msft", "goog"] },
+            { "text": "A renewed inflation impulse that pushes the policy rate meaningfully higher than the market expects.", "sources": ["fed", "bls"] },
+            { "text": "Evidence that AI demand is being pulled forward by vendors financing their own customers rather than by end-market usage.", "analysis": true }
+          ]
+        }
+      ]
+    }
+  ]
+}

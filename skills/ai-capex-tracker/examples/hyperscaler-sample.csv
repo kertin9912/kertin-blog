@@ -1,0 +1,16 @@
+company,ticker,quarter,revenue,capex,operating_cash_flow,dividends,buybacks,source_url,source_date
+Northstar Cloud,NCLD,2025-Q4,1000,200,420,50,100,https://example.com/ncld/2025-q4,2027-01-15
+Northstar Cloud,NCLD,2026-Q1,1040,260,430,50,100,https://example.com/ncld/2026-q1,2027-01-15
+Northstar Cloud,NCLD,2026-Q2,1080,300,450,50,80,https://example.com/ncld/2026-q2,2027-01-15
+Northstar Cloud,NCLD,2026-Q3,1120,330,470,50,60,https://example.com/ncld/2026-q3,2027-01-15
+Northstar Cloud,NCLD,2026-Q4,1160,360,500,50,0,https://example.com/ncld/2026-q4,2027-01-15
+Aurora Compute,AURC,2025-Q4,700,180,300,0,80,https://example.com/aurc/2025-q4,2027-01-15
+Aurora Compute,AURC,2026-Q1,760,220,320,0,100,https://example.com/aurc/2026-q1,2027-01-15
+Aurora Compute,AURC,2026-Q2,800,240,330,0,100,https://example.com/aurc/2026-q2,2027-01-15
+Aurora Compute,AURC,2026-Q3,840,260,300,0,100,https://example.com/aurc/2026-q3,2027-01-15
+Aurora Compute,AURC,2026-Q4,880,280,260,0,120,https://example.com/aurc/2026-q4,2027-01-15
+Helios Platforms,HLX,2025-Q4,500,120,160,15,20,https://example.com/hlx/2025-q4,2027-01-15
+Helios Platforms,HLX,2026-Q1,520,130,170,15,20,https://example.com/hlx/2026-q1,2027-01-15
+Helios Platforms,HLX,2026-Q2,540,135,180,15,20,https://example.com/hlx/2026-q2,2027-01-15
+Helios Platforms,HLX,2026-Q3,560,140,190,15,20,https://example.com/hlx/2026-q3,2027-01-15
+Helios Platforms,HLX,2026-Q4,580,150,200,15,20,https://example.com/hlx/2026-q4,2027-01-15

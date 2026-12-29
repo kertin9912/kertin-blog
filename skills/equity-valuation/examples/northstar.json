@@ -1,0 +1,102 @@
+{
+  "company": {
+    "name": "Northstar Semiconductor",
+    "ticker": "NSTAR",
+    "currency": "USD",
+    "as_of": "2026-12-31",
+    "price": 12.5,
+    "shares_outstanding": 1200
+  },
+  "balance_sheet": {
+    "debt": 1200,
+    "cash": 1800,
+    "non_operating_assets": 500,
+    "minority_interest": 100,
+    "other_claims": 0
+  },
+  "projection": {
+    "years": [2027, 2028, 2029, 2030, 2031],
+    "revenue": [3200, 3650, 4100, 4500, 4800],
+    "ebit": [800, 950, 1100, 1220, 1300],
+    "tax_rate": 0.21,
+    "depreciation_amortization": [220, 240, 260, 275, 285],
+    "capex": [300, 330, 360, 380, 390],
+    "change_in_nwc": [50, 55, 60, 65, 60]
+  },
+  "cost_of_capital": {
+    "risk_free_rate": 0.04,
+    "equity_risk_premium": 0.05,
+    "beta": 1.15,
+    "size_premium": 0,
+    "country_risk_premium": 0,
+    "cost_of_debt": 0.055,
+    "tax_rate": 0.21,
+    "debt_weight": 0.15,
+    "equity_weight": 0.85
+  },
+  "terminal": {
+    "method": "average",
+    "perpetuity_growth": 0.025,
+    "exit_ev_ebitda": 11
+  },
+  "scenarios": [
+    {
+      "name": "Bear",
+      "revenue_multiplier": 0.95,
+      "ebit_margin_delta": -0.02,
+      "wacc_delta": 0.01,
+      "terminal_growth_delta": -0.01,
+      "capex_multiplier": 0.95,
+      "da_multiplier": 0.95,
+      "nwc_multiplier": 0.95
+    },
+    {
+      "name": "Base"
+    },
+    {
+      "name": "Bull",
+      "revenue_multiplier": 1.05,
+      "ebit_margin_delta": 0.02,
+      "wacc_delta": -0.01,
+      "terminal_growth_delta": 0.01,
+      "capex_multiplier": 1.05,
+      "da_multiplier": 1.05,
+      "nwc_multiplier": 1.05
+    }
+  ],
+  "ddm": {
+    "dividends": [0.6, 0.72, 0.85, 0.95, 1.05],
+    "cost_of_equity": 0.0975,
+    "terminal_growth": 0.025
+  },
+  "relative": {
+    "metric_name": "EBITDA",
+    "metric_basis": "enterprise",
+    "target_metric_value": 1585,
+    "peers": [
+      { "name": "Peer A", "multiple": 9 },
+      { "name": "Peer B", "multiple": 10.5 },
+      { "name": "Peer C", "multiple": 11.5 }
+    ],
+    "reference_multiple": 10.5
+  },
+  "nav": {
+    "assets": [
+      { "name": "Net PP&E", "value": 4200 },
+      { "name": "Inventory", "value": 900 },
+      { "name": "Other assets", "value": 300 }
+    ],
+    "liabilities": [
+      { "name": "Litigation", "value": 120 },
+      { "name": "Pension", "value": 80 }
+    ]
+  },
+  "sources": [
+    {
+      "title": "SAMPLE — fictional company assumptions for demonstrating the calculator",
+      "publisher": "Kertin Skills example",
+      "date": "2026-12-31",
+      "url": "https://example.com/northstar-assumptions"
+    }
+  ]
+}

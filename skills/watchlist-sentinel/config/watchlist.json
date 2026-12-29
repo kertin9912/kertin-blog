@@ -1,0 +1,128 @@
+{
+  "name": "Kertin approved watchlist",
+  "version": "1.0",
+  "source": "https://kertin-blog.kkertin1214.workers.dev/essays/two-investment-principles",
+  "note": "Starter guardrails derived from the public approved-company list. Review every thesis and threshold against your own notes before treating a status as a conclusion. The sample observations are illustrative, not current data.",
+  "companies": [
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "thesis": "AI compute platform with a durable performance and software advantage; growth must convert into cash without balance-sheet stress.",
+      "criteria": [
+        { "id": "revenue_yoy", "label": "Revenue growth (YoY)", "metric": "revenue_yoy", "op": ">=", "threshold": 0.10, "watch_threshold": 0.05, "format": "percent" },
+        { "id": "gross_margin", "label": "Gross margin", "metric": "gross_margin", "op": ">=", "threshold": 0.60, "watch_threshold": 0.55, "format": "percent" },
+        { "id": "fcf_margin", "label": "FCF margin", "metric": "fcf_margin", "op": ">=", "threshold": 0.20, "watch_threshold": 0.15, "format": "percent" },
+        { "id": "leverage", "label": "Net debt / EBITDA", "metric": "net_debt_to_ebitda", "op": "<=", "threshold": 0.0, "watch_threshold": 0.5, "format": "x" }
+      ]
+    },
+    {
+      "ticker": "GOOG",
+      "name": "Alphabet",
+      "thesis": "Search and cloud cash engines fund AI investment; watch revenue durability, margins and free cash flow.",
+      "criteria": [
+        { "id": "revenue_yoy", "label": "Revenue growth (YoY)", "metric": "revenue_yoy", "op": ">=", "threshold": 0.08, "watch_threshold": 0.04, "format": "percent" },
+        { "id": "operating_margin", "label": "Operating margin", "metric": "operating_margin", "op": ">=", "threshold": 0.25, "watch_threshold": 0.20, "format": "percent" },
+        { "id": "fcf_margin", "label": "FCF margin", "metric": "fcf_margin", "op": ">=", "threshold": 0.15, "watch_threshold": 0.10, "format": "percent" },
+        { "id": "leverage", "label": "Net debt / EBITDA", "metric": "net_debt_to_ebitda", "op": "<=", "threshold": 0.5, "watch_threshold": 1.0, "format": "x" }
+      ]
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "thesis": "AWS and retail scale drive operating leverage; capex must still leave room for positive free cash flow.",
+      "criteria": [
+        { "id": "revenue_yoy", "label": "Revenue growth (YoY)", "metric": "revenue_yoy", "op": ">=", "threshold": 0.08, "watch_threshold": 0.04, "format": "percent" },
+        { "id": "operating_margin", "label": "Operating margin", "metric": "operating_margin", "op": ">=", "threshold": 0.08, "watch_threshold": 0.05, "format": "percent" },
+        { "id": "fcf_margin", "label": "FCF margin", "metric": "fcf_margin", "op": ">=", "threshold": 0.03, "watch_threshold": 0.02, "format": "percent" },
+        { "id": "leverage", "label": "Net debt / EBITDA", "metric": "net_debt_to_ebitda", "op": "<=", "threshold": 1.0, "watch_threshold": 1.5, "format": "x" }
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft",
+      "thesis": "Azure and enterprise software compound with high margins; AI investment should not break cash generation.",
+      "criteria": [
+        { "id": "revenue_yoy", "label": "Revenue growth (YoY)", "metric": "revenue_yoy", "op": ">=", "threshold": 0.08, "watch_threshold": 0.04, "format": "percent" },
+        { "id": "operating_margin", "label": "Operating margin", "metric": "operating_margin", "op": ">=", "threshold": 0.35, "watch_threshold": 0.30, "format": "percent" },
+        { "id": "fcf_margin", "label": "FCF margin", "metric": "fcf_margin", "op": ">=", "threshold": 0.20, "watch_threshold": 0.15, "format": "percent" },
+        { "id": "leverage", "label": "Net debt / EBITDA", "metric": "net_debt_to_ebitda", "op": "<=", "threshold": 0.5, "watch_threshold": 1.0, "format": "x" }
+      ]
+    },
+    {
+      "ticker": "META",
+      "name": "Meta Platforms",
+      "thesis": "Advertising scale funds AI investment; watch growth, operating discipline and buybacks.",
+      "criteria": [
+        { "id": "revenue_yoy", "label": "Revenue growth (YoY)", "metric": "revenue_yoy", "op": ">=", "threshold": 0.08, "watch_threshold": 0.04, "format": "percent" },
+        { "id": "operating_margin", "label": "Operating margin", "metric": "operating_margin", "op": ">=", "threshold": 0.25, "watch_threshold": 0.20, "format": "percent" },
+        { "id": "fcf_margin", "label": "FCF margin", "metric": "fcf_margin", "op": ">=", "threshold": 0.20, "watch_threshold": 0.15, "format": "percent" },
+        { "id": "leverage", "label": "Net debt / EBITDA", "metric": "net_debt_to_ebitda", "op": "<=", "threshold": 0.5, "watch_threshold": 1.0, "format": "x" }
+      ]
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Apple",
+      "thesis": "Durable ecosystem and cash generation; growth can be modest if margins and returns hold.",
+      "criteria": [
+        { "id": "revenue_yoy", "label": "Revenue growth (YoY)", "metric": "revenue_yoy", "op": ">=", "threshold": 0.02, "watch_threshold": 0.0, "format": "percent" },
+        { "id": "gross_margin", "label": "Gross margin", "metric": "gross_margin", "op": ">=", "threshold": 0.40, "watch_threshold": 0.37, "format": "percent" },
+        { "id": "fcf_margin", "label": "FCF margin", "metric": "fcf_margin", "op": ">=", "threshold": 0.20, "watch_threshold": 0.15, "format": "percent" },
+        { "id": "leverage", "label": "Net debt / EBITDA", "metric": "net_debt_to_ebitda", "op": "<=", "threshold": 1.5, "watch_threshold": 2.0, "format": "x" }
+      ]
+    },
+    {
+      "ticker": "LLY",
+      "name": "Eli Lilly",
+      "thesis": "Innovation-led revenue growth with high gross margins; pipeline and balance sheet are the risk checks.",
+      "criteria": [
+        { "id": "revenue_yoy", "label": "Revenue growth (YoY)", "metric": "revenue_yoy", "op": ">=", "threshold": 0.12, "watch_threshold": 0.08, "format": "percent" },
+        { "id": "gross_margin", "label": "Gross margin", "metric": "gross_margin", "op": ">=", "threshold": 0.70, "watch_threshold": 0.65, "format": "percent" },
+        { "id": "operating_margin", "label": "Operating margin", "metric": "operating_margin", "op": ">=", "threshold": 0.25, "watch_threshold": 0.20, "format": "percent" },
+        { "id": "leverage", "label": "Net debt / EBITDA", "metric": "net_debt_to_ebitda", "op": "<=", "threshold": 2.0, "watch_threshold": 2.5, "format": "x" }
+      ]
+    },
+    {
+      "ticker": "BRK.B",
+      "name": "Berkshire Hathaway",
+      "thesis": "Diversified cash-generating businesses plus balance-sheet strength; book value and underwriting discipline matter.",
+      "criteria": [
+        { "id": "book_value_yoy", "label": "Book value growth (YoY)", "metric": "book_value_yoy", "op": ">=", "threshold": 0.05, "watch_threshold": 0.02, "format": "percent" },
+        { "id": "combined_ratio", "label": "Insurance combined ratio", "metric": "insurance_combined_ratio", "op": "<=", "threshold": 1.0, "watch_threshold": 1.05, "format": "percent" },
+        { "id": "leverage", "label": "Net debt / EBITDA", "metric": "net_debt_to_ebitda", "op": "<=", "threshold": 3.0, "watch_threshold": 4.0, "format": "x" }
+      ]
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom",
+      "thesis": "High-margin semiconductor and infrastructure software franchise; leverage and FCF conversion are key.",
+      "criteria": [
+        { "id": "revenue_yoy", "label": "Revenue growth (YoY)", "metric": "revenue_yoy", "op": ">=", "threshold": 0.08, "watch_threshold": 0.04, "format": "percent" },
+        { "id": "operating_margin", "label": "Operating margin", "metric": "operating_margin", "op": ">=", "threshold": 0.35, "watch_threshold": 0.30, "format": "percent" },
+        { "id": "fcf_margin", "label": "FCF margin", "metric": "fcf_margin", "op": ">=", "threshold": 0.25, "watch_threshold": 0.20, "format": "percent" },
+        { "id": "leverage", "label": "Net debt / EBITDA", "metric": "net_debt_to_ebitda", "op": "<=", "threshold": 3.0, "watch_threshold": 3.5, "format": "x" }
+      ]
+    },
+    {
+      "ticker": "TSM",
+      "name": "Taiwan Semiconductor Manufacturing",
+      "thesis": "Manufacturing scale and process leadership; monitor growth, margins and capital intensity.",
+      "criteria": [
+        { "id": "revenue_yoy", "label": "Revenue growth (YoY)", "metric": "revenue_yoy", "op": ">=", "threshold": 0.10, "watch_threshold": 0.05, "format": "percent" },
+        { "id": "gross_margin", "label": "Gross margin", "metric": "gross_margin", "op": ">=", "threshold": 0.50, "watch_threshold": 0.45, "format": "percent" },
+        { "id": "fcf_margin", "label": "FCF margin", "metric": "fcf_margin", "op": ">=", "threshold": 0.15, "watch_threshold": 0.10, "format": "percent" },
+        { "id": "leverage", "label": "Net debt / EBITDA", "metric": "net_debt_to_ebitda", "op": "<=", "threshold": 0.5, "watch_threshold": 1.0, "format": "x" }
+      ]
+    },
+    {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices",
+      "thesis": "AI and compute challenger with improving mix; growth and margin execution must confirm the thesis.",
+      "criteria": [
+        { "id": "revenue_yoy", "label": "Revenue growth (YoY)", "metric": "revenue_yoy", "op": ">=", "threshold": 0.10, "watch_threshold": 0.05, "format": "percent" },
+        { "id": "gross_margin", "label": "Gross margin", "metric": "gross_margin", "op": ">=", "threshold": 0.45, "watch_threshold": 0.40, "format": "percent" },
+        { "id": "fcf_margin", "label": "FCF margin", "metric": "fcf_margin", "op": ">=", "threshold": 0.10, "watch_threshold": 0.07, "format": "percent" },
+        { "id": "leverage", "label": "Net debt / EBITDA", "metric": "net_debt_to_ebitda", "op": "<=", "threshold": 1.5, "watch_threshold": 2.0, "format": "x" }
+      ]
+    }
+  ]
+}

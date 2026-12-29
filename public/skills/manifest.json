@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "name": "Kertin Agent Skills",
+  "version": "1.0.0",
+  "install": {
+    "claude-code": "~/.claude/skills/",
+    "codex": "~/.agents/skills/",
+    "deepseek-harness": "$DSH_HOME/skills/"
+  },
+  "skills": [
+    {
+      "name": "equity-valuation",
+      "description": "Value a company from an explicit assumptions file with FCFF DCF, DDM, relative valuation, NAV, and bear/base/bull scenarios. Use when asked for an intrinsic value, valuation sensitivity, or an assumption table. The bundled Python CLI validates the inputs and emits deterministic Markdown or JSON with sources and warnings.",
+      "entry": "scripts/equity_valuation.py",
+      "example": "examples/northstar.json",
+      "config": null,
+      "files": [
+        "equity-valuation/SKILL.md",
+        "equity-valuation/examples/northstar.json",
+        "equity-valuation/references/methodology.md",
+        "equity-valuation/scripts/equity_valuation.py",
+        "equity-valuation/INSTALL.md",
+        "equity-valuation/LICENSE"
+      ],
+      "bytes": 51664,
+      "sha256": "ca7cc02cf7759d8ce9ddf21eb7b94ad5e4552b5858aa1da360d85de4766ff19e",
+      "download": "/skills/equity-valuation.zip"
+    },
+    {
+      "name": "ai-capex-tracker",
+      "description": "Track quarterly hyperscaler and AI-infrastructure capex, operating cash flow, free cash flow, dividends and buybacks from a source-backed CSV. Use when asked to update an AI capex tracker, compare capex intensity across companies, or test whether AI spending is consuming free cash flow. Computes trailing-four-quarter totals, YoY/QoQ growth and review flags with a Python standard-library CLI.",
+      "entry": "scripts/track.py",
+      "example": "examples/hyperscaler-sample.csv",
+      "config": null,
+      "files": [
+        "ai-capex-tracker/SKILL.md",
+        "ai-capex-tracker/examples/hyperscaler-sample.csv",
+        "ai-capex-tracker/references/data-map.md",
+        "ai-capex-tracker/scripts/track.py",
+        "ai-capex-tracker/INSTALL.md",
+        "ai-capex-tracker/LICENSE"
+      ],
+      "bytes": 26441,
+      "sha256": "6f98fcf4110ae5c6c825a06634d6f7b10c7242a93047e1968f9e25170cd9162a",
+      "download": "/skills/ai-capex-tracker.zip"
+    },
+    {
+      "name": "watchlist-sentinel",
+      "description": "Scan the 11 approved companies and sort each thesis into intact, watch, or at risk from sourced metrics and explicit guardrails. Use for periodic watchlist reviews, earnings follow-ups, or thesis drift checks. The bundled config, sample observations, and Python CLI make the rule evaluation deterministic and auditable.",
+      "entry": "scripts/sentinel.py",
+      "example": "examples/observations-sample.json",
+      "config": "config/watchlist.json",
+      "files": [
+        "watchlist-sentinel/SKILL.md",
+        "watchlist-sentinel/config/watchlist.json",
+        "watchlist-sentinel/examples/observations-sample.json",
+        "watchlist-sentinel/references/metrics.md",
+        "watchlist-sentinel/scripts/sentinel.py",
+        "watchlist-sentinel/INSTALL.md",
+        "watchlist-sentinel/LICENSE"
+      ],
+      "bytes": 39556,
+      "sha256": "064503a0614ba7751ba2269f3b3db69e7f84318d2f0b7f81db1329fb77191342",
+      "download": "/skills/watchlist-sentinel.zip"
+    },
+    {
+      "name": "report-writer",
+      "description": "Draft daily, weekly and monthly market reports from structured notes with required citations, a source list, a blog-register style check and a disclosure. Use when asked to turn research notes, filings or market observations into a Kertin-style report. The bundled Python CLI enforces citation coverage and renders a clean Markdown draft.",
+      "entry": "scripts/report.py",
+      "example": "examples/weekly-sample.json",
+      "config": null,
+      "files": [
+        "report-writer/SKILL.md",
+        "report-writer/examples/weekly-sample.json",
+        "report-writer/references/blog-register.md",
+        "report-writer/scripts/report.py",
+        "report-writer/INSTALL.md",
+        "report-writer/LICENSE"
+      ],
+      "bytes": 28587,
+      "sha256": "75e2387a5ef51a6de2a0dbe9f338c7e41334d477337dcde7cbc3a1d1ab36c9be",
+      "download": "/skills/report-writer.zip"
+    },
+    {
+      "name": "research-mcp",
+      "description": "Search and read Kertin's blog through an MCP stdio server or an equivalent CLI. Exposes search_essays, get_essay and get_verdict over the public Markdown, agent index and synced posts, in English, Chinese and French. Use when an agent needs to cite the blog or check the author's recorded verdict.",
+      "entry": "scripts/server.py",
+      "example": null,
+      "config": null,
+      "files": [
+        "research-mcp/SKILL.md",
+        "research-mcp/references/tool-contract.md",
+        "research-mcp/scripts/server.py",
+        "research-mcp/INSTALL.md",
+        "research-mcp/LICENSE"
+      ],
+      "bytes": 34497,
+      "sha256": "8737b426c9ccd583e26b920f380191090c5b8c948ab6960ad5ddbe2e4068b51b",
+      "download": "/skills/research-mcp.zip"
+    }
+  ],
+  "bundle": {
+    "name": "kertin-skills.zip",
+    "bytes": 161023,
+    "sha256": "3c325812d600902aeb953944e0894433b9ee44f74015980c252c5066afa7fc61",
+    "download": "/skills/kertin-skills.zip"
+  }
+}

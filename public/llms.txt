@@ -27,6 +27,8 @@ Every static essay has a Markdown mirror at its canonical URL with `.md` appende
 - [Full text — English](https://kertin-blog.kkertin1214.workers.dev/llms-full.txt)
 - [Full text — 中文](https://kertin-blog.kkertin1214.workers.dev/llms-full-zh.txt)
 - [Full text — Français](https://kertin-blog.kkertin1214.workers.dev/llms-full-fr.txt)
+- [Agent Skills manifest (JSON)](https://kertin-blog.kkertin1214.workers.dev/skills/manifest.json)
+- [Agent Skills install guide](https://kertin-blog.kkertin1214.workers.dev/skills/README.md)
 - [Sitemap](https://kertin-blog.kkertin1214.workers.dev/sitemap.xml)
 - [Source repository](https://github.com/kertin9912/kertin-blog)
 

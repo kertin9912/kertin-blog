@@ -5,12 +5,13 @@
 	"type": "module",
 	"scripts": {
 		"agent:generate": "node scripts/generate-agent-files.mjs",
-		"predev": "npm run agent:generate",
+		"skills:package": "node scripts/package-skills.mjs",
+		"predev": "npm run agent:generate && npm run skills:package",
 		"dev": "vite",
-		"prebuild": "npm run agent:generate",
+		"prebuild": "npm run agent:generate && npm run skills:package",
 		"build": "vite build",
 		"deploy": "npm run build && wrangler deploy",
-		"pretest": "npm run agent:generate",
+		"pretest": "npm run agent:generate && npm run skills:package",
 		"test": "vitest run",
 		"typecheck": "tsc --noEmit",
 		"check": "npm run typecheck && npm test && npm run build"

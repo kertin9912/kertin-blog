@@ -1,5 +1,5 @@
 import { INFLATION_MEASURES, type InflationMode, type InflationNowcastData, type MacroPoint } from '../shared/macro';
-import { loadCachedMacro, readTextLimited } from './macroCache';
+import { loadCachedResource, readTextLimited } from './resourceCache';
 
 const SERIES_NAMES = ['CPI Inflation', 'Core CPI Inflation', 'PCE Inflation', 'Core PCE Inflation'] as const;
 const ACTUAL_SERIES_NAMES = ['Actual CPI Inflation', 'Actual Core CPI Inflation', 'Actual PCE Inflation', 'Actual Core PCE Inflation'] as const;
@@ -133,7 +133,7 @@ function latestCharts(rawText: string): unknown {
 }
 
 export async function loadInflationNowcast(mode: InflationMode): Promise<InflationNowcastData> {
-	return loadCachedMacro<InflationNowcastData>(`inflation/${mode}/v1`, CACHE_SECONDS, async () => {
+	return loadCachedResource<InflationNowcastData>(`inflation/${mode}/v1`, CACHE_SECONDS, async () => {
 		const response = await fetch(
 			`https://www.clevelandfed.org/-/media/files/webcharts/inflationnowcasting/nowcast_${mode}.json`,
 			{ headers: { Accept: 'application/json' }, signal: AbortSignal.timeout(25_000) },

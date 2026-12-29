@@ -56,7 +56,9 @@
       "fr": "https://kertin-blog.kkertin1214.workers.dev/llms-full-fr.txt"
     },
     "syncedPosts": "https://kertin-blog.kkertin1214.workers.dev/api/posts",
-    "sitemap": "https://kertin-blog.kkertin1214.workers.dev/sitemap.xml"
+    "sitemap": "https://kertin-blog.kkertin1214.workers.dev/sitemap.xml",
+    "skills": "https://kertin-blog.kkertin1214.workers.dev/skills/manifest.json",
+    "skillsGuide": "https://kertin-blog.kkertin1214.workers.dev/skills/README.md"
   },
   "archive": {
     "url": "https://kertin-blog.kkertin1214.workers.dev/",

@@ -145,6 +145,8 @@ const llms = [
 	`- [Agent index (JSON)](${siteUrl}/agent-index.json)`,
 	`- [Synced posts (JSON)](${siteUrl}/api/posts)`,
 	...localeCodes.map((code) => `- [Full text — ${locales[code].label}](${siteUrl}/${fullTextFiles[code]})`),
+	`- [Agent Skills manifest (JSON)](${siteUrl}/skills/manifest.json)`,
+	`- [Agent Skills install guide](${siteUrl}/skills/README.md)`,
 	`- [Sitemap](${siteUrl}/sitemap.xml)`,
 	'- [Source repository](https://github.com/kertin9912/kertin-blog)',
 	'',
@@ -239,6 +241,8 @@ const agentIndex = {
 		fullText: Object.fromEntries(localeCodes.map((code) => [code, `${siteUrl}/${fullTextFiles[code]}`])),
 		syncedPosts: `${siteUrl}/api/posts`,
 		sitemap: `${siteUrl}/sitemap.xml`,
+		skills: `${siteUrl}/skills/manifest.json`,
+		skillsGuide: `${siteUrl}/skills/README.md`,
 	},
 	archive: {
 		url: `${siteUrl}/`,

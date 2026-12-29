@@ -2,6 +2,7 @@ import { Hono } from 'hono';
 import { isInflationMode, INFLATION_MODES } from '../shared/macro';
 import { isMarketSymbol, MARKET_SYMBOLS } from '../shared/marketChart';
 import { loadGdpNow } from './gdpNow';
+import { loadFinanceMedia, syncFinanceMediaImage } from './financeMedia';
 import { loadInflationNowcast } from './inflationNowcast';
 import { loadMarketChart } from './marketChart';
 import { listSyncedPosts, parseSyncPost, SyncedPostError, upsertSyncedPost } from './syncedPosts';
@@ -71,6 +72,18 @@ app.get('/api/market/gdpnow', async (c) => {
 	}
 });
 
+app.get('/api/charts/finance-media', async (c) => {
+	c.header('Cache-Control', 'public, max-age=300, stale-while-revalidate=300');
+	try {
+		return c.json(await loadFinanceMedia(c.env));
+	} catch (error) {
+		console.error(JSON.stringify({ event: 'finance_media_list_failed', error: String(error) }));
+		c.header('Cache-Control', 'no-store');
+		c.header('Retry-After', '120');
+		return c.json({ error: 'Financial media is temporarily unavailable.' }, 503);
+	}
+});
+
 app.post('/api/sync/ramblings', async (c) => {
 	if (!(await validSyncToken(c.req.raw, c.env.ASIDE_SYNC_SECRET))) return c.json({ error: 'Unauthorized.' }, 401);
 	const length = Number(c.req.header('Content-Length') ?? 0);
@@ -102,8 +115,16 @@ app.get('/media/:key{.+}', async (c) => {
 	} catch {
 		return c.json({ error: 'Not found.' }, 404);
 	}
-	if (!key.startsWith('ramblings/')) return c.json({ error: 'Not found.' }, 404);
-	const object = await c.env.MEDIA.get(key);
+	if ((!key.startsWith('ramblings/') && !key.startsWith('finance/')) || key.includes('..')) return c.json({ error: 'Not found.' }, 404);
+	let object = await c.env.MEDIA.get(key);
+	if (!object && key.startsWith('finance/')) {
+		try {
+			object = await syncFinanceMediaImage(c.env, key);
+		} catch (error) {
+			console.error(JSON.stringify({ event: 'finance_media_sync_failed', key, error: String(error) }));
+			return c.json({ error: 'This image is temporarily unavailable.' }, 503);
+		}
+	}
 	if (!object) return c.json({ error: 'Not found.' }, 404);
 	const headers = new Headers();
 	object.writeHttpMetadata(headers);
