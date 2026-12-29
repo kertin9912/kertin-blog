@@ -69,11 +69,12 @@ describe('agent-friendly site files', () => {
 		});
 		expect(index.essays).toHaveLength(33);
 		expect(index.archive.topics).toEqual([
-			{ id: 'investment', label: { en: 'Investment', zh: '投资', fr: 'Investissement' }, count: 29 },
+			{ id: 'investment', label: { en: 'Investment', zh: '投资', fr: 'Investissement' }, count: 28 },
 			{ id: 'ai', label: { en: 'AI', zh: 'AI', fr: 'IA' }, count: 1 },
 			{ id: 'trump', label: { en: 'Trump', zh: 'Trump', fr: 'Trump' }, count: 1 },
 			{ id: 'valuation', label: { en: 'Valuation', zh: '估值', fr: 'Valorisation' }, count: 1 },
 			{ id: 'oil', label: { en: 'Oil', zh: '原油', fr: 'Pétrole' }, count: 1 },
+			{ id: 'fed', label: { en: 'Fed', zh: 'Fed', fr: 'Fed' }, count: 1 },
 		]);
 		expect(index.archive.filters.sort).toEqual({ parameter: 'sort', values: ['asc', 'desc'], default: 'desc' });
 		const first = index.essays[0];

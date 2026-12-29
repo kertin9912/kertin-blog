@@ -2121,7 +2121,7 @@ Nvidia passe du statut de fournisseur de GPU à celui d'organisateur d'infrastru
 - Canonical page: https://kertin-blog.kkertin1214.workers.dev/fr/essays/powell-and-warsh-two-fed-chairs
 - Markdown file: https://kertin-blog.kkertin1214.workers.dev/fr/essays/powell-and-warsh-two-fed-chairs.md
 - Published: 2026-11-01
-- Topics: investment
+- Topics: fed
 - Summary: Sous Powell, on trouve à la fois le QE illimité de 2020 et la fermeté de Jackson Hole en 2022, mais aussi le resserrement excessif de 2018 et l'erreur d'appréciation de 2021 selon laquelle « l'inflation est transitoire ». Après sa prise de fonction, Warsh a remodelé le cadre institutionnel de la Fed au moyen de cinq groupes de travail spéciaux, d'une réforme des réunions du FOMC et d'une réduction des indications prospectives ; son mandat étant encore court, il n'est pas encore noté.
 
 Je n'ai pas l'intention d'étudier la personnalité, la façon de parler et les tendances politiques de ces deux Chair avant leur prise de fonction ; je m'intéresse uniquement à leur performance effective pendant leur mandat.

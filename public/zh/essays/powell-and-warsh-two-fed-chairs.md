@@ -3,7 +3,7 @@ title: "Powell 和 Warsh：两任 Fed Chair 的差异"
 slug: "powell-and-warsh-two-fed-chairs"
 date: "2026-11-01"
 language: "zh-CN"
-topics: [investment]
+topics: [fed]
 canonical: "https://kertin-blog.kkertin1214.workers.dev/zh/essays/powell-and-warsh-two-fed-chairs"
 summary: "Powell 任内既有 2020 年无限 QE 和 2022 年 Jackson Hole 的强硬，也有 2018 年过度紧缩和 2021 年“通胀是暂时的”误判。Warsh 接任后用五个特别工作组、FOMC 会议改革和减少前瞻指引重塑美联储的制度框架；由于任期尚短，暂不打分。"
 ---

@@ -54,7 +54,7 @@ Set `ASIDE_SYNC_SECRET` to the same value as Aside's `BLOG_SYNC_SECRET`. There i
 
 ## Content
 
-- `content/essays.json` — order, slug, date, three-language title/summary/tags, `topics` for archive filters (`investment`, `ai`, `trump`, `valuation`, `oil`), and an optional `verdict`.
+- `content/essays.json` — order, slug, date, three-language title/summary/tags, `topics` for archive filters (`investment`, `ai`, `trump`, `valuation`, `oil`, `fed`), and an optional `verdict`.
 - `content/essays/<slug>.en.md`, `<slug>.zh.md`, `<slug>.fr.md` — article bodies.
 - `content/essay-stats.json` and `content/search/<locale>.json` — generated reading times and per-language searchable body text.
 - `public/charts/` — chart images used by the letters and the Charts section.

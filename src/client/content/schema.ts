@@ -2,7 +2,7 @@ import type { Locale } from '../lib/locale';
 
 export type Localized<T> = Record<Locale, T>;
 
-export const ESSAY_TOPICS = ['investment', 'ai', 'trump', 'valuation', 'oil'] as const;
+export const ESSAY_TOPICS = ['investment', 'ai', 'trump', 'valuation', 'oil', 'fed'] as const;
 export type EssayTopic = (typeof ESSAY_TOPICS)[number];
 export type EssayVerdict = 'correct' | 'wrong';
 export type EssayGalleryImage = { url: string; alt: Localized<string> };

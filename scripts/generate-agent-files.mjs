@@ -24,6 +24,7 @@ const topicLabels = {
 	trump: { en: 'Trump', zh: 'Trump', fr: 'Trump' },
 	valuation: { en: 'Valuation', zh: '估值', fr: 'Valorisation' },
 	oil: { en: 'Oil', zh: '原油', fr: 'Pétrole' },
+	fed: { en: 'Fed', zh: 'Fed', fr: 'Fed' },
 };
 const fullTextFiles = {
 	en: 'llms-full.txt',

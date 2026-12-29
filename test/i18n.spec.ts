@@ -11,6 +11,7 @@ describe('multilingual interface copy', () => {
 			expect(Object.keys(copy[locale].article.verdict)).toEqual(['wrong', 'correct']);
 			expect(Object.keys(copy[locale].agentFriendly)).toEqual(['title', 'body']);
 			expect(Object.keys(copy[locale].navigation).sort()).toEqual(['blog', 'charts', 'label', 'markets']);
+			expect(Object.keys(copy[locale].archive.tags).sort()).toEqual(['ai', 'fed', 'investment', 'oil', 'trump', 'valuation']);
 			expect(Object.keys(copy[locale].markets)).toEqual(['title']);
 			expect(Object.keys(copy[locale].market)).toEqual(Object.keys(copy.en.market));
 			expect(Object.keys(copy[locale].market.ranges)).toEqual(['1M', '6M', 'YTD', '1Y', '5Y']);

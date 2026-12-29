@@ -3,7 +3,7 @@ title: "Powell and Warsh: How the Two Fed Chairs Differ"
 slug: "powell-and-warsh-two-fed-chairs"
 date: "2026-11-01"
 language: "en"
-topics: [investment]
+topics: [fed]
 canonical: "https://kertin-blog.kkertin1214.workers.dev/essays/powell-and-warsh-two-fed-chairs"
 summary: "Powell's tenure included both the 2020 unlimited QE and the tough stance at Jackson Hole in 2022, as well as the over-tightening of 2018 and the 2021 misjudgment that \"inflation is transitory.\" Since taking over, Warsh has reshaped the Fed's institutional framework through five task forces, FOMC meeting reforms, and reduced forward guidance; given his short tenure so far, no score is assigned yet."
 ---

@@ -3,7 +3,7 @@ title: "Powell et Warsh : les différences entre deux Fed Chair"
 slug: "powell-and-warsh-two-fed-chairs"
 date: "2026-11-01"
 language: "fr"
-topics: [investment]
+topics: [fed]
 canonical: "https://kertin-blog.kkertin1214.workers.dev/fr/essays/powell-and-warsh-two-fed-chairs"
 summary: "Sous Powell, on trouve à la fois le QE illimité de 2020 et la fermeté de Jackson Hole en 2022, mais aussi le resserrement excessif de 2018 et l'erreur d'appréciation de 2021 selon laquelle « l'inflation est transitoire ». Après sa prise de fonction, Warsh a remodelé le cadre institutionnel de la Fed au moyen de cinq groupes de travail spéciaux, d'une réforme des réunions du FOMC et d'une réduction des indications prospectives ; son mandat étant encore court, il n'est pas encore noté."
 ---

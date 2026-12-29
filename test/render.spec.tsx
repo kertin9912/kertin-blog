@@ -107,9 +107,9 @@ describe("Kertin's blog pages", () => {
 
 		const investment = renderToStaticMarkup(<HomePage locale="zh" year={null} tag="investment" />);
 		expect(investment).toContain('<h2 id="year-heading">投资</h2>');
-		expect(investment).toContain('29 篇');
-		expect(investment).toContain('已显示 10 / 29 篇');
-		expect(investment).toContain('Powell 和 Warsh：两任 Fed Chair 的差异');
+		expect(investment).toContain('28 篇');
+		expect(investment).toContain('已显示 10 / 28 篇');
+		expect(investment).toContain('NVDA Q2财报解析：单季营收逼近千亿美元');
 		expect(investment).not.toContain('美国大型 ETF 发行商研究');
 		expect(investment).toContain('AI 的看空理由');
 
@@ -119,6 +119,11 @@ describe("Kertin's blog pages", () => {
 		expect(valuation).toContain('Stock Valuation: How Do You Determine What a Company');
 		expect(valuation).toContain('href="/?tag=valuation"');
 
+		const fed = renderToStaticMarkup(<HomePage locale="en" year={null} tag="fed" />);
+		expect(fed).toContain('<h2 id="year-heading">Fed</h2>');
+		expect(fed).toContain('1 post');
+		expect(fed).toContain('Powell and Warsh: How the Two Fed Chairs Differ');
+		expect(fed).toContain('href="/?tag=fed"');
 		const combined = renderToStaticMarkup(<HomePage locale="en" year={2024} tag="ai" />);
 		expect(combined).toContain('Nothing here yet.');
 	});
@@ -131,7 +136,7 @@ describe("Kertin's blog pages", () => {
 
 		const descending = renderToStaticMarkup(<HomePage locale="en" year={2026} tag="investment" sort="desc" />);
 		expect(descending).toContain('Sort: Newest first');
-		expect(descending.indexOf('Nasdaq 2026 Recap')).toBeLessThan(descending.indexOf('Powell and Warsh: How the Two Fed Chairs Differ'));
+		expect(descending.indexOf('Nasdaq 2026 Recap')).toBeLessThan(descending.indexOf('NVDA Q2 Earnings Analysis: Quarterly Revenue Nears $100 Billion'));
 		expect(descending).toContain('href="/?year=2026&amp;tag=investment&amp;sort=asc"');
 		expect(descending).not.toContain('TSM Q2: Earnings, Guidance, and CAPEX All Revised Upward');
 	});

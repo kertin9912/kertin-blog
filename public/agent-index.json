@@ -85,7 +85,7 @@
           "zh": "投资",
           "fr": "Investissement"
         },
-        "count": 29
+        "count": 28
       },
       {
         "id": "ai",
@@ -120,6 +120,15 @@
           "en": "Oil",
           "zh": "原油",
           "fr": "Pétrole"
+        },
+        "count": 1
+      },
+      {
+        "id": "fed",
+        "label": {
+          "en": "Fed",
+          "zh": "Fed",
+          "fr": "Fed"
         },
         "count": 1
       }
@@ -1254,7 +1263,7 @@
       "year": 2026,
       "order": 24,
       "topics": [
-        "investment"
+        "fed"
       ],
       "title": {
         "zh": "Powell 和 Warsh：两任 Fed Chair 的差异",

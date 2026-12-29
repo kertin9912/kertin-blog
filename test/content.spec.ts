@@ -184,7 +184,7 @@ describe("Kertin's blog content", () => {
 
 	it('files every post under exactly one archive topic', () => {
 		const counts = Object.fromEntries(ESSAY_TOPICS.map((topic) => [topic, essays.filter((essay) => essay.topics.includes(topic)).length]));
-		expect(counts).toEqual({ investment: 29, ai: 1, trump: 1, valuation: 1, oil: 1 });
+		expect(counts).toEqual({ investment: 28, ai: 1, trump: 1, valuation: 1, oil: 1, fed: 1 });
 		expect(essays.every((essay) => essay.topics.length === 1)).toBe(true);
 	});
 

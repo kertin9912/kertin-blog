@@ -8,11 +8,11 @@ import HomePage from '../src/client/pages/HomePage';
 const slug = 'powell-and-warsh-two-fed-chairs';
 
 describe('Powell and Warsh article', () => {
-	it('is a regular 2026-11-01 investment post in chronological order', () => {
+	it('is a regular 2026-11-01 Fed-tagged post in chronological order', () => {
 		const essay = findEssay(slug)!;
 		expect(essay.date).toBe('2026-11-01');
 		expect(essay.order).toBe(24);
-		expect(essay.topics).toEqual(['investment']);
+		expect(essay.topics).toEqual(['fed']);
 		expect(essay.title.zh).toBe('Powell 和 Warsh：两任 Fed Chair 的差异');
 		expect(essayNeighbours(essay).previous?.slug).toBe('nvda-q2-fy2027-results');
 		expect(essayNeighbours(essay).next?.slug).toBe('the-great-ai-stock-massacre');
