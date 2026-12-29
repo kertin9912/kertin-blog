@@ -6,6 +6,7 @@
 	"scripts": {
 		"agent:generate": "node scripts/generate-agent-files.mjs",
 		"skills:package": "node scripts/package-skills.mjs",
+		"finance:sync": "node scripts/sync-finance-media.mjs",
 		"predev": "npm run agent:generate && npm run skills:package",
 		"dev": "vite",
 		"prebuild": "npm run agent:generate && npm run skills:package",

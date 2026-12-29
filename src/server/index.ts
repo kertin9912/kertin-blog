@@ -2,7 +2,7 @@ import { Hono } from 'hono';
 import { isInflationMode, INFLATION_MODES } from '../shared/macro';
 import { isMarketSymbol, MARKET_SYMBOLS } from '../shared/marketChart';
 import { loadGdpNow } from './gdpNow';
-import { loadFinanceMedia, syncFinanceMediaImage } from './financeMedia';
+import { FINANCE_MEDIA_SYNC_MAX_BATCH, loadFinanceMedia, syncFinanceMedia } from './financeMedia';
 import { loadInflationNowcast } from './inflationNowcast';
 import { loadMarketChart } from './marketChart';
 import { listSyncedPosts, parseSyncPost, SyncedPostError, upsertSyncedPost } from './syncedPosts';
@@ -84,6 +84,22 @@ app.get('/api/charts/finance-media', async (c) => {
 	}
 });
 
+app.post('/api/sync/finance-media', async (c) => {
+	if (!(await validSyncToken(c.req.raw, c.env.ASIDE_SYNC_SECRET))) return c.json({ error: 'Unauthorized.' }, 401);
+	const offset = Number(c.req.query('offset') ?? '0');
+	const limit = Number(c.req.query('limit') ?? '10');
+	if (!Number.isInteger(offset) || offset < 0 || !Number.isInteger(limit) || limit < 1 || limit > FINANCE_MEDIA_SYNC_MAX_BATCH) {
+		return c.json({ error: `Provide a non-negative offset and a limit from 1 to ${FINANCE_MEDIA_SYNC_MAX_BATCH}.` }, 400);
+	}
+	c.header('Cache-Control', 'no-store');
+	try {
+		return c.json(await syncFinanceMedia(c.env, offset, limit));
+	} catch (error) {
+		console.error(JSON.stringify({ event: 'finance_media_sync_failed', offset, limit, error: String(error) }));
+		return c.json({ error: 'Could not sync finance media.' }, 502);
+	}
+});
+
 app.post('/api/sync/ramblings', async (c) => {
 	if (!(await validSyncToken(c.req.raw, c.env.ASIDE_SYNC_SECRET))) return c.json({ error: 'Unauthorized.' }, 401);
 	const length = Number(c.req.header('Content-Length') ?? 0);
@@ -116,15 +132,7 @@ app.get('/media/:key{.+}', async (c) => {
 		return c.json({ error: 'Not found.' }, 404);
 	}
 	if ((!key.startsWith('ramblings/') && !key.startsWith('finance/')) || key.includes('..')) return c.json({ error: 'Not found.' }, 404);
-	let object = await c.env.MEDIA.get(key);
-	if (!object && key.startsWith('finance/')) {
-		try {
-			object = await syncFinanceMediaImage(c.env, key);
-		} catch (error) {
-			console.error(JSON.stringify({ event: 'finance_media_sync_failed', key, error: String(error) }));
-			return c.json({ error: 'This image is temporarily unavailable.' }, 503);
-		}
-	}
+	const object = await c.env.MEDIA.get(key);
 	if (!object) return c.json({ error: 'Not found.' }, 404);
 	const headers = new Headers();
 	object.writeHttpMetadata(headers);
