@@ -5,6 +5,8 @@ import type { Locale } from '../lib/locale';
 import { routePath } from '../lib/routes';
 
 const AGENT_ORDER = ['earnings', 'fed'] as const;
+const INDICATOR_HREF = '/indicators/kertin-ma-v2.0-statistical-corridor.pine';
+const INDICATOR_DOWNLOAD = 'KERTIN MA v2.0 - Statistical Corridor.pine';
 
 export default function AboutPage({ locale }: { locale: Locale }) {
 	const c = getCopy(locale);
@@ -99,6 +101,26 @@ export default function AboutPage({ locale }: { locale: Locale }) {
 							</ul>
 							<p>{about.skillsInstallNote}</p>
 						</details>
+					</section>
+
+					<section className="about-section" aria-labelledby="about-indicators-title">
+						<div className="about-section-heading">
+							<h2 id="about-indicators-title">{about.indicatorsLabel}</h2>
+							<p>{about.indicatorsIntro}</p>
+						</div>
+						<ol className="about-indicator-list">
+							<li className="about-indicator">
+								<div className="about-indicator-title-row">
+									<h3 className="about-indicator-title">{about.indicator.title}</h3>
+									<p className="about-indicator-meta">{about.indicator.meta.join(' · ')}</p>
+									<a className="about-indicator-download" href={INDICATOR_HREF} download={INDICATOR_DOWNLOAD}>
+										<Download size={13} aria-hidden="true" />
+										{about.downloadIndicator}
+									</a>
+								</div>
+								<p className="about-indicator-description">{about.indicator.description}</p>
+							</li>
+						</ol>
 					</section>
 				</div>
 			</div>

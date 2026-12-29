@@ -1,0 +1,220 @@
+
+ //@version=6
+indicator("KERTIN MA v2.0 | Statistical Corridor", shorttitle="MA 5/10/20/50 · SMA 100/200/500/1000", overlay=true)// ==========================================
+// MOVING AVERAGES
+// ==========================================
+
+ema5    = ta.ema(close, 5)
+ema10   = ta.ema(close, 10)
+ema20   = ta.ema(close, 20)
+ema50   = ta.ema(close, 50)
+sma100  = ta.sma(close, 100)
+sma200  = ta.sma(close, 200)
+sma500  = ta.sma(close, 500)
+sma1000 = ta.sma(close, 1000)
+
+// ==========================================
+// MA PLOTS
+// ==========================================
+
+plot(ema5,    "EMA 5",     color=color.white, linewidth=1)
+plot(ema10,   "EMA 10",    color=color.rgb(192, 132, 252), linewidth=1)
+plot(ema20,   "EMA 20",    color=color.rgb(34, 197, 94), linewidth=1)
+plot(ema50,   "EMA 50",    color=color.rgb(0, 217, 255), linewidth=1)
+plot(sma100,  "SMA 100",   color=color.rgb(255, 107, 138), linewidth=1)
+plot(sma200,  "SMA 200",   color=color.rgb(255, 176, 0), linewidth=1)
+plot(sma500,  "SMA 500",   color=color.rgb(232, 199, 106), linewidth=1)
+plot(sma1000, "SMA 1000", color=color.rgb(141, 166, 201), linewidth=1)
+
+// ==========================================
+// KERTIN CORRIDOR SETTINGS
+// ==========================================
+
+groupCorr = "KERTIN CORRIDOR"
+
+showCorridor = input.bool(true, "Show Corridor", group=groupCorr, display=display.none)
+
+corridorMode = input.string(
+     "Regression Residual",
+     "Corridor Model",
+     options=["Regression Residual", "Classic SMA"],
+     group=groupCorr, display=display.none)
+
+corridorLength = input.int(
+     200, "Lookback Days", minval=20, maxval=1000, group=groupCorr, display=display.none)
+
+sigma2 = input.float(
+     2.0, "Inner Sigma", minval=0.1, step=0.1, group=groupCorr, display=display.none)
+
+sigma3 = input.float(
+     3.0, "Outer Sigma", minval=0.1, step=0.1, group=groupCorr, display=display.none)
+
+showBasis = input.bool(
+     true, "Show Regression Center", group=groupCorr, display=display.none)
+
+showFill = input.bool(
+     true, "Show Corridor Fills", group=groupCorr, display=display.none)
+
+// ==========================================
+// REGRESSION RESIDUAL CALCULATION
+//
+// Fits a linear trend over the current window.
+// Residual deviation is calculated against
+// that SAME fitted trend, not against a
+// collection of historical rolling regressions.
+// ==========================================
+
+f_regression_deviation(int len) =>
+    float regNow = ta.linreg(close, len, 0)
+    float regPrev = ta.linreg(close, len, 1)
+    float slope = regNow - regPrev
+
+    float sumSq = 0.0
+    float result = na
+
+    if not na(regNow) and not na(regPrev)
+        for i = 0 to len - 1
+            float fitted = regNow - slope * i
+            float residual = close[i] - fitted
+            sumSq += residual * residual
+
+        result := math.sqrt(sumSq / len)
+
+    [regNow, result]
+
+// ==========================================
+// CORRIDOR CALCULATION
+// ==========================================
+
+f_corridor(int len) =>
+    float classicBasis = ta.sma(close, len)
+    float classicDev = ta.stdev(close, len)
+
+    float basis = classicBasis
+    float dev = classicDev
+
+    if corridorMode == "Regression Residual"
+        [regBasis, regDev] = f_regression_deviation(len)
+        basis := regBasis
+        dev := regDev
+
+    [basis, dev, close]
+
+// ==========================================
+// FIXED DAILY CORRIDOR
+//
+// Calculation always uses daily candles.
+// lookahead_off prevents future daily values
+// from being injected into historical bars.
+// ==========================================
+
+[basis, dev, dailyClose] = request.security(
+     syminfo.tickerid,
+     "1D",
+     f_corridor(corridorLength),
+     gaps=barmerge.gaps_off,
+     lookahead=barmerge.lookahead_off)
+
+// ==========================================
+// CORRIDOR BOUNDARIES
+// ==========================================
+
+upper2 = basis + sigma2 * dev
+lower2 = basis - sigma2 * dev
+
+upper3 = basis + sigma3 * dev
+lower3 = basis - sigma3 * dev
+
+// ==========================================
+// CENTER LINE
+//
+// SMA 200 already exists in MA plots.
+// Additional center is only necessary
+// for the regression model.
+// ==========================================
+
+plot(
+     showCorridor and showBasis and corridorMode == "Regression Residual" ? basis : na,
+     title="Corridor Regression Center",
+     color=color.new(color.white, 50),
+     linewidth=1,
+     display=display.none)
+
+// ==========================================
+// CORRIDOR PLOTS
+// ==========================================
+
+p2_up = plot(
+     showCorridor ? upper2 : na,
+     title="Upper +2σ",
+     color=color.new(#2962FF, 30),
+     linewidth=1,
+     display=display.pane + display.price_scale)
+
+p2_low = plot(
+     showCorridor ? lower2 : na,
+     title="Lower -2σ",
+     color=color.new(#2962FF, 30),
+     linewidth=1,
+     display=display.pane + display.price_scale)
+
+p3_up = plot(
+     showCorridor ? upper3 : na,
+     title="Upper +3σ",
+     color=color.new(color.red, 20),
+     linewidth=1,
+     display=display.pane + display.price_scale)
+
+p3_low = plot(
+     showCorridor ? lower3 : na,
+     title="Lower -3σ",
+     color=color.new(color.green, 20),
+     linewidth=1,
+     display=display.pane + display.price_scale)
+
+// ==========================================
+// CORRIDOR FILLS
+// ==========================================
+
+fill(
+     p2_up,
+     p2_low,
+     color=showCorridor and showFill
+         ? color.new(color.blue, 92)
+         : na,
+     title="Inner Corridor Fill")
+
+fill(
+     p3_up,
+     p2_up,
+     color=showCorridor and showFill
+         ? color.new(color.red, 85)
+         : na,
+     title="Upper Extreme Fill")
+
+fill(
+     p3_low,
+     p2_low,
+     color=showCorridor and showFill
+         ? color.new(color.green, 85)
+         : na,
+     title="Lower Extreme Fill")
+
+// ==========================================
+// CORRIDOR Z-SCORE
+//
+// Measures normalized distance from the
+// statistical center of the selected model.
+// Displayed only in the Data Window.
+// ==========================================
+
+zScore = not na(dev) and dev > 0
+     ? (dailyClose - basis) / dev
+     : na
+
+plot(
+     showCorridor ? zScore : na,
+     title="Corridor Z-Score",
+     color=color.gray,
+     display=display.data_window,
+     precision=2)

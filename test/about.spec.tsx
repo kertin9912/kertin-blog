@@ -45,7 +45,7 @@ describe('About page', () => {
 		expect(getCopy('fr').about.typewriterWords.slice(1).every((word) => word.startsWith('un '))).toBe(true);
 	});
 
-	it('keeps the short summary and links, then lists two agents and five Skills', () => {
+	it('keeps the short summary and links, then lists two agents, five Skills and the indicator download', () => {
 		for (const locale of LOCALES) {
 			const c = getCopy(locale);
 			const expected = localeCopy[locale];
@@ -58,7 +58,7 @@ describe('About page', () => {
 			expect(html).toContain(c.about.interests.items.join(' · '));
 			expect(html).toContain(c.about.skillsIntro);
 			expect(html.match(/<h1\b/gu)).toHaveLength(1);
-			expect(html.match(/<h2\b/gu)).toHaveLength(3);
+			expect(html.match(/<h2\b/gu)).toHaveLength(4);
 			expect(html.match(/class="about-agent"/gu)).toHaveLength(2);
 			expect(html.match(/class="about-skill"/gu)).toHaveLength(5);
 			for (const agent of [c.about.agents.earnings, c.about.agents.fed]) {
@@ -81,6 +81,16 @@ describe('About page', () => {
 			expect(html).toContain('~/.claude/skills/');
 			expect(html).toContain('~/.agents/skills/');
 			expect(html).toContain('$DSH_HOME/skills/');
+			expect(html).toContain(c.about.indicatorsLabel);
+			expect(html).toContain(c.about.indicatorsIntro);
+			expect(html.match(/class="about-indicator"/gu)).toHaveLength(1);
+			expect(html).toContain(c.about.indicator.title);
+			expect(html).toContain(c.about.indicator.description);
+			expect(html).toContain(c.about.indicator.meta.join(' · '));
+			expect(html).toContain('href="/indicators/kertin-ma-v2.0-statistical-corridor.pine"');
+			expect(html).toContain('download="KERTIN MA v2.0 - Statistical Corridor.pine"');
+			expect(html).toContain(c.about.downloadIndicator);
+			expect(html).toContain('Pine Script v6');
 			if (locale === 'en') expect(html).not.toContain('Planned next');
 			expect(html).not.toContain('Kertin Research OS');
 			expect(html).not.toContain('Selected essays');

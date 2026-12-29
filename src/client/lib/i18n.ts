@@ -12,7 +12,7 @@ export const copy = {
 		navigation: { label: 'Sections', blog: 'Blog', markets: 'Markets', charts: 'Charts', about: 'About' },
 		about: {
 			title: 'About',
-			description: 'Kertin is an AI full-stack engineer, investment researcher and writer on markets and AI. Explore the Agents he is building and download the Agent Skills.',
+			description: 'Kertin is an AI full-stack engineer, investment researcher and writer on markets and AI. Explore the Agents he is building, download the Agent Skills and a TradingView indicator.',
 			headingPrefix: 'Hi, I’m',
 			typewriterWords: ['Kertin', 'an AI full-stack engineer', 'an investment researcher', 'a Markets & AI writer'],
 			typewriterLabel: 'Kertin, an AI full-stack engineer, an investment researcher, a Markets & AI writer.',
@@ -55,6 +55,14 @@ export const copy = {
 			skillsInstallLabel: 'Install & compatibility',
 			skillsInstallIntro: 'Unzip an archive into the skills directory your agent reads:',
 			skillsInstallNote: 'Each archive includes SKILL.md, runnable scripts, examples and a per-skill INSTALL.md. The bundled calculators are deterministic, local and need no API key.',
+			indicatorsLabel: 'Indicators',
+			indicatorsIntro: 'Self-built charting tools from my own research, free to download and inspect. Load the file in TradingView’s Pine Editor.',
+			downloadIndicator: 'Download .pine',
+			indicator: {
+				title: 'KERTIN MA v2.0 | Statistical Corridor',
+				description: 'A Pine Script v6 overlay with EMA 5/10/20/50 and SMA 100/200/500/1000, plus a fixed daily statistical corridor built from regression residuals or a classic SMA. Includes ±2σ and ±3σ bands, corridor fills, a regression center line and a data-window Z-score.',
+				meta: ['Pine Script v6', 'TradingView overlay', 'Daily corridor'],
+			},
 		},
 		charts: {
 			title: 'Charts',
@@ -253,7 +261,7 @@ export const copy = {
 		navigation: { label: '站点分区', blog: '博客', markets: '市场', charts: '图表', about: '关于' },
 		about: {
 			title: '关于',
-			description: 'Kertin，AI 全栈工程师、投资研究者，以及市场与 AI 写作者。查看他正在搭建的 Agents，并下载可用的 Agent Skills。',
+			description: 'Kertin，AI 全栈工程师、投资研究者，以及市场与 AI 写作者。查看他正在搭建的 Agents，下载可用的 Agent Skills 与 TradingView 指标。',
 			headingPrefix: '你好，我是',
 			typewriterWords: ['Kertin', '一名 AI 全栈工程师', '一名投资研究者', '一名市场与 AI 写作者'],
 			typewriterLabel: 'Kertin，一名 AI 全栈工程师、一名投资研究者、一名市场与 AI 写作者。',
@@ -296,6 +304,14 @@ export const copy = {
 			skillsInstallLabel: '安装与兼容性',
 			skillsInstallIntro: '将压缩包解压到你的 Agent 读取的 skills 目录：',
 			skillsInstallNote: '每个压缩包都包含 SKILL.md、可运行脚本、示例和独立的 INSTALL.md。内置计算工具在本地确定性地运行，不需要 API Key。',
+			indicatorsLabel: '指标',
+			indicatorsIntro: '来自我自己研究的自研图表工具，可自由下载与检查。将文件载入 TradingView 的 Pine 编辑器即可使用。',
+			downloadIndicator: '下载 .pine',
+			indicator: {
+				title: 'KERTIN MA v2.0 | Statistical Corridor',
+				description: 'Pine Script v6 主图叠加指标，包含 EMA 5/10/20/50、SMA 100/200/500/1000，以及基于日线计算的固定统计通道。通道可使用回归残差或经典 SMA，包含 ±2σ 与 ±3σ 边界、通道填充、回归中心线和 Data Window 中的 Z-Score。',
+				meta: ['Pine Script v6', 'TradingView 主图叠加', '日线统计通道'],
+			},
 		},
 		charts: {
 			title: '图表',
@@ -494,7 +510,7 @@ export const copy = {
 		navigation: { label: 'Sections', blog: 'Blog', markets: 'Marchés', charts: 'Graphiques', about: 'À propos' },
 		about: {
 			title: 'À propos',
-			description: 'Kertin, ingénieur full-stack IA, chercheur en investissement et auteur sur les marchés et l’IA. Découvrez les Agents qu’il construit et téléchargez ses Agent Skills.',
+			description: 'Kertin, ingénieur full-stack IA, chercheur en investissement et auteur sur les marchés et l’IA. Découvrez les Agents qu’il construit, téléchargez ses Agent Skills et un indicateur TradingView.',
 			headingPrefix: 'Bonjour, je suis',
 			typewriterWords: ['Kertin', 'un ingénieur full-stack IA', 'un chercheur en investissement', 'un auteur sur les marchés et l’IA'],
 			typewriterLabel: 'Kertin, un ingénieur full-stack IA, un chercheur en investissement, un auteur sur les marchés et l’IA.',
@@ -537,6 +553,14 @@ export const copy = {
 			skillsInstallLabel: 'Installation et compatibilité',
 			skillsInstallIntro: 'Décompressez une archive dans le dossier de skills lu par votre agent :',
 			skillsInstallNote: 'Chaque archive contient SKILL.md, des scripts exécutables, des exemples et un INSTALL.md propre au Skill. Les calculateurs fournis sont déterministes, locaux et ne demandent aucune clé API.',
+			indicatorsLabel: 'Indicateurs',
+			indicatorsIntro: 'Des outils graphiques développés à partir de mes propres recherches, à télécharger et à inspecter librement. Chargez le fichier dans l’éditeur Pine de TradingView.',
+			downloadIndicator: 'Télécharger .pine',
+			indicator: {
+				title: 'KERTIN MA v2.0 | Statistical Corridor',
+				description: 'Indicateur en surimpression Pine Script v6 avec EMA 5/10/20/50 et SMA 100/200/500/1000, complété par un corridor statistique quotidien fixe construit à partir des résidus de régression ou d’une SMA classique. Inclut les bandes ±2σ et ±3σ, les remplissages du corridor, la ligne de régression centrale et le Z-score dans la fenêtre de données.',
+				meta: ['Pine Script v6', 'Surimpression TradingView', 'Corridor quotidien'],
+			},
 		},
 		charts: {
 			title: 'Graphiques',

@@ -1,2 +1,7 @@
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
+
+/indicators/kertin-ma-v2.0-statistical-corridor.pine
+  Content-Type: text/plain; charset=utf-8
+  Content-Disposition: attachment; filename="KERTIN MA v2.0 - Statistical Corridor.pine"
+  Cache-Control: public, max-age=300

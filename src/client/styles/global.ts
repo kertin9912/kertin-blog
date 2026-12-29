@@ -456,6 +456,14 @@ export const injectGlobalStyles = globalCss({
 	'.about-skill-install ul': { margin: '8px 0 0', paddingLeft: '18px', color: 'var(--body)' },
 	'.about-skill-install li': { margin: '4px 0' },
 	'.about-skill-install code': { fontFamily: "'SF Mono', SFMono-Regular, Menlo, Consolas, monospace", fontSize: '.92em', color: 'var(--text)', backgroundColor: 'var(--surface-raised)', padding: '1px 5px', borderRadius: '5px' },
+	'.about-indicator-list': { margin: 0, padding: '0 24px', listStyle: 'none', borderRadius: '24px', backgroundColor: 'var(--surface)' },
+	'.about-indicator': { display: 'grid', gridTemplateColumns: 'minmax(210px, .62fr) minmax(0, 1fr)', gap: '28px', alignItems: 'start', padding: '20px 0' },
+	'.about-indicator-title-row': { display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '6px', minWidth: 0 },
+	'.about-indicator-title': { margin: 0, color: 'var(--text)', fontSize: '14px', fontWeight: 600, lineHeight: '1.45', letterSpacing: '-.005em', fontFamily: "ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" },
+	'.about-indicator-meta': { margin: 0, color: 'var(--muted)', fontSize: '12px', lineHeight: '1.4' },
+	'.about-indicator-download': { display: 'inline-flex', alignItems: 'center', gap: '6px', minHeight: '32px', marginTop: '2px', padding: '0 12px', border: '1px solid var(--border)', borderRadius: '9999px', backgroundColor: 'var(--bg)', color: 'var(--text)', fontSize: '12px', fontWeight: 600, lineHeight: '1.3', transition: 'background-color .2s ease' },
+	'.about-indicator-download:hover': { backgroundColor: 'var(--surface-raised)', color: 'var(--text)', textDecoration: 'none' },
+	'.about-indicator-description': { margin: 0, color: 'var(--body)', fontSize: '14px', lineHeight: '1.55' },
 
 	/* Footer */
 	'.site-footer': { marginTop: 'auto', backgroundColor: 'var(--surface)' },
@@ -557,6 +565,8 @@ export const injectGlobalStyles = globalCss({
 		'.about-agent': { padding: '22px' },
 		'.about-skill-list': { padding: '0 20px' },
 		'.about-skill': { gridTemplateColumns: 'minmax(140px, .5fr) minmax(0, 1fr)', gap: '18px' },
+		'.about-indicator-list': { padding: '0 20px' },
+		'.about-indicator': { gridTemplateColumns: 'minmax(190px, .58fr) minmax(0, 1fr)', gap: '18px' },
 		'.chart-list': { gap: '14px' },
 		'.chart-title': { fontSize: '25px' },
 		'.charts-own-section': { marginBottom: '48px' },
@@ -641,6 +651,8 @@ export const injectGlobalStyles = globalCss({
 		'.about-entry-title': { fontSize: '19px' },
 		'.about-skill-list': { padding: '0 18px' },
 		'.about-skill': { gridTemplateColumns: 'minmax(0, 1fr)', gap: '4px', padding: '14px 0' },
+		'.about-indicator-list': { padding: '0 18px' },
+		'.about-indicator': { gridTemplateColumns: 'minmax(0, 1fr)', gap: '8px', padding: '16px 0' },
 	},
 	'@media (max-width: 480px)': {
 		'.archive-page': { paddingTop: '32px' },
