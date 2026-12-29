@@ -64,12 +64,12 @@ export default function RoleTypewriter({ words, label }: { words: readonly strin
 	}, [words]);
 
 	return (
-		<p className="about-typewriter-line">
+		<span className="about-typewriter-slot">
 			<span className="sr-only">{label}</span>
 			<span className="about-typewriter" aria-hidden="true">
 				<span>{displayText}</span>
 				{animated ? <span className="about-typewriter-cursor" /> : null}
 			</span>
-		</p>
+		</span>
 	);
 }
