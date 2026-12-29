@@ -8,11 +8,11 @@ import { articleMarkdownUrl, articleStructuredData, SITE_URL } from './lib/metad
 import { HTML_LANG, LOCALES, OG_LOCALE, type Locale } from './lib/locale';
 import { localizedRoute, parseRoute } from './lib/routes';
 import { useSyncedPosts } from './lib/useSyncedPosts';
+import ChartsPage from './pages/ChartsPage';
 import HomePage from './pages/HomePage';
 import NotFoundPage from './pages/NotFoundPage';
 
 const MarketsPage = lazy(() => import('./pages/MarketsPage'));
-const ChartsPage = lazy(() => import('./pages/ChartsPage'));
 const AboutPage = lazy(() => import('./pages/AboutPage'));
 const loadEssayPage = () => import('./pages/EssayPage');
 const LazyEssayPage = lazy(loadEssayPage);

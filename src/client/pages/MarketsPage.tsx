@@ -1,3 +1,4 @@
+import MacroCards from '../components/MacroCards';
 import MarketPriceChart from '../components/MarketPriceChart';
 import { getCopy } from '../lib/i18n';
 import type { Locale } from '../lib/locale';
@@ -9,6 +10,7 @@ export default function MarketsPage({ locale }: { locale: Locale }) {
 			<div className="container">
 				<h1 id="markets-title" className="sr-only">{c.markets.title}</h1>
 				<MarketPriceChart locale={locale} />
+				<MacroCards locale={locale} />
 			</div>
 		</main>
 	);

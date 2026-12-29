@@ -1,5 +1,8 @@
 import { Hono } from 'hono';
+import { isInflationMode, INFLATION_MODES } from '../shared/macro';
 import { isMarketSymbol, MARKET_SYMBOLS } from '../shared/marketChart';
+import { loadGdpNow } from './gdpNow';
+import { loadInflationNowcast } from './inflationNowcast';
 import { loadMarketChart } from './marketChart';
 import { listSyncedPosts, parseSyncPost, SyncedPostError, upsertSyncedPost } from './syncedPosts';
 
@@ -39,6 +42,32 @@ app.get('/api/market/chart', async (c) => {
 		c.header('Cache-Control', 'no-store');
 		c.header('Retry-After', '120');
 		return c.json({ error: 'Prices are temporarily unavailable.' }, 503);
+	}
+});
+
+app.get('/api/market/inflation', async (c) => {
+	const requested = c.req.query('mode') ?? 'year';
+	if (!isInflationMode(requested)) return c.json({ error: `Choose one of ${INFLATION_MODES.join(', ')}.` }, 400);
+	c.header('Cache-Control', 'public, max-age=300, stale-while-revalidate=300');
+	try {
+		return c.json(await loadInflationNowcast(requested));
+	} catch (error) {
+		console.error(JSON.stringify({ event: 'inflation_nowcast_failed', mode: requested, error: String(error) }));
+		c.header('Cache-Control', 'no-store');
+		c.header('Retry-After', '120');
+		return c.json({ error: 'Inflation nowcasts are temporarily unavailable.' }, 503);
+	}
+});
+
+app.get('/api/market/gdpnow', async (c) => {
+	c.header('Cache-Control', 'public, max-age=300, stale-while-revalidate=300');
+	try {
+		return c.json(await loadGdpNow());
+	} catch (error) {
+		console.error(JSON.stringify({ event: 'gdpnow_failed', error: String(error) }));
+		c.header('Cache-Control', 'no-store');
+		c.header('Retry-After', '120');
+		return c.json({ error: 'The GDPNow nowcast is temporarily unavailable.' }, 503);
 	}
 });
 
