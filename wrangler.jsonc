@@ -23,6 +23,13 @@
 			"bucket_name": "kertin-blog-media"
 		}
 	],
+	"services": [
+		{
+			"binding": "ASIDE",
+			"service": "aside",
+			"remote": true
+		}
+	],
 	"secrets": {
 		"required": ["ASIDE_SYNC_SECRET"]
 	},

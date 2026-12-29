@@ -12,7 +12,7 @@ function cacheKey(symbol: MarketSymbol) {
  * Reads a small, cached slice of Aside's Twelve Data price history. The browser
  * never receives the shared secret, and the blog Worker keeps its own short cache.
  */
-export async function loadMarketChart(env: Pick<Env, 'ASIDE_SYNC_SECRET'>, symbol: MarketSymbol): Promise<MarketChartData> {
+export async function loadMarketChart(env: Pick<Env, 'ASIDE_SYNC_SECRET' | 'ASIDE'>, symbol: MarketSymbol): Promise<MarketChartData> {
 	const cache = typeof caches === 'undefined' ? null : await caches.open('kertin-market');
 	const key = cacheKey(symbol);
 	let cached: MarketChartData | null = null;
@@ -27,10 +27,10 @@ export async function loadMarketChart(env: Pick<Env, 'ASIDE_SYNC_SECRET'>, symbo
 	try {
 		const url = new URL(SOURCE_URL);
 		url.searchParams.set('symbol', symbol);
-		const response = await fetch(url, {
+		const response = await env.ASIDE.fetch(new Request(url, {
 			headers: { Accept: 'application/json', Authorization: `Bearer ${token}` },
 			signal: AbortSignal.timeout(20_000),
-		});
+		}));
 		if (!response.ok) throw new Error(`The market source responded with ${response.status}.`);
 		const payload = await response.json<MarketChartData>();
 		if (!payload || payload.symbol !== symbol || !Array.isArray(payload.points) || payload.points.length === 0) {
