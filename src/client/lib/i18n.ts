@@ -55,7 +55,7 @@ export const copy = {
 			skillsInstallLabel: 'Install & compatibility',
 			skillsInstallIntro: 'Unzip an archive into the skills directory your agent reads:',
 			skillsInstallNote: 'Each archive includes SKILL.md, runnable scripts, examples and a per-skill INSTALL.md. The bundled calculators are deterministic, local and need no API key.',
-			indicatorsLabel: 'Indicators',
+			indicatorsLabel: 'TradingView Indicators',
 			indicatorsIntro: 'Self-built charting tools from my own research, free to download and inspect. Load the file in TradingView’s Pine Editor.',
 			downloadIndicator: 'Download .pine',
 			indicator: {
@@ -304,7 +304,7 @@ export const copy = {
 			skillsInstallLabel: '安装与兼容性',
 			skillsInstallIntro: '将压缩包解压到你的 Agent 读取的 skills 目录：',
 			skillsInstallNote: '每个压缩包都包含 SKILL.md、可运行脚本、示例和独立的 INSTALL.md。内置计算工具在本地确定性地运行，不需要 API Key。',
-			indicatorsLabel: '指标',
+			indicatorsLabel: 'TradingView 指标',
 			indicatorsIntro: '来自我自己研究的自研图表工具，可自由下载与检查。将文件载入 TradingView 的 Pine 编辑器即可使用。',
 			downloadIndicator: '下载 .pine',
 			indicator: {
@@ -553,7 +553,7 @@ export const copy = {
 			skillsInstallLabel: 'Installation et compatibilité',
 			skillsInstallIntro: 'Décompressez une archive dans le dossier de skills lu par votre agent :',
 			skillsInstallNote: 'Chaque archive contient SKILL.md, des scripts exécutables, des exemples et un INSTALL.md propre au Skill. Les calculateurs fournis sont déterministes, locaux et ne demandent aucune clé API.',
-			indicatorsLabel: 'Indicateurs',
+			indicatorsLabel: 'Indicateurs TradingView',
 			indicatorsIntro: 'Des outils graphiques développés à partir de mes propres recherches, à télécharger et à inspecter librement. Chargez le fichier dans l’éditeur Pine de TradingView.',
 			downloadIndicator: 'Télécharger .pine',
 			indicator: {

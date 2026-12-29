@@ -96,5 +96,8 @@ describe('About page', () => {
 			expect(html).not.toContain('Selected essays');
 			expect(html).not.toContain('THE PUBLIC RECORD');
 		}
+		expect(getCopy('en').about.indicatorsLabel).toBe('TradingView Indicators');
+		expect(getCopy('zh').about.indicatorsLabel).toBe('TradingView 指标');
+		expect(getCopy('fr').about.indicatorsLabel).toBe('Indicateurs TradingView');
 	});
 });
