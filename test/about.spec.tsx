@@ -45,7 +45,7 @@ describe('About page', () => {
 		expect(getCopy('fr').about.typewriterWords.slice(1).every((word) => word.startsWith('un '))).toBe(true);
 	});
 
-	it('keeps the short summary and links, then lists two agents, five Skills and the indicator download', () => {
+	it('keeps the short summary and links, then lists other work, two agents, five Skills and the indicator download', () => {
 		for (const locale of LOCALES) {
 			const c = getCopy(locale);
 			const expected = localeCopy[locale];
@@ -58,7 +58,20 @@ describe('About page', () => {
 			expect(html).toContain(c.about.interests.items.join(' · '));
 			expect(html).toContain(c.about.skillsIntro);
 			expect(html.match(/<h1\b/gu)).toHaveLength(1);
-			expect(html.match(/<h2\b/gu)).toHaveLength(4);
+			expect(html.match(/<h2\b/gu)).toHaveLength(5);
+			expect(html.match(/class="about-project"/gu)).toHaveLength(2);
+			expect(html.indexOf('id="about-projects-title"')).toBeGreaterThan(-1);
+			expect(html.indexOf('id="about-projects-title"')).toBeLessThan(html.indexOf('id="about-agents-title"'));
+			expect(html).toContain(c.about.projectsLabel);
+			expect(html).toContain(c.about.projectsIntro);
+			expect(html).toContain('href="https://portfolio-of-superinvestors.kkertin1214.workers.dev/"');
+			expect(html).toContain('href="https://jiupeidun.github.io/Zeact/#demos"');
+			expect(html).toContain('target="_blank" rel="noreferrer"');
+			for (const project of Object.values(c.about.projects)) {
+				expect(html).toContain(project.title);
+				expect(html).toContain(project.meta);
+				expect(html).toContain(project.description);
+			}
 			expect(html.match(/class="about-agent"/gu)).toHaveLength(2);
 			expect(html.match(/class="about-skill"/gu)).toHaveLength(5);
 			for (const agent of [c.about.agents.earnings, c.about.agents.fed]) {

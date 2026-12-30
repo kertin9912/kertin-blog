@@ -1,10 +1,14 @@
-import { Download } from 'lucide-react';
+import { ArrowUpRight, Download } from 'lucide-react';
 import RoleTypewriter from '../components/RoleTypewriter';
 import { getCopy } from '../lib/i18n';
 import type { Locale } from '../lib/locale';
 import { routePath } from '../lib/routes';
 
 const AGENT_ORDER = ['earnings', 'fed'] as const;
+const PROJECTS = [
+	{ id: 'signal13f', href: 'https://portfolio-of-superinvestors.kkertin1214.workers.dev/' },
+	{ id: 'zeact', href: 'https://jiupeidun.github.io/Zeact/#demos' },
+] as const;
 const INDICATOR_HREF = '/indicators/kertin-ma-v2.0-statistical-corridor.pine';
 const INDICATOR_DOWNLOAD = 'KERTIN MA v2.0 - Statistical Corridor.pine';
 
@@ -40,6 +44,30 @@ export default function AboutPage({ locale }: { locale: Locale }) {
 				</header>
 
 				<div className="about-work">
+					<section className="about-section" aria-labelledby="about-projects-title">
+						<div className="about-section-heading">
+							<h2 id="about-projects-title">{about.projectsLabel}</h2>
+							<p>{about.projectsIntro}</p>
+						</div>
+						<div className="about-project-grid">
+							{PROJECTS.map((project) => {
+								const copy = about.projects[project.id];
+								return (
+									<article key={project.id} className="about-project">
+										<p className="about-project-meta">{copy.meta}</p>
+										<h3 className="about-project-title">
+											<a href={project.href} target="_blank" rel="noreferrer">
+												{copy.title}
+												<ArrowUpRight size={18} aria-hidden="true" />
+											</a>
+										</h3>
+										<p className="about-project-description">{copy.description}</p>
+									</article>
+								);
+							})}
+						</div>
+					</section>
+
 					<section className="about-section" aria-labelledby="about-agents-title">
 						<div className="about-section-heading">
 							<h2 id="about-agents-title">{about.agentsLabel}</h2>

@@ -5,6 +5,7 @@ import { loadGdpNow } from './gdpNow';
 import { FINANCE_MEDIA_SYNC_MAX_BATCH, loadFinanceMedia, syncFinanceMedia } from './financeMedia';
 import { loadInflationNowcast } from './inflationNowcast';
 import { loadMarketChart } from './marketChart';
+import { loadMarketEvents, loadMarketSessions } from './marketPulse';
 import { listSyncedPosts, parseSyncPost, SyncedPostError, upsertSyncedPost } from './syncedPosts';
 import { loadUsMacroDashboard } from './usMacro';
 
@@ -44,6 +45,30 @@ app.get('/api/market/chart', async (c) => {
 		c.header('Cache-Control', 'no-store');
 		c.header('Retry-After', '120');
 		return c.json({ error: 'Prices are temporarily unavailable.' }, 503);
+	}
+});
+
+app.get('/api/market/sessions', async (c) => {
+	c.header('Cache-Control', 'public, max-age=300, stale-while-revalidate=300');
+	try {
+		return c.json(await loadMarketSessions(c.env));
+	} catch (error) {
+		console.error(JSON.stringify({ event: 'market_sessions_failed', error: String(error) }));
+		c.header('Cache-Control', 'no-store');
+		c.header('Retry-After', '120');
+		return c.json({ error: 'Market sessions are temporarily unavailable.' }, 503);
+	}
+});
+
+app.get('/api/market/events', async (c) => {
+	c.header('Cache-Control', 'public, max-age=300, stale-while-revalidate=300');
+	try {
+		return c.json(await loadMarketEvents(c.env));
+	} catch (error) {
+		console.error(JSON.stringify({ event: 'market_events_failed', error: String(error) }));
+		c.header('Cache-Control', 'no-store');
+		c.header('Retry-After', '120');
+		return c.json({ error: 'Market events are temporarily unavailable.' }, 503);
 	}
 });
 

@@ -15,12 +15,31 @@ describe('multilingual interface copy', () => {
 			expect(copy[locale].about.typewriterWords[0]).toBe('Kertin');
 			expect(copy[locale].about.typewriterWords).toHaveLength(4);
 			expect(Object.keys(copy[locale].about.agents)).toEqual(['earnings', 'fed']);
+			expect(Object.keys(copy[locale].about.projects)).toEqual(['signal13f', 'zeact']);
+			expect(copy[locale].about.projects.signal13f.title).toBe('Signal13F');
+			expect(copy[locale].about.projects.zeact.title).toBe('Zeact');
+			expect(copy[locale].about.projects.signal13f.description.length).toBeGreaterThan(30);
+			expect(copy[locale].about.projects.zeact.description.length).toBeGreaterThan(30);
 			expect(copy[locale].about.agents.earnings.title).toBe('Earnings Flash Agent');
 			expect(copy[locale].about.agents.fed.title).toBe('Fed Pulse Agent');
 			expect(copy[locale].about.skills.map((skill) => skill.title)).toEqual(copy.en.about.skills.map((skill) => skill.title));
 			if (locale !== 'en') expect(copy[locale].about.typewriterWords).not.toEqual(copy.en.about.typewriterWords);
 			expect(Object.keys(copy[locale].archive.tags).sort()).toEqual(['ai', 'fed', 'investment', 'oil', 'trump', 'valuation']);
 			expect(Object.keys(copy[locale].markets)).toEqual(['title']);
+			expect(Object.keys(copy[locale].marketPulse)).toEqual(['sessions', 'events']);
+			expect(Object.keys(copy[locale].marketPulse.sessions)).toEqual(Object.keys(copy.en.marketPulse.sessions));
+			expect(Object.keys(copy[locale].marketPulse.events)).toEqual(Object.keys(copy.en.marketPulse.events));
+			expect(Object.keys(copy[locale].marketPulse.sessions.status)).toEqual(['open', 'closed', 'break']);
+			expect(Object.keys(copy[locale].marketPulse.sessions.actions)).toEqual(['opens', 'closes', 'reopens']);
+			expect(Object.keys(copy[locale].marketPulse.sessions.notes)).toEqual(Object.keys(copy.en.marketPulse.sessions.notes));
+			expect(Object.keys(copy[locale].marketPulse.events.units)).toEqual(['days', 'hours', 'minutes', 'seconds']);
+			expect(Object.keys(copy[locale].marketPulse.events.unitNames)).toEqual(['days', 'hours', 'minutes', 'seconds']);
+			for (const forms of Object.values(copy[locale].marketPulse.events.unitNames)) {
+				expect(Object.keys(forms)).toEqual(['one', 'other']);
+			}
+			expect(Object.keys(copy[locale].marketPulse.events.categories).sort()).toEqual(['central-bank', 'earnings', 'employment', 'fed', 'inflation', 'product']);
+			expect(copy[locale].marketPulse.events.eyebrow).toBe('MARKET COUNTDOWN');
+			expect(copy[locale].marketPulse.sessions.eyebrow).toBe('MARKET SESSIONS');
 			expect(Object.keys(copy[locale].market)).toEqual(Object.keys(copy.en.market));
 			expect(Object.keys(copy[locale].market.ranges)).toEqual(['1M', '6M', 'YTD', '1Y', '5Y']);
 			expect(Object.keys(copy[locale].macro)).toEqual(Object.keys(copy.en.macro));

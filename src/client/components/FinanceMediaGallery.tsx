@@ -19,10 +19,6 @@ export default function FinanceMediaGallery({ locale }: { locale: Locale }) {
 		<section className="finance-media-section" aria-labelledby="finance-media-title" aria-busy={loading && !data}>
 			<div className="charts-section-heading">
 				<h2 id="finance-media-title">{copy.asideTitle}</h2>
-				<p>
-					{copy.asideIntro}
-					{data ? <span className="finance-media-count"> · {copy.mediaCount.replace('{count}', String(data.total))}</span> : null}
-				</p>
 			</div>
 			{data ? (
 				<>
