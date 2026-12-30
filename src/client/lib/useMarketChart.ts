@@ -1,5 +1,26 @@
 import { useEffect, useRef, useState } from 'react';
-import type { MarketChartData, MarketSymbol } from '../../shared/marketChart';
+import type { MarketChartData, MarketContext, MarketSymbol } from '../../shared/marketChart';
+
+function nullableNumber(value: unknown) {
+	return value === null || (typeof value === 'number' && Number.isFinite(value));
+}
+
+function contextReturn(value: unknown) {
+	if (!value || typeof value !== 'object') return false;
+	const item = value as { percent?: unknown; days?: unknown };
+	return nullableNumber(item.percent) && nullableNumber(item.days);
+}
+
+function isMarketContext(value: unknown): value is MarketContext {
+	if (!value || typeof value !== 'object') return false;
+	const context = value as Partial<MarketContext>;
+	return nullableNumber(context.athPrice)
+		&& (context.athDate === null || typeof context.athDate === 'string')
+		&& nullableNumber(context.daysSinceAth)
+		&& nullableNumber(context.drawdownPercent)
+		&& contextReturn(context.warsh)
+		&& contextReturn(context.trumpSecondTerm);
+}
 
 export function useMarketChart(symbol: MarketSymbol) {
 	const cache = useRef<Partial<Record<MarketSymbol, MarketChartData>>>({});
@@ -31,7 +52,7 @@ export function useMarketChart(symbol: MarketSymbol) {
 			})
 			.then((payload) => {
 				if (!active) return;
-				if (!payload || payload.symbol !== symbol || !Array.isArray(payload.points) || payload.points.length === 0) {
+				if (!payload || payload.symbol !== symbol || !Array.isArray(payload.points) || payload.points.length === 0 || !isMarketContext(payload.context)) {
 					throw new Error('The price response was incomplete.');
 				}
 				cache.current[symbol] = payload;

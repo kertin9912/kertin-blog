@@ -7,9 +7,14 @@ const chart = {
 	symbol: 'QQQ',
 	name: 'Invesco QQQ Trust',
 	currency: 'USD',
-	points: [{ date: '2026-12-31', close: 600.25 }],
-	asOf: '2026-12-31',
-	fetchedAt: '2026-12-31T00:00:00.000Z',
+	points: [
+		{ date: '2025-01-17', close: 100, high: 101 },
+		{ date: '2026-05-21', close: 200, high: 201 },
+		{ date: '2026-10-06', close: 300, high: 310 },
+		{ date: '2026-12-29', close: 270, high: 275 },
+	],
+	asOf: '2026-12-29',
+	fetchedAt: '2026-12-29T22:00:00.000Z',
 	source: 'Twelve Data',
 	stale: false,
 };
@@ -25,7 +30,7 @@ describe('blog market chart API', () => {
 		expect(response.status).toBe(400);
 	});
 
-	it('proxies a chart from Aside with the shared server secret', async () => {
+	it('proxies a chart from Aside and derives ATH and leadership returns from full highs and closes', async () => {
 		const fetchMock = vi.fn(async (input: RequestInfo | URL) => {
 			const request = input as Request;
 			expect(request.url).toContain('/api/internal/market-chart?symbol=QQQ');
@@ -38,7 +43,18 @@ describe('blog market chart API', () => {
 		} as Env);
 		expect(response.status).toBe(200);
 		expect(response.headers.get('cache-control')).toContain('max-age=300');
-		await expect(response.json()).resolves.toMatchObject({ symbol: 'QQQ', points: chart.points });
+		await expect(response.json()).resolves.toMatchObject({
+			symbol: 'QQQ',
+			points: chart.points.map(({ date, close }) => ({ date, close })),
+			context: {
+				athPrice: 310,
+				athDate: '2026-10-06',
+				daysSinceAth: 84,
+				drawdownPercent: expect.closeTo((270 / 310 - 1) * 100, 8),
+				warsh: { percent: expect.closeTo(35, 8), days: 221 },
+				trumpSecondTerm: { percent: expect.closeTo(170, 8), days: 708 },
+			},
+		});
 		expect(fetchMock).toHaveBeenCalledOnce();
 	});
 

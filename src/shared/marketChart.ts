@@ -6,6 +6,25 @@ export type MarketPricePoint = {
 	close: number;
 };
 
+export const MARKET_RETURN_BOUNDARIES = {
+	warsh: '2026-05-22',
+	trumpSecondTerm: '2025-01-20',
+} as const;
+
+export type MarketContextReturn = {
+	percent: number | null;
+	days: number | null;
+};
+
+export type MarketContext = {
+	athPrice: number | null;
+	athDate: string | null;
+	daysSinceAth: number | null;
+	drawdownPercent: number | null;
+	warsh: MarketContextReturn;
+	trumpSecondTerm: MarketContextReturn;
+};
+
 export type MarketChartData = {
 	symbol: MarketSymbol;
 	name: string;
@@ -14,6 +33,7 @@ export type MarketChartData = {
 	asOf: string;
 	fetchedAt: string;
 	source: 'Twelve Data';
+	context: MarketContext;
 	stale?: boolean;
 };
 

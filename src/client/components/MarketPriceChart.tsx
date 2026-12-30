@@ -17,6 +17,7 @@ import {
 } from '../lib/marketChart';
 import type { Locale } from '../lib/locale';
 import { useMarketChart } from '../lib/useMarketChart';
+import MarketContextPanel from './MarketContextPanel';
 
 const CHART_WIDTH = 800;
 const CHART_HEIGHT = 260;
@@ -222,6 +223,7 @@ export default function MarketPriceChart({ locale }: { locale: Locale }) {
 								{c.rangeReturn.replace('{range}', c.ranges[range])} {formatMarketPercent(performance)}
 							</span>
 						</div>
+						<MarketContextPanel context={data.context} symbol={data.symbol} locale={locale} />
 						<footer className="market-card-footer">
 							<span>{c.asOf.replace('{date}', formatListDate(data.asOf, locale))}</span>
 							<span>{c.source}</span>

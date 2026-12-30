@@ -77,6 +77,16 @@ export function formatMarketPrice(value: number) {
 	return Number.isFinite(value) ? USD.format(value) : '—';
 }
 
+export function formatMarketDate(isoDate: string, locale: Locale) {
+	const intlLocale = locale === 'en' ? 'en-US' : locale === 'fr' ? 'fr-FR' : HTML_LANG[locale];
+	return new Intl.DateTimeFormat(intlLocale, {
+		year: 'numeric',
+		month: locale === 'zh' ? 'long' : 'short',
+		day: 'numeric',
+		timeZone: 'UTC',
+	}).format(new Date(`${isoDate}T00:00:00Z`));
+}
+
 export function formatMarketPercent(value: number | null | undefined) {
 	if (value === null || value === undefined || !Number.isFinite(value)) return '—';
 	const sign = value > 0 ? '+' : value < 0 ? '−' : '';
