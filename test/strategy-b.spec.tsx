@@ -49,4 +49,15 @@ describe('Strategy B targets and ratings', () => {
 			expect(html.indexOf('class="macro-card strategy-b-scorecard"')).toBeLessThan(html.indexOf('class="market-macro"'));
 		}
 	});
+
+	it('keeps the upside rating boundaries aligned with the disclosed scale', () => {
+		expect(strategyBRatingFromUpside(30)).toBe('strongBuy');
+		expect(strategyBRatingFromUpside(29.99)).toBe('buy');
+		expect(strategyBRatingFromUpside(15)).toBe('buy');
+		expect(strategyBRatingFromUpside(14.99)).toBe('hold');
+		expect(strategyBRatingFromUpside(-10)).toBe('hold');
+		expect(strategyBRatingFromUpside(-10.01)).toBe('reduce');
+		expect(strategyBRatingFromUpside(-20)).toBe('reduce');
+		expect(strategyBRatingFromUpside(-20.01)).toBe('sell');
+	});
 });

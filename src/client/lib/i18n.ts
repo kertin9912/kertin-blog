@@ -136,7 +136,7 @@ export const copy = {
 			methodItems: [
 				'Base EPS starts from the latest reported quarter and company guidance. Where management does not guide the full year, the latest guided quarter is carried forward and cross-checked against consensus.',
 				'The target P/E is mine and reflects growth duration, margins, capital intensity and AI positioning.',
-				'Ratings map base-case upside at the review price: Strong Buy ≥30%, Buy ≥15%, Hold −10% to <15%, Reduce −20% to <−10%, Sell ≤−20%.',
+				'Ratings map base-case upside at the review price: Strong Buy ≥30%, Buy ≥15%, Hold −10% to <15%, Reduce −20% to <−10%, Sell <−20%.',
 				'Sources: company earnings releases through Q3 2026, latest market prices, and consensus forward estimates as a cross-check. Review price: Dec 29, 2026 close. Targets reviewed Dec 30, 2026; company fiscal years vary.',
 			],
 			footerLeft: 'Reviewed {date} · prices at {priceDate} close',
@@ -422,7 +422,7 @@ export const copy = {
 			methodItems: [
 				'基准 EPS 以最新已发布季度和公司指引为起点；若管理层未给出全年指引，则以最近一个指引季度年化，并与市场一致预期交叉核对。',
 				'目标市盈率由我设定，反映增长持续时间、利润率、资本强度和 AI 产业地位。',
-				'评级由目标价较评价日收盘的上行空间决定：强烈买入 ≥30%，买入 ≥15%，持有 −10% 至 <15%，减持 −20% 至 <−10%，卖出 ≤−20%。',
+				'评级由目标价较评价日收盘的上行空间决定：强烈买入 ≥30%，买入 ≥15%，持有 −10% 至 <15%，减持 −20% 至 <−10%，卖出 <−20%。',
 				'来源：截至 2026 年第三季度的公司财报、最新市场价格，以及作为交叉核对的一致预期前瞻盈利。评价日收盘为 2026 年 12 月 29 日；目标价复核日为 2026 年 12 月 30 日；各公司财年不同。',
 			],
 			footerLeft: '复核于 {date} · 价格截至 {priceDate} 收盘',
@@ -708,7 +708,7 @@ export const copy = {
 			methodItems: [
 				'Le BPA de base part du dernier trimestre publié et des prévisions de la société. Lorsque la direction ne prévoit pas l’année complète, le dernier trimestre guidé est annualisé et recoupé avec le consensus.',
 				'Le PER cible est le mien ; il reflète la durée de croissance, les marges, l’intensité capitalistique et le positionnement dans l’IA.',
-				'La notation suit le potentiel par rapport au cours d’examen : Achat fort ≥30 %, Achat ≥15 %, Conserver de −10 % à <15 %, Alléger de −20 % à <−10 %, Vendre ≤−20 %.',
+				'La notation suit le potentiel par rapport au cours d’examen : Achat fort ≥30 %, Achat ≥15 %, Conserver de −10 % à <15 %, Alléger de −20 % à <−10 %, Vendre <−20 %.',
 				'Sources : publications de résultats des sociétés jusqu’au troisième trimestre 2026, derniers cours de marché et estimations consensuelles comme recoupement. Cours d’examen : clôture du 29 décembre 2026. Objectifs revus le 30 décembre 2026 ; les exercices comptables varient selon les sociétés.',
 			],
 			footerLeft: 'Revu le {date} · cours de clôture du {priceDate}',
