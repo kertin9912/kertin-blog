@@ -7,7 +7,7 @@ import { formatListDate, postCountLabel, readingLabel } from '../lib/format';
 import { getCopy } from '../lib/i18n';
 import type { Locale } from '../lib/locale';
 import { routePath } from '../lib/routes';
-import { buildSearchIndex, filterSearchIndex, loadSearchIndex } from '../lib/search';
+import { buildSearchIndex, filterSearchIndex, loadManagedSearchIndex, loadSearchIndex } from '../lib/search';
 
 export default function HomePage({
 	locale,
@@ -40,13 +40,14 @@ export default function HomePage({
 	useEffect(() => {
 		if (!wantsSearch || contentIndex) return;
 		let active = true;
-		loadSearchIndex(locale)
-			.then((index) => {
-				if (active) setContentIndex(index);
-			})
-			.catch(() => {
-				// Search still works against titles, summaries, tags and dates without the full-text index.
-				if (active) setContentIndex({});
+		void Promise.allSettled([loadSearchIndex(locale), loadManagedSearchIndex(locale)])
+			.then(([staticIndex, managedIndex]) => {
+				if (!active) return;
+				// Search still works against metadata and whichever index loaded.
+				setContentIndex({
+					...(staticIndex.status === 'fulfilled' ? staticIndex.value : {}),
+					...(managedIndex.status === 'fulfilled' ? managedIndex.value : {}),
+				});
 			});
 		return () => {
 			active = false;

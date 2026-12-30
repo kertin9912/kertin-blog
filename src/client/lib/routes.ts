@@ -1,7 +1,7 @@
 import { HTML_LANG, LOCALE_PREFIX, LOCALES, type Locale } from './locale';
 
 export const DEFAULT_LOCALE: Locale = 'en';
-export type PageName = 'home' | 'essay' | 'markets' | 'charts' | 'about' | 'not-found';
+export type PageName = 'home' | 'essay' | 'markets' | 'charts' | 'about' | 'studio' | 'not-found';
 
 export type Route = {
 	locale: Locale;
@@ -23,6 +23,7 @@ export function parseRoute(pathname: string): Route {
 	if (parts.length === 1 && parts[0] === 'markets') return { locale, page: 'markets' };
 	if (parts.length === 1 && parts[0] === 'charts') return { locale, page: 'charts' };
 	if (parts.length === 1 && parts[0] === 'about') return { locale, page: 'about' };
+	if (parts.length === 1 && parts[0] === 'studio') return { locale, page: 'studio' };
 	if (parts.length === 2 && parts[0] === 'essays' && parts[1]) {
 		let slug = parts[1];
 		try {
@@ -41,6 +42,7 @@ export function routePath(locale: Locale, page: PageName, slug?: string): string
 	if (page === 'markets') return `${prefix}/markets`;
 	if (page === 'charts') return `${prefix}/charts`;
 	if (page === 'about') return `${prefix}/about`;
+	if (page === 'studio') return '/studio';
 	if (page === 'essay' && slug) return `${prefix}/essays/${encodeURIComponent(slug)}`;
 	return `${prefix}/404`;
 }

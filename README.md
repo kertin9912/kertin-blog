@@ -45,7 +45,7 @@ Every footer also carries a visible localized **“This is an agent-friendly sit
 - `/skills/manifest.json` — the five portable Agent Skills, entry points, byte sizes, SHA-256 checksums and download URLs;
 - `/skills/README.md` and `/skills/kertin-skills.zip` — install guide for Claude Code, Codex, DeepSeek Harness and other SKILL.md agents, plus the complete bundle;
 - `/essays/:slug.md`, `/zh/essays/:slug.md`, `/fr/essays/:slug.md` — Markdown mirrors with YAML front matter;
-- `/api/posts` — live JSON list of static-compatible articles synced from Aside (including their images and all three locales);
+- `/api/posts` — live JSON list of published Studio articles (metadata summaries) plus legacy Aside-synced articles; `/api/posts/:slug` returns a complete article and `/api/posts/search-index?locale=…` returns Studio article bodies for reader search;
 - `/sitemap.xml` and `/robots.txt` — canonical URLs and discovery hints.
 
 These files are generated from `content/essays.json` and the essay Markdown by `scripts/generate-agent-files.mjs`. The generator also writes `content/essay-stats.json` (catalog reading times) and the three lazy full-text search indexes in `content/search/`. Run `npm run agent:generate` after editing content; `predev`, `pretest` and `prebuild` also run it automatically. Do not hand-edit the generated files under `public/`, `content/search/` or `content/essay-stats.json`.
@@ -58,16 +58,19 @@ The public site reads `GET /api/posts` and merges those articles with the bundle
 
 **Financial media mirror.** Aside's reviewed allowlist is in its D1 `finance_media` table (migration 0045, currently 239 images), with the image bytes in Aside R2. The blog's `finance_media` table (`migrations/0002_finance_media.sql`) and R2 prefix `finance/` are a complete separate copy. `POST /api/sync/finance-media` is protected by the same `ASIDE_SYNC_SECRET` and accepts `offset` plus `limit` (at most 15; default 10). Each batch validates the full Aside allowlist, copies that slice's metadata and image bytes into blog D1/R2, then returns `nextOffset` until the run completes. Existing R2 objects with the same size and content type are skipped. On the final batch the Worker removes blog rows and R2 objects that are no longer in the allowlist. `npm run finance:sync` is the complete-sync command; `BLOG_URL` can override the default production URL, and the token comes from the environment or `.dev.vars`. The public gallery and `/media/finance/...` read only blog D1/R2 and do not call Aside. To pick up allowlist or content changes, rerun the sync to completion.
 
-Deployment resources and secret:
+Deployment resources and secrets:
 
 ```sh
 npx wrangler secret put ASIDE_SYNC_SECRET
+npx wrangler secret put DEEPSEEK_API_KEY
+npx wrangler secret put TOTP_SECRET
+npx wrangler secret put SESSION_SECRET
 npx wrangler d1 migrations apply kertin-blog-posts --remote
 npm run deploy
 npm run finance:sync
 ```
 
-Set `ASIDE_SYNC_SECRET` to the same value as Aside's `BLOG_SYNC_SECRET`. There is still no login/admin UI: the only mutating APIs are the shared-secret server-to-server endpoints `POST /api/sync/ramblings` and `POST /api/sync/finance-media`.
+Set `ASIDE_SYNC_SECRET` to the same value as Aside's `BLOG_SYNC_SECRET`. `TOTP_SECRET` is the Base32 secret already used by the authenticator (the same value as Aside's); `SESSION_SECRET` is a random signing secret; `DEEPSEEK_API_KEY` is used only by the Studio Worker to generate translations. The TOTP login is rate-limited, replays are rejected in D1, the session cookie is HttpOnly/Secure/SameSite Strict and scoped to `/api/studio`, and mutating Studio requests require a same-origin `Origin`. Older shared-secret server-to-server endpoints remain for legacy Aside sync and finance media. Local development uses the same variable names in `.dev.vars`.
 
 ## Content
 
@@ -76,13 +79,15 @@ Set `ASIDE_SYNC_SECRET` to the same value as Aside's `BLOG_SYNC_SECRET`. There i
 - `content/essay-stats.json` and `content/search/<locale>.json` — generated reading times and per-language searchable body text.
 - `public/charts/` — chart images used by the letters and the Charts section.
 
-To add a post, add an entry to `content/essays.json` and its three Markdown files (en/zh/fr), plus all three localized titles, summaries and tags. `topics` controls the tag filter; adding a new topic also needs labels in `src/client/lib/i18n.ts` and in the generator's `topicLabels`, plus an addition to `ESSAY_TOPICS`. Years with no posts show an empty state; the year selector automatically covers the earliest post through the current year. Use the Markdown image `title` attribute for captions:
+Normal authoring happens in the hidden `/studio` desk below. The repository path remains the seed and offline fallback: add an entry to `content/essays.json` and its three Markdown files (en/zh/fr), plus all three localized titles, summaries and tags. `topics` controls the tag filter; adding a new topic also needs labels in `src/client/lib/i18n.ts` and in the generator's `topicLabels`, plus an addition to `ESSAY_TOPICS`. Years with no posts show an empty state; the year selector automatically covers the earliest post through the current year. Use the Markdown image `title` attribute for captions:
 
 ```md
 ![Alt description](/charts/file.png "Caption text")
 ```
 
 The four seed letters were edited from source notes in `~/Documents/investment-views-content`: date order, OCR noise and obvious typos were cleaned up; claims and predictions were kept as written.
+
+**Studio（线上写作后台）.** The hidden route `/studio` is the owner’s writing desk; it is not linked from the public navigation, is marked `noindex`, and is not generated into the sitemap. Log in with the current 6-digit code from the same authenticator used by Aside. Chinese is the authoritative source. Saving a new or changed article sends only the changed fields to DeepSeek and generates English and French; unchanged fields are reused through per-field hashes. The existing 33 essays are seeded as editable Chinese-source drafts that do not affect the public site until the first save; that save makes the Studio version active for the same slug. New articles are active immediately. Articles and translation state live in D1 `blog_studio_articles` (`migrations/0003_blog_studio.sql`); static files remain the fallback for unedited articles. Studio articles are included in the public list, single-article endpoint and reader search, but are not added to the static sitemap or generated Markdown/LLM mirrors. `npm run studio:seed` regenerates the seed from the repository content; `predev`, `pretest` and `prebuild` run it automatically.
 
 Article Markdown highlights dollar-prefixed tickers such as `$CRWV`, `$MU`, `$SNDK` and `$BRK.B` with the site blue (`--accent`). Recognition runs through `src/client/lib/stockSymbols.ts` and skips links, inline code and code blocks.
 
@@ -132,6 +137,7 @@ The interface follows the Apple design reference at `~/Desktop/apple.DESIGN.md`:
 - `src/client/content/charts.ts` — chart metadata for the Charts section (localized title/description/alt, image dimensions and date); only the latest date is rendered.
 - `src/client/pages/EssayPage.tsx` — article reading page, including the optional verdict note.
 - `src/client/pages/AboutPage.tsx` — minimal About profile: localized greeting typewriter, summary, contact links, research interests, two Agents cards, five Skills rows with `.zip` downloads and install guidance, and the TradingView Indicators section with the `.pine` download.
+- `src/client/pages/StudioPage.tsx` — hidden `/studio` writing desk: TOTP login, searchable article list, Markdown editor, Chinese live preview and English/French previews; it is lazy-loaded and absent from public navigation.
 - `src/client/components/VerdictNote.tsx` — red/green dot plus localized author note.
 - `src/client/components/AppErrorBoundary.tsx` — localized recovery card used when a lazy chunk or render still fails after the guarded reload.
 - `src/client/lib/archive.ts` — year + topic selection logic and `nextArchiveCount`.
@@ -143,16 +149,19 @@ The interface follows the Apple design reference at `~/Desktop/apple.DESIGN.md`:
 - `src/client/lib/stockSymbols.ts` — `$TICKER` detection and `.stock-symbol` transformation.
 - `src/client/lib/i18n.ts` — three-language interface dictionary and disclosure copy.
 - `src/client/lib/useSyncedPosts.ts` — fetches `/api/posts`; failures leave the static archive usable.
+- `src/client/lib/useRemoteEssay.ts` — loads a Studio-managed article body on demand; `src/client/lib/studioClient.ts` contains the authenticated Studio API client.
 - `src/client/components/ArticleGallery.tsx` — synced Rambling image gallery.
 - `public/indicators/kertin-ma-v2.0-statistical-corridor.pine` — the downloadable Pine Script v6 KERTIN MA indicator source, copied byte-for-byte from the authored indicator file.
 - `public/_headers` — immutable one-year cache for hashed `/assets/*` files; the exact `.pine` path gets `text/plain`, an attachment filename and a five-minute cache; HTML, JSON and search indexes keep revalidation.
 - `scripts/generate-agent-files.mjs` — LLM text, Markdown mirrors, JSON index, sitemap and robots generator.
 - `scripts/package-skills.mjs` — deterministic ZIP writer and Skills manifest generator; refreshes `public/skills/` before dev, test and build.
 - `scripts/sync-finance-media.mjs` — loops the protected finance-media sync endpoint until the complete allowlist is mirrored.
+- `scripts/generate-studio-seed.mjs` — writes `src/server/studioSeed.json` from the existing static essays so a fresh Studio table can be populated once.
 - `skills/` — authoritative source for the five Agent Skills, shared install guide and MIT license.
 - `src/client/styles/` — theme tokens and global Stitches styles.
 - `src/server/index.ts` — Hono health, `/api/posts`, `/api/market/chart`, `/api/market/inflation`, `/api/market/gdpnow`, `/api/market/us-macro`, `/api/charts/finance-media`, shared-secret rambling and finance-media sync, and blog-only `/media` routes; static assets are served by Cloudflare.
 - `src/server/marketChart.ts` — server-side market-chart proxy that computes ATH, drawdown and leadership returns from Aside's full daily highs/closes before trimming the chart window and caching the result.
 - `src/server/syncedPosts.ts` — sync payload validation, slug generation, D1/R2 persistence and public DTOs.
+- `src/server/studio.ts`, `studioRoutes.ts`, `studioAuth.ts` and `studioTranslation.ts` — Studio article storage, hidden TOTP-authenticated API, session signing, DeepSeek field translation and translation hashes.
 
 `npm run check` runs typecheck, tests and production build.

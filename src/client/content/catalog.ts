@@ -18,14 +18,13 @@ export const essays: EssayRecord[] = [...metadata]
 	}));
 
 export function mergeEssayLists(remote: EssayRecord[] = []): EssayRecord[] {
-	const seen = new Set<string>();
-	return [...essays, ...remote]
-		.filter((essay) => {
-			if (seen.has(essay.slug)) return false;
-			seen.add(essay.slug);
-			return true;
-		})
-		.sort((left, right) => left.date.localeCompare(right.date) || left.order - right.order);
+	const merged = new Map<string, EssayRecord>();
+	for (const essay of essays) merged.set(essay.slug, essay);
+	for (const essay of remote) {
+		const existing = merged.get(essay.slug);
+		if (!existing || essay.managed) merged.set(essay.slug, essay);
+	}
+	return [...merged.values()].sort((left, right) => left.date.localeCompare(right.date) || left.order - right.order);
 }
 
 export function findEssay(slug: string, source: EssayRecord[] = essays) {

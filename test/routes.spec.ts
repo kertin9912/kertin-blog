@@ -20,6 +20,9 @@ describe("Kertin's blog routes", () => {
 		expect(parseRoute('/about/')).toEqual({ locale: 'en', page: 'about' });
 		expect(parseRoute('/zh/about')).toEqual({ locale: 'zh', page: 'about' });
 		expect(parseRoute('/fr/about/')).toEqual({ locale: 'fr', page: 'about' });
+		expect(parseRoute('/studio')).toEqual({ locale: 'en', page: 'studio' });
+		expect(parseRoute('/studio/')).toEqual({ locale: 'en', page: 'studio' });
+		expect(parseRoute('/zh/studio')).toEqual({ locale: 'zh', page: 'studio' });
 	});
 
 	it('no longer treats /ja as a locale', () => {
@@ -51,6 +54,8 @@ describe("Kertin's blog routes", () => {
 		expect(routePath('en', 'about')).toBe('/about');
 		expect(routePath('zh', 'about')).toBe('/zh/about');
 		expect(routePath('fr', 'about')).toBe('/fr/about');
+		expect(routePath('en', 'studio')).toBe('/studio');
+		expect(routePath('zh', 'studio')).toBe('/studio');
 		expect(routePath('en', 'essay', 'before-the-storm')).toBe('/essays/before-the-storm');
 		expect(routePath('zh', 'essay', 'before-the-storm')).toBe('/zh/essays/before-the-storm');
 		expect(routePath('fr', 'essay', 'before-the-storm')).toBe('/fr/essays/before-the-storm');

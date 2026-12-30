@@ -7,6 +7,12 @@ import { loadInflationNowcast } from './inflationNowcast';
 import { loadMarketChart } from './marketChart';
 import { loadMarketEvents, loadMarketSessions } from './marketPulse';
 import { listSyncedPosts, parseSyncPost, SyncedPostError, upsertSyncedPost } from './syncedPosts';
+import {
+	getPublishedStudioArticle,
+	listPublishedStudioSummaries,
+	studioSearchEntries,
+} from './studio';
+import { studioRoutes } from './studioRoutes';
 import { loadUsMacroDashboard } from './usMacro';
 
 const app = new Hono<{ Bindings: Env }>();
@@ -27,10 +33,41 @@ app.get('/api/health', (c) => c.json({ ok: true, service: 'kertin-blog' }));
 app.get('/api/posts', async (c) => {
 	c.header('Cache-Control', 'no-store');
 	try {
-		return c.json({ posts: await listSyncedPosts(c.env.DB) });
+		const [studio, synced] = await Promise.all([
+			listPublishedStudioSummaries(c.env.DB),
+			listSyncedPosts(c.env.DB),
+		]);
+		return c.json({ posts: [...studio, ...synced] });
 	} catch (error) {
-		console.error(JSON.stringify({ event: 'synced_posts_list_failed', error: String(error) }));
-		return c.json({ error: 'Could not load synced posts.', posts: [] }, 500);
+		console.error(JSON.stringify({ event: 'posts_list_failed', error: String(error) }));
+		return c.json({ error: 'Could not load posts.', posts: [] }, 500);
+	}
+});
+
+app.get('/api/posts/search-index', async (c) => {
+	c.header('Cache-Control', 'no-store');
+	const locale = c.req.query('locale');
+	if (locale !== 'en' && locale !== 'zh' && locale !== 'fr') return c.json({ error: 'Choose en, zh or fr.' }, 400);
+	try {
+		return c.json({ entries: await studioSearchEntries(c.env.DB, locale) });
+	} catch (error) {
+		console.error(JSON.stringify({ event: 'studio_search_index_failed', error: String(error) }));
+		return c.json({ entries: {} }, 500);
+	}
+});
+
+app.get('/api/posts/:slug', async (c) => {
+	c.header('Cache-Control', 'no-store');
+	const slug = c.req.param('slug');
+	try {
+		const studio = await getPublishedStudioArticle(c.env.DB, slug);
+		if (studio) return c.json({ post: studio });
+		const synced = (await listSyncedPosts(c.env.DB)).find((post) => post.slug === slug);
+		if (synced) return c.json({ post: synced });
+		return c.json({ error: 'Post not found.' }, 404);
+	} catch (error) {
+		console.error(JSON.stringify({ event: 'post_detail_failed', slug, error: String(error) }));
+		return c.json({ error: 'Could not load this post.' }, 500);
 	}
 });
 
@@ -161,6 +198,8 @@ app.post('/api/sync/ramblings', async (c) => {
 		return c.json({ error: 'Could not publish this post to the blog.' }, 500);
 	}
 });
+
+app.route('/api/studio', studioRoutes);
 
 app.get('/media/:key{.+}', async (c) => {
 	let key: string;

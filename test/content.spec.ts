@@ -234,4 +234,18 @@ describe("Kertin's blog content", () => {
 		expect(neighbours.previous?.slug).toBe('nasdaq-2026-recap');
 		expect(neighbours.next).toBeNull();
 	});
+
+	it('lets an active Studio article override the bundled static version with the same slug', () => {
+		const managed: Essay = {
+			...essays[0],
+			title: { ...essays[0].title, zh: '工作室新标题' },
+			summary: { ...essays[0].summary, zh: '工作室新摘要' },
+			managed: true,
+		};
+		const merged = mergeEssayLists([managed]);
+		expect(merged).toHaveLength(33);
+		expect(findEssay('before-the-storm', merged)?.title.zh).toBe('工作室新标题');
+		expect(findEssay('before-the-storm', merged)?.managed).toBe(true);
+		expect(findEssay('before-the-storm')?.title.zh).toBe('山雨欲来风满楼');
+	});
 });

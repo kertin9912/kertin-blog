@@ -24,6 +24,8 @@ export type EssayRecord = Omit<EssayMeta, 'tags'> & {
 	tags: Localized<string[]>;
 	readingMinutes: Localized<number>;
 	content?: Localized<string>;
+	/** True when this record is an active blog-native Studio article. */
+	managed?: boolean;
 };
 
 /** Complete article data used by content tooling and tests. */

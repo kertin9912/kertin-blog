@@ -7,6 +7,7 @@ import { getCopy } from './lib/i18n';
 import { articleMarkdownUrl, articleStructuredData, SITE_URL } from './lib/metadata';
 import { HTML_LANG, LOCALES, OG_LOCALE, type Locale } from './lib/locale';
 import { localizedRoute, parseRoute } from './lib/routes';
+import { useRemoteEssay } from './lib/useRemoteEssay';
 import { useSyncedPosts } from './lib/useSyncedPosts';
 import ChartsPage from './pages/ChartsPage';
 import HomePage from './pages/HomePage';
@@ -14,6 +15,7 @@ import NotFoundPage from './pages/NotFoundPage';
 
 const MarketsPage = lazy(() => import('./pages/MarketsPage'));
 const AboutPage = lazy(() => import('./pages/AboutPage'));
+const StudioPage = lazy(() => import('./pages/StudioPage'));
 const loadEssayPage = () => import('./pages/EssayPage');
 const LazyEssayPage = lazy(loadEssayPage);
 
@@ -65,6 +67,20 @@ function setOgLocaleAlternates(current: Locale) {
 	}
 }
 
+function setRobotsNoindex(noindex: boolean) {
+	let element = document.head.querySelector<HTMLMetaElement>('meta[name="robots"]');
+	if (!noindex) {
+		element?.remove();
+		return;
+	}
+	if (!element) {
+		element = document.createElement('meta');
+		element.name = 'robots';
+		document.head.appendChild(element);
+	}
+	element.content = 'noindex, nofollow';
+}
+
 function setArticleMarkdownLink(href: string | null) {
 	let link = document.head.querySelector<HTMLLinkElement>('link[rel="alternate"][title="Article Markdown"]');
 	if (!href) {
@@ -102,9 +118,22 @@ export default function App() {
 	const c = getCopy(locale);
 	const { posts: syncedPosts, loaded: syncedLoaded } = useSyncedPosts(route.page === 'home' || route.page === 'essay');
 	const allEssays = useMemo(() => mergeEssayLists(syncedPosts), [syncedPosts]);
-	const essay = route.page === 'essay' && route.slug ? findEssay(route.slug, allEssays) : undefined;
+	const listedEssay = route.page === 'essay' && route.slug ? findEssay(route.slug, allEssays) : undefined;
+	const needsManagedContent = route.page === 'essay' && listedEssay?.managed === true;
+	const { essay: managedEssay, failed: managedEssayFailed } = useRemoteEssay(
+		needsManagedContent ? listedEssay?.slug ?? null : null,
+		needsManagedContent,
+	);
+	const allEssaysWithContent = useMemo(() => {
+		if (!managedEssay) return allEssays;
+		return allEssays.map((entry) => entry.slug === managedEssay.slug ? { ...entry, ...managedEssay, managed: true } : entry);
+	}, [allEssays, managedEssay]);
+	const essay = route.page === 'essay' && route.slug ? findEssay(route.slug, allEssaysWithContent) : undefined;
 	const staticEssay = route.page === 'essay' && route.slug ? findEssay(route.slug) : undefined;
-	const pendingEssay = route.page === 'essay' && Boolean(route.slug) && !essay && !syncedLoaded;
+	const pendingEssay = route.page === 'essay' && Boolean(route.slug) && (
+		(!essay && !syncedLoaded)
+		|| (needsManagedContent && !managedEssay && !managedEssayFailed)
+	);
 	const [locationSearch, setLocationSearch] = useState(() => (route.page === 'home' ? window.location.search : ''));
 	const search = route.page === 'home' ? locationSearch : '';
 	const query = route.page === 'home' ? new URLSearchParams(locationSearch).get('q') ?? '' : '';
@@ -134,11 +163,13 @@ export default function App() {
 				? `${c.charts.title} — ${c.brand}`
 			: route.page === 'about'
 				? `${c.about.title} — ${c.brand}`
+			: route.page === 'studio'
+				? `Studio — ${c.brand}`
 			: route.page === 'not-found'
 				? `404 — ${c.brand}`
 				: c.brand;
 		const description = essay?.summary[locale]
-			?? (route.page === 'not-found' ? c.notFound.body : route.page === 'markets' ? c.market.title : route.page === 'charts' ? c.charts.description : route.page === 'about' ? c.about.description : c.archive.description);
+			?? (route.page === 'not-found' ? c.notFound.body : route.page === 'markets' ? c.market.title : route.page === 'charts' ? c.charts.description : route.page === 'about' ? c.about.description : route.page === 'studio' ? 'Kertin Blog Studio' : c.archive.description);
 		setMeta('meta[name="description"]', description);
 		setMeta('meta[property="og:title"]', document.title);
 		setMeta('meta[property="og:description"]', description);
@@ -153,9 +184,18 @@ export default function App() {
 		setCanonical(canonical);
 		for (const code of LOCALES) setHreflang(HTML_LANG[code], `${SITE_URL}${localizedRoute(route, code)}`);
 		setHreflang('x-default', `${SITE_URL}${localizedRoute(route, 'en')}`);
-		setArticleMarkdownLink(staticEssay ? articleMarkdownUrl(staticEssay.slug, locale) : null);
+		setArticleMarkdownLink(staticEssay && !essay?.managed ? articleMarkdownUrl(staticEssay.slug, locale) : null);
 		setArticleStructuredData(essay ? articleStructuredData(essay, locale) : null);
+		setRobotsNoindex(route.page === 'studio');
 	}, [locale, route.page, essay, staticEssay, pendingEssay, c]);
+
+	if (route.page === 'studio') {
+		return (
+			<Suspense fallback={<main id="main" className="studio-page"><div className="studio-loading">Studio…</div></main>}>
+				<StudioPage locale={locale} />
+			</Suspense>
+		);
+	}
 
 	const page = route.page === 'home'
 		? <HomePage locale={locale} year={archive.year} tag={archive.tag} sort={archive.sort} allEssays={allEssays} query={query} onQueryChange={updateQuery} preloadEssay={preloadEssayRoute} />
@@ -165,9 +205,7 @@ export default function App() {
 			? <ChartsPage locale={locale} />
 		: route.page === 'about'
 			? <AboutPage locale={locale} />
-		: essay
-			? <LazyEssayPage locale={locale} slug={essay.slug} allEssays={allEssays} />
-			: pendingEssay
+		: route.page === 'essay' && pendingEssay
 				? (
 					<main id="main" className="archive-page">
 						<div className="container">
@@ -177,6 +215,20 @@ export default function App() {
 						</div>
 					</main>
 				)
+		: route.page === 'essay' && managedEssayFailed
+			? (
+				<main id="main" className="article-page">
+					<div className="container">
+						<div className="empty-year">
+							<p className="empty-title">{c.recovery.title}</p>
+							<p>{c.recovery.body}</p>
+							<button type="button" className="site-error-reload" onClick={() => window.location.reload()}>{c.recovery.reload}</button>
+						</div>
+					</div>
+				</main>
+			)
+		: essay
+			? <LazyEssayPage locale={locale} slug={essay.slug} allEssays={allEssaysWithContent} />
 			: <NotFoundPage locale={locale} />;
 
 	return (
