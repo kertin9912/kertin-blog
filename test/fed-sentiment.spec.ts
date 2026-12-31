@@ -19,12 +19,14 @@ import {
 	fedParticipantWeight,
 	filterFedRange,
 	type FedParticipantId,
+	type FedVenue,
 } from '../src/shared/fedSentiment';
 
 function fedDatabase() {
 	const sqlite = new DatabaseSync(':memory:');
 	sqlite.exec(readFileSync(new URL('../migrations/0004_fed_sentiment.sql', import.meta.url), 'utf8'));
 	sqlite.exec(readFileSync(new URL('../migrations/0005_fed_sentiment_testimony.sql', import.meta.url), 'utf8'));
+	sqlite.exec(readFileSync(new URL('../migrations/0006_fed_sentiment_fomc_statement.sql', import.meta.url), 'utf8'));
 	const prepare = (query: string) => {
 		let args: unknown[] = [];
 		const native = sqlite.prepare(query);
@@ -115,8 +117,8 @@ describe('Fed sentiment continuous index math', () => {
 			{ participantId: 'williams', date: '2026-12-01', score: 50 },
 		]);
 		expect(trend).not.toBeNull();
-		expect(trend!.index).toBe(77.27);
-		expect(trend!.flow).toBe(77.27);
+		expect(trend!.index).toBe(79.7);
+		expect(trend!.flow).toBe(79.7);
 		expect(trend!.participantCount).toBe(3);
 		expect(fedParticipantWeight('warsh', '2026-12-01')).toBe(FED_WEIGHTS.chair);
 		expect(fedParticipantWeight('warsh', '2026-12-01')).toBeGreaterThan(
@@ -149,10 +151,10 @@ describe('Fed sentiment continuous index math', () => {
 		const weights = FED_PARTICIPANTS.map((participant) => fedParticipantWeight(participant.id, '2026-12-18'));
 		const chair = fedParticipantWeight('warsh', '2026-12-18');
 		const total = weights.reduce((sum, weight) => sum + weight, 0);
-		expect(FED_WEIGHTS).toEqual({ chair: 20, otherVoter: 1, nonVoter: 0.5 });
-		expect(FED_WEIGHTING.chair).toBe(20);
-		expect(FED_WEIGHTING.invariant).toContain('20');
-		expect(chair).toBe(20);
+		expect(FED_WEIGHTS).toEqual({ chair: 200, otherVoter: 1, nonVoter: 0.5 });
+		expect(FED_WEIGHTING.chair).toBe(200);
+		expect(FED_WEIGHTING.invariant).toContain('200');
+		expect(chair).toBe(200);
 		expect(chair).toBeGreaterThan(total - chair);
 	});
 
@@ -215,15 +217,15 @@ describe('Fed sentiment continuous index math', () => {
 
 describe('Fed sentiment seed', () => {
 	it('keeps every participant with a reading, every evidence format, and no report above medium confidence', () => {
-		expect(seed.signals).toHaveLength(787);
+		expect(seed.signals).toHaveLength(847);
 		expect(new Set(seed.signals.map((signal) => signal.participantId)).size).toBe(32);
-		expect(seed.reviewed).toBe(1459);
+		expect(seed.reviewed).toBe(1519);
 		expect(seed.excluded).toBe(672);
-		expect(seed.signals.filter((signal) => signal.sourceKind === 'official')).toHaveLength(777);
+		expect(seed.signals.filter((signal) => signal.sourceKind === 'official')).toHaveLength(837);
 		expect(seed.signals.filter((signal) => signal.sourceKind === 'media')).toHaveLength(10);
-		expect(seed.signals.filter((signal) => signal.evidence === 'full-text')).toHaveLength(742);
+		expect(seed.signals.filter((signal) => signal.evidence === 'full-text')).toHaveLength(802);
 		expect(seed.signals.filter((signal) => signal.evidence === 'report')).toHaveLength(45);
-		expect(new Set(seed.signals.map((signal) => signal.venue))).toEqual(new Set(['speech', 'press-conference', 'testimony', 'television', 'podcast', 'panel', 'message', 'written-post']));
+		expect(new Set(seed.signals.map((signal) => signal.venue))).toEqual(new Set(['speech', 'press-conference', 'fomc-statement', 'testimony', 'television', 'podcast', 'panel', 'message', 'written-post']));
 		for (const signal of seed.signals) {
 			expect(signal.score).toBeGreaterThanOrEqual(0);
 			expect(signal.score).toBeLessThanOrEqual(100);
@@ -246,6 +248,34 @@ describe('Fed sentiment seed', () => {
 			for (const quote of signal.quotes) expect(quote.en).not.toMatch(reportedSpeech);
 		}
 	});
+
+	it('includes official FOMC statements and reproduces the extreme policy anchors', () => {
+		const statements = seed.signals.filter((signal) => signal.venue === 'fomc-statement');
+		expect(statements).toHaveLength(60);
+		expect(statements.some((signal) => signal.date === '2020-03-23' && signal.score === 1)).toBe(true);
+		const trend = buildFedTrend(seed.signals.map(({ date, participantId, score, venue, id }) => ({
+			date,
+			participantId: participantId as FedParticipantId,
+			score,
+			venue: venue as FedVenue,
+			id,
+		})));
+		expect(trend!.series.find((point) => point.date === '2020-03-23')!.index).toBeLessThan(3);
+		expect(trend!.series.find((point) => point.date === '2020-03-20')!.index).toBeGreaterThan(3);
+		expect(trend!.series.find((point) => point.date === '2022-06-15')!.index).toBeGreaterThan(85);
+		expect(trend!.series.find((point) => point.date === '2022-08-26')!.index).toBeGreaterThan(85);
+	});
+
+	it('does not ship mojibake in titles or replacement characters in quotes', () => {
+		for (const signal of seed.signals) {
+			expect(signal.title).not.toMatch(/â\x80|â€™|Ã|Â/u);
+			for (const quote of signal.quotes) {
+				expect(quote.en).not.toMatch(/\ufffd|â\x80/u);
+				expect(quote.zh).not.toMatch(/\ufffd|â\x80/u);
+				expect(quote.fr).not.toMatch(/\ufffd|â\x80/u);
+			}
+		}
+	});
 });
 
 describe('Fed sentiment API', () => {
@@ -255,38 +285,38 @@ describe('Fed sentiment API', () => {
 		expect(first.status).toBe(200);
 		expect(first.headers.get('cache-control')).toBe('public, max-age=300, stale-while-revalidate=600');
 		const english = await first.json<any>();
-		expect(english.schema).toBe('kertin.fed-sentiment/v3');
+		expect(english.schema).toBe('kertin.fed-sentiment/v4');
 		expect(english.weighting).toMatchObject({
 			scheme: 'chair-dominant-role-voting',
-			chair: 20,
+			chair: 200,
 			otherVoter: 1,
 			nonVoter: 0.5,
 		});
 		expect(english.scale).toEqual({ min: 0, max: 100, neutral: 50 });
 		expect(english.asOf).toBe('2026-12-18');
-		expect(english.index).toBe(71.25);
-		expect(english.dispersion).toBe(6.36);
-		expect(english.flow).toBe(72.19);
-		expect(english.changeSinceLastMeeting).toBe(-0.48);
+		expect(english.index).toBe(73.56);
+		expect(english.dispersion).toBe(2.74);
+		expect(english.flow).toBe(75.8);
+		expect(english.changeSinceLastMeeting).toBe(-0.08);
 		expect(english.lastMeeting).toBe('2026-12-09');
 		expect(english.nextMeeting).toBe('2027-01-27');
 		expect(english.series).toHaveLength(2542);
 		expect(english.series[0]).toEqual({ date: '2020-01-03', index: 40 });
-		expect(english.series.at(-1)).toEqual({ date: '2026-12-18', index: 71.25 });
-		expect(english.series.some((point: any) => point.index === 71.73 && point.date === '2026-12-09')).toBe(true);
+		expect(english.series.at(-1)).toEqual({ date: '2026-12-18', index: 73.56 });
+		expect(english.series.some((point: any) => point.index === 73.64 && point.date === '2026-12-09')).toBe(true);
 		expect(english.fetchedAt).toBe(english.generatedAt);
 		expect(typeof english.stale).toBe('boolean');
-		expect(english.signalCount).toBe(787);
+		expect(english.signalCount).toBe(847);
 		expect(english.participantCount).toBe(19);
-		expect(english.officialCount).toBe(777);
+		expect(english.officialCount).toBe(837);
 		expect(english.mediaCount).toBe(10);
-		expect(english.fullTextCount).toBe(742);
+		expect(english.fullTextCount).toBe(802);
 		expect(english.reportCount).toBe(45);
-		expect(english.reviewed).toBe(1459);
+		expect(english.reviewed).toBe(1519);
 		expect(english.excluded).toBe(672);
 		expect(english.coverageStart).toBe('2020-01-03');
 		expect(english.coverageEnd).toBe('2026-12-18');
-		expect(english.signals).toHaveLength(787);
+		expect(english.signals).toHaveLength(847);
 		expect(english.signals.at(-1).id).toBe('williams-cnbc-2026-12-18');
 		expect(english.signals[0].quotes[0].translation).toBeNull();
 		expect(english.signals.every((signal: any) => signal.analysis.summary && signal.analysis.depth)).toBe(true);
@@ -300,7 +330,7 @@ describe('Fed sentiment API', () => {
 		expect(chinese.signals[0].quotes[0].translation).toBeTruthy();
 		expect(chinese.signals[0].originalTitle).toBe(english.signals[0].title);
 		const count = sqlite.prepare('SELECT COUNT(*) AS count FROM fed_sentiment_signals').get() as { count: number };
-		expect(count.count).toBe(787);
+		expect(count.count).toBe(847);
 	});
 
 	it('serves French, defaults to English without a locale, and rejects unknown locales', async () => {
@@ -327,10 +357,10 @@ describe('Fed sentiment API', () => {
 			'asOf', 'changeSinceLastMeeting', 'dispersion', 'fetchedAt', 'flow', 'index',
 			'lastMeeting', 'nextMeeting', 'series', 'stale',
 		]);
-		expect(trend.index).toBe(71.25);
+		expect(trend.index).toBe(73.56);
 		expect(trend.series).toHaveLength(2542);
 		expect(trend.series[0]).toEqual({ date: '2020-01-03', index: 40 });
-		expect(trend.series.at(-1)).toEqual({ date: '2026-12-18', index: 71.25 });
+		expect(trend.series.at(-1)).toEqual({ date: '2026-12-18', index: 73.56 });
 		const full = await (await app.request('/api/fed-sentiment?locale=en', {}, { DB: db } as unknown as Env)).json<any>();
 		expect(trend.index).toBe(full.index);
 		expect(trend.series).toEqual(full.series);

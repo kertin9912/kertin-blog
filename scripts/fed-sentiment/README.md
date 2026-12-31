@@ -2,7 +2,7 @@
 
 The public page is `/fed-sentiment`. It reads two D1-backed APIs:
 
-- `GET /api/fed-sentiment?locale=en|zh|fr` — the full payload (`schema: kertin.fed-sentiment/v3`), including every scored appearance with localized analysis and a `weighting` object describing the chair-dominant weights.
+- `GET /api/fed-sentiment?locale=en|zh|fr` — the full payload (`schema: kertin.fed-sentiment/v4`), including every scored appearance with localized analysis and a `weighting` object describing the chair-dominant weights.
 - `GET /api/fed-sentiment/trend` — the compact Aside-style payload: `asOf`, `index`, `dispersion`, `flow`, `changeSinceLastMeeting`, `lastMeeting`, `nextMeeting`, `series`, `fetchedAt`, `stale`.
 
 Scores and translations were generated with DeepSeek. The Worker never calls a model at request time. It serves a checked-in snapshot that is validated and fingerprinted by `scripts/generate-fed-seed.mjs`, then lazily upserted into D1 on the first request after the seed version changes.
@@ -11,22 +11,22 @@ Scores and translations were generated with DeepSeek. The Worker never calls a m
 
 This build covers **2020-01-03 through 2026-12-18**, a continuous daily series of 2,542 calendar dates. 2020-01-01 and 2020-01-02 have no qualifying appearance in the archive, so the first daily index point is 2020-01-03.
 
-- 1,459 candidate appearances reviewed; 787 monetary-policy readings retained; 672 excluded.
-- 787 readings: 749 from the historical backfill and 38 from the live 2026 window.
+- 1,519 candidate appearances reviewed; 847 monetary-policy readings retained; 672 excluded.
+- 847 readings: 809 from the historical backfill and 38 from the live 2026 window.
 - 32 people have at least one text-verifiable reading. 37 people served as FOMC participants or interim presidents during the window: 19 in the current committee and 18 former or interim officials. The five former interim presidents without a verified full-text monetary-policy reading are Kenneth C. Montgomery, Meredith N. Black, Kathleen O'Neill, Kelly Dubbert and Mark S. Meder.
-- 777 official readings and 10 media readings. The media readings are all in the 2026 live window.
-- 742 full texts/transcripts and 45 readings based on direct quotations from official summary pages or reports. Every report-based reading is capped at medium confidence.
-- Coverage by year: 2020 — 113; 2021 — 99; 2022 — 118; 2023 — 122; 2024 — 108; 2025 — 127; 2026 — 100.
-- At 2026-12-18 the active panel is all 19 current participants. The weighted index is 71.25, weighted dispersion 6.36, weighted trailing-30-day flow 72.19, and the change since the 2026-12-09 FOMC is −0.48 points. The chair carries 20 of the 34.5 total shares in the current panel, or 57.97%.
+- 837 official readings and 10 media readings. The media readings are all in the 2026 live window.
+- 802 full texts/transcripts and 45 readings based on direct quotations from official summary pages or reports. Every report-based reading is capped at medium confidence.
+- Coverage by year: 2020 — 125; 2021 — 107; 2022 — 126; 2023 — 130; 2024 — 116; 2025 — 135; 2026 — 108.
+- At 2026-12-18 the active panel is all 19 current participants. The weighted index is 73.56, weighted dispersion 2.74, weighted trailing-30-day flow 75.80, and the change since the 2026-12-09 FOMC is −0.08 points. The chair carries 200 of the 214.5 total shares in the current panel, or 93.24%.
 
 ## Sources and provenance
 
-The historical window is primarily built from the open **Monetary Policy Transmission Database — Layer 1 Corpus (v1)** by Derek Harmon, released under CC BY 4.0 (DOI: 10.5281/zenodo.21429749). Federal Reserve documents are U.S. government works. The corpus supplies full-text official speeches, congressional testimony and FOMC press-conference transcripts, with a source URL for each document.
+The historical window is primarily built from the open **Monetary Policy Transmission Database — Layer 1 Corpus (v1)** by Derek Harmon, released under CC BY 4.0 (DOI: 10.5281/zenodo.21429749). Federal Reserve documents are U.S. government works. The corpus supplies full-text official speeches, congressional testimony, FOMC press-conference transcripts and official FOMC statements, with a source URL for each document.
 
 The backfill adds four things beyond the v1 zip:
 
 1. Missing Dallas Fed (Lorie Logan) and St. Louis Fed (Alberto Musalem) pages whose original HTML still carried full text were fetched from the Reserve Banks and scored. Duplicate archive records were removed.
-2. Federal Reserve Board speeches and testimony after 2026-07-15 were fetched from federalreserve.gov. Three missing FOMC press-conference transcripts (2026-07-29, 2026-09-16, 2026-10-28) were fetched from the Board as PDFs. Their text was extracted and scored.
+2. Federal Reserve Board speeches and testimony after 2026-07-15 were fetched from federalreserve.gov. Three missing FOMC press-conference transcripts (2026-07-29, 2026-09-16, 2026-10-28) were fetched from the Board as PDFs. Four FOMC statements after the v1 cutoff (2026-07-29, 2026-09-16, 2026-10-28 and 2026-12-09) were fetched as official HTML statements and scored.
 3. Regional Reserve Bank speeches from 2026-07 to 2026-11 that were not in the v1 zip were recovered from the newer online layer of the same When the Fed Speaks corpus. Their original Reserve Bank URLs are stored as the source links.
 4. The live-agent snapshot contributes 38 appearances from 2026, including 10 media appearances, and the missing late-2026 Board/regional documents.
 
@@ -39,6 +39,7 @@ Historical coverage limits:
 - After 2026-07-15 some late-2026 regional Bank speeches and broadcast interviews are not captured. The snapshot is not a claim of complete seven-year coverage of every public appearance.
 - The five former interim presidents listed above have no retained monetary-policy reading. They are still listed in the historical roster so the coverage gap is visible rather than hidden.
 - A direct-quote audit removed 23 historical entries whose only available source was a third-person summary with no direct words from the speaker. Thirty-seven surviving entries from summary pages (mostly Bullard and Collins) were reclassified as `report` and capped at medium confidence. They are included only when the page contains a direct quotation that passed the verbatim validator.
+- Six historic titles contained a UTF-8 mojibake sequence (`Fedâ€™s`) and twelve quotes contained a replacement character in `inflation`. Both classes were repaired in the source data before the final seed; tests reject mojibake in titles and replacement characters in quotes.
 
 ## Scoring and index construction
 
@@ -49,8 +50,8 @@ Three diagnostic components use the same direction: inflation, employment, and p
 Index mechanics, implemented in `src/shared/fedSentiment.ts`:
 
 - Every calendar day, the index is a weighted mean of each **active** participant's latest scored appearance.
-- The chair carries **20 shares**, every other voting member **1 share**, and every non-voting participant **0.5 shares**. With at most 18 other active participants, the chair's 20 shares always exceed the combined weight of everyone else (at most 18). The current panel has 11 other voters and 7 non-voters, so the other 18 participants total 14.5 shares.
-- Voting rights come from the official annual FOMC regional rotation for 2020–2027, not from the current roster. The New York Fed president is a permanent voter and all seated Board governors vote. Interim presidents are treated as non-voters. The chair is the Board chair: Jerome Powell through 2026-05-22 and Kevin Warsh from 2026-05-22. Powell's weight falls from 20 to 1 when he ceases to be chair; the historical appearance role still displays as Chair.
+- The chair carries **200 shares**, every other voting member **1 share**, and every non-voting participant **0.5 shares**. With at most 18 other active participants, the chair's 200 shares always exceed the combined weight of everyone else (at most 18). The current panel has 11 other voters and 7 non-voters, so the other 18 participants total 14.5 shares. The chair therefore controls 93.24% of the current index weight; the 200-share level is deliberately high enough to make the index follow the sitting chair's latest stance while retaining a small committee adjustment.
+- Voting rights come from the official annual FOMC regional rotation for 2020–2027, not from the current roster. The New York Fed president is a permanent voter and all seated Board governors vote. Interim presidents are treated as non-voters. The chair is the Board chair: Jerome Powell through 2026-05-22 and Kevin Warsh from 2026-05-22. Powell's weight falls from 200 to 1 when he ceases to be chair; the historical appearance role still displays as Chair.
 - These are editorial institutional weights. They are not official Federal Reserve voting rules, a model of the chair's formal vote, or market-impact estimates. No MacroMargin data, weights or formulas are used.
 - A participant joins after their first retained reading. A former official leaves the panel after their term ends; their last score is not carried into the index after they leave. Tenure start/end dates are stored on the participant records.
 - Participants with no text-verifiable appearance yet do not contribute until one arrives. This produces an available-panel series rather than inventing a neutral score for silence.
@@ -80,7 +81,9 @@ The annual regional voter sets were checked against the official FOMC minutes (2
 - 2026: Philadelphia, Cleveland, Minneapolis, Dallas
 - 2027: Richmond, Chicago, San Francisco, Atlanta
 
-The weights are applied on the index date to each participant's latest score. This means a regional president's weight follows their district's annual vote, and a Board member's weight changes when they become or cease to be chair. The chair's weight and the 20 > 18 invariant are covered by tests.
+The 60 official FOMC statements from 2020-01-01 through 2026-12-09 are included as a separate `fomc-statement` venue. They are attributed to the sitting chair for weighting, but the stored text and analysis remain the Committee's statement; each carries a source note making that clear. The 2020-03-23 unlimited QE statement is scored 1 and sits at the chair's 200-share weight, which puts the index at 2.91 on that date. The 2022-06-15 and 2022-08-26 indices are 87.40 and 87.29. If a meeting has both a statement and a press conference, the later press conference is the chair's latest reading for that day.
+
+The weights are applied on the index date to each participant's latest score. This means a regional president's weight follows their district's annual vote, and a Board member's weight changes when they become or cease to be chair. The chair's weight and the 200 > 18 invariant are covered by tests.
 
 ## Files
 
@@ -88,7 +91,7 @@ The weights are applied on the index date to each participant's latest score. Th
 - `scoring-prompt.md` — the rubric and JSON contract used in the model-assisted scoring pass.
 - `../../scripts/generate-fed-seed.mjs` — validates source URLs, participant IDs, enums, score ranges, translations and analysis completeness; emits a versioned seed.
 - `../../src/server/fedSentimentSeed.json` — generated Worker seed. Do not edit by hand.
-- `../../migrations/0004_fed_sentiment.sql` and `0005_fed_sentiment_testimony.sql` — D1 tables and the testimony venue constraint.
+- `../../migrations/0004_fed_sentiment.sql`, `0005_fed_sentiment_testimony.sql` and `0006_fed_sentiment_fomc_statement.sql` — D1 tables and the testimony / FOMC statement venue constraints.
 - `../../src/server/fedSentiment.ts` — seed loader and API payload builder.
 
 ## Refreshing

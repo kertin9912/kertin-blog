@@ -250,19 +250,19 @@ describe('Fed sentiment page and components', () => {
 	it('renders the continuous series diagnostics with independent 0–100 values', () => {
 		const data = {
 			participantCount: 19,
-			dispersion: 6.36,
-			flow: 72.19,
-			changeSinceLastMeeting: -0.48,
+			dispersion: 2.74,
+			flow: 75.8,
+			changeSinceLastMeeting: -0.08,
 			lastMeeting: '2026-12-09',
 			nextMeeting: '2027-01-27',
 		} as FedPayload;
 		const html = renderToStaticMarkup(<FedTrendMetrics locale="en" data={data} />);
 		expect(html).toContain('Committee dispersion');
-		expect(html).toContain('6.36');
+		expect(html).toContain('2.74');
 		expect(html).toContain('Recent flow');
-		expect(html).toContain('72.19');
+		expect(html).toContain('75.80');
 		expect(html).toContain('Since last FOMC');
-		expect(html).toContain('−0.48');
+		expect(html).toContain('−0.08');
 		expect(html).toContain('Dec 9 2026');
 		expect(html).toContain('Next FOMC');
 		expect(html).toContain('Jan 27 2027');

@@ -4,6 +4,7 @@ export type FedLocale = (typeof FED_LOCALES)[number];
 export const FED_VENUES = [
 	'speech',
 	'press-conference',
+	'fomc-statement',
 	'testimony',
 	'television',
 	'podcast',
@@ -159,18 +160,19 @@ export const FED_ALL_PARTICIPANTS: readonly FedParticipant[] = [...FED_PARTICIPA
 
 /**
  * Institutional influence weights used by the FOMC-speak index. The chair gets
- * 20 shares, every other voting member 1, and non-voting participants 0.5.
- * Twenty is deliberately above the largest possible combined weight of the
- * other 18 participants (18): the chair therefore outweighs everyone else
- * together on every calendar day. These are editorial institutional weights,
- * not official Federal Reserve voting rules, market-impact estimates or data
- * from another vendor.
+ * 200 shares, every other voting member 1, and non-voting participants 0.5.
+ * Two hundred puts the chair far above the largest possible combined weight of
+ * the other 18 participants (18), so the index follows the sitting chair's
+ * latest stance while retaining a small committee adjustment. The official
+ * FOMC statement is also attributed to the sitting chair. These are editorial
+ * institutional weights, not official Federal Reserve voting rules,
+ * market-impact estimates or data from another vendor.
  */
-export const FED_WEIGHTS = { chair: 20, otherVoter: 1, nonVoter: 0.5 } as const;
+export const FED_WEIGHTS = { chair: 200, otherVoter: 1, nonVoter: 0.5 } as const;
 
 export type FedWeighting = {
 	scheme: 'chair-dominant-role-voting';
-	chair: 20;
+	chair: 200;
 	otherVoter: 1;
 	nonVoter: 0.5;
 	invariant: string;
@@ -181,7 +183,7 @@ export const FED_WEIGHTING: FedWeighting = {
 	chair: FED_WEIGHTS.chair,
 	otherVoter: FED_WEIGHTS.otherVoter,
 	nonVoter: FED_WEIGHTS.nonVoter,
-	invariant: 'Chair weight (20) exceeds the maximum combined weight of the other 18 participants (18).',
+	invariant: 'Chair weight (200) exceeds the maximum combined weight of the other 18 participants (18).',
 };
 
 /**
@@ -202,7 +204,7 @@ export const FED_REGIONAL_VOTERS_BY_YEAR: Record<number, readonly FedInstitution
 	2027: ['richmond', 'chicago', 'sanFrancisco', 'atlanta'],
 };
 
-export const FED_SCHEMA = 'kertin.fed-sentiment/v3';
+export const FED_SCHEMA = 'kertin.fed-sentiment/v4';
 export const FED_FLOW_WINDOW_DAYS = 30;
 export const FED_STALE_AFTER_DAYS = 30;
 
@@ -436,6 +438,12 @@ function weightedDispersion(items: WeightedScore[], average: number) {
 	return Math.sqrt(items.reduce((total, item) => total + item.weight * (item.score - average) ** 2, 0) / totalWeight);
 }
 
+function signalVenueRank(venue: FedVenue | undefined) {
+	if (venue === 'fomc-statement') return 0;
+	if (venue === 'press-conference') return 2;
+	return 1;
+}
+
 /**
  * Our own continuous 0–100 FOMC-speak index. On every calendar day it weights
  * each participant's most recent scored appearance using the chair-dominant
@@ -444,14 +452,20 @@ function weightedDispersion(items: WeightedScore[], average: number) {
  * with no reading yet are left out until their first one arrives; the daily
  * series carries the available-panel index forward between appearances.
  */
-export function buildFedTrend(signals: Array<Pick<FedSignalView, 'date' | 'participantId' | 'score'>>, options: {
+export function buildFedTrend(signals: Array<
+	Pick<FedSignalView, 'date' | 'participantId' | 'score'> &
+	Partial<Pick<FedSignalView, 'venue' | 'id'>>
+>, options: {
 	meetings?: readonly string[];
 	flowWindowDays?: number;
 } = {}): FedTrend | null {
 	if (signals.length === 0) return null;
 	const ordered = [...signals]
 		.filter((signal) => fedParticipantIsActive(signal.participantId, signal.date))
-		.sort((left, right) => left.date.localeCompare(right.date) || left.participantId.localeCompare(right.participantId));
+		.sort((left, right) => left.date.localeCompare(right.date)
+			|| left.participantId.localeCompare(right.participantId)
+			|| signalVenueRank(left.venue) - signalVenueRank(right.venue)
+			|| (left.id ?? '').localeCompare(right.id ?? ''));
 	if (ordered.length === 0) return null;
 	const latest = new Map<string, number>();
 	const byDate = new Map<string, Array<Pick<FedSignalView, 'date' | 'participantId' | 'score'>>>();

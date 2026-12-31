@@ -30,7 +30,7 @@ describe('multilingual interface copy', () => {
 			expect(Object.keys(copy[locale].fedSentiment.roles)).toHaveLength(6);
 			for (const role of Object.values(copy[locale].fedSentiment.roles)) expect(Object.keys(role).sort()).toEqual(['f', 'm']);
 			expect(Object.keys(copy[locale].fedSentiment.institutions)).toHaveLength(13);
-			expect(Object.keys(copy[locale].fedSentiment.venue)).toEqual(['speech', 'press-conference', 'testimony', 'television', 'podcast', 'panel', 'message', 'written-post']);
+			expect(Object.keys(copy[locale].fedSentiment.venue)).toEqual(['speech', 'press-conference', 'fomc-statement', 'testimony', 'television', 'podcast', 'panel', 'message', 'written-post']);
 			expect(Object.keys(copy[locale].fedSentiment.evidenceTypes)).toEqual(['full-text', 'report']);
 			expect(Object.keys(copy[locale].fedSentiment.confidenceLevels)).toEqual(['high', 'medium', 'low']);
 			expect(copy[locale].fedSentiment.methodCards).toHaveLength(5);

@@ -98,3 +98,14 @@ The historical pass used the same rubric and JSON contract with a few deliberate
 - A directness audit of quotes found that some Reserve Bank speech pages were third-person summaries rather than transcripts. For those pages the prompt was rerun to extract only words inside direct quotation marks attributed to the participant, rejecting reported speech such as “he said that…” or “Bullard noted that…”. Quotes under 12 words were rejected. Entries with no surviving direct words were removed; surviving entries from summary pages were labelled `report` and capped at medium confidence.
 
 The live window (2026) and the historical window were merged by source URL, participant and delivery date. Archive duplicates of the same primary-source page were removed, preferring the Board or Reserve Bank page over a FRASER copy. The macro index itself is always recomputed from the retained 0–100 appearance scores by `buildFedTrend`, using our own chair-dominant role and voting weights; no score, weight or series is imported from another vendor.
+
+## Official FOMC statements
+
+The 2020–2026 dataset now also includes the official FOMC policy statements: 56 from the MPTD v1 corpus plus four fetched from the Board for 2026 H2, for 60 statements total. They are scored with a separate version of the same rubric that:
+
+- treats the speaker as the **Committee**, not the Chair, and asks the analysis to refer to "the Committee" or "the Fed";
+- scores the policy action and forward guidance most heavily, then the inflation and labor-market assessments;
+- explicitly puts an open-ended/unlimited asset-purchase or zero-bound emergency statement at the extreme dovish end (0–2), and an explicit aggressive tightening statement at the extreme hawkish end (85–100);
+- keeps verbatim, contiguous Committee text as quotes and translates it into Simplified Chinese and French.
+
+The 2020-03-23 unlimited QE statement is scored 1. The 2022-06-15 and 2022-09-21 statements are scored 88. For indexing, the statement is attributed to the sitting chair so that the chair's decision-making weight applies; the stored source note and the venue label make clear that the text is the Committee's statement, not a personal remark. Statements are dated communication events, not appearance speeches, and use the separate `fomc-statement` venue.
