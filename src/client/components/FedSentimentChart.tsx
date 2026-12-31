@@ -211,21 +211,6 @@ export default function FedSentimentChart({
 						/>
 					) : null}
 					{!geometry.points.length ? <p className="fed-chart-empty">{c.noReadings}</p> : null}
-					{tipVisible && active && activeParticipant ? (
-						<div
-							className="fed-chart-tip"
-							style={{ left: `clamp(150px, ${(active.x * 100).toFixed(1)}%, calc(100% - 150px))` }}
-							aria-hidden="true"
-						>
-							<div className="fed-chart-tip-head">
-								<span>{activeParticipant.name} · {formatListDate(active.signal.date, locale)}</span>
-								<strong>{active.signal.score}</strong>
-							</div>
-							<p className="fed-chart-tip-title">{active.signal.title}</p>
-							{active.signal.quotes[0] ? <blockquote>“{active.signal.quotes[0].original}”</blockquote> : null}
-							<p className="fed-chart-tip-summary">{active.signal.analysis.summary}</p>
-						</div>
-					) : null}
 				</div>
 				<div className="fed-chart-x-axis" aria-hidden="true">
 					{tickDates.map((date) => (
@@ -236,7 +221,7 @@ export default function FedSentimentChart({
 			<div className="fed-chart-legend">
 				{showIndex && geometry.line ? <span><i className="fed-legend-line" aria-hidden="true" />{c.legendIndex}</span> : null}
 				<span><i className="fed-legend-midline" aria-hidden="true" />{c.legendNeutral}</span>
-				{!showIndex ? <span><i className="fed-legend-dot" aria-hidden="true" />{c.legendDots}</span> : null}
+				<span><i className="fed-legend-dot" aria-hidden="true" />{c.legendDots}</span>
 				<span className="fed-chart-hint" id="fed-chart-hint">{c.chartHint}</span>
 			</div>
 			<p className="sr-only" aria-live="polite">

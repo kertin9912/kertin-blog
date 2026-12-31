@@ -168,7 +168,8 @@ describe('Fed sentiment page and components', () => {
 		expect(html.match(/class="fed-chart-dot /gu)).toBeNull();
 		expect(html).toContain('Committee index');
 		expect(html).toContain('Neutral (50)');
-		expect(html).not.toContain('Appearance score');
+		expect(html).toContain('Appearance score');
+		expect(html).not.toContain('fed-chart-tip');
 		expect(html).toContain('Fed sentiment chart for 2 scored appearances from Nov 20 2026 to Dec 18 2026');
 		expect(html).toContain('aria-live="polite"');
 		const noIndex = renderToStaticMarkup(
