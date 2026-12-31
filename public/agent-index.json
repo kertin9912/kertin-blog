@@ -40,6 +40,11 @@
       "en": "https://kertin-blog.kkertin1214.workers.dev/about",
       "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/about",
       "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/about"
+    },
+    "fedSentiment": {
+      "en": "https://kertin-blog.kkertin1214.workers.dev/fed-sentiment",
+      "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/fed-sentiment",
+      "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/fed-sentiment"
     }
   },
   "author": {
@@ -56,6 +61,7 @@
       "fr": "https://kertin-blog.kkertin1214.workers.dev/llms-full-fr.txt"
     },
     "syncedPosts": "https://kertin-blog.kkertin1214.workers.dev/api/posts",
+    "fedSentiment": "https://kertin-blog.kkertin1214.workers.dev/api/fed-sentiment",
     "sitemap": "https://kertin-blog.kkertin1214.workers.dev/sitemap.xml",
     "skills": "https://kertin-blog.kkertin1214.workers.dev/skills/manifest.json",
     "skillsGuide": "https://kertin-blog.kkertin1214.workers.dev/skills/README.md"

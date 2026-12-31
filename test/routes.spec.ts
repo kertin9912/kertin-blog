@@ -20,6 +20,10 @@ describe("Kertin's blog routes", () => {
 		expect(parseRoute('/about/')).toEqual({ locale: 'en', page: 'about' });
 		expect(parseRoute('/zh/about')).toEqual({ locale: 'zh', page: 'about' });
 		expect(parseRoute('/fr/about/')).toEqual({ locale: 'fr', page: 'about' });
+		expect(parseRoute('/fed-sentiment')).toEqual({ locale: 'en', page: 'fed-sentiment' });
+		expect(parseRoute('/fed-sentiment/')).toEqual({ locale: 'en', page: 'fed-sentiment' });
+		expect(parseRoute('/zh/fed-sentiment')).toEqual({ locale: 'zh', page: 'fed-sentiment' });
+		expect(parseRoute('/fr/fed-sentiment/')).toEqual({ locale: 'fr', page: 'fed-sentiment' });
 		expect(parseRoute('/studio')).toEqual({ locale: 'en', page: 'studio' });
 		expect(parseRoute('/studio/')).toEqual({ locale: 'en', page: 'studio' });
 		expect(parseRoute('/zh/studio')).toEqual({ locale: 'zh', page: 'studio' });
@@ -38,6 +42,7 @@ describe("Kertin's blog routes", () => {
 		expect(parseRoute('/en/essays/before-the-storm')).toEqual({ locale: 'en', page: 'essay', slug: 'before-the-storm' });
 		expect(parseRoute('/en/charts')).toEqual({ locale: 'en', page: 'charts' });
 		expect(parseRoute('/en/about')).toEqual({ locale: 'en', page: 'about' });
+		expect(parseRoute('/en/fed-sentiment')).toEqual({ locale: 'en', page: 'fed-sentiment' });
 		expect(parseRoute('/en/whatever')).toEqual({ locale: 'en', page: 'not-found' });
 	});
 
@@ -54,6 +59,9 @@ describe("Kertin's blog routes", () => {
 		expect(routePath('en', 'about')).toBe('/about');
 		expect(routePath('zh', 'about')).toBe('/zh/about');
 		expect(routePath('fr', 'about')).toBe('/fr/about');
+		expect(routePath('en', 'fed-sentiment')).toBe('/fed-sentiment');
+		expect(routePath('zh', 'fed-sentiment')).toBe('/zh/fed-sentiment');
+		expect(routePath('fr', 'fed-sentiment')).toBe('/fr/fed-sentiment');
 		expect(routePath('en', 'studio')).toBe('/studio');
 		expect(routePath('zh', 'studio')).toBe('/studio');
 		expect(routePath('en', 'essay', 'before-the-storm')).toBe('/essays/before-the-storm');
@@ -65,5 +73,6 @@ describe("Kertin's blog routes", () => {
 		expect(localizedRoute({ locale: 'en', page: 'charts' }, 'fr')).toBe('/fr/charts');
 		expect(localizedRoute({ locale: 'en', page: 'markets' }, 'fr')).toBe('/fr/markets');
 		expect(localizedRoute({ locale: 'en', page: 'about' }, 'fr')).toBe('/fr/about');
+		expect(localizedRoute({ locale: 'en', page: 'fed-sentiment' }, 'zh')).toBe('/zh/fed-sentiment');
 	});
 });

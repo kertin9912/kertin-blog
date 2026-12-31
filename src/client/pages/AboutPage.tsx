@@ -76,13 +76,21 @@ export default function AboutPage({ locale }: { locale: Locale }) {
 						<ol className="about-agent-list">
 							{AGENT_ORDER.map((id) => {
 								const agent = about.agents[id];
+								const href = id === 'fed' ? routePath(locale, 'fed-sentiment') : null;
 								return (
 									<li key={id} className="about-agent">
 										<div className="about-entry-head">
 											<span className="about-entry-kicker">{agent.eyebrow}</span>
-											<span className="about-status">{agent.status}</span>
+											<span className={`about-status${href ? ' is-live' : ''}`}>{agent.status}</span>
 										</div>
-										<h3 className="about-entry-title">{agent.title}</h3>
+										<h3 className="about-entry-title">
+											{href ? (
+												<a href={href}>
+													{agent.title}
+													<ArrowUpRight size={18} aria-hidden="true" />
+												</a>
+											) : agent.title}
+										</h3>
 										<p className="about-entry-description">{agent.description}</p>
 										<p className="about-entry-tags">{agent.tags.join(' · ')}</p>
 									</li>

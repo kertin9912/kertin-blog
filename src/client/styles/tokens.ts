@@ -18,6 +18,11 @@ export const lightTheme = {
 	'--verdict-correct': '#248A3D',
 	'--market-up': '#248A3D',
 	'--market-down': '#D70015',
+	'--fed-hawk': '#B8521D',
+	'--fed-hawk-strong': '#7F2E0B',
+	'--fed-dove': '#0C7466',
+	'--fed-dove-strong': '#07564B',
+	'--fed-neutral': '#6E6E73',
 };
 
 export const darkTheme = {
@@ -40,4 +45,9 @@ export const darkTheme = {
 	'--verdict-correct': '#30D158',
 	'--market-up': '#30D158',
 	'--market-down': '#FF453A',
+	'--fed-hawk': '#FF9F73',
+	'--fed-hawk-strong': '#FFC3A8',
+	'--fed-dove': '#5CD6C0',
+	'--fed-dove-strong': '#9EEDE0',
+	'--fed-neutral': '#A6A6AB',
 };

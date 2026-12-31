@@ -1,6 +1,8 @@
 import { Hono } from 'hono';
 import { isInflationMode, INFLATION_MODES } from '../shared/macro';
 import { isMarketSymbol, MARKET_SYMBOLS } from '../shared/marketChart';
+import { isFedLocale } from '../shared/fedSentiment';
+import { loadFedSentiment } from './fedSentiment';
 import { loadGdpNow } from './gdpNow';
 import { FINANCE_MEDIA_SYNC_MAX_BATCH, loadFinanceMedia, syncFinanceMedia } from './financeMedia';
 import { loadInflationNowcast } from './inflationNowcast';
@@ -68,6 +70,20 @@ app.get('/api/posts/:slug', async (c) => {
 	} catch (error) {
 		console.error(JSON.stringify({ event: 'post_detail_failed', slug, error: String(error) }));
 		return c.json({ error: 'Could not load this post.' }, 500);
+	}
+});
+
+app.get('/api/fed-sentiment', async (c) => {
+	const locale = c.req.query('locale') ?? 'en';
+	if (!isFedLocale(locale)) return c.json({ error: 'Choose en, zh or fr.' }, 400);
+	c.header('Cache-Control', 'public, max-age=300, stale-while-revalidate=600');
+	try {
+		return c.json(await loadFedSentiment(c.env.DB, locale));
+	} catch (error) {
+		console.error(JSON.stringify({ event: 'fed_sentiment_failed', locale, error: String(error) }));
+		c.header('Cache-Control', 'no-store');
+		c.header('Retry-After', '120');
+		return c.json({ error: 'Fed sentiment readings are temporarily unavailable.' }, 503);
 	}
 });
 

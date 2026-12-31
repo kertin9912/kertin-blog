@@ -1,0 +1,2014 @@
+{
+ "version": "748c941b3bef790e8067",
+ "generatedAt": "2026-12-31T03:25:24Z",
+ "model": "deepseek-flash",
+ "reviewed": 40,
+ "included": 38,
+ "excluded": 2,
+ "signals": [
+  {
+   "id": "powell-2026-04-29-pressconf",
+   "participantId": "powell",
+   "date": "2026-04-29",
+   "title": "FOMC press conference",
+   "titleZh": "2026年4月29日主席鲍威尔新闻发布会",
+   "titleFr": "Conférence de presse du président Powell du 29 avril 2026",
+   "venue": "press-conference",
+   "outlet": "Federal Reserve Board",
+   "sourceKind": "official",
+   "evidence": "full-text",
+   "sourceUrl": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20260429.pdf",
+   "sourceNote": null,
+   "score": 58,
+   "confidence": "high",
+   "components": {
+    "inflation": 68,
+    "employment": 45,
+    "policyPath": 58
+   },
+   "quotes": [
+    {
+     "en": "Inflation has moved up recently and is elevated relative to our 2 percent longer-run goal",
+     "zh": "通胀近期有所上升，相对于我们2%的长期目标处于高位。",
+     "fr": "L'inflation a récemment augmenté et se situe à un niveau élevé par rapport à notre objectif de long terme de 2 pour cent."
+    },
+    {
+     "en": "And I think we’d want to see the back side of that and progress on tariffs before we even thought about, about reducing rates",
+     "zh": "而且我认为，在甚至考虑降息之前，我们都希望看到这一冲击过去以及关税方面取得进展。",
+     "fr": "Et je pense que nous voudrions voir le revers de cette vague et des progrès sur les tarifs avant même d'envisager de réduire les taux."
+    },
+    {
+     "en": "If we need to hike, we will certainly signal that, and we will—and we will certainly do it",
+     "zh": "如果我们需要加息，我们一定会发出信号，而且我们一定会这么做。",
+     "fr": "Si nous devons relever les taux, nous le signalerons certainement, et nous le ferons certainement."
+    }
+   ],
+   "analysis": {
+    "en": {
+     "summary": "Powell described inflation as elevated and moving in the wrong direction while the labor market is stabilizing and not a source of inflation, and he held rates with a stance he called at the high end of neutral or mildly restrictive. The bias is mildly hawkish: no hike is being called for, but cuts are explicitly conditioned on seeing the back side of the energy shock and progress on tariffs.",
+     "depth": "The score sits above 50 because Powell repeatedly stresses that inflation is elevated and 'misbehaving,' that core PCE at 3.2 percent is moving 'in the wrong direction,' and that the Committee center is shifting toward a more neutral stance with the number favoring dropping the easing bias having increased. He also states plainly that if a hike is needed the Fed will signal and do it, and that he would want to see the back side of the energy shock and tariff progress before even thinking about reducing rates. The caveat is that he explicitly says nobody is calling for a hike now, calls the policy rate 'pretty close to the neutral rate' and only 'mildly restrictive,' and notes the labor market is not a source of inflation, which keeps the signal short of a clear tightening call."
+    },
+    "zh": {
+     "summary": "鲍威尔称通胀处于高位且正朝错误方向移动，而劳动力市场正在企稳、并非通胀来源；他维持利率不变，并将政策立场描述为处于中性区间高端或轻度限制性。整体偏向温和鹰派：无人呼吁立即加息，但降息被明确设定为需先看到能源冲击过去和关税取得进展。",
+     "depth": "得分高于50，是因为鲍威尔反复强调通胀处于高位且“表现失常”、核心PCE为3.2%且正“朝错误方向”移动，并称委员会重心正转向更中性的立场、支持放弃宽松倾向的人数有所增加。他还明确表示若需要加息，美联储一定会发出信号并付诸行动，并且在甚至考虑降息之前希望看到能源冲击过去和关税进展。需要保留的是，他明确说目前无人呼吁加息，称政策利率“相当接近中性利率”、仅为“轻度限制性”，并指出劳动力市场并非通胀来源，这使信号未达到明确的紧缩呼吁。"
+    },
+    "fr": {
+     "summary": "Powell a décrit une inflation élevée et évoluant dans la mauvaise direction, tandis que le marché du travail se stabilise et n'est pas une source d'inflation ; il a maintenu les taux avec une position qu'il qualifie de haut de la fourchette neutre ou légèrement restrictive. Le biais est légèrement hawkish : aucune hausse n'est réclamée, mais les baisses sont explicitement conditionnées à la fin du choc énergétique et à des progrès sur les tarifs.",
+     "depth": "Le score dépasse 50 parce que Powell souligne à plusieurs reprises que l'inflation est élevée et « se comporte mal », que le PCE core à 3,2 pour cent évolue « dans la mauvaise direction », et que le centre du Comité se déplace vers une position plus neutre, le nombre de membres favorables à l'abandon du biais accommodant ayant augmenté. Il déclare aussi clairement que si une hausse est nécessaire, la Fed le signalera et le fera, et qu'il voudrait voir le revers du choc énergétique et des progrès sur les tarifs avant même d'envisager une baisse des taux. La nuance est qu'il affirme explicitement que personne ne réclame de hausse aujourd'hui, qualifie le taux directeur de « assez proche du taux neutre » et seulement « légèrement restrictif », et note que le marché du travail n'est pas une source d'inflation, ce qui maintient le signal en deçà d'un appel clair au resserrement."
+    }
+   },
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "collins-2026-08-25",
+   "participantId": "collins",
+   "date": "2026-08-25",
+   "title": "Perspectives on the Economy",
+   "titleZh": "对经济的看法",
+   "titleFr": "Perspectives sur l'économie",
+   "venue": "speech",
+   "outlet": "Federal Reserve Bank of Boston",
+   "sourceKind": "official",
+   "evidence": "full-text",
+   "sourceUrl": "https://www.bostonfed.org/news-and-events/speeches/2026/perspectives-on-the-economy.aspx",
+   "sourceNote": null,
+   "score": 66,
+   "confidence": "high",
+   "components": {
+    "inflation": 78,
+    "employment": 50,
+    "policyPath": 68
+   },
+   "quotes": [
+    {
+     "en": "But with inflation still too high, I remain particularly concerned about the price stability portion of the dual mandate",
+     "zh": "但由于通胀仍然过高，我仍然特别关注双重使命中的价格稳定部分。",
+     "fr": "Mais comme l'inflation reste trop élevée, je reste particulièrement préoccupée par le volet stabilité des prix de notre double mandat."
+    },
+    {
+     "en": "But for me, maintaining the current federal funds rate target range will require continued evidence that inflation is indeed coming down",
+     "zh": "但对我而言，维持当前的联邦基金利率目标区间将需要持续的证据表明通胀确实在下降。",
+     "fr": "Mais pour moi, maintenir la fourchette cible actuelle des taux des fonds fédéraux exigera des preuves continues que l'inflation diminue effectivement."
+    },
+    {
+     "en": "Should evidence of sustained inflation progress not materialize, I believe it will be appropriate to tighten policy soon to ensure we deliver price stability in a reasonable time frame",
+     "zh": "如果持续的通胀进展证据未能出现，我认为很快收紧政策将是适当的，以确保我们在合理的时间范围内实现价格稳定。",
+     "fr": "Si les preuves de progrès durables sur l'inflation ne se matérialisent pas, je pense qu'il sera approprié de resserrer la politique prochainement afin d'assurer la stabilité des prix dans un délai raisonnable."
+    }
+   ],
+   "analysis": {
+    "en": {
+     "summary": "Collins describes a near-full-employment, balanced labor market but says inflation is still too high and that holding the current rate range requires continued evidence of disinflation. She explicitly conditions policy on that evidence, saying she would tighten soon if sustained progress does not materialize, giving the remarks a clear tightening bias.",
+     "depth": "The score sits above 50 because the inflation assessment is unambiguously hawkish — inflation has run above 2 percent for over five years and she flags upside risks from supply shocks, stronger demand, and unmoored expectations — and because the policy path is asymmetric: she was comfortable holding in July, but only conditional on continued disinflation evidence, with an explicit readiness to tighten soon otherwise. The labor-market dimension is genuinely balanced rather than hawkish, since she calls conditions 'broadly balanced' with two-sided risks and says a balanced labor market should not add price pressures. The main tension is that her modal outlook still anticipates gradual disinflation helped by mildly restrictive policy and productivity growth, so the tightening signal is conditional rather than a call for hikes now."
+    },
+    "zh": {
+     "summary": "柯林斯描述了接近充分就业、总体平衡的劳动力市场，但表示通胀仍然过高，并称维持当前利率区间需要持续的通胀下降证据。她明确以该证据为政策条件，表示若持续进展未能出现将很快收紧政策，使讲话带有明显的紧缩倾向。",
+     "depth": "评分高于50，是因为通胀评估明确偏鹰——通胀已连续五年多高于2%，她指出供给冲击、需求走强和预期失锚带来的上行风险——同时政策路径是不对称的：她对7月按兵不动感到满意，但这以持续的通胀下降证据为条件，并明确表示否则将很快收紧。劳动力市场维度确实是平衡而非鹰派，她称状况“大体平衡”且风险双向，并认为平衡的劳动力市场不应增加价格压力。主要张力在于她的基准情景仍预期在温和限制性政策和生产率增长帮助下逐步实现通胀下降，因此紧缩信号是有条件的，而非要求立即加息。"
+    },
+    "fr": {
+     "summary": "Collins décrit un marché du travail proche du plein emploi et globalement équilibré, mais affirme que l'inflation reste trop élevée et que maintenir la fourchette actuelle exige des preuves continues de désinflation. Elle conditionne explicitement sa politique à ces preuves, indiquant qu'elle resserrerait bientôt en leur absence, ce qui donne à ses propos un biais clairement restrictif.",
+     "depth": "Le score dépasse 50 parce que l'évaluation de l'inflation est nettement restrictive — l'inflation dépasse 2 % depuis plus de cinq ans et elle signale des risques haussiers liés aux chocs d'offre, à une demande plus forte et à des anticipations non ancrées — et parce que la trajectoire de politique est asymétrique : elle était à l'aise avec le statu quo de juillet, mais uniquement sous condition de preuves continues de désinflation, avec une volonté explicite de resserrer bientôt sinon. La dimension emploi est réellement équilibrée plutôt que restrictive, puisqu'elle qualifie les conditions de « globalement équilibrées » avec des risques bilatéraux et juge qu'un marché du travail équilibré ne devrait pas ajouter de pressions sur les prix. La principale tension est que son scénario modal anticipe encore une désinflation progressive aidée par une politique légèrement restrictive et les gains de productivité, de sorte que le signal de resserrement est conditionnel et non un appel à des hausses immédiates."
+    }
+   },
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "board-warsh20260828a",
+   "participantId": "warsh",
+   "date": "2026-08-28",
+   "title": "In Our Time",
+   "titleZh": "在我们的时代",
+   "titleFr": "En notre temps",
+   "venue": "speech",
+   "outlet": "Federal Reserve Board",
+   "sourceKind": "official",
+   "evidence": "full-text",
+   "sourceUrl": "https://www.federalreserve.gov/newsevents/speech/warsh20260828a.htm",
+   "sourceNote": null,
+   "score": 68,
+   "confidence": "high",
+   "components": {
+    "inflation": 78,
+    "employment": 55,
+    "policyPath": 66
+   },
+   "quotes": [
+    {
+     "en": "The Fed's preferred measure of inflation, the 12-month change in the PCE price index, stands at 3.7 percent, while the six-month change is 4.1 percent",
+     "zh": "美联储偏好的通胀指标——个人消费支出价格指数的12个月变化为3.7%，而6个月变化为4.1%。",
+     "fr": "La mesure d'inflation privilégiée de la Fed, la variation sur 12 mois de l'indice des prix des dépenses de consommation personnelle, s'établit à 3,7 %, tandis que la variation sur six mois est de 4,1 %."
+    },
+    {
+     "en": "So the Fed's predominant focus right now should be on prices",
+     "zh": "因此，美联储当前的首要关注点应该是价格。",
+     "fr": "La Fed doit donc actuellement concentrer son attention avant tout sur les prix."
+    },
+    {
+     "en": "Here is my standard: We must be confident that underlying inflation is moving to our objective, clearly and at sufficient speed. Otherwise, we have work to do",
+     "zh": "我的标准是：我们必须确信潜在通胀正在明确且以足够快的速度向我们的目标靠拢。否则，我们还有工作要做。",
+     "fr": "Voici mon critère : nous devons être convaincus que l'inflation sous-jacente se rapproche de notre objectif, clairement et à un rythme suffisant. Sinon, nous avons du travail à faire."
+    }
+   ],
+   "analysis": {
+    "en": {
+     "summary": "Warsh describes an economy that has strengthened, with labor markets stable and consistent with full employment, but inflation running above target (PCE 3.7 percent over 12 months, 4.1 percent over six months) with only modest progress in underlying trends. He says the Fed's predominant focus should be on prices and that unless underlying inflation is clearly moving to target at sufficient speed, 'we have work to do,' giving the remarks a clear tightening bias.",
+     "depth": "The score is above 50 because Warsh explicitly states inflation is too high, that the Fed's predominant focus should be on prices, and that absent confident progress toward 2 percent the Fed has 'work to do'—language pointing toward further restraint rather than easing. The inflation component is driven by the elevated PCE readings, the share of the basket with price increases above 3 percent, and his warning that expectations, while anchored, must be closely minded. The caveat is that he frames his stance as 'a discipline, not to a decision,' endorses awaiting new information before changing rates, and notes that broad financial conditions are not restrictive—so the signal is a bias, not an explicit call for near-term hikes."
+    },
+    "zh": {
+     "summary": "沃什描述了一个走强的经济：劳动力市场稳定且与充分就业相符，但通胀高于目标（PCE 12个月为3.7%，6个月为4.1%），潜在趋势的改善有限。他表示美联储当前的首要关注点应是价格，除非潜在通胀明确且以足够快的速度向目标靠拢，否则“我们还有工作要做”，这使讲话带有明确的紧缩倾向。",
+     "depth": "评分高于50，因为沃什明确表示通胀过高、美联储当前应首要关注价格，并称若不能确信通胀向2%取得进展，美联储“还有工作要做”——这一措辞指向进一步收紧而非宽松。通胀分项由高企的PCE读数、篮子中价格涨幅超过3%的比例以及他对预期虽锚定但须密切关注的警告所驱动。需要保留的是，他把立场表述为“一种纪律，而非一项决定”，支持在改变利率前等待新信息，并指出广义金融条件并不具有限制性——因此这是倾向性信号，而非明确的近期加息呼吁。"
+    },
+    "fr": {
+     "summary": "Warsh décrit une économie renforcée, avec des marchés du travail stables et compatibles avec le plein emploi, mais une inflation supérieure à la cible (PCE à 3,7 % sur 12 mois, 4,1 % sur six mois) et des progrès limités des tendances sous-jacentes. Il affirme que la Fed doit avant tout se concentrer sur les prix et que, sauf si l'inflation sous-jacente se rapproche clairement de la cible à un rythme suffisant, « nous avons du travail à faire », ce qui donne aux propos un biais clairement restrictif.",
+     "depth": "Le score dépasse 50 parce que Warsh déclare explicitement que l'inflation est trop élevée, que la Fed doit avant tout se concentrer sur les prix, et qu'à défaut de progrès convaincants vers 2 %, la Fed a « du travail à faire » — un langage orienté vers un durcissement supplémentaire plutôt que vers l'assouplissement. La composante inflation est portée par les lectures élevées du PCE, la part du panier dont les prix augmentent de plus de 3 % et son avertissement que les anticipations, bien qu'ancrées, doivent être étroitement surveillées. La nuance est qu'il présente sa position comme « une discipline, non une décision », approuve l'attente de nouvelles informations avant de modifier les taux et note que les conditions financières globales ne sont pas restrictives — il s'agit donc d'un biais, non d'un appel explicite à des hausses à court terme."
+    }
+   },
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "board-waller20260903a",
+   "participantId": "waller",
+   "date": "2026-09-03",
+   "title": "The Economic Outlook and Some Comments on My Policy Communication",
+   "titleZh": "经济展望及关于我政策沟通的一些看法",
+   "titleFr": "Les perspectives économiques et quelques remarques sur ma communication de politique monétaire",
+   "venue": "speech",
+   "outlet": "Federal Reserve Board",
+   "sourceKind": "official",
+   "evidence": "full-text",
+   "sourceUrl": "https://www.federalreserve.gov/newsevents/speech/waller20260903a.htm",
+   "sourceNote": null,
+   "score": 62,
+   "confidence": "high",
+   "components": {
+    "inflation": 68,
+    "employment": 55,
+    "policyPath": 62
+   },
+   "quotes": [
+    {
+     "en": "If there is continued progress toward our 2 percent goal, then I am willing to support holding the policy rate at its current level. But if inflation comes in hot, I would consider a rate hike",
+     "zh": "如果朝着我们2%目标的进展持续下去，那么我愿意支持将政策利率维持在当前水平。但如果通胀数据偏热，我会考虑加息。",
+     "fr": "Si les progrès vers notre objectif de 2 % se poursuivent, je suis prêt à soutenir le maintien du taux directeur à son niveau actuel. Mais si l'inflation ressort élevée, j'envisagerais une hausse des taux."
+    },
+    {
+     "en": "I judge that policy is currently only slightly restricting aggregate demand, and it may not take much acceleration in inflation to nudge me into supporting tighter policy",
+     "zh": "我判断目前的政策仅对总需求构成轻微限制，通胀不需要加速多少就可能促使我支持更紧的政策。",
+     "fr": "Je juge que la politique monétaire ne restreint actuellement que légèrement la demande globale, et il ne faudrait pas beaucoup d'accélération de l'inflation pour m'amener à soutenir une politique plus restrictive."
+    },
+    {
+     "en": "Inflation is elevated significantly above the FOMC's 2 percent goal and has exceeded that target for five and a half years",
+     "zh": "通胀显著高于联邦公开市场委员会2%的目标，并且已经连续五年半超过该目标。",
+     "fr": "L'inflation est nettement supérieure à l'objectif de 2 % du FOMC et a dépassé cette cible pendant cinq ans et demi."
+    }
+   ],
+   "analysis": {
+    "en": {
+     "summary": "Waller describes an economy growing a bit above 2 percent with a satisfactory labor market and inflation still well above 2 percent, though three-month core inflation has fallen steadily. He says he would support holding rates if disinflation continues but would consider a rate hike if August inflation comes in hot, leaving a mild tightening bias.",
+     "depth": "The score sits above 50 because Waller explicitly flags the possibility of a rate hike and says policy is only slightly restricting aggregate demand, so little inflation acceleration would push him toward tighter policy. The inflation assessment drives this: PCE at 3.7 percent and core at 3.3 percent over 12 months, with three-month core at 3.05 percent still inconsistent with the 2 percent goal, plus acknowledged upside risks from energy, AI-related tech goods prices, and possible tariffs. The caveat is that he also stresses the steady decline in three-month core inflation from 4.76 percent in February and says he is willing to support holding rates if progress continues, so the signal is conditional rather than a call for hikes."
+    },
+    "zh": {
+     "summary": "沃勒描述了一个增速略高于2%、劳动力市场状况令人满意、通胀仍远高于2%的经济，但三个月核心通胀已稳步下降。他表示若去通胀持续则愿意支持维持利率不变，但若8月通胀偏热会考虑加息，整体带有温和的紧缩倾向。",
+     "depth": "评分高于50，因为沃勒明确提到加息的可能性，并称政策目前仅对总需求构成轻微限制，因此通胀稍有加速就可能促使他支持更紧的政策。通胀评估是主要驱动因素：12个月PCE为3.7%、核心为3.3%，三个月核心通胀3.05%仍与2%目标不符，同时他承认能源、AI相关科技产品价格和可能的关税上调带来上行风险。需要保留的是，他也强调三个月核心通胀已从2月的4.76%稳步下降，并表示若进展持续愿意支持维持利率，因此这一信号是有条件的，而非明确呼吁加息。"
+    },
+    "fr": {
+     "summary": "Waller décrit une économie en croissance un peu supérieure à 2 %, un marché du travail satisfaisant et une inflation encore bien au-dessus de 2 %, même si l'inflation core sur trois mois a régulièrement reculé. Il indique qu'il soutiendrait un statu quo si la désinflation se poursuit mais envisagerait une hausse des taux si l'inflation d'août ressort élevée, ce qui laisse un léger biais restrictif.",
+     "depth": "Le score dépasse 50 parce que Waller évoque explicitement la possibilité d'une hausse des taux et juge que la politique ne restreint que légèrement la demande globale, si bien qu'une faible accélération de l'inflation le pousserait vers une politique plus restrictive. L'évaluation de l'inflation est le principal moteur : PCE à 3,7 % et core à 3,3 % sur 12 mois, avec un core sur trois mois à 3,05 % toujours incompatible avec l'objectif de 2 %, ainsi que des risques haussiers reconnus liés à l'énergie, aux prix des biens technologiques liés à l'IA et à d'éventuelles hausses de droits de douane. La nuance est qu'il souligne aussi la baisse régulière de l'inflation core sur trois mois depuis 4,76 % en février et se dit prêt à soutenir un statu quo si les progrès se poursuivent, de sorte que le signal est conditionnel plutôt qu'un appel à des hausses."
+    }
+   },
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "goolsbee-2026-09-21",
+   "participantId": "goolsbee",
+   "date": "2026-09-21",
+   "title": "OMFIF",
+   "titleZh": "OMFIF活动：不确定世界中的货币政策",
+   "titleFr": "Événement OMFIF : La politique monétaire dans un monde incertain",
+   "venue": "speech",
+   "outlet": "Federal Reserve Bank",
+   "sourceKind": "official",
+   "evidence": "full-text",
+   "sourceUrl": "https://www.chicagofed.org/publications/speeches/2026/sept-21-omfif",
+   "sourceNote": null,
+   "score": 66,
+   "confidence": "high",
+   "components": {
+    "inflation": 78,
+    "employment": 45,
+    "policyPath": 68
+   },
+   "quotes": [
+    {
+     "en": "If the forecast calls for large, persistent, recurring shocks, the central bank still has to restore price stability under its legal mandate—and the only way to bring inflation down is to raise rates and narrow the gap between supply and demand, even if it’s not in the exact same sectors where the cost shocks are occurring",
+     "zh": "如果预测显示将出现大规模、持续且反复的冲击，央行仍必须依据其法定职责恢复价格稳定——而降低通胀的唯一办法就是加息并缩小供需之间的缺口，即使成本冲击并非发生在完全相同的部门。",
+     "fr": "Si les prévisions annoncent des chocs importants, persistants et récurrents, la banque centrale doit tout de même rétablir la stabilité des prix au titre de son mandat légal — et le seul moyen de faire baisser l’inflation est de relever les taux et de réduire l’écart entre l’offre et la demande, même si ce n’est pas dans exactement les mêmes secteurs que ceux où se produisent les chocs de coûts."
+    },
+    {
+     "en": "We need evidence that these shocks are actually fading, or it’s hard to see a credible path back to 2% inflation—and harder still to justify continuing to look through them",
+     "zh": "我们需要证据表明这些冲击确实正在消退，否则很难看到一条可信的回归2%通胀的路径——而要继续对它们视而不见就更难说得通了。",
+     "fr": "Nous avons besoin de preuves que ces chocs s’estompent réellement, sinon il est difficile d’entrevoir un chemin crédible de retour à une inflation de 2 % — et plus difficile encore de justifier de continuer à les ignorer."
+    },
+    {
+     "en": "Our policy response to persistent supply shocks may not need to be as large as it would be if the inflation were coming from demand overheating. But it won’t be painless either",
+     "zh": "我们对持续性供给冲击的政策应对可能不需要像通胀源于需求过热时那样大。但它也不会毫无痛苦。",
+     "fr": "Notre réponse de politique monétaire aux chocs d’offre persistants n’a peut-être pas besoin d’être aussi forte que si l’inflation provenait d’une surchauffe de la demande. Mais elle ne sera pas indolore non plus."
+    }
+   ],
+   "analysis": {
+    "en": {
+     "summary": "Goolsbee argues that persistent supply shocks should no longer be looked through and that restoring price stability requires raising rates to narrow the supply-demand gap, while flagging service-sector inflation and possible AI data-center demand overheating as concerns. The remarks carry a mild tightening bias, tempered by his acknowledgment that the response to supply shocks need not be as large as for demand overheating.",
+     "depth": "The score sits above 50 because the policy signal is directional: he states that the only way to bring inflation down is to raise rates and that looking through persistent shocks won't work, and he notes forecasters have repeatedly pushed back the expected inflation peak to sometime in 2027. The inflation assessment is the strongest hawkish component, with elevated service-sector inflation and possible AI data-center construction spillover cited as signs of demand overheating where 'there is no ambiguity about how the Fed needs to respond.' The main caveat is the explicit tension he draws: because wages are sticky, fighting supply shocks forces employment below target, so the response 'may not need to be as large' as for demand-driven inflation, which keeps the score short of a strong tightening call."
+    },
+    "zh": {
+     "summary": "古尔斯比认为，持续性的供给冲击不应再被视而不见，恢复价格稳定需要加息以缩小供需缺口，同时他点名服务业通胀以及AI数据中心建设可能带来的需求过热值得担忧。整体表态带有温和的紧缩倾向，但他也承认对供给冲击的应对不必像需求过热时那样大，从而有所缓和。",
+     "depth": "评分高于50，是因为政策信号具有方向性：他明确表示降低通胀的唯一办法是加息，对持续性冲击视而不见行不通，并指出预测者已多次将通胀见顶时间推迟到2027年某个时候。通胀评估是最强的鹰派成分，他提到服务业通胀偏高以及AI数据中心建设可能外溢，这些是需求过热的迹象，而一旦需求过热，“美联储需要如何应对是毫无歧义的”。主要保留在于他明确指出的张力：由于工资具有粘性，对抗供给冲击会迫使就业低于目标，因此应对力度“可能不需要”像需求驱动型通胀那样大，这使评分未达到强烈紧缩呼吁的水平。"
+    },
+    "fr": {
+     "summary": "Goolsbee soutient que les chocs d’offre persistants ne doivent plus être ignorés et que rétablir la stabilité des prix exige de relever les taux pour réduire l’écart entre l’offre et la demande, tout en signalant l’inflation des services et une possible surchauffe de la demande liée aux centres de données d’IA. Le propos porte un biais restrictif modéré, tempéré par sa reconnaissance que la réponse aux chocs d’offre n’a pas besoin d’être aussi forte qu’en cas de surchauffe de la demande.",
+     "depth": "Le score dépasse 50 car le signal de politique monétaire est directionnel : il affirme que le seul moyen de faire baisser l’inflation est de relever les taux et qu’ignorer les chocs persistants ne fonctionnera pas, et il note que les prévisionnistes ont repoussé à plusieurs reprises le pic d’inflation attendu à un moment en 2027. L’évaluation de l’inflation est la composante la plus restrictive, avec l’inflation élevée des services et un possible débordement de la construction de centres de données d’IA cités comme signes de surchauffe de la demande, où « il n’y a aucune ambiguïté sur la manière dont la Fed doit réagir ». La principale réserve est la tension qu’il souligne explicitement : les salaires étant rigides, combattre les chocs d’offre force l’emploi sous sa cible, de sorte que la réponse « n’a peut-être pas besoin d’être aussi forte » qu’en cas d’inflation tirée par la demande, ce qui empêche le score d’atteindre un appel fort au resserrement."
+    }
+   },
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "board-barr20260929a",
+   "participantId": "barr",
+   "date": "2026-09-29",
+   "title": "Economic Conditions and Monetary Policy",
+   "titleZh": "经济状况与货币政策",
+   "titleFr": "Conditions économiques et politique monétaire",
+   "venue": "speech",
+   "outlet": "Federal Reserve Board",
+   "sourceKind": "official",
+   "evidence": "full-text",
+   "sourceUrl": "https://www.federalreserve.gov/newsevents/speech/barr20260929a.htm",
+   "sourceNote": null,
+   "score": 72,
+   "confidence": "high",
+   "components": {
+    "inflation": 82,
+    "employment": 55,
+    "policyPath": 78
+   },
+   "quotes": [
+    {
+     "en": "What is clear right now is that inflation is too high",
+     "zh": "目前清楚的是，通胀过高。",
+     "fr": "Ce qui est clair aujourd'hui, c'est que l'inflation est trop élevée."
+    },
+    {
+     "en": "Risks to achieving our inflation target have increased, while risks to the labor market have receded, so we need to recalibrate policy to get us in a better position that more evenly balances risks to both components of our dual mandate",
+     "zh": "实现通胀目标的风险已经上升，而劳动力市场的风险已经消退，因此我们需要重新校准政策，使我们处于更有利的位置，更均衡地平衡双重使命两方面的风险。",
+     "fr": "Les risques liés à l'atteinte de notre objectif d'inflation ont augmenté, tandis que les risques pour le marché du travail se sont atténués ; nous devons donc recalibrer la politique pour nous placer dans une meilleure position, équilibrant plus uniformément les risques pesant sur les deux volets de notre double mandat."
+    },
+    {
+     "en": "In my base case, further policy adjustments are likely to be needed to ensure inflation comes down to target in a timely fashion",
+     "zh": "在我的基准情形中，很可能需要进一步调整政策，以确保通胀及时回落至目标水平。",
+     "fr": "Dans mon scénario de référence, d'autres ajustements de politique seront probablement nécessaires pour garantir que l'inflation revienne à la cible en temps voulu."
+    }
+   ],
+   "analysis": {
+    "en": {
+     "summary": "Barr says inflation is too high, notes the FOMC raised rates this month, and expects further policy adjustments to bring inflation to target. The remarks carry a clear tightening bias, well above the neutral midpoint.",
+     "depth": "The score is above 50 because Barr explicitly states that inflation is too high, that risks to the inflation target have increased while labor-market risks have receded, and that further policy adjustments are likely needed in his base case. The inflation assessment is the strongest driver: he counts only two months of data consistent with 2 percent core PCE over the past 20 months and sees no clear trend toward a timely return. A caveat is that he describes the labor market as in rough balance and discusses AI's uncertain medium-term effects on productivity and r*, saying it is too early to know if higher equilibrium rates are in play."
+    },
+    "zh": {
+     "summary": "巴尔表示通胀过高，指出FOMC本月已加息，并预计需要进一步调整政策以使通胀回到目标。这些言论带有明显的紧缩倾向，远高于中性中点。",
+     "depth": "评分高于50，因为巴尔明确表示通胀过高，实现通胀目标的风险上升而劳动力市场风险消退，并且在他的基准情形中很可能需要进一步调整政策。通胀评估是最主要的驱动因素：他指出过去20个月中只有两个月的数据与2%的核心PCE通胀相符，且尚未看到及时回归2%的明确趋势。一个需要留意的张力是，他将劳动力市场描述为大致平衡，并讨论了AI对生产率和r*的中期不确定影响，称现在判断均衡利率是否上升还为时过早。"
+    },
+    "fr": {
+     "summary": "Barr déclare que l'inflation est trop élevée, note que le FOMC a relevé ses taux ce mois-ci et s'attend à de nouveaux ajustements de politique pour ramener l'inflation à la cible. Ces propos portent un biais restrictif clair, bien au-dessus du point neutre.",
+     "depth": "Le score dépasse 50 parce que Barr affirme explicitement que l'inflation est trop élevée, que les risques pour l'objectif d'inflation ont augmenté tandis que ceux du marché du travail se sont atténués, et que d'autres ajustements de politique seront probablement nécessaires dans son scénario de référence. L'évaluation de l'inflation est le principal moteur : il ne compte que deux mois de données compatibles avec une inflation PCE sous-jacente de 2 % sur les 20 derniers mois et ne voit pas de tendance claire vers un retour en temps voulu. Une nuance est qu'il décrit le marché du travail comme globalement équilibré et évoque les effets incertains à moyen terme de l'IA sur la productivité et le r*, estimant qu'il est trop tôt pour savoir si des taux d'équilibre plus élevés sont à l'œuvre."
+    }
+   },
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "board-jefferson20261001a",
+   "participantId": "jefferson",
+   "date": "2026-10-01",
+   "title": "The U.S. Economy and Monetary Policy",
+   "titleZh": "美国经济与货币政策",
+   "titleFr": "L'économie américaine et la politique monétaire",
+   "venue": "speech",
+   "outlet": "Federal Reserve Board",
+   "sourceKind": "official",
+   "evidence": "full-text",
+   "sourceUrl": "https://www.federalreserve.gov/newsevents/speech/jefferson20261001a.htm",
+   "sourceNote": null,
+   "score": 66,
+   "confidence": "high",
+   "components": {
+    "inflation": 78,
+    "employment": 55,
+    "policyPath": 68
+   },
+   "quotes": [
+    {
+     "en": "However, inflation is too high and has exceeded the Federal Reserve's 2 percent target for more than five years",
+     "zh": "然而，通胀过高，且已连续五年多高于美联储2%的目标。",
+     "fr": "Cependant, l'inflation est trop élevée et dépasse l'objectif de 2 pour cent de la Réserve fédérale depuis plus de cinq ans."
+    },
+    {
+     "en": "I view risks to my inflation forecast as tilted to the upside due to recent geopolitical developments and stronger-than-anticipated aggregate demand",
+     "zh": "我认为，由于近期地缘政治事态发展和强于预期的总需求，我的通胀预测风险偏向上行。",
+     "fr": "Je considère que les risques pesant sur mes prévisions d'inflation sont orientés à la hausse en raison de l'évolution géopolitique récente et d'une demande globale plus forte que prévu."
+    },
+    {
+     "en": "I supported that decision because I saw it as the appropriate policy to pursue the Fed's dual mandate",
+     "zh": "我支持这一决定，因为我认为这是追求美联储双重使命的适当政策。",
+     "fr": "J'ai soutenu cette décision parce que je la considérais comme la politique appropriée pour poursuivre le double mandat de la Fed."
+    }
+   ],
+   "analysis": {
+    "en": {
+     "summary": "Jefferson describes an economy with solid activity and a stabilized labor market near maximum employment, but inflation above target for more than five years with upside risks, and he explains his support for the September quarter-point rate increase. The remarks carry a mild tightening bias: he endorses the recent hike and flags inflation risks, while declining to pre-commit to further moves.",
+     "depth": "The score sits above 50 because the inflation assessment is clearly hawkish—he calls inflation 'too high' for over five years, cites elevated short-term expectations, and says risks to his inflation forecast are 'tilted to the upside'—and he explicitly backed the September hike as needed to keep expectations anchored. The policy-path component is only moderately hawkish, since he frames future adjustments as data-dependent and says judgment 'may take more time' rather than signaling further hikes. A tension is that he expects inflation to resume declining toward 2 percent as energy and other shocks fade, and he sees labor-market risks as 'largely balanced,' which tempers the tightening signal."
+    },
+    "zh": {
+     "summary": "杰斐逊描述了一个经济活动稳健、劳动力市场在接近最大就业水平上趋于稳定的经济，但通胀已连续五年多高于目标且风险偏向上行，并解释了他对9月加息25个基点的支持。讲话带有温和的紧缩倾向：他认可近期的加息并强调通胀风险，但未预先承诺进一步行动。",
+     "depth": "评分高于50，是因为通胀评估明显偏鹰——他称通胀五年多来“过高”，提到短期通胀预期偏高，并表示其通胀预测风险“偏向上行”——且他明确支持9月加息以锚定预期。政策路径分项仅属温和鹰派，因为他将未来调整描述为依赖数据，并称形成判断“可能需要更多时间”，而非暗示进一步加息。一个张力在于，他预计随着能源等冲击消退通胀将恢复向2%回落，且他认为劳动力市场风险“大体平衡”，这削弱了紧缩信号。"
+    },
+    "fr": {
+     "summary": "Jefferson décrit une économie à l'activité solide et un marché du travail stabilisé proche du plein emploi, mais une inflation supérieure à la cible depuis plus de cinq ans avec des risques orientés à la hausse, et il explique son soutien à la hausse de taux d'un quart de point de septembre. Le discours porte un biais restrictif modéré : il valide la hausse récente et souligne les risques d'inflation, sans s'engager sur de nouvelles mesures.",
+     "depth": "Le score dépasse 50 car l'évaluation de l'inflation est nettement restrictive — il qualifie l'inflation de « trop élevée » depuis plus de cinq ans, évoque des anticipations de court terme élevées et juge les risques sur ses prévisions « orientés à la hausse » — et il a explicitement soutenu la hausse de septembre pour ancrer les anticipations. La composante trajectoire de politique n'est que modérément restrictive, puisqu'il présente les ajustements futurs comme dépendants des données et indique que son jugement « pourrait prendre plus de temps » plutôt que de signaler de nouvelles hausses. Une tension réside dans le fait qu'il anticipe un retour de l'inflation vers 2 pour cent à mesure que les chocs s'estompent et qu'il juge les risques sur l'emploi « globalement équilibrés », ce qui atténue le signal restrictif."
+    }
+   },
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "board-waller20261008a",
+   "participantId": "waller",
+   "date": "2026-10-08",
+   "title": "The Signaling Value of the Summary of Economic Projections",
+   "titleZh": "经济预测摘要的信号价值",
+   "titleFr": "La valeur de signalisation du résumé des projections économiques",
+   "venue": "speech",
+   "outlet": "Federal Reserve Board",
+   "sourceKind": "official",
+   "evidence": "full-text",
+   "sourceUrl": "https://www.federalreserve.gov/newsevents/speech/waller20261008a.htm",
+   "sourceNote": null,
+   "score": 74,
+   "confidence": "high",
+   "components": {
+    "inflation": 82,
+    "employment": 58,
+    "policyPath": 78
+   },
+   "quotes": [
+    {
+     "en": "When the first inflation reading for August came in hot just before the FOMC's September meeting, it was impossible to deny that inflation was still too high and not making sufficient progress toward our target",
+     "zh": "当8月的第一份通胀数据在FOMC 9月会议前夕表现强劲时，无法否认通胀仍然过高，且未朝着我们的目标取得足够进展。",
+     "fr": "Lorsque la première lecture de l'inflation d'août est ressortie élevée juste avant la réunion de septembre du FOMC, il était impossible de nier que l'inflation était encore trop élevée et ne progressait pas suffisamment vers notre objectif."
+    },
+    {
+     "en": "Overall, the new data reinforce my view that the labor market is stable and inflation is too high. For at least the near term, policy will be focused on the inflation side of our mandate",
+     "zh": "总体而言，新数据强化了我的看法，即劳动力市场稳定而通胀过高。至少在近期，政策将聚焦于我们使命中的通胀方面。",
+     "fr": "Dans l'ensemble, les nouvelles données renforcent mon point de vue selon lequel le marché du travail est stable et l'inflation est trop élevée. Au moins à court terme, la politique sera axée sur le volet inflation de notre mandat."
+    },
+    {
+     "en": "If the economic data continue to come in as expected, I anticipate additional hikes to support a timelier return of inflation to our 2 percent goal. But there is some flexibility about when those hikes will occur",
+     "zh": "如果经济数据继续符合预期，我预计会有进一步加息，以支持通胀更及时地回归我们2%的目标。但加息何时发生存在一定灵活性。",
+     "fr": "Si les données économiques continuent d'évoluer comme prévu, j'anticipe des hausses supplémentaires pour favoriser un retour plus rapide de l'inflation vers notre objectif de 2 pour cent. Mais il existe une certaine flexibilité quant au moment où ces hausses interviendront."
+    }
+   ],
+   "analysis": {
+    "en": {
+     "summary": "Waller explains that his September vote to raise rates reflected months of evidence that the labor market had stabilized while inflation progress stalled, and he states that inflation is still too high and policy will focus on the inflation side of the mandate. He anticipates additional hikes if data come in as expected, giving the remarks a clear tightening bias.",
+     "depth": "The score is well above 50 because Waller explicitly says inflation is too high and not making sufficient progress, judges the prior policy setting insufficient to return inflation to 2 percent in a timely manner, and anticipates additional hikes. The inflation component is the strongest driver, reinforced by his concern that five and a half years above target could push up inflation expectations, while the labor market is described as solid and stable rather than a source of easing pressure. The main caveat is that he frames the path as flexible and data-dependent, saying hikes need not come at consecutive meetings and that the pace and size should remain adjustable, which tempers the hawkishness relative to an unconditional call for more tightening."
+    },
+    "zh": {
+     "summary": "沃勒解释说，他9月投票加息反映了数月来的证据：劳动力市场已趋稳，而通胀进展停滞；他表示通胀仍然过高，政策将聚焦于使命中的通胀方面。如果数据符合预期，他预计会有进一步加息，这使讲话带有明确的紧缩倾向。",
+     "depth": "得分远高于50，因为沃勒明确表示通胀过高且未取得足够进展，判断此前政策设定不足以使通胀及时回归2%，并预计会有进一步加息。通胀分项是最主要的驱动因素，他对通胀连续五年半高于目标可能推高通胀预期的担忧进一步强化了这一点，而劳动力市场被描述为稳健稳定，而非宽松压力的来源。主要保留之处在于，他将路径描述为灵活且依赖数据，称加息不必在连续会议上进行，步伐和幅度应保持可调，这相对于无条件呼吁更多紧缩而言缓和了鹰派程度。"
+    },
+    "fr": {
+     "summary": "Waller explique que son vote de septembre en faveur d'une hausse des taux reflétait des mois de preuves que le marché du travail s'était stabilisé tandis que les progrès sur l'inflation stagnaient, et il déclare que l'inflation est encore trop élevée et que la politique se concentrera sur le volet inflation de son mandat. Il anticipe des hausses supplémentaires si les données évoluent comme prévu, ce qui donne à ses propos un biais clairement restrictif.",
+     "depth": "Le score est bien supérieur à 50 car Waller déclare explicitement que l'inflation est trop élevée et ne progresse pas suffisamment, juge que le réglage antérieur de la politique était insuffisant pour ramener l'inflation à 2 pour cent en temps voulu, et anticipe des hausses supplémentaires. La composante inflation est le principal moteur, renforcée par sa crainte que cinq ans et demi au-dessus de la cible ne poussent à la hausse les anticipations d'inflation, tandis que le marché du travail est décrit comme solide et stable plutôt que comme une source de pression en faveur d'un assouplissement. La principale réserve est qu'il présente la trajectoire comme flexible et dépendante des données, indiquant que les hausses n'ont pas besoin d'intervenir lors de réunions consécutives et que le rythme et l'ampleur doivent rester ajustables, ce qui tempère le caractère restrictif par rapport à un appel inconditionnel à un resserrement supplémentaire."
+    }
+   },
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "collins-2026-10-13",
+   "participantId": "collins",
+   "date": "2026-10-13",
+   "title": "Perspectives on the Economy and the Banking Landscape",
+   "titleZh": "对经济与银行业格局的看法",
+   "titleFr": "Perspectives sur l’économie et le paysage bancaire",
+   "venue": "speech",
+   "outlet": "Federal Reserve Bank of Boston",
+   "sourceKind": "official",
+   "evidence": "full-text",
+   "sourceUrl": "https://www.bostonfed.org/news-and-events/speeches/2026/perspectives-economy-banking-landscape.aspx",
+   "sourceNote": null,
+   "score": 72,
+   "confidence": "high",
+   "components": {
+    "inflation": 78,
+    "employment": 50,
+    "policyPath": 80
+   },
+   "quotes": [
+    {
+     "en": "With elevated risks of persistently high inflation, but more limited downside risks to the real economy and labor market, I believe it is appropriate for the Federal Open Market Committee (the FOMC) to focus on the inflation side of the Fed’s dual mandate",
+     "zh": "鉴于通胀持续高企的风险上升，而实体经济与劳动力市场的下行风险较为有限，我认为联邦公开市场委员会（FOMC）应当聚焦于美联储双重使命中的通胀方面。",
+     "fr": "Compte tenu des risques élevés d’une inflation durablement élevée, mais de risques baissiers plus limités pour l’économie réelle et le marché du travail, je pense qu’il est approprié que le Federal Open Market Committee (le FOMC) se concentre sur le volet inflation du double mandat de la Fed."
+    },
+    {
+     "en": "I also currently expect that it will be appropriate to raise rates a bit further before the end of the year to ensure a timely and durable return of inflation to the Committee’s 2 percent target",
+     "zh": "我目前还预计，在年底前进一步小幅加息将是合适的，以确保通胀及时且持久地回归委员会2%的目标。",
+     "fr": "Je m’attends également actuellement à ce qu’il soit approprié de relever un peu plus les taux avant la fin de l’année afin d’assurer un retour opportun et durable de l’inflation à l’objectif de 2 pour cent du Comité."
+    },
+    {
+     "en": "But several other scenarios are also plausible – and I see two as particularly salient. Each seems almost as likely as my modal outlook, and each highlights the risk of inflation staying above target for longer",
+     "zh": "但其他几种情景也同样可能——我认为其中两种尤为突出。每一种的可能性都几乎与我的基准展望相当，且都凸显了通胀在更长时间内高于目标的风险。",
+     "fr": "Mais plusieurs autres scénarios sont également plausibles – et j’en vois deux comme particulièrement saillants. Chacun semble presque aussi probable que mon scénario modal, et chacun met en évidence le risque que l’inflation reste au-dessus de la cible plus longtemps."
+    }
+   ],
+   "analysis": {
+    "en": {
+     "summary": "Collins describes an economy with a broadly balanced labor market but inflation notably above the 2 percent target for five and a half years, and she says elevated risks of persistently high inflation warrant focusing on the inflation side of the mandate. She supported last month's 25 basis point hike and expects it will be appropriate to raise rates a bit further before year-end, giving the remarks a clear tightening bias.",
+     "depth": "The score is well above 50 because Collins explicitly endorses further tightening, saying she expects it will be appropriate to raise rates a bit further before the end of the year, and because she frames two of her alternative scenarios as almost as likely as her modal outlook and each highlighting the risk of inflation staying above target for longer. Her inflation assessment is the main driver: inflation has been above target for five and a half years, total PCE was 3.4 percent and core 3 percent over the 12 months ending in August, and she expects both to run above target in coming months on refined energy products and AI-buildout-related prices. The caveat is that she calls the labor market broadly balanced with two-sided risks, sees GDP strength as reflecting productive capacity rather than excess demand, and makes her call for further action conditional on how incoming data shape her outlook and the balance of risks."
+    },
+    "zh": {
+     "summary": "柯林斯描述了一个劳动力市场大体平衡、但通胀在五年半里明显高于2%目标的经济体，并表示通胀持续高企的风险上升，因此应聚焦于使命中的通胀方面。她支持上月加息25个基点，并预计年底前进一步小幅加息将是合适的，这使本次讲话带有明确的紧缩倾向。",
+     "depth": "得分远高于50，因为柯林斯明确支持进一步紧缩，称她预计年底前进一步小幅加息将是合适的，并且她将两种替代情景视为几乎与基准展望同样可能，而每种都凸显通胀在更长时间内高于目标的风险。她的通胀评估是主要驱动因素：通胀已连续五年半高于目标，截至8月的12个月总PCE为3.4%、核心为3%，她预计未来几个月两者都将因精炼能源产品和人工智能建设相关价格而高于目标。需要保留的一点是，她称劳动力市场大体平衡且风险是双向的，认为GDP强劲反映的是生产能力而非需求过剩，并且她关于进一步行动的看法取决于后续数据如何塑造其展望和风险平衡。"
+    },
+    "fr": {
+     "summary": "Collins décrit une économie dont le marché du travail est globalement équilibré mais dont l’inflation dépasse nettement la cible de 2 pour cent depuis cinq ans et demi, et elle estime que les risques élevés d’une inflation durablement élevée justifient de se concentrer sur le volet inflation du mandat. Elle a soutenu la hausse de 25 points de base du mois dernier et s’attend à ce qu’il soit approprié de relever un peu plus les taux avant la fin de l’année, ce qui donne à ces propos un biais clairement restrictif.",
+     "depth": "Le score est bien supérieur à 50 parce que Collins approuve explicitement un resserrement supplémentaire, déclarant qu’elle s’attend à ce qu’il soit approprié de relever un peu plus les taux avant la fin de l’année, et parce qu’elle présente deux de ses scénarios alternatifs comme presque aussi probables que son scénario modal, chacun mettant en évidence le risque que l’inflation reste au-dessus de la cible plus longtemps. Son évaluation de l’inflation est le principal moteur : l’inflation dépasse la cible depuis cinq ans et demi, le PCE total était de 3,4 pour cent et le PCE core de 3 pour cent sur les douze mois jusqu’en août, et elle s’attend à ce que les deux dépassent la cible dans les mois à venir en raison des produits énergétiques raffinés et des prix liés à la construction d’infrastructures d’IA. La réserve est qu’elle qualifie le marché du travail de globalement équilibré avec des risques bilatéraux, voit la vigueur du PIB comme reflétant la capacité productive plutôt qu’une demande excédentaire, et conditionne son appel à une action supplémentaire à la manière dont les données à venir façonneront ses perspectives et l’équilibre des risques."
+    }
+   },
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "musalem-2026-10-30",
+   "participantId": "musalem",
+   "date": "2026-10-30",
+   "title": "Remarks on the U.S. Economy and Monetary Policy",
+   "titleZh": "关于美国经济与货币政策的讲话",
+   "titleFr": "Remarques sur l'économie américaine et la politique monétaire",
+   "venue": "speech",
+   "outlet": "Federal Reserve Bank of St. Louis",
+   "sourceKind": "official",
+   "evidence": "full-text",
+   "sourceUrl": "https://www.stlouisfed.org/from-the-president/remarks/2026/remarks-on-us-economy-and-monetary-policy-somc",
+   "sourceNote": null,
+   "score": 82,
+   "confidence": "high",
+   "components": {
+    "inflation": 88,
+    "employment": 50,
+    "policyPath": 85
+   },
+   "quotes": [
+    {
+     "en": "I judge that additional firming of monetary policy will be necessary, and soon",
+     "zh": "我判断，进一步收紧货币政策将是必要的，而且宜早不宜迟。",
+     "fr": "Je juge qu'un durcissement supplémentaire de la politique monétaire sera nécessaire, et bientôt."
+    },
+    {
+     "en": "Inflation is too high, exceeding the FOMC’s 2% target. I perceive inflation risks are skewed toward persistent above-target inflation",
+     "zh": "通胀过高，超过了FOMC 2%的目标。我认为通胀风险偏向于持续高于目标的通胀。",
+     "fr": "L'inflation est trop élevée, dépassant l'objectif de 2 % du FOMC. Je perçois les risques d'inflation comme orientés vers une inflation durablement supérieure à la cible."
+    },
+    {
+     "en": "In my view, policy remains accommodative, and further firming will likely be necessary to ensure inflation converges to 2% in a timely manner",
+     "zh": "在我看来，政策仍具宽松性，可能需要进一步收紧，以确保通胀及时向2%收敛。",
+     "fr": "À mon sens, la politique reste accommodante, et un durcissement supplémentaire sera probablement nécessaire pour assurer une convergence de l'inflation vers 2 % en temps voulu."
+    }
+   ],
+   "analysis": {
+    "en": {
+     "summary": "Musalem said inflation is too high and broad-based, that inflation risks are skewed toward persistent above-target inflation, and that additional firming of monetary policy will be necessary and soon. The remarks carry a strongly hawkish bias, with an explicit call for further tightening rather than a neutral data-dependent stance.",
+     "depth": "The score is well above 50 because the speech contains an explicit, time-bound tightening call: additional firming is judged necessary and soon, and policy is described as still accommodative. The inflation assessment reinforces this, with headline and core running at 3% or higher, sticky services inflation, and risks skewed toward persistent above-target inflation, while the labor market is described as balanced around full employment and not driving inflation. A caveat is that Musalem explicitly presents a less likely but plausible scenario in which no further firming is required, and he stresses moving in smaller incremental steps while expectations are anchored, which tempers the urgency somewhat."
+    },
+    "zh": {
+     "summary": "穆萨勒姆表示通胀过高且范围广泛，通胀风险偏向于持续高于目标，并判断进一步收紧货币政策将是必要的且宜早不宜迟。这些言论带有强烈的鹰派倾向，明确呼吁进一步收紧，而非中性的数据依赖立场。",
+     "depth": "评分远高于50，因为讲话包含明确且有时限的收紧呼吁：判断进一步收紧是必要的且宜早不宜迟，并称政策仍具宽松性。通胀评估进一步强化了这一点：整体和核心通胀在3%或以上，服务通胀黏性，风险偏向持续高于目标，而劳动力市场被描述为围绕充分就业保持平衡且并非通胀驱动因素。一个保留之处是，穆萨勒姆明确提出了一个可能性较低但仍合理的情景，即无需进一步收紧，并强调在预期锚定下采取较小的渐进步骤，这在一定程度上缓和了紧迫性。"
+    },
+    "fr": {
+     "summary": "Musalem a déclaré que l'inflation est trop élevée et généralisée, que les risques d'inflation sont orientés vers une inflation durablement supérieure à la cible, et qu'un durcissement supplémentaire de la politique monétaire sera nécessaire et bientôt. Ces remarques portent un biais nettement hawkish, avec un appel explicite à un durcissement supplémentaire plutôt qu'une position neutre dépendante des données.",
+     "depth": "Le score est bien supérieur à 50 car le discours contient un appel explicite et daté au durcissement : un durcissement supplémentaire est jugé nécessaire et bientôt, et la politique est décrite comme encore accommodante. L'évaluation de l'inflation renforce ce point, avec une inflation globale et sous-jacente à 3 % ou plus, une inflation des services persistante et des risques orientés vers une inflation durablement supérieure à la cible, tandis que le marché du travail est décrit comme équilibré autour du plein emploi et non moteur de l'inflation. Une nuance : Musalem présente explicitement un scénario moins probable mais plausible où aucun durcissement supplémentaire n'est requis, et il insiste sur des ajustements progressifs plus petits tant que les anticipations sont ancrées, ce qui atténue quelque peu l'urgence."
+    }
+   },
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "barkin-cnbc-2026-11-05",
+   "participantId": "barkin",
+   "date": "2026-11-05",
+   "title": "CNBC interview at the Richmond Fed CFO Summit",
+   "titleZh": "在里士满联储首席财务官峰会上的CNBC采访",
+   "titleFr": "Entretien CNBC lors du sommet des directeurs financiers de la Fed de Richmond",
+   "venue": "television",
+   "outlet": "CNBC",
+   "sourceKind": "media",
+   "evidence": "report",
+   "sourceUrl": "https://www.cnbc.com/2026/11/05/barkin-sees-interest-rate-hikes-ahead-but-at-a-gradual-pace.html",
+   "sourceNote": null,
+   "score": 72,
+   "confidence": "medium",
+   "components": {
+    "inflation": 78,
+    "employment": 70,
+    "policyPath": 70
+   },
+   "quotes": [
+    {
+     "en": "Unemployment's near record lows, and inflation is too high. That means the path is pretty straightforward. The question, of course, is pace",
+     "zh": "失业率接近历史低点，而通胀过高。这意味着路径相当明确。当然，问题在于节奏。",
+     "fr": "Le chômage est proche de ses plus bas historiques et l'inflation est trop élevée. Cela signifie que la trajectoire est assez claire. La question, bien sûr, est le rythme."
+    },
+    {
+     "en": "Gradual makes sense if you think there's uncertainty in the world, and if you think that there's information you're going to get in the period. And I think that's still a pace that makes sense to me",
+     "zh": "如果你认为世界上存在不确定性，并且认为在这段时间内会获得更多信息，那么渐进是合理的。我认为这对我来说仍然是一个合理的节奏。",
+     "fr": "Un rythme progressif a du sens si vous pensez qu'il y a de l'incertitude dans le monde et que vous pensez que vous obtiendrez des informations au cours de la période. Et je pense que c'est toujours un rythme qui me semble sensé."
+    },
+    {
+     "en": "If you're restricting the economy, presumably you're restricting consumption, which is you know roughly two-thirds of the economy, and that's relatively elevated",
+     "zh": "如果你在限制经济，想必你也在限制消费，而你知道消费大约占经济的三分之二，而且它相对处于高位。",
+     "fr": "Si vous restreignez l'économie, vous restreignez vraisemblablement la consommation, qui représente vous le savez environ deux tiers de l'économie, et celle-ci est relativement élevée."
+    }
+   ],
+   "analysis": {
+    "en": {
+     "summary": "Barkin said unemployment is near record lows and inflation is too high, making the policy path 'pretty straightforward' toward further rate increases, with only the pace in question. He favors a gradual pace and sees current policy as close to neutral or slightly accommodative, giving the remarks a clear tightening bias.",
+     "depth": "The score is well above 50 because Barkin explicitly expects the central bank will have to raise rates further and frames the direction as straightforward, driven by his statement that inflation is too high alongside near-record-low unemployment. His inflation assessment is the strongest component, reinforced by calling inflation 'the most important risk right now' and noting that September's move and future actions should affect it. The main caveat is that he emphasizes gradualism and uncertainty, and he describes policy as only 'a little bit accommodative' near neutral, so this is a mild-to-moderate tightening bias rather than an urgent call for aggressive hikes."
+    },
+    "zh": {
+     "summary": "巴尔金表示失业率接近历史低点而通胀过高，使政策路径“相当明确”地指向进一步加息，唯一的问题是节奏。他倾向于渐进节奏，并认为当前政策接近中性或略偏宽松，因此这些言论带有明确的紧缩倾向。",
+     "depth": "评分远高于50，因为巴尔金明确预计央行将不得不进一步加息，并将方向描述为明确，这源于他关于通胀过高且失业率接近历史低点的表态。他的通胀评估是最强的组成部分，并因称通胀为“当前最重要的风险”以及指出9月行动和未来举措应会影响通胀而得到强化。主要保留在于他强调渐进和不确定性，并将政策描述为仅接近中性、略偏“宽松”，因此这是温和至中度的紧缩倾向，而非紧急呼吁大幅加息。"
+    },
+    "fr": {
+     "summary": "Barkin a déclaré que le chômage est proche de ses plus bas historiques et que l'inflation est trop élevée, rendant la trajectoire de politique « assez claire » vers de nouvelles hausses de taux, seule la cadence étant en question. Il privilégie un rythme progressif et juge la politique actuelle proche de la neutralité ou légèrement accommodante, ce qui donne à ses propos un biais clairement restrictif.",
+     "depth": "Le score est bien supérieur à 50 car Barkin s'attend explicitement à ce que la banque centrale doive relever ses taux davantage et présente la direction comme évidente, porté par son affirmation que l'inflation est trop élevée alors que le chômage est proche de ses plus bas historiques. Son évaluation de l'inflation est la composante la plus forte, renforcée par sa description de l'inflation comme « le risque le plus important actuellement » et par sa remarque que le mouvement de septembre et les actions futures devraient l'affecter. La principale réserve est qu'il insiste sur le gradualisme et l'incertitude et décrit la politique comme seulement « un peu accommodante » près de la neutralité, ce qui en fait un biais restrictif modéré plutôt qu'un appel urgent à des hausses agressives."
+    }
+   },
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "daly-cnbc-2026-11-06",
+   "participantId": "daly",
+   "date": "2026-11-06",
+   "title": "“Treadmill of high inflation” interview",
+   "titleZh": "“高通胀的跑步机”访谈",
+   "titleFr": "Entretien « Le tapis roulant de la forte inflation »",
+   "venue": "television",
+   "outlet": "CNBC",
+   "sourceKind": "media",
+   "evidence": "report",
+   "sourceUrl": "https://www.cnbc.com/2026/11/06/fed-daly-interest-rates-inflation.html",
+   "sourceNote": null,
+   "score": 68,
+   "confidence": "medium",
+   "components": {
+    "inflation": 78,
+    "employment": 55,
+    "policyPath": 68
+   },
+   "quotes": [
+    {
+     "en": "My expectation is we're going to have to tighten policy further. Exactly when and how much is still to be decided because we just have to take all the variables that are coming in",
+     "zh": "我的预期是我们将不得不进一步收紧政策。具体何时收紧、收紧多少仍有待决定，因为我们必须考虑所有正在出现的变化因素，",
+     "fr": "Mon attente est que nous allons devoir resserrer davantage la politique. Le moment exact et l'ampleur restent à décider, car nous devons simplement prendre en compte toutes les variables qui arrivent,"
+    },
+    {
+     "en": "This has been high for too long, almost six years, and we're really starting to feel the burden of that spread everywhere",
+     "zh": "这种情况已经持续过高太久了，将近六年，我们真的开始感受到这种负担在各处蔓延。",
+     "fr": "Cela reste élevé depuis trop longtemps, presque six ans, et nous commençons vraiment à ressentir le fardeau de cette situation partout."
+    },
+    {
+     "en": "The job market remains stable and solid, but not booming, and you see real wages falling because those wages are not really keeping up with inflation",
+     "zh": "就业市场依然稳定而稳健，但并未繁荣，而且你会看到实际工资在下降，因为这些工资并没有真正跟上通胀，",
+     "fr": "Le marché du travail reste stable et solide, mais sans être en plein essor, et l'on voit les salaires réels baisser parce que ces salaires ne suivent pas vraiment l'inflation,"
+    }
+   ],
+   "analysis": {
+    "en": {
+     "summary": "Daly said she expects the Fed will need to tighten policy further, while describing inflation as persistently high and weighing on households. The remarks carry a mild-to-moderate tightening bias, tempered by her support for a gradual approach and the recent hold.",
+     "depth": "The score sits above 50 because Daly explicitly states that further tightening is likely needed and frames inflation as having been high for too long, which skews the inflation assessment hawkish. Her policy-path language is directional but deliberately uncommitted on timing and magnitude, and she endorses the prior meeting's hold and a gradual approach. A tension appears in her labor-market read: she calls the jobs report good news and the market stable but not booming, while noting real wages are falling behind inflation, so employment is not a clean hawkish driver."
+    },
+    "zh": {
+     "summary": "戴利表示她预计美联储将需要进一步收紧政策，同时称通胀持续处于高位并给家庭带来负担。这些言论带有温和至中度的紧缩倾向，但被她支持渐进方式和近期按兵不动的立场所缓和。",
+     "depth": "评分高于50，是因为戴利明确表示可能需要进一步收紧，并称通胀过高已持续太久，这使通胀评估偏向鹰派。她的政策路径措辞具有方向性，但在时机和幅度上刻意不作承诺，并且她认可上次会议按兵不动和渐进方式。她的劳动力市场判断存在张力：她称就业报告是好消息、市场稳定但并未繁荣，同时指出实际工资落后于通胀，因此就业并非明确的鹰派驱动因素。"
+    },
+    "fr": {
+     "summary": "Daly a déclaré qu'elle s'attend à ce que la Fed doive resserrer davantage sa politique, tout en décrivant une inflation durablement élevée qui pèse sur les ménages. Ces propos traduisent un biais restrictif léger à modéré, tempéré par son soutien à une approche graduelle et au statu quo récent.",
+     "depth": "Le score dépasse 50 parce que Daly affirme explicitement qu'un resserrement supplémentaire est probablement nécessaire et présente l'inflation comme élevée depuis trop longtemps, ce qui oriente l'évaluation de l'inflation vers le hawkish. Son discours sur la trajectoire de la politique est directionnel mais volontairement non engageant sur le calendrier et l'ampleur, et elle approuve le statu quo de la réunion précédente ainsi qu'une approche graduelle. Une tension apparaît dans sa lecture du marché du travail : elle qualifie le rapport sur l'emploi de bonne nouvelle et le marché de stable mais sans boom, tout en notant que les salaires réels reculent face à l'inflation, de sorte que l'emploi n'est pas un moteur hawkish net."
+    }
+   },
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "barkin-2026-11-09",
+   "participantId": "barkin",
+   "date": "2026-11-09",
+   "title": "The Rooms Driving the Economy",
+   "titleZh": "驱动经济的那些房间",
+   "titleFr": "Les pièces qui font tourner l'économie",
+   "venue": "speech",
+   "outlet": "Federal Reserve Bank",
+   "sourceKind": "official",
+   "evidence": "full-text",
+   "sourceUrl": "https://www.richmondfed.org/press_room/speeches/thomas_i_barkin/2026/barkin_speech_20261109",
+   "sourceNote": null,
+   "score": 62,
+   "confidence": "high",
+   "components": {
+    "inflation": 72,
+    "employment": 55,
+    "policyPath": 60
+   },
+   "quotes": [
+    {
+     "en": "Today, with demand healthy and inflation stubbornly elevated, the appropriate direction of monetary policy is relatively straightforward",
+     "zh": "今天，在需求健康且通胀顽固高企的情况下，货币政策的适当方向相对明确。",
+     "fr": "Aujourd'hui, avec une demande saine et une inflation obstinément élevée, la direction appropriée de la politique monétaire est relativement claire."
+    },
+    {
+     "en": "Should the economy remain on its current path, the risk lies on the inflation side of our dual mandate",
+     "zh": "如果经济保持当前路径，风险就落在我们双重使命中的通胀一侧。",
+     "fr": "Si l'économie reste sur sa trajectoire actuelle, le risque se situe du côté de l'inflation de notre double mandat."
+    },
+    {
+     "en": "However, risks to the demand outlook remain easy to envision. Because of that, it is wise to move policy with care",
+     "zh": "然而，需求前景面临的风险仍然很容易设想。因此，审慎地推进政策是明智的。",
+     "fr": "Cependant, les risques pesant sur les perspectives de demande restent faciles à envisager. C'est pourquoi il est sage de faire évoluer la politique avec prudence."
+    }
+   ],
+   "analysis": {
+    "en": {
+     "summary": "Barkin describes a resilient economy with healthy demand, broad-based cost pressures, and inflation stubbornly above target, and says the appropriate direction of monetary policy is relatively straightforward while urging care given demand risks. The bias is mildly hawkish: the inflation risk is explicitly on the upside, but he stops short of calling for further hikes.",
+     "depth": "The score sits above 50 because Barkin states that with demand healthy and inflation stubbornly elevated the appropriate policy direction is relatively straightforward, and that on the current path the risk lies on the inflation side of the dual mandate, reinforced by firms reporting broad-based cost increases and attempts to pass on absorbed costs. The labor market is described as stable rather than tight—unemployment at 4.1 percent and muted layoffs—so employment contributes little hawkish pressure. The caveat is his emphasis that risks to the demand outlook are easy to envision, including AI under- or over-delivering, which leads him to say it is wise to move policy with care rather than to prescribe additional tightening."
+    },
+    "zh": {
+     "summary": "巴尔金描述了一个具有韧性的经济：需求健康、成本压力广泛存在、通胀顽固地高于目标，并表示货币政策的适当方向相对明确，同时鉴于需求风险而主张审慎行事。整体偏向温和鹰派：通胀风险被明确置于上行一侧，但他并未呼吁进一步加息。",
+     "depth": "评分高于50，因为巴尔金表示在需求健康且通胀顽固高企的情况下货币政策的适当方向相对明确，并称若经济保持当前路径，风险落在双重使命的通胀一侧，企业也报告了广泛的成本上升并试图转嫁此前吸收的成本。劳动力市场被描述为稳定而非紧张——失业率为4.1%、裁员温和——因此就业维度对鹰派立场的推动有限。需要保留的是，他强调需求前景的风险很容易设想，包括人工智能表现不及或超出预期，这使他主张审慎推进政策，而非明确要求进一步紧缩。"
+    },
+    "fr": {
+     "summary": "Barkin décrit une économie résiliente avec une demande saine, des pressions sur les coûts généralisées et une inflation obstinément supérieure à la cible, et affirme que la direction appropriée de la politique monétaire est relativement claire tout en appelant à la prudence face aux risques sur la demande. Le biais est légèrement hawkish : le risque d'inflation est explicitement orienté à la hausse, mais il ne va pas jusqu'à appeler à de nouvelles hausses de taux.",
+     "depth": "Le score dépasse 50 parce que Barkin déclare qu'avec une demande saine et une inflation obstinément élevée la direction appropriée de la politique est relativement claire, et que sur la trajectoire actuelle le risque se situe du côté de l'inflation du double mandat, ce que renforcent les entreprises signalant des hausses de coûts généralisées et des tentatives de répercuter les coûts absorbés. Le marché du travail est décrit comme stable plutôt que tendu — chômage à 4,1 % et licenciements limités — de sorte que l'emploi n'ajoute guère de pression hawkish. La nuance tient à son insistance sur le fait que les risques sur les perspectives de demande sont faciles à envisager, notamment une IA en deçà ou au-delà des attentes, ce qui le conduit à prôner une politique prudente plutôt qu'un resserrement supplémentaire."
+    }
+   },
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "board-bowman20261110a",
+   "participantId": "bowman",
+   "date": "2026-11-10",
+   "title": "The U.S. Economy and Considerations for Monetary Policy",
+   "titleZh": "美国经济与货币政策考量",
+   "titleFr": "L'économie américaine et les considérations de politique monétaire",
+   "venue": "speech",
+   "outlet": "Federal Reserve Board",
+   "sourceKind": "official",
+   "evidence": "full-text",
+   "sourceUrl": "https://www.federalreserve.gov/newsevents/speech/bowman20261110a.htm",
+   "sourceNote": null,
+   "score": 62,
+   "confidence": "high",
+   "components": {
+    "inflation": 72,
+    "employment": 55,
+    "policyPath": 60
+   },
+   "quotes": [
+    {
+     "en": "Today, I am seeing signs that inflation pressures are persisting, while labor market conditions appear to be firming. This indicates that there is still work to do to bring inflation closer to 2 percent",
+     "zh": "今天，我看到通胀压力持续存在的迹象，而劳动力市场状况似乎正在走强。这表明，要使通胀更接近2%，仍有工作要做。",
+     "fr": "Aujourd'hui, je constate des signes de persistance des pressions inflationnistes, tandis que les conditions du marché du travail semblent se raffermir. Cela indique qu'il reste du travail à faire pour rapprocher l'inflation de 2 pour cent."
+    },
+    {
+     "en": "While the labor market has improved more than I expected this year, our progress on lowering inflation has disappointed. Therefore, bringing inflation down remains a priority",
+     "zh": "尽管今年劳动力市场的改善超出我的预期，但我们在降低通胀方面的进展令人失望。因此，降低通胀仍是一个优先事项。",
+     "fr": "Bien que le marché du travail se soit amélioré plus que je ne l'avais prévu cette année, nos progrès dans la réduction de l'inflation ont été décevants. Par conséquent, faire baisser l'inflation reste une priorité."
+    },
+    {
+     "en": "Against this backdrop, the benefit of additional policy tightening has to be carefully weighed against its costs for interest-rate-sensitive sectors",
+     "zh": "在此背景下，进一步收紧政策的收益必须与其对利率敏感行业的成本仔细权衡。",
+     "fr": "Dans ce contexte, les avantages d'un resserrement supplémentaire de la politique doivent être soigneusement mis en balance avec ses coûts pour les secteurs sensibles aux taux d'intérêt."
+    }
+   ],
+   "analysis": {
+    "en": {
+     "summary": "Bowman describes inflation that has proven more persistent than expected and is showing signs of broadening, while the labor market has stabilized and is firming, and she says there is still work to do to bring inflation back to 2 percent. The bias is mildly hawkish: she supported holding rates steady in October and frames further tightening as something to be weighed rather than ruled out.",
+     "depth": "The score sits above 50 because she explicitly says inflation progress has disappointed, that pressures may be broadening, and that 'there is still work to do to bring inflation closer to 2 percent,' which is a mild tightening bias rather than a neutral description. The policy-path component is tempered, however, by her statement that the benefit of additional tightening must be carefully weighed against costs for rate-sensitive sectors, and by her forecast that core PCE inflation moves closer to 2 percent next year as tariff, energy, and AI-related shocks wane. A further tension is that she attributes inflation largely to non-labor shocks and notes wage growth is in line with or below a 2 percent inflation pace, which limits how hawkish the labor-market read can be."
+    },
+    "zh": {
+     "summary": "鲍曼描述通胀比预期更为持久并出现扩散迹象，而劳动力市场已趋稳并在走强，她表示要使通胀回到2%仍有工作要做。整体偏向温和鹰派：她支持10月维持利率不变，并将进一步收紧视为需要权衡而非排除的选项。",
+     "depth": "评分高于50，是因为她明确表示降低通胀的进展令人失望、价格压力可能正在扩散，并称“要使通胀更接近2%，仍有工作要做”，这属于温和的收紧倾向而非中性描述。但政策路径分项受到两方面制约：她表示进一步收紧的收益必须与利率敏感行业的成本仔细权衡，并预测随着关税、能源和AI相关冲击消退，核心PCE通胀明年将更接近2%。另一处张力在于她把通胀主要归因于非劳动力冲击，并指出工资增速与2%通胀相符甚至更低，这限制了劳动力市场评估的鹰派程度。"
+    },
+    "fr": {
+     "summary": "Bowman décrit une inflation plus persistante que prévu et montrant des signes d'élargissement, tandis que le marché du travail s'est stabilisé et se raffermit, et elle affirme qu'il reste du travail à faire pour ramener l'inflation à 2 pour cent. Le biais est légèrement hawkish : elle a soutenu le maintien des taux en octobre et présente un resserrement supplémentaire comme une option à peser plutôt qu'à exclure.",
+     "depth": "Le score dépasse 50 parce qu'elle déclare explicitement que les progrès sur l'inflation ont été décevants, que les pressions pourraient s'élargir et qu'« il reste du travail à faire pour rapprocher l'inflation de 2 pour cent », ce qui constitue un léger biais de resserrement plutôt qu'une description neutre. La composante de trajectoire politique est toutefois tempérée par sa déclaration selon laquelle les avantages d'un resserrement supplémentaire doivent être soigneusement mis en balance avec les coûts pour les secteurs sensibles aux taux, et par sa prévision d'un rapprochement de l'inflation PCE core de 2 pour cent l'an prochain à mesure que les chocs tarifaires, énergétiques et liés à l'IA s'atténuent. Une autre tension réside dans le fait qu'elle attribue l'inflation principalement à des chocs non liés au travail et note que la croissance des salaires est conforme ou inférieure à un rythme d'inflation de 2 pour cent, ce qui limite le caractère hawkish de la lecture du marché du travail."
+    }
+   },
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "board-waller20261110a",
+   "participantId": "waller",
+   "date": "2026-11-10",
+   "title": "The Economic Outlook and Some Thoughts on Labor Market Dynamism",
+   "titleZh": "经济展望及关于劳动力市场活力的一些思考",
+   "titleFr": "Les perspectives économiques et quelques réflexions sur le dynamisme du marché du travail",
+   "venue": "speech",
+   "outlet": "Federal Reserve Board",
+   "sourceKind": "official",
+   "evidence": "full-text",
+   "sourceUrl": "https://www.federalreserve.gov/newsevents/speech/waller20261110a.htm",
+   "sourceNote": null,
+   "score": 82,
+   "confidence": "high",
+   "components": {
+    "inflation": 88,
+    "employment": 55,
+    "policyPath": 88
+   },
+   "quotes": [
+    {
+     "en": "But inflation remains too high, so I will explain why I believe further tightening of monetary policy will be needed, sooner rather than later, to return inflation to a path that will reach 2 percent in the medium term",
+     "zh": "但通胀仍然过高，因此我将解释为什么我认为需要进一步收紧货币政策，而且宜早不宜迟，以使通胀回到中期内达到2%的轨道上。",
+     "fr": "Mais l'inflation reste trop élevée, je vais donc expliquer pourquoi je pense qu'un resserrement supplémentaire de la politique monétaire sera nécessaire, plus tôt que plus tard, pour ramener l'inflation sur une trajectoire qui atteindra 2 pour cent à moyen terme."
+    },
+    {
+     "en": "While I am hoping for an improvement over September, even if this occurs, I would still support a 25 basis point increase in the FOMC's policy rate at our December meeting",
+     "zh": "虽然我希望数据较9月有所改善，但即便出现改善，我仍会支持在12月会议上将FOMC政策利率上调25个基点。",
+     "fr": "Bien que j'espère une amélioration par rapport à septembre, même si elle se produit, je soutiendrais tout de même une hausse de 25 points de base du taux directeur du FOMC lors de notre réunion de décembre."
+    },
+    {
+     "en": "In that case, I believe a 50 basis point hike in the policy rate should be considered at the December meeting. Hiking only 25 basis points would put our credibility at risk, a risk I am not eager to take",
+     "zh": "在这种情况下，我认为应在12月会议上考虑将政策利率上调50个基点。仅加息25个基点将使我们的信誉面临风险，而我不愿承担这一风险。",
+     "fr": "Dans ce cas, je pense qu'une hausse de 50 points de base du taux directeur devrait être envisagée lors de la réunion de décembre. Une hausse de seulement 25 points de base mettrait notre crédibilité en péril, un risque que je ne suis pas pressé de prendre."
+    }
+   ],
+   "analysis": {
+    "en": {
+     "summary": "Waller said inflation remains too high and well above the 2 percent goal, and that he is leaning toward supporting a 25 basis point rate hike at the December FOMC meeting, with a 50 basis point hike to be considered if October CPI data are as strong as recent readings. The remarks carry a clear tightening bias well above the neutral midpoint.",
+     "depth": "The score is well above 50 because Waller explicitly calls for further tightening 'sooner rather than later' and states a plan to support a 25 basis point hike in December, with a 50 basis point move on the table if inflation data disappoint. His inflation assessment is the main driver: he calls September's data 'bad' with 'no silver lining,' notes core PCE at 3.1 percent over 12 months, and flags breadth with more than 70 percent of core services components above 3 percent. The caveat is that he describes the labor market as stable and near maximum employment, and much of the speech raises open questions about low labor market dynamism rather than drawing firm policy conclusions from it."
+    },
+    "zh": {
+     "summary": "沃勒表示通胀仍然过高且远高于2%的目标，他倾向于支持在12月FOMC会议上加息25个基点，若10月CPI数据与近期读数一样强劲，则应考虑加息50个基点。这些言论带有明显的紧缩倾向，远高于中性中点。",
+     "depth": "评分远高于50，因为沃勒明确呼吁“宜早不宜迟”地进一步收紧政策，并表示计划支持12月加息25个基点，同时将50个基点的举措列入考虑。其通胀评估是主要驱动因素：他称9月数据“糟糕”且“毫无亮点”，指出核心PCE过去12个月为3.1%，并强调通胀的广泛性，超过70%的核心服务分项涨幅高于3%。需要保留的一点是，他将劳动力市场描述为稳定且接近充分就业，演讲的很大篇幅是在提出关于劳动力市场活力偏低的开放性问题，而非据此得出明确的政策结论。"
+    },
+    "fr": {
+     "summary": "Waller a déclaré que l'inflation reste trop élevée et bien au-dessus de l'objectif de 2 pour cent, et qu'il penche pour soutenir une hausse de 25 points de base lors de la réunion du FOMC de décembre, une hausse de 50 points de base devant être envisagée si les données de l'IPC d'octobre sont aussi fortes que les lectures récentes. Ces propos traduisent un biais restrictif net, bien au-dessus du point neutre.",
+     "depth": "Le score est bien supérieur à 50 car Waller appelle explicitement à un resserrement supplémentaire « plus tôt que plus tard » et indique son intention de soutenir une hausse de 25 points de base en décembre, avec une hausse de 50 points de base à l'étude si les données d'inflation déçoivent. Son évaluation de l'inflation est le principal facteur : il qualifie les données de septembre de « mauvaises » sans « aucune lueur d'espoir », note un PCE core à 3,1 pour cent sur 12 mois et souligne l'ampleur des hausses, plus de 70 pour cent des composantes des services core dépassant 3 pour cent. La nuance est qu'il décrit le marché du travail comme stable et proche du plein emploi, et qu'une grande partie du discours soulève des questions ouvertes sur le faible dynamisme du marché du travail sans en tirer de conclusions fermes pour la politique monétaire."
+    }
+   },
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "logan-2026-11-10",
+   "participantId": "logan",
+   "date": "2026-11-10",
+   "title": "Economic and monetary policy outlook",
+   "titleZh": "经济与货币政策展望",
+   "titleFr": "Perspectives économiques et de politique monétaire",
+   "venue": "speech",
+   "outlet": "Federal Reserve Bank",
+   "sourceKind": "official",
+   "evidence": "full-text",
+   "sourceUrl": "https://www.dallasfed.org/news/speeches/logan/2026/lkl261110",
+   "sourceNote": null,
+   "score": 82,
+   "confidence": "high",
+   "components": {
+    "inflation": 88,
+    "employment": 62,
+    "policyPath": 88
+   },
+   "quotes": [
+    {
+     "en": "Inflation has now exceeded the Federal Open Market Committee’s 2 percent target for nearly six years. And looking ahead, inflation appears set to trend meaningfully above that target. Excess inflation is unacceptable",
+     "zh": "通胀现已连续近六年超过联邦公开市场委员会2%的目标。而且展望未来，通胀似乎将明显高于该目标。过高的通胀是不可接受的。",
+     "fr": "L’inflation a désormais dépassé la cible de 2 pour cent du Comité fédéral de l’open market pendant près de six ans. Et à l’avenir, l’inflation semble devoir se situer nettement au-dessus de cette cible. Une inflation excessive est inacceptable."
+    },
+    {
+     "en": "In my view, accommodative monetary policy is adding to inflationary pressures",
+     "zh": "在我看来，宽松的货币政策正在加剧通胀压力。",
+     "fr": "À mon avis, une politique monétaire accommodante accentue les pressions inflationnistes."
+    },
+    {
+     "en": "It remains clear to me, given the current outlook, that the FOMC needs to implement at least two more 25-basis-point rate increases",
+     "zh": "鉴于当前的前景，我仍然清楚地认为，联邦公开市场委员会需要至少再实施两次25个基点的加息。",
+     "fr": "Compte tenu des perspectives actuelles, il reste clair pour moi que le Comité fédéral de l’open market doit procéder à au moins deux hausses de taux supplémentaires de 25 points de base."
+    }
+   ],
+   "analysis": {
+    "en": {
+     "summary": "Logan says inflation has been above target for nearly six years and is trending meaningfully higher, that policy is still accommodative, and that the FOMC needs at least two more 25-basis-point rate increases to reach a modestly restrictive stance. The remarks carry a clear tightening bias well above the neutral midpoint of 50.",
+     "depth": "The score is far above 50 because Logan explicitly calls excess inflation unacceptable, argues the real fed funds rate sits below the lowest neutral estimate, and states the FOMC needs at least two more 25-basis-point increases, with the possibility of moving faster this winter. The inflation assessment is the strongest driver: she cites 3.6 percent PCE, 3.1 percent core PCE, and broad non-housing core services at 3.2 percent, and warns that above-target inflation could become baked into wage and price behavior. The main caveat is that she frames the destination as only modestly restrictive and endorses pausing after two more increases to reassess, and she notes the labor market is balanced and near maximum employment rather than overheating."
+    },
+    "zh": {
+     "summary": "洛根表示，通胀已连续近六年高于目标且趋势明显偏高，货币政策仍属宽松，联邦公开市场委员会需要至少再加息两次、每次25个基点才能达到适度限制性的立场。这些言论带有明确的紧缩倾向，远高于50的中性中点。",
+     "depth": "评分远高于50，因为洛根明确称过高的通胀不可接受，指出实际联邦基金利率低于中性利率的最低估计，并表明联邦公开市场委员会需要至少再加息两次25个基点，且今冬可能加快步伐。通胀评估是最主要的驱动因素：她援引PCE为3.6%、核心PCE为3.1%、非住房核心服务为3.2%，并警告高于目标的通胀可能固化到工资和价格行为中。主要保留之处在于，她将政策终点仅定为适度限制性，并支持在再加息两次后暂停以重新评估，同时指出劳动力市场处于平衡状态、接近最大就业而非过热。"
+    },
+    "fr": {
+     "summary": "Logan déclare que l’inflation dépasse la cible depuis près de six ans et tend nettement à la hausse, que la politique monétaire reste accommodante et que le Comité fédéral de l’open market doit procéder à au moins deux hausses de taux supplémentaires de 25 points de base pour atteindre une orientation modérément restrictive. Ces propos traduisent un biais restrictif net, bien au-dessus du point neutre de 50.",
+     "depth": "Le score est bien supérieur à 50 car Logan qualifie explicitement l’inflation excessive d’inacceptable, soutient que le taux réel des fonds fédéraux se situe sous l’estimation la plus basse du taux neutre et affirme que le Comité doit relever ses taux d’au moins deux fois de 25 points de base, avec la possibilité d’accélérer cet hiver. L’évaluation de l’inflation est le principal moteur : elle cite un PCE à 3,6 pour cent, un PCE sous-jacent à 3,1 pour cent et des services sous-jacents hors logement à 3,2 pour cent, et avertit qu’une inflation supérieure à la cible pourrait s’ancrer dans les comportements de salaires et de prix. La principale réserve est qu’elle ne vise qu’une orientation modérément restrictive et approuve une pause après deux hausses supplémentaires pour réévaluer, tout en notant que le marché du travail est équilibré et proche du plein emploi plutôt que surchauffé."
+    }
+   },
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "paulson-2026-11-10",
+   "participantId": "paulson",
+   "date": "2026-11-10",
+   "title": "Economic Outlook",
+   "titleZh": "经济展望",
+   "titleFr": "Perspectives économiques",
+   "venue": "speech",
+   "outlet": "Federal Reserve Bank",
+   "sourceKind": "official",
+   "evidence": "full-text",
+   "sourceUrl": "https://www.philadelphiafed.org/the-economy/monetary-policy/261110-81st-annual-field-meeting-capstone-speech",
+   "sourceNote": null,
+   "score": 72,
+   "confidence": "high",
+   "components": {
+    "inflation": 78,
+    "employment": 55,
+    "policyPath": 75
+   },
+   "quotes": [
+    {
+     "en": "I continue to believe monetary policy needs to be somewhat restrictive to bring inflation back to 2 percent. I supported the decision to raise rates in September, and I supported the decision to hold rates in October",
+     "zh": "我仍然认为，货币政策需要保持一定程度的限制性，才能把通胀拉回2%。我支持9月加息的决定，也支持10月维持利率不变的决定。",
+     "fr": "Je continue de penser que la politique monétaire doit rester quelque peu restrictive pour ramener l'inflation à 2 %. J'ai soutenu la décision de relever les taux en septembre et celle de les maintenir en octobre."
+    },
+    {
+     "en": "Let me be clear: Skipping a meeting is a matter of pace, not direction. There is likely more work to do. But I prefer to tighten gradually when conditions allow",
+     "zh": "我要明确一点：跳过一次会议是节奏问题，而不是方向问题。很可能还有更多工作要做。但在条件允许时，我倾向于逐步收紧。",
+     "fr": "Soyons clairs : sauter une réunion est une question de rythme, pas de direction. Il reste probablement du travail à faire. Mais je préfère resserrer progressivement lorsque les conditions le permettent."
+    },
+    {
+     "en": "Underlying inflation is above target, and it hasn't come down. That tells me that elevated inflation isn't just about factors that will go away on their own",
+     "zh": "核心通胀高于目标，而且并未回落。这告诉我，高通胀并不只是那些会自行消退的因素造成的。",
+     "fr": "L'inflation sous-jacente est supérieure à la cible et elle n'a pas reculé. Cela me dit que l'inflation élevée ne tient pas seulement à des facteurs qui disparaîtront d'eux-mêmes."
+    }
+   ],
+   "analysis": {
+    "en": {
+     "summary": "Paulson describes a strong economy with broad hiring but inflation stuck above target, and says policy must remain somewhat restrictive, noting she supported the September hike and October hold. She concludes that further gradual tightening seems appropriate, giving the remarks a clear hawkish bias.",
+     "depth": "The score is well above 50 because Paulson explicitly endorses a restrictive stance, a recent rate increase, and 'more work to do,' and because she stresses that underlying inflation has been stuck between 2.5 and 3 percent and is not merely driven by fading shocks. The policy-path language ('further gradual tightening seems appropriate') and the inflation assessment drive the score, while the labor market is described as close to maximum employment with healthy hiring, a mildly supportive factor. The main caveat is her preference for gradualism and her stated readiness to act faster only if expectations drift up or wage pressures build, which tempers the hawkishness without reversing its direction."
+    },
+    "zh": {
+     "summary": "保尔森描述了一个增长强劲、招聘广泛的 economy，但通胀仍高于目标，并表示货币政策必须保持一定限制性，同时指出她支持9月加息和10月按兵不动。她总结称进一步逐步收紧似乎是合适的，这使讲话带有明显的鹰派倾向。",
+     "depth": "评分远高于50，因为保尔森明确支持限制性立场、近期的加息以及“还有更多工作要做”，并强调核心通胀一直停留在2.5%至3%之间，并非仅由会消退的冲击推动。政策路径表述（“进一步逐步收紧似乎是合适的”）和通胀评估是评分的主要依据，而劳动力市场被描述为接近最大就业且招聘健康，构成温和的支撑因素。主要保留在于她偏好渐进式行动，并表示只有在通胀预期上移或工资压力积聚时才会更快行动，这削弱了鹰派程度但未改变方向。"
+    },
+    "fr": {
+     "summary": "Paulson décrit une économie solide avec des embauches larges mais une inflation bloquée au-dessus de la cible, et affirme que la politique doit rester quelque peu restrictive, précisant qu'elle a soutenu la hausse de septembre et le statu quo d'octobre. Elle conclut qu'un resserrement progressif supplémentaire semble approprié, ce qui donne aux propos une nette orientation hawkish.",
+     "depth": "Le score est nettement supérieur à 50 car Paulson appuie explicitement une stance restrictive, une hausse récente des taux et « du travail à faire », et souligne que l'inflation sous-jacente reste bloquée entre 2,5 et 3 % sans être seulement portée par des chocs éphémères. Le langage sur la trajectoire (« un resserrement progressif supplémentaire semble approprié ») et l'évaluation de l'inflation portent le score, tandis que le marché du travail est décrit comme proche du plein emploi avec des embauches saines, un facteur légèrement favorable. La principale nuance est sa préférence pour la gradualité et sa disposition à agir plus vite seulement si les anticipations dérivent ou si les pressions salariales montent, ce qui tempère le hawkish sans en inverser la direction."
+    }
+   },
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "board-jefferson20261113a",
+   "participantId": "jefferson",
+   "date": "2026-11-13",
+   "title": "New Technology, Old Questions: Productivity Puzzles  and the Macroeconomy",
+   "titleZh": "新技术，老问题：生产率之谜与宏观经济",
+   "titleFr": "Nouvelles technologies, vieilles questions : les énigmes de la productivité et la macroéconomie",
+   "venue": "speech",
+   "outlet": "Federal Reserve Board",
+   "sourceKind": "official",
+   "evidence": "full-text",
+   "sourceUrl": "https://www.federalreserve.gov/newsevents/speech/jefferson20261113a.htm",
+   "sourceNote": null,
+   "score": 62,
+   "confidence": "high",
+   "components": {
+    "inflation": 72,
+    "employment": 45,
+    "policyPath": 60
+   },
+   "quotes": [
+    {
+     "en": "Turning to the price-stability side of our dual mandate, inflation remains notably above the Federal Open Market Committee's (FOMC) 2 percent target",
+     "zh": "谈到我们双重使命中的价格稳定方面，通胀仍明显高于联邦公开市场委员会（FOMC）2%的目标。",
+     "fr": "Pour ce qui concerne le volet stabilité des prix de notre double mandat, l'inflation reste nettement supérieure à la cible de 2 pour cent du Comité fédéral de l'open market (FOMC)."
+    },
+    {
+     "en": "Data received so far for October remains consistent with well above-target inflation. I am also paying close attention to inflation expectations",
+     "zh": "迄今收到的10月份数据仍与远高于目标的通胀相符。我也在密切关注通胀预期。",
+     "fr": "Les données reçues jusqu'à présent pour octobre restent compatibles avec une inflation très supérieure à la cible. Je surveille également de près les anticipations d'inflation."
+    },
+    {
+     "en": "Accordingly, I see the trajectory of inflation as providing the more important signal for determining the appropriate stance of monetary policy",
+     "zh": "因此，我认为通胀的走势为确定适当的货币政策立场提供了更重要的信号。",
+     "fr": "En conséquence, je considère que la trajectoire de l'inflation constitue le signal le plus important pour déterminer l'orientation appropriée de la politique monétaire."
+    }
+   ],
+   "analysis": {
+    "en": {
+     "summary": "Jefferson describes AI adoption as still limited in its aggregate productivity effects while noting that the technology buildout is adding to demand and price pressures, and he stresses that inflation remains notably above the 2 percent target with persistent price pressures. He reports voting to hold the federal funds rate steady and says inflation's trajectory is the more important signal for policy, leaving a mild tightening bias rather than a call for further hikes.",
+     "depth": "The score sits above 50 because the inflation assessment is clearly hawkish: PCE inflation at 3.6 percent and core at 3.1 percent in September, October data consistent with well above-target inflation, and concern that higher energy prices could lead to a persistent rise in inflation more broadly. The policy-path component is only mildly hawkish because he explicitly joined the majority in voting to hold rates steady and frames further adjustments as data-dependent, while the labor market is described as stabilized with unemployment at 4.1 percent viewed as consistent with maximum employment, which keeps the employment component near neutral. A tension is that he expects the AI-driven supply boost and capacity catch-up to ease price pressure over the medium term, and he flags a risk that faster displacement could raise unemployment, so the hawkish tilt rests on the near-term inflation signal rather than on a tightening recommendation."
+    },
+    "zh": {
+     "summary": "杰斐逊表示，人工智能的采用对总体生产率的影响仍然有限，但技术建设正在推高需求和价格压力；他强调通胀仍明显高于2%的目标且价格压力持续。他称自己投票维持联邦基金利率不变，并表示通胀走势是政策更重要的信号，因此整体呈现温和的紧缩倾向而非呼吁进一步加息。",
+     "depth": "得分高于50，是因为通胀评估明显偏鹰：9月PCE通胀为3.6%、核心为3.1%，10月数据仍与远高于目标的通胀相符，且他担心能源价格上涨可能导致通胀更广泛地持续上升。政策路径分项仅温和偏鹰，因为他明确表示加入多数派投票维持利率不变，并将进一步调整描述为取决于数据；同时劳动力市场被描述为已趋稳定，4.1%的失业率被视为与最大就业相符，使就业分项接近中性。一个张力在于，他预计人工智能带来的供给提升和产能追赶将在中期缓解价格压力，并指出更快的岗位替代可能推高失业率，因此鹰派倾向主要建立在近期通胀信号上，而非明确的紧缩建议。"
+    },
+    "fr": {
+     "summary": "Jefferson décrit l'adoption de l'IA comme encore limitée dans ses effets agrégés sur la productivité, tout en notant que le déploiement technologique alimente la demande et les pressions sur les prix, et il souligne que l'inflation reste nettement supérieure à la cible de 2 pour cent avec des pressions persistantes. Il indique avoir voté pour maintenir le taux des fonds fédéraux inchangé et considère la trajectoire de l'inflation comme le signal le plus important pour la politique, ce qui laisse un léger biais restrictif plutôt qu'un appel à de nouvelles hausses.",
+     "depth": "Le score dépasse 50 car l'évaluation de l'inflation est clairement restrictive : inflation PCE à 3,6 pour cent et sous-jacente à 3,1 pour cent en septembre, données d'octobre compatibles avec une inflation très supérieure à la cible, et crainte que la hausse des prix de l'énergie n'entraîne une hausse persistante de l'inflation au sens large. La composante trajectoire de politique n'est que légèrement restrictive car il indique explicitement avoir rejoint la majorité pour maintenir les taux inchangés et présente les ajustements futurs comme dépendants des données, tandis que le marché du travail est décrit comme stabilisé avec un chômage à 4,1 pour cent jugé compatible avec le plein emploi, ce qui maintient la composante emploi proche de la neutralité. Une tension réside dans le fait qu'il attend du gain d'offre lié à l'IA et du rattrapage des capacités un atténuation des pressions sur les prix à moyen terme, et qu'il signale un risque qu'un remplacement plus rapide des travailleurs augmente le chômage ; le biais restrictif repose donc sur le signal d'inflation à court terme plutôt que sur une recommandation de resserrement."
+    }
+   },
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "collins-2026-11-13",
+   "participantId": "collins",
+   "date": "2026-11-13",
+   "title": "Observations on Housing Market Challenges",
+   "titleZh": "关于住房市场挑战的观察",
+   "titleFr": "Observations sur les défis du marché du logement",
+   "venue": "speech",
+   "outlet": "Federal Reserve Bank of Boston",
+   "sourceKind": "official",
+   "evidence": "full-text",
+   "sourceUrl": "https://www.bostonfed.org/news-and-events/speeches/2026/observations-on-housing-market-challenges.aspx",
+   "sourceNote": null,
+   "score": 52,
+   "confidence": "medium",
+   "components": {
+    "inflation": 55,
+    "employment": 50,
+    "policyPath": 52
+   },
+   "quotes": [
+    {
+     "en": "In the near term, the higher interest rates sometimes needed to cool the economy and keep inflation in check can make homes more expensive to buy and to build. But over the longer run, stable prices create predictable economic conditions that are good for housing",
+     "zh": "在短期内，有时为给经济降温并抑制通胀所需的更高利率，会使购房和建房成本更高。但从长期看，稳定的物价会创造可预测的经济环境，这对住房是有利的。",
+     "fr": "À court terme, les taux d'intérêt plus élevés parfois nécessaires pour refroidir l'économie et contenir l'inflation peuvent rendre l'achat et la construction de logements plus coûteux. Mais à long terme, la stabilité des prix crée des conditions économiques prévisibles, favorables au logement."
+    },
+    {
+     "en": "tighter policy in the near term can limit the expansion of the housing stock needed to ease housing market pressures. It can also affect consumers’ willingness and ability to obtain a mortgage and, hence, housing demand",
+     "zh": "短期内更紧的政策可能限制缓解住房市场压力所需的住房存量扩张。它还会影响消费者获得抵押贷款的意愿和能力，从而影响住房需求。",
+     "fr": "Une politique plus restrictive à court terme peut limiter l'expansion du parc de logements nécessaire pour atténuer les pressions sur le marché du logement. Elle peut aussi affecter la volonté et la capacité des consommateurs d'obtenir un prêt hypothécaire, et donc la demande de logements."
+    },
+    {
+     "en": "However, as I noted earlier, tighter policy is needed at times to ensure price stability, with benefits for the housing market and economy as a whole over the longer run",
+     "zh": "然而，正如我之前所指出的，有时需要更紧的政策来确保物价稳定，从长期看这对住房市场和整体经济都有好处。",
+     "fr": "Cependant, comme je l'ai noté plus tôt, une politique plus restrictive est parfois nécessaire pour assurer la stabilité des prix, avec des bénéfices pour le marché du logement et l'économie dans son ensemble à long terme."
+    }
+   ],
+   "analysis": {
+    "en": {
+     "summary": "Collins frames housing as a key transmission channel and acknowledges that tighter policy can restrain housing supply and demand in the near term, while stressing that tighter policy is sometimes needed to ensure price stability. The remarks carry no directional rate guidance, leaving a roughly neutral, slightly price-stability-leaning bias.",
+     "depth": "The score sits just above 50 because the only explicit policy content is a two-sided tradeoff: she notes tighter policy can limit housing stock expansion and mortgage demand, but immediately defends it as sometimes necessary for price stability with long-run benefits. Her inflation commentary is backward-looking and descriptive, noting supply shocks and tariffs raised inflation while faster productivity has limited some pressures, without asserting inflation is too high now. The caveat is that this is a housing-research conference speech with no labor-market assessment and no signal on the near-term policy path, so the hawkish tilt is mild and inferred from framing rather than explicit guidance."
+    },
+    "zh": {
+     "summary": "柯林斯将住房视为货币政策的重要传导渠道，承认更紧的政策短期内可能抑制住房供给和需求，同时强调有时需要更紧的政策来确保物价稳定。讲话未给出利率方向指引，整体呈大致中性、略偏向物价稳定的倾向。",
+     "depth": "得分略高于50，因为唯一明确的政策内容是双向权衡：她指出更紧的政策可能限制住房存量扩张和抵押贷款需求，但随即为其辩护，称有时为确保物价稳定所必需且长期有益。她对通胀的评论是回顾性和描述性的，提到供给冲击和关税推高了通胀，而生产率加快限制了一些压力，但并未断言当前通胀过高。需要注意的是，这是一篇住房研究会议演讲，没有劳动力市场评估，也没有近期政策路径信号，因此鹰派倾向温和，更多来自框架而非明确指引。"
+    },
+    "fr": {
+     "summary": "Collins présente le logement comme un canal de transmission clé de la politique monétaire et reconnaît qu'une politique plus restrictive peut freiner l'offre et la demande de logements à court terme, tout en soulignant qu'elle est parfois nécessaire pour assurer la stabilité des prix. Les remarques ne donnent aucune indication directionnelle sur les taux, laissant un biais globalement neutre, légèrement orienté vers la stabilité des prix.",
+     "depth": "Le score est juste au-dessus de 50 car le seul contenu politique explicite est un arbitrage à double sens : elle note qu'une politique plus restrictive peut limiter l'expansion du parc de logements et la demande de prêts hypothécaires, mais la défend aussitôt comme parfois nécessaire à la stabilité des prix avec des bénéfices à long terme. Son commentaire sur l'inflation est rétrospectif et descriptif, relevant que les chocs d'offre et les tarifs douaniers ont fait monter l'inflation tandis qu'une productivité plus forte a limité certaines pressions, sans affirmer que l'inflation est actuellement trop élevée. La réserve est qu'il s'agit d'un discours de conférence sur la recherche en logement, sans évaluation du marché du travail ni signal sur la trajectoire de politique à court terme, de sorte que le biais hawkish est modéré et déduit du cadrage plutôt que d'une indication explicite."
+    }
+   },
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "logan-2026-11-13",
+   "participantId": "logan",
+   "date": "2026-11-13",
+   "title": "Operational readiness and bank funding: Considerations for depository institutions and the Federal Reserve",
+   "titleZh": "运营准备与银行融资：对存款机构和美联储的考量",
+   "titleFr": "Préparation opérationnelle et financement bancaire : considérations pour les institutions de dépôt et la Réserve fédérale",
+   "venue": "speech",
+   "outlet": "Federal Reserve Bank",
+   "sourceKind": "official",
+   "evidence": "full-text",
+   "sourceUrl": "https://www.dallasfed.org/news/speeches/logan/2026/lkl261113",
+   "sourceNote": null,
+   "score": 72,
+   "confidence": "medium",
+   "components": {
+    "inflation": 78,
+    "employment": 50,
+    "policyPath": 75
+   },
+   "quotes": [
+    {
+     "en": "For example, inflation is currently trending too high. As I discussed in a speech earlier this week, it is necessary to make policy more restrictive, not less",
+     "zh": "例如，目前通胀走势过高。正如我本周早些时候在一次演讲中所讨论的，有必要让政策更具限制性，而不是更宽松。",
+     "fr": "Par exemple, l'inflation est actuellement orientée à la hausse, à un niveau trop élevé. Comme je l'ai expliqué dans un discours plus tôt cette semaine, il est nécessaire de rendre la politique plus restrictive, et non moins."
+    },
+    {
+     "en": "But, especially in an economic environment where tighter policy appears necessary, I believe it is prudent for the FOMC to strengthen its tools for supporting market functioning without providing unnecessary economic stimulus",
+     "zh": "但是，尤其是在一个似乎需要更紧缩政策的经济环境中，我认为FOMC审慎的做法是加强其支持市场运行的工具，同时不提供不必要的经济刺激。",
+     "fr": "Mais, en particulier dans un environnement économique où une politique plus restrictive semble nécessaire, je pense qu'il est prudent pour le FOMC de renforcer ses outils de soutien au fonctionnement du marché sans fournir de stimulation économique inutile."
+    },
+    {
+     "en": "The Fed can set whatever interest rate target will achieve our monetary policy goals, while supporting financial stability by lending freely at a rate consistent with that target",
+     "zh": "美联储可以设定任何能够实现我们货币政策目标的利率目标，同时通过以与该目标一致的水平自由放贷来支持金融稳定。",
+     "fr": "La Fed peut fixer tout objectif de taux d'intérêt qui permettra d'atteindre nos objectifs de politique monétaire, tout en soutenant la stabilité financière en prêtant librement à un taux conforme à cet objectif."
+    }
+   ],
+   "analysis": {
+    "en": {
+     "summary": "Logan's speech is primarily about operational readiness for discount window, repo and market-functioning tools, but she explicitly states that inflation is trending too high and that policy must become more restrictive, not less. The resulting bias is clearly hawkish, though the monetary-policy signal is brief and embedded in a financial-stability discussion.",
+     "depth": "The score is well above 50 because Logan directly says inflation is 'trending too high' and that 'it is necessary to make policy more restrictive, not less,' which is an explicit tightening signal rather than a neutral description. She reinforces this by framing the current environment as one 'where tighter policy appears necessary' and by arguing that market-functioning purchases must not provide 'unnecessary economic stimulus.' The caveat is that the speech is overwhelmingly about bank liquidity and Treasury market plumbing, with no discussion of the labor market or a specific rate path, so the policy signal is clear but not detailed."
+    },
+    "zh": {
+     "summary": "洛根的演讲主要讨论贴现窗口、回购和市场运行工具的运营准备，但她明确表示通胀走势过高，政策必须更具限制性而非更宽松。由此产生的倾向明显偏鹰派，尽管货币政策信号简短且嵌入在金融稳定讨论中。",
+     "depth": "得分远高于50，因为洛根直接表示通胀“走势过高”，并称“有必要让政策更具限制性，而不是更宽松”，这是明确的紧缩信号而非中性描述。她还将当前环境描述为“似乎需要更紧缩政策”，并主张支持市场运行的购买不应提供“不必要的经济刺激”，进一步强化了这一信号。需要注意的是，演讲绝大部分内容关于银行流动性和国债市场基础设施，未讨论劳动力市场或具体利率路径，因此政策信号明确但不够详细。"
+    },
+    "fr": {
+     "summary": "Le discours de Logan porte principalement sur la préparation opérationnelle des outils de discount window, de repo et de fonctionnement du marché, mais elle déclare explicitement que l'inflation est trop élevée et que la politique doit devenir plus restrictive, et non moins. Le biais qui en résulte est clairement hawkish, bien que le signal de politique monétaire soit bref et intégré à une discussion de stabilité financière.",
+     "depth": "Le score est bien supérieur à 50 car Logan déclare directement que l'inflation est « orientée à la hausse, à un niveau trop élevé » et qu'« il est nécessaire de rendre la politique plus restrictive, et non moins », ce qui constitue un signal explicite de resserrement plutôt qu'une description neutre. Elle renforce cela en qualifiant l'environnement actuel de contexte « où une politique plus restrictive semble nécessaire » et en soutenant que les achats de soutien au fonctionnement du marché ne doivent pas fournir de « stimulation économique inutile ». La réserve est que le discours porte essentiellement sur la liquidité bancaire et l'infrastructure du marché des Treasuries, sans discussion du marché du travail ni de trajectoire de taux précise, de sorte que le signal est clair mais peu détaillé."
+    }
+   },
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "schmid-2026-11-15",
+   "participantId": "schmid",
+   "date": "2026-11-15",
+   "title": "The Economic Outlook, Monetary Policy and Payments",
+   "titleZh": "经济展望、货币政策与支付",
+   "titleFr": "Perspectives économiques, politique monétaire et paiements",
+   "venue": "speech",
+   "outlet": "Federal Reserve Bank of Kansas City",
+   "sourceKind": "official",
+   "evidence": "full-text",
+   "sourceUrl": "https://www.kansascityfed.org/documents/20557/2026-Schmid-NCUMA-11-15.pdf",
+   "sourceNote": null,
+   "score": 72,
+   "confidence": "high",
+   "components": {
+    "inflation": 88,
+    "employment": 45,
+    "policyPath": 70
+   },
+   "quotes": [
+    {
+     "en": "Inflation has been running too hot. By the Fed’s preferred measure, PCE inflation was 3.6 percent in the most recent data, uncomfortably above the 2 percent price stability target, and moving in the wrong direction",
+     "zh": "通胀一直过热。按美联储偏好的指标，最新数据显示PCE通胀率为3.6%，令人不安地高于2%的价格稳定目标，而且正朝着错误的方向发展。",
+     "fr": "L’inflation a été trop élevée. Selon la mesure privilégiée de la Fed, l’inflation PCE s’établissait à 3,6 % dans les données les plus récentes, inconfortablement au-dessus de l’objectif de stabilité des prix de 2 %, et elle évolue dans la mauvaise direction."
+    },
+    {
+     "en": "Demand always plays a role in inflation, and the Fed, through its influence on demand, always has the tools and responsibility to address inflation",
+     "zh": "需求在通胀中始终发挥作用，而美联储通过对需求的影响，始终拥有应对通胀的工具和责任。",
+     "fr": "La demande joue toujours un rôle dans l’inflation, et la Fed, par son influence sur la demande, dispose toujours des outils et de la responsabilité de s’attaquer à l’inflation."
+    },
+    {
+     "en": "The Fed does have the tools to address inflation and has the responsibility to achieve price stability. As Chairman Warsh said, we have work to do",
+     "zh": "美联储确实拥有应对通胀的工具，也有实现价格稳定的责任。正如沃什主席所说，我们还有工作要做。",
+     "fr": "La Fed dispose bien des outils pour s’attaquer à l’inflation et a la responsabilité d’atteindre la stabilité des prix. Comme l’a dit le président Warsh, nous avons du travail à faire."
+    }
+   ],
+   "analysis": {
+    "en": {
+     "summary": "Schmid describes inflation as uncomfortably above target and moving in the wrong direction, rejects the view that inflation is beyond the Fed's control, and stresses the Fed's tools and responsibility to restore price stability. The remarks carry a clear tightening bias, though he stops short of specifying a rate path.",
+     "depth": "The score sits well above 50 because the inflation assessment is emphatic — PCE at 3.6 percent and three-month CPI running at a 5.7 percent annualized rate, described as 'far too high' — and because he explicitly rebuts supply-shock and AI-demand narratives that would excuse inaction, asserting the Fed 'always has the tools and responsibility to address inflation.' That framing of demand as a policy lever and of the Fed's duty to act drives the policy-path component upward even without a stated hike. The main tension is on the labor side: he says there is 'little evidence that the labor market or wages are contributing meaningfully to inflation' and calls the job market largely in balance, which removes the usual justification for tightening and leaves the hawkish case resting entirely on prices."
+    },
+    "zh": {
+     "summary": "施密德称通胀令人不安地高于目标且正朝错误方向发展，驳斥通胀超出美联储控制能力的观点，并强调美联储拥有恢复价格稳定的工具与责任。讲话带有明确的紧缩倾向，但未具体说明利率路径。",
+     "depth": "评分明显高于50，因为通胀评估措辞强烈——PCE为3.6%，三个月CPI年化达5.7%，他称之为“过高”——并且他明确反驳了供给冲击和AI需求等为不作为开脱的说法，断言美联储“始终拥有应对通胀的工具和责任”。将需求视为政策杠杆、强调美联储职责的表述推高了政策路径分项，尽管他并未提出加息。主要张力在劳动力方面：他表示“几乎没有证据表明劳动力市场或工资在实质性推高通胀”，并称就业市场大体平衡，这削弱了通常的紧缩理由，使鹰派论据完全建立在价格之上。"
+    },
+    "fr": {
+     "summary": "Schmid juge l'inflation inconfortablement supérieure à la cible et orientée dans la mauvaise direction, rejette l'idée qu'elle échappe au contrôle de la Fed et souligne que la Fed dispose des outils et de la responsabilité de rétablir la stabilité des prix. Le discours porte un biais restrictif net, sans préciser de trajectoire de taux.",
+     "depth": "Le score dépasse nettement 50 car l'évaluation de l'inflation est catégorique — PCE à 3,6 % et IPC sur trois mois à 5,7 % en rythme annualisé, qualifié de « bien trop élevé » — et parce qu'il réfute explicitement les récits de chocs d'offre ou de demande liée à l'IA qui excuseraient l'inaction, affirmant que la Fed « dispose toujours des outils et de la responsabilité de s'attaquer à l'inflation ». Cette lecture de la demande comme levier de politique et du devoir d'agir pousse la composante trajectoire vers le haut, même sans annonce de hausse. La tension principale vient de l'emploi : il voit « peu d'éléments montrant que le marché du travail ou les salaires contribuent significativement à l'inflation » et juge le marché du travail globalement équilibré, ce qui retire la justification habituelle du resserrement et laisse l'argument restrictif reposer uniquement sur les prix."
+    }
+   },
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "musalem-2026-11-17",
+   "participantId": "musalem",
+   "date": "2026-11-17",
+   "title": "Remarks on the U.S. Economy and Monetary Policy",
+   "titleZh": "关于美国经济与货币政策的讲话",
+   "titleFr": "Remarques sur l'économie américaine et la politique monétaire",
+   "venue": "speech",
+   "outlet": "Federal Reserve Bank of St. Louis",
+   "sourceKind": "official",
+   "evidence": "full-text",
+   "sourceUrl": "https://www.stlouisfed.org/from-the-president/remarks/2026/remarks-on-us-economy-and-monetary-policy-argentina",
+   "sourceNote": null,
+   "score": 88,
+   "confidence": "high",
+   "components": {
+    "inflation": 90,
+    "employment": 50,
+    "policyPath": 92
+   },
+   "quotes": [
+    {
+     "en": "Because the first inflation scenario is more likely than the second, I judge that further removal of monetary policy accommodation will be necessary soon",
+     "zh": "由于第一种通胀情景比第二种更有可能，我认为很快有必要进一步取消货币政策的宽松。",
+     "fr": "Parce que le premier scénario d'inflation est plus probable que le second, je juge qu'il sera bientôt nécessaire de réduire davantage l'accommodation de la politique monétaire."
+    },
+    {
+     "en": "The economy will likely require several interest rate increases before the spring of 2027 to achieve price stability in a timely manner",
+     "zh": "经济很可能需要在2027年春季之前进行数次加息，以及时实现价格稳定。",
+     "fr": "L'économie aura probablement besoin de plusieurs hausses de taux d'intérêt avant le printemps 2027 pour atteindre la stabilité des prix en temps voulu."
+    },
+    {
+     "en": "Inflation is too high, exceeding the FOMC’s 2% target. Looking ahead, risks are skewed toward persistent above-target inflation",
+     "zh": "通胀过高，超过了FOMC 2%的目标。展望未来，风险偏向于通胀持续高于目标。",
+     "fr": "L'inflation est trop élevée, dépassant l'objectif de 2 % du FOMC. À l'avenir, les risques sont orientés vers une inflation persistante supérieure à la cible."
+    }
+   ],
+   "analysis": {
+    "en": {
+     "summary": "Musalem states that inflation is too high and broad-based, that current policy is not yet restraining inflation, and that further removal of accommodation will be necessary soon, with several rate increases likely before spring 2027. The remarks carry a strongly hawkish bias, with the labor market described as balanced rather than as a source of easing pressure.",
+     "depth": "The score is far above 50 because the speech gives an explicit tightening path, not merely a description: Musalem judges that further removal of monetary policy accommodation will be necessary soon and that several interest rate increases will likely be required before spring 2027, targeting a real policy rate solidly between 2% and 2.5% versus an estimated 1% to 1.5% today. The inflation assessment reinforces this, with headline and core inflation above 3%, unfavorable near-term momentum, and risks skewed toward persistent above-target inflation, while the labor market is called stable and balanced around full employment and explicitly not yet a driver of inflation. The main caveat is that he acknowledges an unlikely but plausible scenario in which no additional firming is required, and he frames the preferred adjustment as balanced between lower inflation and a higher nominal rate, though he concedes the nominal policy rate may need to do most of the work."
+    },
+    "zh": {
+     "summary": "穆萨勒姆表示通胀过高且范围广泛，当前政策尚未抑制通胀，很快有必要进一步取消宽松，并可能在2027年春季之前需要数次加息。讲话带有强烈的鹰派倾向，劳动力市场被描述为平衡，而非宽松压力的来源。",
+     "depth": "评分远高于50，因为讲话给出了明确的紧缩路径而非仅仅描述经济：穆萨勒姆判断很快有必要进一步取消货币政策宽松，并可能在2027年春季之前需要数次加息，目标是将实际政策利率提升至2%至2.5%之间，而目前估计仅为1%至1.5%区间的低端。通胀评估进一步强化了这一倾向，整体和核心通胀均高于3%，近期动能不利，风险偏向于通胀持续高于目标；同时劳动力市场被称为稳定且接近充分就业的平衡状态，并明确尚未成为通胀的驱动因素。主要保留之处在于，他承认存在一种不太可能但仍合理的情景，即无需进一步紧缩，并且他将理想的调整描述为通胀下降与名义利率上升之间的平衡，但承认名义政策利率可能需要承担大部分工作。"
+    },
+    "fr": {
+     "summary": "Musalem déclare que l'inflation est trop élevée et généralisée, que la politique actuelle ne freine pas encore l'inflation et qu'il sera bientôt nécessaire de réduire davantage l'accommodation, avec plusieurs hausses de taux probables avant le printemps 2027. Les remarques ont un biais fortement hawkish, le marché du travail étant décrit comme équilibré plutôt que comme une source de pression en faveur d'un assouplissement.",
+     "depth": "Le score est bien supérieur à 50 car le discours donne une trajectoire de resserrement explicite, et pas seulement une description : Musalem juge qu'il sera bientôt nécessaire de réduire davantage l'accommodation de la politique monétaire et que plusieurs hausses de taux seront probablement nécessaires avant le printemps 2027, visant un taux réel situé solidement entre 2 % et 2,5 % contre une estimation de 1 % à 1,5 % aujourd'hui. L'évaluation de l'inflation renforce ce constat, avec une inflation globale et sous-jacente supérieure à 3 %, une dynamique à court terme défavorable et des risques orientés vers une inflation persistante au-dessus de la cible, tandis que le marché du travail est qualifié de stable et équilibré autour du plein emploi et explicitement pas encore un moteur de l'inflation. La principale réserve est qu'il reconnaît un scénario improbable mais plausible dans lequel aucun resserrement supplémentaire n'est nécessaire, et qu'il présente l'ajustement souhaité comme équilibré entre baisse de l'inflation et hausse du taux nominal, tout en admettant que le taux directeur nominal pourrait devoir faire l'essentiel du travail."
+    }
+   },
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "venable-2026-11-17",
+   "participantId": "venable",
+   "date": "2026-11-17",
+   "title": "Formulating Good Monetary Policy Requires Lots of Listening",
+   "titleZh": "制定良好的货币政策需要大量倾听",
+   "titleFr": "Formuler une bonne politique monétaire exige beaucoup d'écoute",
+   "venue": "message",
+   "outlet": "Federal Reserve Bank",
+   "sourceKind": "official",
+   "evidence": "full-text",
+   "sourceUrl": "https://www.atlantafed.org/news-and-events/messages-from-president/2026/11/17/formulating-good-monetary-policy-requires-lots-of-listening",
+   "sourceNote": null,
+   "score": 58,
+   "confidence": "medium",
+   "components": {
+    "inflation": 70,
+    "employment": 50,
+    "policyPath": 50
+   },
+   "quotes": [
+    {
+     "en": "Energy prices and the AI buildout continue to fuel inflation that remains well above the Federal Open Market Committee's 2 percent goal",
+     "zh": "能源价格和人工智能建设热潮继续推动通胀，使其仍远高于联邦公开市场委员会2%的目标。",
+     "fr": "Les prix de l'énergie et le déploiement de l'IA continuent d'alimenter une inflation qui reste bien au-dessus de l'objectif de 2 % du Comité fédéral de l'open market."
+    },
+    {
+     "en": "Inflation is still too high, labor market is broadly stable",
+     "zh": "通胀仍然过高，劳动力市场总体稳定",
+     "fr": "L'inflation reste trop élevée, le marché du travail est globalement stable"
+    },
+    {
+     "en": "Meanwhile, the labor market is stable if unspectacular. The \"low-hire, low-fire\" dynamic continues to hold",
+     "zh": "与此同时，劳动力市场稳定但并不出色。“低招聘、低解雇”的态势仍在持续。",
+     "fr": "Par ailleurs, le marché du travail est stable, sans être spectaculaire. La dynamique de « faible embauche, faible licenciement » se maintient."
+    }
+   ],
+   "analysis": {
+    "en": {
+     "summary": "Venable states that inflation remains well above the 2 percent goal, driven by energy prices and the AI buildout, while describing the labor market as stable if unspectacular. She offers no directional policy guidance, so the remarks carry a mild tightening bias rather than a call for action.",
+     "depth": "The score sits modestly above 50 because the only explicit policy-relevant judgment is that inflation is 'still too high' and 'well above' the Committee's goal, which tilts the inflation component hawkish. That is offset by an employment assessment that is balanced—stable, low-hire/low-fire, with noted worker anxiety—and by the complete absence of any statement about the appropriate path of rates, leaving policy_path at the neutral midpoint. The caveat is that the essay is framed as an outreach and listening piece, so the inflation language is descriptive rather than a signal of intended tightening."
+    },
+    "zh": {
+     "summary": "Venable表示，受能源价格和人工智能建设推动，通胀仍远高于2%的目标，同时将劳动力市场描述为稳定但并不出色。她没有给出任何方向性的政策指引，因此这些言论带有温和的紧缩倾向，而非行动呼吁。",
+     "depth": "得分略高于50，因为唯一明确的政策相关判断是通胀“仍然过高”且“远高于”委员会目标，这使通胀分项偏向鹰派。但这一倾向被平衡的就业评估所抵消——劳动力市场稳定、低招聘低解雇，同时提到劳动者的焦虑——并且完全没有关于适当利率路径的表述，使政策路径分项处于中性中点。需要注意的是，这篇文章的定位是外联与倾听，因此通胀措辞是描述性的，而非暗示有意收紧。"
+    },
+    "fr": {
+     "summary": "Venable indique que l'inflation reste bien au-dessus de l'objectif de 2 %, portée par les prix de l'énergie et le déploiement de l'IA, tout en décrivant un marché du travail stable mais sans éclat. Elle ne donne aucune indication directionnelle de politique monétaire, ce qui confère à ses propos un léger biais restrictif plutôt qu'un appel à l'action.",
+     "depth": "Le score se situe légèrement au-dessus de 50 car le seul jugement explicitement pertinent pour la politique est que l'inflation est « encore trop élevée » et « bien au-dessus » de l'objectif du Comité, ce qui tire la composante inflation vers le hawkish. Cela est compensé par une évaluation de l'emploi équilibrée — stable, faible embauche/faible licenciement, avec des inquiétudes notées chez les travailleurs — et par l'absence totale de propos sur la trajectoire appropriée des taux, laissant policy_path au point neutre. La réserve est que cet essai est conçu comme un exercice d'écoute et de terrain, de sorte que le langage sur l'inflation est descriptif plutôt qu'un signal de resserrement voulu."
+    }
+   },
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "board-jefferson20261119a",
+   "participantId": "jefferson",
+   "date": "2026-11-19",
+   "title": "Monetary Policy amid Frequent and Complex Shocks",
+   "titleZh": "频繁而复杂的冲击下的货币政策",
+   "titleFr": "La politique monétaire face à des chocs fréquents et complexes",
+   "venue": "speech",
+   "outlet": "Federal Reserve Board",
+   "sourceKind": "official",
+   "evidence": "full-text",
+   "sourceUrl": "https://www.federalreserve.gov/newsevents/speech/jefferson20261119a.htm",
+   "sourceNote": null,
+   "score": 58,
+   "confidence": "medium",
+   "components": {
+    "inflation": 62,
+    "employment": 50,
+    "policyPath": 55
+   },
+   "quotes": [
+    {
+     "en": "When the recent energy price shock occurred, inflation in the U.S. was already above our 2 percent target",
+     "zh": "当最近的能源价格冲击发生时，美国的通胀已经高于我们2%的目标。",
+     "fr": "Lorsque le récent choc des prix de l'énergie s'est produit, l'inflation aux États-Unis était déjà supérieure à notre objectif de 2 pour cent."
+    },
+    {
+     "en": "If inflation expectations risk becoming unanchored, a stronger reaction to inflation is warranted",
+     "zh": "如果通胀预期面临脱锚风险，就有必要对通胀作出更强有力的反应。",
+     "fr": "Si les anticipations d'inflation risquent de se désancrer, une réaction plus forte à l'inflation est justifiée."
+    },
+    {
+     "en": "If price pressures are contained, it may be prudent to prioritize downside risks to employment",
+     "zh": "如果价格压力得到控制，优先考虑就业的下行风险可能是审慎的。",
+     "fr": "Si les pressions sur les prix sont contenues, il peut être prudent de donner la priorité aux risques à la baisse pour l'emploi."
+    }
+   ],
+   "analysis": {
+    "en": {
+     "summary": "Jefferson frames policy as a matter of calibrating the stance to simultaneous energy, trade, and AI shocks, noting that U.S. inflation was already above the 2 percent target when the energy shock hit and that a stronger reaction is warranted if expectations risk becoming unanchored. The remarks carry a mild tightening bias rather than a clear call for further hikes, with an explicit conditional branch toward prioritizing employment risks if price pressures are contained.",
+     "depth": "The score sits modestly above 50 because the inflation assessment is the most directional element: inflation is described as already above target and the speech states that a stronger reaction is warranted if expectations risk becoming unanchored, while the AI buildout is said to be exerting upward pressure on demand and inflation. Policy-path language is conditional and symmetric, pairing that hawkish branch with the statement that it may be prudent to prioritize downside risks to employment if price pressures are contained, and the stated goal is to restore price stability while maintaining a solid labor market. The main caveat is that the speech is largely a conceptual taxonomy of demand versus supply shocks and offers no explicit guidance on the near-term rate path, which keeps the signal from being clearly hawkish."
+    },
+    "zh": {
+     "summary": "杰斐逊将政策定位为在能源、贸易和人工智能冲击同时发生的情况下校准政策立场，并指出能源冲击发生时美国通胀已高于2%的目标，若通胀预期面临脱锚风险则有必要作出更强有力的反应。整体言论带有温和的紧缩倾向，但并未明确呼吁进一步加息，同时明确保留了在价格压力受控时优先考虑就业风险的条件性分支。",
+     "depth": "评分略高于50，因为通胀评估是最具方向性的部分：讲话称通胀已高于目标，并表示若预期面临脱锚风险则有理由作出更强反应，同时指出人工智能建设正在对需求和通胀形成上行压力。政策路径表述是条件性且对称的，在紧缩分支之外还指出若价格压力受控，优先考虑就业下行风险可能是审慎的，并强调目标是恢复价格稳定同时维持稳健的劳动力市场。主要保留之处在于，该讲话在很大程度上是对需求冲击与供给冲击的概念性分类，并未就近期利率路径给出明确指引，因此信号算不上明确的鹰派。"
+    },
+    "fr": {
+     "summary": "Jefferson présente la politique monétaire comme un exercice de calibrage face à des chocs simultanés liés à l'énergie, au commerce et à l'IA, en notant que l'inflation américaine était déjà supérieure à l'objectif de 2 pour cent lors du choc énergétique et qu'une réaction plus forte est justifiée si les anticipations risquent de se désancrer. Le discours porte un léger biais restrictif plutôt qu'un appel clair à de nouvelles hausses, avec une branche conditionnelle explicite en faveur de la priorité aux risques pour l'emploi si les pressions sur les prix sont contenues.",
+     "depth": "Le score se situe légèrement au-dessus de 50 car l'évaluation de l'inflation est l'élément le plus directionnel : l'inflation est décrite comme déjà supérieure à la cible et le discours indique qu'une réaction plus forte est justifiée si les anticipations risquent de se désancrer, tandis que le déploiement de l'IA est présenté comme exerçant une pression à la hausse sur la demande et l'inflation. Le langage sur la trajectoire de la politique est conditionnel et symétrique, associant cette branche restrictive à l'affirmation qu'il peut être prudent de prioriser les risques à la baisse pour l'emploi si les pressions sur les prix sont contenues, l'objectif énoncé étant de rétablir la stabilité des prix tout en maintenant un marché du travail solide. La principale réserve est que le discours relève largement d'une taxonomie conceptuelle des chocs de demande et d'offre et ne donne aucune indication explicite sur la trajectoire des taux à court terme, ce qui empêche un signal clairement restrictif."
+    }
+   },
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "paulson-2026-11-19",
+   "participantId": "paulson",
+   "date": "2026-11-19",
+   "title": "Monetary Policy Communication: Do We Understand Each Other?",
+   "titleZh": "货币政策沟通：我们彼此理解吗？",
+   "titleFr": "Communication de la politique monétaire : nous comprenons-nous les uns les autres ?",
+   "venue": "speech",
+   "outlet": "Federal Reserve Bank",
+   "sourceKind": "official",
+   "evidence": "full-text",
+   "sourceUrl": "https://www.philadelphiafed.org/the-economy/monetary-policy/261119-money-marketeers-speech",
+   "sourceNote": null,
+   "score": 58,
+   "confidence": "medium",
+   "components": {
+    "inflation": 58,
+    "employment": 55,
+    "policyPath": 60
+   },
+   "quotes": [
+    {
+     "en": "The Committee raised rates in September and held them steady in October. As I said in a speech earlier this month, I supported both decisions, and I see holding rates steady in October as a matter of pace, not direction",
+     "zh": "委员会在9月加息，并在10月维持利率不变。正如我在本月早些时候的一次演讲中所说，我支持这两项决定，并且我认为10月维持利率不变是节奏问题，而非方向问题。",
+     "fr": "Le Comité a relevé les taux en septembre et les a maintenus en octobre. Comme je l'ai dit dans un discours plus tôt ce mois-ci, j'ai soutenu ces deux décisions, et je considère le statu quo d'octobre comme une question de rythme, non de direction."
+    },
+    {
+     "en": "In that same speech, I said I would want to move more quickly if inflation expectations drift up, if wage pressures build, or if underlying inflation moves higher",
+     "zh": "在同一次演讲中，我说过，如果通胀预期上移、工资压力积聚，或潜在通胀走高，我会希望更快地行动。",
+     "fr": "Dans ce même discours, j'ai dit que je voudrais agir plus rapidement si les anticipations d'inflation dérivent à la hausse, si les pressions salariales s'intensifient ou si l'inflation sous-jacente augmente."
+    },
+    {
+     "en": "In October, markets expected further tightening, so the pause did not leave policy behind where it needed to be",
+     "zh": "10月份，市场预期会进一步收紧，因此这次暂停并未使政策落后于其应有的位置。",
+     "fr": "En octobre, les marchés s'attendaient à un resserrement supplémentaire, de sorte que la pause n'a pas laissé la politique en retard par rapport à où elle devait être."
+    }
+   ],
+   "analysis": {
+    "en": {
+     "summary": "Paulson's remarks are primarily about how the Fed communicates, but she explicitly says she supported the September rate increase and the October hold, describing the pause as a matter of pace rather than direction. She also lists conditions—rising inflation expectations, wage pressures, or higher underlying inflation—under which she would want to move more quickly, leaving a mild tightening bias.",
+     "depth": "The score sits modestly above 50 because the only directional policy content is a defense of the recent rate increase and a characterization of the October hold as a pause in pace, not a change in direction, with markets having expected further tightening. The explicit list of triggers for moving more quickly—inflation expectations drifting up, wage pressures building, or underlying inflation rising—reinforces that the bias is toward additional tightening rather than easing. The caveat is that the speech is overwhelmingly about communication theory and offers no current inflation or labor-market assessment, so the signal is indirect and the confidence is medium rather than high."
+    },
+    "zh": {
+     "summary": "保尔森的讲话主要讨论美联储如何沟通，但她明确表示支持9月加息和10月按兵不动，并将这次暂停描述为节奏问题而非方向问题。她还列出了会促使她希望更快行动的条件——通胀预期上移、工资压力或潜在通胀走高——从而留下温和的收紧倾向。",
+     "depth": "得分略高于50，因为唯一具有方向性的政策内容是捍卫近期的加息，并将10月的按兵不动定性为节奏上的暂停而非方向改变，且当时市场预期会进一步收紧。她明确列出的更快行动触发条件——通胀预期上移、工资压力积聚或潜在通胀上升——进一步表明倾向是进一步收紧而非宽松。需要说明的是，这篇讲话绝大部分内容是关于沟通理论，并未给出当前通胀或劳动力市场的评估，因此信号是间接的，置信度为中等。"
+    },
+    "fr": {
+     "summary": "Les remarques de Paulson portent principalement sur la manière dont la Fed communique, mais elle déclare explicitement avoir soutenu la hausse des taux de septembre et le statu quo d'octobre, qu'elle décrit comme une question de rythme et non de direction. Elle énumère aussi les conditions — dérive des anticipations d'inflation, pressions salariales ou hausse de l'inflation sous-jacente — qui la pousseraient à agir plus rapidement, ce qui laisse un léger biais restrictif.",
+     "depth": "Le score se situe légèrement au-dessus de 50 car le seul contenu directionnel de politique monétaire est la défense de la récente hausse des taux et la caractérisation du statu quo d'octobre comme une pause de rythme et non un changement de direction, alors que les marchés s'attendaient à un resserrement supplémentaire. La liste explicite des déclencheurs d'une action plus rapide — dérive des anticipations d'inflation, pressions salariales ou hausse de l'inflation sous-jacente — renforce l'idée d'un biais vers un resserrement supplémentaire plutôt que vers l'assouplissement. La réserve est que le discours porte essentiellement sur la théorie de la communication et n'offre aucune évaluation actuelle de l'inflation ou du marché du travail, de sorte que le signal est indirect et la confiance moyenne."
+    }
+   },
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "board-cook20261120a",
+   "participantId": "cook",
+   "date": "2026-11-20",
+   "title": "The U.S. Economy in Global Context",
+   "titleZh": "全球背景下的美国经济",
+   "titleFr": "L'économie américaine dans un contexte mondial",
+   "venue": "speech",
+   "outlet": "Federal Reserve Board",
+   "sourceKind": "official",
+   "evidence": "full-text",
+   "sourceUrl": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
+   "sourceNote": null,
+   "score": 88,
+   "confidence": "high",
+   "components": {
+    "inflation": 92,
+    "employment": 55,
+    "policyPath": 90
+   },
+   "quotes": [
+    {
+     "en": "At the most recent meeting, in October, the Committee voted to hold the policy rate steady. I dissented from that decision. I preferred to raise the target range another 1/4 percentage point",
+     "zh": "在最近一次会议上，也就是10月，委员会投票决定维持政策利率不变。我对该决定投了反对票。我更倾向于将目标区间再上调25个基点。",
+     "fr": "Lors de la réunion la plus récente, en octobre, le Comité a voté pour maintenir le taux directeur inchangé. J'ai voté contre cette décision. J'aurais préféré relever la fourchette cible d'un quart de point de pourcentage supplémentaire."
+    },
+    {
+     "en": "Second, my vote reflected the urgency I feel to tackle inflation. Inflation has been above target for more than five and a half years, and every additional day poses greater risk that price- and wage-setters will adjust their inflation expectations upward",
+     "zh": "其次，我的投票反映了我对解决通胀问题的紧迫感。通胀已超过目标五年半以上，每多一天都会加大价格和工资制定者上调通胀预期的风险。",
+     "fr": "Deuxièmement, mon vote reflétait l'urgence que je ressens de m'attaquer à l'inflation. L'inflation dépasse la cible depuis plus de cinq ans et demi, et chaque jour supplémentaire accroît le risque que les fixateurs de prix et de salaires relèvent leurs anticipations d'inflation."
+    },
+    {
+     "en": "I am skeptical that September's single 1/4 point rate increase will be enough to change the path of inflation. The number and magnitude of future adjustments should be informed by observations of the economy's reaction to our policy actions",
+     "zh": "我怀疑9月份单次25个基点的加息是否足以改变通胀路径。未来调整的次数和幅度应以对经济对我们政策行动反应的观察为依据。",
+     "fr": "Je doute qu'une seule hausse de taux d'un quart de point en septembre suffise à modifier la trajectoire de l'inflation. Le nombre et l'ampleur des ajustements futurs devraient être éclairés par l'observation de la réaction de l'économie à nos actions de politique monétaire."
+    }
+   ],
+   "analysis": {
+    "en": {
+     "summary": "Governor Cook describes an economy with strong growth and a solid labor market but inflation well above target for 67 months, and she explains her October dissent in favor of another quarter-point rate increase. The remarks carry a strongly hawkish bias, with explicit urgency about inflation and skepticism that one hike will suffice.",
+     "depth": "The score is well above 50 because Cook explicitly dissents in favor of raising the target range another 1/4 percentage point and says holding steady will widen the output gap and increase inflationary pressure. She calls inflation unacceptably high, notes broad price increases, and warns that waiting risks getting behind the curve and entrenching expectations. The main caveat is that she frames future adjustments as data-dependent and does not specify a full hiking path, while acknowledging the labor market is solid and roughly in balance rather than overheating."
+    },
+    "zh": {
+     "summary": "库克理事描述了一个增长强劲、劳动力市场稳健但通胀已连续67个月远高于目标的经济体，并解释了她10月投反对票、主张再加息25个基点的理由。这些言论带有强烈的鹰派倾向，明确表达了对通胀的紧迫感以及对单次加息是否足够的怀疑。",
+     "depth": "评分远高于50，因为库克明确投反对票主张将目标区间再上调25个基点，并表示维持利率不变将扩大产出缺口并加大通胀压力。她称通胀高得不可接受，指出价格广泛上涨，并警告拖延行动有落后于曲线和固化预期的风险。主要保留在于她将未来调整描述为依赖数据，并未给出完整的加息路径，同时承认劳动力市场稳健且大致平衡而非过热。"
+    },
+    "fr": {
+     "summary": "La gouverneure Cook décrit une économie à forte croissance et à marché du travail solide, mais avec une inflation bien au-dessus de la cible depuis 67 mois, et elle explique son vote dissident d'octobre en faveur d'une nouvelle hausse d'un quart de point. Ces propos portent un biais nettement hawkish, avec une urgence explicite concernant l'inflation et un scepticisme quant à la suffisance d'une seule hausse.",
+     "depth": "Le score est bien supérieur à 50 car Cook vote explicitement contre la décision en faveur d'une hausse supplémentaire d'un quart de point de la fourchette cible et affirme que maintenir le taux inchangé élargira l'écart de production et accroîtra les pressions inflationnistes. Elle qualifie l'inflation d'inacceptablement élevée, note des hausses de prix généralisées et avertit qu'attendre risque de prendre du retard et d'ancrer les anticipations. La principale réserve est qu'elle présente les ajustements futurs comme dépendants des données sans préciser de trajectoire complète de hausse, tout en reconnaissant un marché du travail solide et à peu près équilibré plutôt que surchauffé."
+    }
+   },
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "williams-2026-11-23",
+   "participantId": "williams",
+   "date": "2026-11-23",
+   "title": "The Economic Mixdown",
+   "titleZh": "经济混音",
+   "titleFr": "Le mixage économique",
+   "venue": "speech",
+   "outlet": "Federal Reserve Bank",
+   "sourceKind": "official",
+   "evidence": "full-text",
+   "sourceUrl": "https://www.newyorkfed.org/newsevents/speeches/2026/wil261123",
+   "sourceNote": null,
+   "score": 68,
+   "confidence": "high",
+   "components": {
+    "inflation": 78,
+    "employment": 50,
+    "policyPath": 68
+   },
+   "quotes": [
+    {
+     "en": "On balance, there’s resilience in economic growth and demand, and that’s also translated into a stable labor market. But inflation is simply too high",
+     "zh": "总体而言，经济增长和需求具有韧性，这也转化为稳定的劳动力市场。但通胀实在太高了。",
+     "fr": "Dans l’ensemble, la croissance économique et la demande font preuve de résilience, ce qui s’est aussi traduit par un marché du travail stable. Mais l’inflation est tout simplement trop élevée."
+    },
+    {
+     "en": "So, the risk to maximum employment is dialed down, but the risk to achieving price stability is dialed up",
+     "zh": "因此，实现充分就业的风险被调低了，但实现价格稳定的风险被调高了。",
+     "fr": "Ainsi, le risque pour le plein emploi est réduit, mais le risque d’atteindre la stabilité des prix est accru."
+    },
+    {
+     "en": "We must take actions over time that will ensure that we get inflation back to our 2 percent goal in a timely manner and on a sustained basis. There is still work to do to get that done",
+     "zh": "我们必须随着时间推移采取行动，确保及时且持续地将通胀带回2%的目标。要完成这一目标，仍有工作要做。",
+     "fr": "Nous devons prendre des mesures au fil du temps pour garantir un retour de l’inflation à notre objectif de 2 pour cent en temps voulu et de manière durable. Il reste encore du travail à faire pour y parvenir."
+    }
+   ],
+   "analysis": {
+    "en": {
+     "summary": "Williams describes a resilient economy and a stable, balanced labor market but states plainly that inflation at about 3-1/2 percent is too high and that the risk to price stability is dialed up. He calls for actions over time to restore 2 percent inflation, giving the remarks a clear tightening bias without specifying further hikes.",
+     "depth": "The score sits above 50 because the inflation assessment is unambiguously hawkish: inflation is 'simply too high' at about 3-1/2 percent, supply-side risks are 'more clearly skewed to the upside,' and the risk to price stability is 'dialed up' while the employment risk is 'dialed down.' The policy-path language reinforces this, with 'there is still work to do' and a demand for actions over time to return inflation to 2 percent in a timely and sustained manner. The caveat is that he also notes tariffs' effects have largely abated, wage growth is not adding to inflation, expectations remain well anchored, and he projects inflation slowing to just above 2 percent next year, so the signal is a bias rather than an explicit call for additional hikes."
+    },
+    "zh": {
+     "summary": "威廉姆斯描述了一个具有韧性的经济和稳定、平衡的劳动力市场，但直言约3.5%的通胀实在太高，价格稳定面临的风险已被调高。他呼吁随着时间推移采取行动使通胀回到2%，使讲话带有明确的紧缩倾向，但未具体说明进一步加息。",
+     "depth": "评分高于50，因为通胀评估明确偏鹰：通胀约3.5%“实在太高”，供给侧风险“更明显偏向上行”，价格稳定风险被“调高”而就业风险被“调低”。政策路径措辞也强化了这一点，他称“仍有工作要做”，并要求随着时间推移采取行动以及时、持续地使通胀回到2%。需要保留的是，他也指出关税影响已基本消退、工资增长未推高通胀、通胀预期仍良好锚定，并预计明年通胀将放缓至略高于2%，因此这一信号是倾向而非明确呼吁进一步加息。"
+    },
+    "fr": {
+     "summary": "Williams décrit une économie résiliente et un marché du travail stable et équilibré, mais affirme clairement qu’une inflation d’environ 3,5 pour cent est trop élevée et que le risque pour la stabilité des prix est accru. Il appelle à des mesures au fil du temps pour ramener l’inflation à 2 pour cent, ce qui donne aux propos un biais restrictif clair sans préciser de nouvelles hausses.",
+     "depth": "Le score dépasse 50 car l’évaluation de l’inflation est sans ambiguïté restrictive : l’inflation est « tout simplement trop élevée » à environ 3,5 pour cent, les risques du côté de l’offre sont « plus clairement orientés à la hausse », et le risque pour la stabilité des prix est « accru » tandis que le risque pour l’emploi est « réduit ». Le langage sur la trajectoire de la politique renforce ce constat, avec « il reste encore du travail à faire » et un appel à des mesures au fil du temps pour ramener l’inflation à 2 pour cent en temps voulu et de manière durable. La nuance est qu’il note aussi que les effets des tarifs se sont largement estompés, que la croissance des salaires n’alimente pas l’inflation, que les anticipations restent bien ancrées, et qu’il prévoit un ralentissement de l’inflation à juste au-dessus de 2 pour cent l’an prochain ; le signal est donc un biais plutôt qu’un appel explicite à de nouvelles hausses."
+    }
+   },
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "warsh-2026-12-09-pressconf",
+   "participantId": "warsh",
+   "date": "2026-12-09",
+   "title": "Transcript of Chairman Warsh’s Press Conference",
+   "titleZh": "沃什主席新闻发布会文字记录",
+   "titleFr": "Transcription de la conférence de presse du président Warsh",
+   "venue": "press-conference",
+   "outlet": "Federal Reserve Board",
+   "sourceKind": "official",
+   "evidence": "full-text",
+   "sourceUrl": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf",
+   "sourceNote": null,
+   "score": 74,
+   "confidence": "high",
+   "components": {
+    "inflation": 82,
+    "employment": 55,
+    "policyPath": 78
+   },
+   "quotes": [
+    {
+     "en": "Inflation, meanwhile, has remained too high. And it’s not just bad for the economy in some textbook, macro sense. More than that, it erodes people’s sense of well-being, making it among the most regressive and unfair burdens for our fellow Americans",
+     "zh": "与此同时，通胀仍然过高。而且这不仅仅是在某种教科书式的宏观意义上对经济不利。更重要的是，它侵蚀人们的幸福感，使其成为我们同胞所承受的最累退、最不公平的负担之一。",
+     "fr": "L’inflation, quant à elle, est restée trop élevée. Et ce n’est pas seulement mauvais pour l’économie au sens macroéconomique des manuels. Plus encore, elle érode le sentiment de bien-être des gens, ce qui en fait l’un des fardeaux les plus régressifs et les plus injustes pour nos concitoyens."
+    },
+    {
+     "en": "The trends going into today’s meeting showed that further action was needed. So, by unanimous vote just earlier today, we removed a second dose of accommodation. We’re using our tools to lower inflation",
+     "zh": "进入今天会议的趋势表明，需要采取进一步行动。因此，就在今天早些时候，我们一致投票决定撤除第二轮宽松。我们正在运用工具来降低通胀。",
+     "fr": "Les tendances à l’approche de la réunion d’aujourd’hui montraient qu’une action supplémentaire était nécessaire. Ainsi, par vote unanime plus tôt aujourd’hui, nous avons retiré une deuxième dose d’accommodation. Nous utilisons nos outils pour faire baisser l’inflation."
+    },
+    {
+     "en": "We’ll apply the Jackson Hole standard when we meet seven, seven and a half weeks from now. We’ll continue to evaluate what’s happening. My colleagues have proffered for you some of their forecasts. I’ll keep mine a little closer to the vest",
+     "zh": "我们将在七周、七周半后开会时适用杰克逊霍尔标准。我们将继续评估正在发生的情况。我的同事们已经向你们提供了一些他们的预测。我会把自己的预测保留得更紧一些。",
+     "fr": "Nous appliquerons le standard de Jackson Hole lorsque nous nous réunirons dans sept, sept semaines et demie. Nous continuerons d’évaluer ce qui se passe. Mes collègues vous ont livré certaines de leurs prévisions. Je garderai les miennes un peu plus près de la poitrine."
+    }
+   ],
+   "analysis": {
+    "en": {
+     "summary": "Chairman Warsh announced a unanimous 25bp hike to 4–4¼ percent, repeatedly stating that inflation remains too high and that the Committee removed a second dose of accommodation. The remarks carry a clear tightening bias, with further action conditioned on the Jackson Hole standard rather than a pre-committed path.",
+     "depth": "The score is well above 50 because Warsh explicitly frames policy as still removing accommodation and describes inflation as too high, citing 3.8 percent headline and 3.3 percent core PCE and breadth measures well above pre-pandemic norms. The policy-path component is driven by the unanimous hike and the statement that trends going into the meeting showed further action was needed, while the labor market is described as close to full employment and well balanced, a mildly hawkish rather than dominant input. The main caveat is that he declines to characterize overall financial conditions as tight and says inflation is not deteriorating, which tempers the signal and leaves the next move data-dependent rather than a call for more hikes than expected."
+    },
+    "zh": {
+     "summary": "沃什主席宣布一致投票加息25个基点至4%—4.25%，并反复表示通胀仍然过高、委员会已撤除第二轮宽松。这些言论带有明确的紧缩倾向，但进一步行动以杰克逊霍尔标准为条件，而非预先承诺的路径。",
+     "depth": "评分远高于50，因为沃什明确将政策描述为仍在撤除宽松，并称通胀过高，援引整体PCE 3.8%、核心3.3%以及远高于疫情前水平的涨价广度指标。政策路径分项由一致加息以及“进入会议的趋势表明需要进一步行动”的表态驱动，而劳动力市场被描述为接近充分就业且相当平衡，属于温和鹰派而非主导性输入。主要保留在于他拒绝将整体金融条件称为紧张，并称通胀并未恶化，这削弱了信号，使下一步保持数据依赖，而非呼吁超出预期的更多加息。"
+    },
+    "fr": {
+     "summary": "Le président Warsh a annoncé une hausse unanime de 25 points de base à 4–4¼ pour cent, en répétant que l’inflation reste trop élevée et que le Comité a retiré une deuxième dose d’accommodation. Ces propos portent un biais clairement restrictif, l’action future étant conditionnée au standard de Jackson Hole plutôt qu’à un sentier préengagé.",
+     "depth": "Le score est nettement supérieur à 50 car Warsh présente explicitement la politique comme retirant encore de l’accommodation et qualifie l’inflation de trop élevée, citant 3,8 pour cent en headline et 3,3 pour cent en core PCE ainsi que des mesures de diffusion bien au-dessus des normes d’avant-pandémie. La composante trajectoire de politique est portée par la hausse unanime et l’affirmation que les tendances avant la réunion montraient qu’une action supplémentaire était nécessaire, tandis que le marché du travail est décrit comme proche du plein emploi et bien équilibré, un apport légèrement restrictif plutôt que dominant. La principale réserve est qu’il refuse de qualifier les conditions financières globales de tendues et dit que l’inflation ne se détériore pas, ce qui tempère le signal et laisse la prochaine décision dépendante des données plutôt qu’un appel à plus de hausses qu’attendu."
+    }
+   },
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "goolsbee-cnbc-2026-12-11",
+   "participantId": "goolsbee",
+   "date": "2026-12-11",
+   "title": "Inflation progress has stalled out",
+   "titleZh": "通胀进展已经停滞",
+   "titleFr": "Les progrès sur l'inflation se sont arrêtés",
+   "venue": "television",
+   "outlet": "CNBC",
+   "sourceKind": "media",
+   "evidence": "report",
+   "sourceUrl": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+   "sourceNote": null,
+   "score": 68,
+   "confidence": "medium",
+   "components": {
+    "inflation": 82,
+    "employment": 50,
+    "policyPath": 68
+   },
+   "quotes": [
+    {
+     "en": "The job market is stable, and the problem area has been inflation, and that inflation hasn't stalled out, and several indicators are going the wrong way",
+     "zh": "就业市场稳定，问题领域一直是通胀，而通胀并未停滞，多项指标正朝错误方向发展。",
+     "fr": "Le marché du travail est stable, et le domaine problématique a été l'inflation, et cette inflation ne s'est pas arrêtée, et plusieurs indicateurs vont dans la mauvaise direction."
+    },
+    {
+     "en": "In an environment like that, the Fed's job by law is to bring and restore price stability, and that's why I supported the rate increase",
+     "zh": "在这样的环境下，美联储依法有责任恢复价格稳定，这就是我支持加息的原因。",
+     "fr": "Dans un tel environnement, le rôle de la Fed selon la loi est de rétablir la stabilité des prix, et c'est pourquoi j'ai soutenu la hausse des taux."
+    }
+   ],
+   "analysis": {
+    "en": {
+     "summary": "Goolsbee said inflation progress has stalled and is worsening in services and AI-related categories, while the job market remains stable. He explicitly supported the recent rate increase, giving his remarks a clear hawkish bias.",
+     "depth": "The score is above 50 because Goolsbee characterizes inflation as stalled or worsening in persistent areas and states that he supported the rate increase to restore price stability. The inflation assessment is the strongest driver, reinforced by his policy-path endorsement, while the labor market is described as stable and does not pull the score dovish. A caveat is that the source is a report with selected quotes and no explicit guidance on how many further hikes he favors, so the signal is hawkish but not maximally so."
+    },
+    "zh": {
+     "summary": "古尔斯比表示通胀进展已经停滞，并在服务业和人工智能相关类别中恶化，而就业市场保持稳定。他明确支持近期的加息，使其言论带有明显的鹰派倾向。",
+     "depth": "评分高于50，因为古尔斯比将通胀描述为在持久性领域停滞或恶化，并表示他支持加息以恢复价格稳定。通胀评估是最强的驱动因素，并得到他对政策路径的支持所强化，而就业市场被描述为稳定，并未将评分拉向鸽派。一个保留是，该来源是一份包含精选引语的报道，没有明确说明他支持多少次进一步加息，因此信号是鹰派的，但并非最强。"
+    },
+    "fr": {
+     "summary": "Goolsbee a déclaré que les progrès sur l'inflation se sont arrêtés et s'aggravent dans les services et les catégories liées à l'IA, tandis que le marché du travail reste stable. Il a explicitement soutenu la récente hausse des taux, donnant à ses propos une nette orientation hawkish.",
+     "depth": "Le score est supérieur à 50 parce que Goolsbee qualifie l'inflation de stagnante ou en aggravation dans des domaines persistants et déclare avoir soutenu la hausse des taux pour rétablir la stabilité des prix. L'évaluation de l'inflation est le principal moteur, renforcée par son soutien à la trajectoire des taux, tandis que le marché du travail est décrit comme stable et ne tire pas le score vers le dovish. Une réserve est que la source est un reportage avec des citations sélectionnées et sans indication explicite du nombre de hausses supplémentaires qu'il favorise, de sorte que le signal est hawkish mais pas maximal."
+    }
+   },
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "goolsbee-marketplace-2026-12-11",
+   "participantId": "goolsbee",
+   "date": "2026-12-11",
+   "title": "Marketplace podcast: inflation is persistent and “borderline disturbing”",
+   "titleZh": "《市场》播客：通胀具有持续性，且“近乎令人不安”",
+   "titleFr": "Podcast Marketplace : l'inflation est persistante et « limite inquiétante »",
+   "venue": "podcast",
+   "outlet": "Marketplace",
+   "sourceKind": "media",
+   "evidence": "full-text",
+   "sourceUrl": "https://www.marketplace.org/story/2026/12/11/chicago-fed-president-goolsbee-speaks-with-marketplaces-kai-ryssdal",
+   "sourceNote": null,
+   "score": 72,
+   "confidence": "high",
+   "components": {
+    "inflation": 82,
+    "employment": 45,
+    "policyPath": 70
+   },
+   "quotes": [
+    {
+     "en": "The job market is stable, and the problem area has been inflation, and that inflation is at best stalled out, and several indicators go in the wrong way",
+     "zh": "就业市场稳定，问题出在通胀上，而通胀充其量只是停滞不前，多项指标还在朝错误的方向发展。",
+     "fr": "Le marché du travail est stable, et le problème réside dans l'inflation, qui au mieux stagne, et plusieurs indicateurs évoluent dans la mauvaise direction."
+    },
+    {
+     "en": "And in an environment like that, the Fed's job by law is to bring, restore price stability, and that's why I supported that rate increase",
+     "zh": "在这样的环境下，美联储依法承担的职责是恢复价格稳定，这就是我支持那次加息的原因。",
+     "fr": "Et dans un tel environnement, le rôle de la Fed selon la loi est de rétablir la stabilité des prix, et c'est pourquoi j'ai soutenu cette hausse des taux."
+    },
+    {
+     "en": "Services inflation is still, in the CPI measure, very high. And not improving, and maybe even getting worse",
+     "zh": "按CPI衡量，服务业通胀仍然非常高。而且没有改善，甚至可能还在恶化。",
+     "fr": "L'inflation des services reste, selon la mesure de l'IPC, très élevée. Et elle ne s'améliore pas, et pourrait même s'aggraver."
+    }
+   ],
+   "analysis": {
+    "en": {
+     "summary": "Goolsbee said growth is solid and the job market stable, but inflation is stalled at best with services inflation high and worsening, and he supported the recent quarter-point rate increase. The remarks carry a clear tightening bias, with the policy path explicitly tied to whether inflation gets worse.",
+     "depth": "The score is above 50 because Goolsbee explicitly backed a rate increase and called inflation the problem area, with services inflation very high and not improving. He also warned that the path gets steeper if inflation worsens and that supply-shock inflation may be turning into demand-driven inflation. The caveat is that he frames the stance as data-dependent rather than calling for a specific larger hike, and he notes unemployment is close to full employment rather than signaling labor-market easing."
+    },
+    "zh": {
+     "summary": "古尔斯比表示经济增长稳健、就业市场稳定，但通胀充其量只是停滞，服务业通胀高企且在恶化，他支持最近的25个基点加息。这些言论带有明确的紧缩倾向，政策路径明确取决于通胀是否恶化。",
+     "depth": "评分高于50，因为古尔斯比明确支持加息，并把通胀称为问题所在，指出服务业通胀非常高且没有改善。他还警告说，如果通胀恶化，路径会更陡，并担心供给冲击型通胀可能正转变为需求驱动型通胀。需要保留的一点是，他把立场描述为依赖数据，而非呼吁具体的更大幅度加息，并指出失业率接近充分就业，而非释放劳动力市场宽松信号。"
+    },
+    "fr": {
+     "summary": "Goolsbee a déclaré que la croissance est solide et le marché du travail stable, mais que l'inflation stagne au mieux, avec une inflation des services élevée et en dégradation, et il a soutenu la récente hausse d'un quart de point. Ces propos portent un biais clairement restrictif, la trajectoire étant explicitement liée à une aggravation de l'inflation.",
+     "depth": "Le score dépasse 50 parce que Goolsbee a explicitement soutenu une hausse des taux et qualifié l'inflation de problème principal, avec une inflation des services très élevée et sans amélioration. Il a aussi averti que la trajectoire devient plus raide si l'inflation s'aggrave et que l'inflation liée aux chocs d'offre pourrait se transformer en inflation tirée par la demande. La nuance est qu'il présente sa position comme dépendante des données plutôt que d'appeler à une hausse plus importante précise, et il note que le chômage est proche du plein emploi sans signaler d'assouplissement du marché du travail."
+    }
+   },
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "waller-atlantic-council-2026-12-11",
+   "participantId": "waller",
+   "date": "2026-12-11",
+   "title": "Where interest rates are headed in 2027",
+   "titleZh": "2027年利率将走向何方",
+   "titleFr": "Où vont les taux d'intérêt en 2027",
+   "venue": "panel",
+   "outlet": "Atlantic Council",
+   "sourceKind": "media",
+   "evidence": "full-text",
+   "sourceUrl": "https://www.atlanticcouncil.org/news/transcripts/the-federal-reserves-christopher-waller-on-where-interest-rates-are-headed-in-2027/",
+   "sourceNote": null,
+   "score": 72,
+   "confidence": "high",
+   "components": {
+    "inflation": 78,
+    "employment": 45,
+    "policyPath": 75
+   },
+   "quotes": [
+    {
+     "en": "there was a general statement that we felt like rates had to be hiked two to three more times in 2027. That was a very hawkish signal and, for me, that was what I needed to see",
+     "zh": "有一个普遍的表态，即我们认为2027年还需要再加息两到三次。那是一个非常鹰派的信号，而对我来说，这正是我需要看到的。",
+     "fr": "il y avait une déclaration générale selon laquelle nous estimions que les taux devaient être relevés deux à trois fois de plus en 2027. C'était un signal très hawkish et, pour moi, c'était ce que j'avais besoin de voir"
+    },
+    {
+     "en": "Core is still at 2.5 percent, 0.25, which is 3 percent a year, which is where it’s been for the last several years. We’re not seeming to make much progress on getting it down closer to 2 percent",
+     "zh": "核心通胀仍在2.5%，也就是0.25，折合年率3%，过去几年一直如此。我们似乎没有取得多少进展来把它降到更接近2%的水平。",
+     "fr": "Le cœur de l'inflation est toujours à 2,5 %, soit 0,25, ce qui fait 3 % par an, et c'est là où il se situe depuis plusieurs années. Nous ne semblons pas faire beaucoup de progrès pour le ramener plus près de 2 %."
+    },
+    {
+     "en": "we can do a few and then see where inflation goes. And if it doesn’t look like it’s coming back down, we may have to do even more than that",
+     "zh": "我们可以先做几次，然后看通胀走向。如果看起来它没有回落，我们可能不得不做得比那更多。",
+     "fr": "nous pouvons en faire quelques-unes puis voir où va l'inflation. Et si elle ne semble pas revenir à la baisse, nous pourrions devoir faire encore plus que cela."
+    }
+   ],
+   "analysis": {
+    "en": {
+     "summary": "Waller endorsed the committee's signal of two to three more hikes in 2027, said core inflation is stuck near 3% annualized with little progress toward 2%, and warned that more tightening may be needed if inflation does not fall. The remarks carry a clear tightening bias, well above the neutral midpoint of 50.",
+     "depth": "The score is above 50 because Waller explicitly backs further hikes, calling the two-to-three-hike signal 'very hawkish' and 'what I needed to see,' and says the Fed 'may have to do even more than that' if inflation does not come down. His inflation assessment reinforces this: core at 2.5% monthly (3% annualized) with 'not seeming to make much progress,' plus concern that repeated supply shocks could unanchor expectations. The main caveat is that he frames the path as data-dependent, declines to reveal his own dot, and describes the labor market as stable but lacking churn rather than as a source of inflation pressure, which tempers the hawkishness."
+    },
+    "zh": {
+     "summary": "沃勒支持委员会发出的2027年再加息两到三次的信号，称核心通胀仍停留在年化约3%的水平、向2%的进展甚微，并警告若通胀不回落可能需要更多紧缩。这些言论带有明确的紧缩倾向，明显高于50的中性中点。",
+     "depth": "得分高于50，因为沃勒明确支持进一步加息，称两到三次加息的信号“非常鹰派”且是“我需要看到的”，并表示若通胀不回落美联储“可能不得不做得比那更多”。他的通胀评估强化了这一点：核心通胀月度2.5%（年化3%）且“似乎没有取得多少进展”，并担心反复的供给冲击可能使预期脱锚。主要保留在于他把路径描述为依赖数据，拒绝透露自己的点阵图，并把劳动力市场描述为稳定但缺乏流动而非通胀压力来源，这在一定程度上缓和了鹰派程度。"
+    },
+    "fr": {
+     "summary": "Waller a approuvé le signal du comité de deux à trois hausses supplémentaires en 2027, a déclaré que l'inflation sous-jacente reste bloquée près de 3 % en rythme annualisé avec peu de progrès vers 2 %, et a averti qu'un resserrement supplémentaire pourrait être nécessaire si l'inflation ne baisse pas. Ces propos portent un biais clairement restrictif, bien au-dessus du point neutre de 50.",
+     "depth": "Le score dépasse 50 parce que Waller soutient explicitement de nouvelles hausses, qualifiant le signal de deux à trois hausses de « très hawkish » et de « ce que j'avais besoin de voir », et déclarant que la Fed « pourrait devoir faire encore plus que cela » si l'inflation ne recule pas. Son évaluation de l'inflation renforce ce constat : un cœur à 2,5 % mensuel (3 % annualisé) avec « pas beaucoup de progrès », et une inquiétude que des chocs d'offre répétés ne désancrent les anticipations. La principale nuance est qu'il présente la trajectoire comme dépendante des données, refuse de révéler son propre point, et décrit un marché du travail stable mais sans rotation plutôt qu'une source de pression inflationniste, ce qui tempère le caractère hawkish."
+    }
+   },
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "kashkari-cbs-2026-12-13",
+   "participantId": "kashkari",
+   "date": "2026-12-13",
+   "title": "Face the Nation interview",
+   "titleZh": "《面向全国》访谈",
+   "titleFr": "Entretien « Face the Nation »",
+   "venue": "television",
+   "outlet": "CBS News · Face the Nation",
+   "sourceKind": "media",
+   "evidence": "report",
+   "sourceUrl": "https://www.cbsnews.com/news/neel-kashkari-minneapolis-fed-face-the-nation-transcript-12-13-2026/",
+   "sourceNote": null,
+   "score": 68,
+   "confidence": "medium",
+   "components": {
+    "inflation": 80,
+    "employment": 60,
+    "policyPath": 65
+   },
+   "quotes": [
+    {
+     "en": "Well, inflation has been elevated now for five years, going on six years. So, I do share his concern that inflation has been too high",
+     "zh": "嗯，通胀已经高企五年了，快六年了。所以我确实认同他的担忧，即通胀一直过高。",
+     "fr": "Eh bien, l'inflation est élevée depuis maintenant cinq ans, presque six ans. Je partage donc sa préoccupation selon laquelle l'inflation a été trop élevée."
+    },
+    {
+     "en": "Overall, the bottom line is inflation is still way too high. The American people don't like inflation; they're paying the price, and we have our jobs to do, and we're going to do it",
+     "zh": "总的来说，底线是通胀仍然太高了。美国人民不喜欢通胀；他们正在为此付出代价，我们有我们的工作要做，而且我们会去做。",
+     "fr": "Dans l'ensemble, l'essentiel est que l'inflation est encore bien trop élevée. Les Américains n'aiment pas l'inflation ; ils en paient le prix, et nous avons notre travail à faire, et nous allons le faire."
+    },
+    {
+     "en": "Thankfully, the unemployment rate is still quite low, 4%. The job market is still quite healthy",
+     "zh": "值得庆幸的是，失业率仍然相当低，为4%。就业市场仍然相当健康。",
+     "fr": "Heureusement, le taux de chômage reste assez bas, à 4 %. Le marché du travail reste assez sain."
+    }
+   ],
+   "analysis": {
+    "en": {
+     "summary": "Kashkari said inflation has been too high for five to six years and that the FOMC's unanimous September and December votes show resolve to bring it back down, while noting the job market remains healthy with 4% unemployment. The remarks carry a clear hawkish bias, with inflation concerns dominating and no signal of easing.",
+     "depth": "The score sits well above 50 because Kashkari repeatedly calls inflation 'way too high' and endorses the recent quarter-point hike as part of a 'resolute commitment' to lower it, which is explicit tightening-bias language. The inflation component is the strongest driver, reinforced by his observation that core inflation has shown 'creeping movement' over the last six months. The main caveat is that he offers no explicit call for further hikes and notes oil prices have started to come back down, so the signal is a firm anti-inflation stance rather than an urgent demand for more tightening than expected."
+    },
+    "zh": {
+     "summary": "卡什卡利表示通胀已经过高五到六年，并称FOMC在9月和12月的一致投票表明其压低通胀的决心，同时指出就业市场仍然健康、失业率为4%。这些言论带有明显的鹰派倾向，通胀担忧占主导，没有释放宽松信号。",
+     "depth": "评分远高于50，因为卡什卡利多次称通胀“太高了”，并把最近加息四分之一个百分点视为压低通胀的“坚定承诺”的一部分，这是明确的紧缩倾向措辞。通胀分项是最主要的驱动因素，他还指出核心通胀在过去六个月出现“缓慢上行”。主要保留之处在于他没有明确呼吁进一步加息，并提到油价已开始回落，因此信号是坚定的抗通胀立场，而非要求比预期更大力度的紧缩。"
+    },
+    "fr": {
+     "summary": "Kashkari a déclaré que l'inflation est trop élevée depuis cinq à six ans et que les votes unanimes du FOMC en septembre et décembre montrent sa détermination à la faire baisser, tout en notant que le marché du travail reste sain avec un chômage à 4 %. Ces propos portent un biais nettement hawkish, les préoccupations inflationnistes dominant sans signal d'assouplissement.",
+     "depth": "Le score se situe bien au-dessus de 50 car Kashkari qualifie à plusieurs reprises l'inflation de « bien trop élevée » et présente la hausse récente d'un quart de point comme faisant partie d'un « engagement résolu » à la réduire, ce qui constitue un langage explicite de biais restrictif. La composante inflation est le principal moteur, renforcée par son observation d'un « glissement » de l'inflation sous-jacente au cours des six derniers mois. La principale réserve est qu'il n'appelle pas explicitement à de nouvelles hausses et note que les prix du pétrole ont commencé à refluer, de sorte que le signal est une position anti-inflation ferme plutôt qu'une exigence urgente de resserrement supérieur aux attentes."
+    }
+   },
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "musalem-cnbc-2026-12-14",
+   "participantId": "musalem",
+   "date": "2026-12-14",
+   "title": "Squawk Box interview on the rate path",
+   "titleZh": "CNBC《Squawk Box》关于利率路径的采访",
+   "titleFr": "Entretien sur CNBC « Squawk Box » au sujet de la trajectoire des taux",
+   "venue": "television",
+   "outlet": "CNBC · Squawk Box",
+   "sourceKind": "media",
+   "evidence": "report",
+   "sourceUrl": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+   "sourceNote": null,
+   "score": 78,
+   "confidence": "medium",
+   "components": {
+    "inflation": 82,
+    "employment": 50,
+    "policyPath": 80
+   },
+   "quotes": [
+    {
+     "en": "I believe we need to do more work, and I believe we need to do more work through the spring of this year",
+     "zh": "我认为我们需要做更多工作，而且我认为我们需要在今年春季之前做更多工作",
+     "fr": "Je pense que nous devons faire davantage de travail, et je pense que nous devons faire davantage de travail jusqu'au printemps de cette année"
+    },
+    {
+     "en": "I think we still need to remove some policy accommodation and to bring inflation back down to 2% in a timely manner",
+     "zh": "我认为我们仍需要取消一些政策宽松，并及时将通胀降回2%。",
+     "fr": "Je pense que nous devons encore retirer une partie de l'accommodation de la politique monétaire et ramener l'inflation à 2 % en temps opportun."
+    },
+    {
+     "en": "Core inflation is running near three and a half percent. It's just simply too high",
+     "zh": "核心通胀率接近3.5%。这实在太高了",
+     "fr": "L'inflation sous-jacente se situe près de trois et demi pour cent. C'est tout simplement trop élevé"
+    }
+   ],
+   "analysis": {
+    "en": {
+     "summary": "Musalem said he expects a few more rate increases and that policy still needs to remove accommodation to bring inflation back to 2% in a timely manner. He also called core inflation near 3.5% simply too high, giving his remarks a clearly hawkish bias.",
+     "depth": "The score sits well above 50 because Musalem explicitly signals further tightening, saying he sees a few more rate increases and that more work is needed through the spring. His inflation assessment reinforces this, describing core inflation near three and a half percent as simply too high and framing the goal as bringing policy to a point where it restrains inflation. The caveat is that the evidence is a report with only selected quotes, he declined to give his specific dot, and he offers no labor-market assessment, so the employment dimension is left at the neutral midpoint."
+    },
+    "zh": {
+     "summary": "穆萨勒姆表示他预计还会加息几次，并称政策仍需取消宽松，以及时将通胀降回2%。他还称接近3.5%的核心通胀实在太高，这使他的言论明显偏向鹰派。",
+     "depth": "评分远高于50，因为穆萨勒姆明确释放进一步收紧的信号，称他预计还会加息几次，并认为到春季前仍需做更多工作。他对通胀的判断强化了这一点，称接近3.5%的核心通胀实在太高，并把目标表述为让政策达到抑制通胀的水平。需要说明的是，证据是一篇仅含部分引语的报道，他拒绝透露自己的具体点阵图点位，且未对劳动力市场作出评估，因此就业维度保持在中性中点。"
+    },
+    "fr": {
+     "summary": "Musalem a déclaré qu'il s'attend à quelques hausses de taux supplémentaires et que la politique doit encore retirer de l'accommodation pour ramener l'inflation à 2 % en temps opportun. Il a aussi qualifié l'inflation sous-jacente proche de 3,5 % de tout simplement trop élevée, ce qui donne à ses propos une nette orientation hawkish.",
+     "depth": "Le score se situe bien au-dessus de 50 car Musalem signale explicitement un resserrement supplémentaire, indiquant qu'il voit quelques hausses de taux de plus et que davantage de travail est nécessaire jusqu'au printemps. Son évaluation de l'inflation renforce ce constat, puisqu'il juge l'inflation sous-jacente proche de trois et demi pour cent tout simplement trop élevée et fixe comme objectif d'amener la politique à un niveau qui freine l'inflation. La réserve tient au fait que la source est un report ne contenant que des citations sélectionnées, qu'il a refusé de préciser son point sur le dot plot et qu'il ne donne aucune évaluation du marché du travail, laissant la dimension emploi au point neutre."
+    }
+   },
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "williams-2026-12-15",
+   "participantId": "williams",
+   "date": "2026-12-15",
+   "title": "Undiscovered Country",
+   "titleZh": "未知国度",
+   "titleFr": "Pays inconnu",
+   "venue": "speech",
+   "outlet": "Federal Reserve Bank",
+   "sourceKind": "official",
+   "evidence": "full-text",
+   "sourceUrl": "https://www.newyorkfed.org/newsevents/speeches/2026/wil261215",
+   "sourceNote": null,
+   "score": 72,
+   "confidence": "high",
+   "components": {
+    "inflation": 82,
+    "employment": 55,
+    "policyPath": 75
+   },
+   "quotes": [
+    {
+     "en": "Simply put, inflation is much too high",
+     "zh": "简而言之，通胀过高了。",
+     "fr": "En termes simples, l'inflation est bien trop élevée."
+    },
+    {
+     "en": "But inflation is persistently too high, and its risks are tilted to the upside",
+     "zh": "但通胀持续过高，且其风险偏向上行。",
+     "fr": "Mais l'inflation est durablement trop élevée et ses risques sont orientés à la hausse."
+    },
+    {
+     "en": "My outlook is based on an assumption that some further tightening of the stance of policy will likely be appropriate next year to support the achievement of our dual mandate goals",
+     "zh": "我的展望基于这样一个假设：明年可能需要进一步收紧政策立场，以支持实现我们的双重使命目标。",
+     "fr": "Mes prévisions reposent sur l'hypothèse qu'un nouveau resserrement de l'orientation de la politique monétaire sera probablement approprié l'année prochaine pour soutenir la réalisation de nos objectifs de double mandat."
+    }
+   ],
+   "analysis": {
+    "en": {
+     "summary": "Williams describes an economy with strong growth and a solid labor market but inflation persistently too high with upside risks, and he endorses the recent rate hike while assuming some further tightening next year. The remarks carry a clear hawkish bias, well above the neutral midpoint of 50.",
+     "depth": "The score sits above 50 because Williams states plainly that inflation is much too high and that its risks are tilted to the upside, and he explicitly assumes some further tightening of policy will likely be appropriate next year. The inflation component is the strongest driver, reinforced by his expectation that AI-related pricing pressures are now a persistent driver and that inflation only reaches 2 percent in 2029. A meaningful caveat is that he also notes wage growth is consistent with the 2 percent goal, labor market tightness is broadly balanced, and inflation expectations remain well anchored, which tempers the hawkishness."
+    },
+    "zh": {
+     "summary": "威廉姆斯描述了一个增长强劲、劳动力市场稳健但通胀持续过高且风险偏向上行的经济，他支持近期的加息，并假设明年可能需要进一步收紧。这些言论带有明显的鹰派倾向，远高于50的中性中点。",
+     "depth": "得分高于50，因为威廉姆斯明确表示通胀过高且风险偏向上行，并明确假设明年可能需要进一步收紧政策。通胀分项是最主要的驱动因素，他还预计与人工智能相关的价格压力现已成为持续的通胀驱动因素，且通胀要到2029年才回到2%。一个重要的保留是，他也指出工资增长与2%的目标一致、劳动力市场紧张程度大体平衡、通胀预期保持良好锚定，这在一定程度上缓和了鹰派程度。"
+    },
+    "fr": {
+     "summary": "Williams décrit une économie à forte croissance et à marché du travail solide, mais avec une inflation durablement trop élevée et des risques orientés à la hausse ; il soutient la hausse récente des taux et suppose un nouveau resserrement l'année prochaine. Ces propos portent un biais nettement hawkish, bien au-dessus du point neutre de 50.",
+     "depth": "Le score dépasse 50 parce que Williams déclare clairement que l'inflation est bien trop élevée et que ses risques sont orientés à la hausse, et qu'il suppose explicitement qu'un nouveau resserrement de la politique sera probablement approprié l'année prochaine. La composante inflation est le principal moteur, renforcée par son attente que les pressions sur les prix liées à l'IA constituent désormais un facteur persistant et que l'inflation n'atteigne 2 % qu'en 2029. Une réserve importante est qu'il note aussi que la croissance des salaires est compatible avec l'objectif de 2 %, que la tension du marché du travail est globalement équilibrée et que les anticipations d'inflation restent bien ancrées, ce qui tempère le caractère hawkish."
+    }
+   },
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "board-bowman20261216a",
+   "participantId": "bowman",
+   "date": "2026-12-16",
+   "title": "Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+   "titleZh": "美国经济的交叉潮流与货币政策展望",
+   "titleFr": "Courants contraires dans l'économie américaine et perspectives de politique monétaire",
+   "venue": "speech",
+   "outlet": "Federal Reserve Board",
+   "sourceKind": "official",
+   "evidence": "full-text",
+   "sourceUrl": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+   "sourceNote": null,
+   "score": 66,
+   "confidence": "high",
+   "components": {
+    "inflation": 72,
+    "employment": 45,
+    "policyPath": 68
+   },
+   "quotes": [
+    {
+     "en": "the Committee voted to raise the target range for the federal funds rate by 1/4 percentage point, bringing it to 4 to 4-1/4 percent, which I supported",
+     "zh": "委员会投票决定将联邦基金利率目标区间上调25个基点，至4%至4.25%，我对此表示支持。",
+     "fr": "Le Comité a voté en faveur d'une hausse de la fourchette cible du taux des fonds fédéraux de 1/4 de point de pourcentage, pour la porter à 4 à 4-1/4 pour cent, ce que j'ai soutenu."
+    },
+    {
+     "en": "Progress on lowering inflation has stalled over the past two years",
+     "zh": "过去两年，降低通胀的进展已经停滞。",
+     "fr": "Les progrès dans la baisse de l'inflation se sont arrêtés au cours des deux dernières années."
+    },
+    {
+     "en": "On risks to the outlook, with an improved labor market since last year, I am more focused on upside risks to inflation",
+     "zh": "关于前景风险，鉴于劳动力市场自去年以来有所改善，我更加关注通胀的上行风险。",
+     "fr": "Concernant les risques pesant sur les perspectives, avec un marché du travail amélioré depuis l'année dernière, je me concentre davantage sur les risques haussiers pour l'inflation."
+    }
+   ],
+   "analysis": {
+    "en": {
+     "summary": "Bowman supported the recent quarter-point rate hike, said inflation remains elevated and more persistent than expected, and stated she is more focused on upside inflation risks given an improved labor market. The remarks carry a mild tightening bias, though she stresses data dependence and possible adjustment if energy prices keep falling or SI-related financing strains emerge.",
+     "depth": "The score is above 50 because Bowman explicitly endorsed the latest hike, described inflation progress as stalled with core PCE at 3.4 percent, and said she is more focused on upside inflation risks. She also downplays labor-market tightness, saying the unemployment rate overstates labor-market health and that labor costs are not driving inflation, which tempers the hawkish signal. The main tension is her expectation that core PCE will moderate next year as energy and SI-related price pressures wane, plus her warning that a more restrictive stance could trigger declines in SI valuations and reduced credit access."
+    },
+    "zh": {
+     "summary": "鲍曼支持最近一次25个基点的加息，称通胀仍然高企且比预期更持久，并表示鉴于劳动力市场改善，她更关注通胀上行风险。这些言论带有温和的紧缩倾向，但她强调数据依赖，并表示如果能源价格继续下跌或与SI相关的融资压力显现，她可能调整看法。",
+     "depth": "评分高于50，因为鲍曼明确支持最近一次加息，称降低通胀的进展已经停滞、核心PCE为3.4%，并表示更关注通胀上行风险。她还淡化了劳动力市场的紧张程度，称失业率夸大了劳动力市场的健康程度，且劳动力成本并非当前通胀的驱动因素，这削弱了鹰派信号。主要矛盾在于她预计明年核心PCE将随着能源和SI相关价格压力消退而放缓，并警告更紧缩的政策立场可能引发SI估值下跌和信贷获取减少。"
+    },
+    "fr": {
+     "summary": "Bowman a soutenu la récente hausse des taux d'un quart de point, déclaré que l'inflation reste élevée et plus persistante que prévu, et indiqué qu'elle se concentre davantage sur les risques haussiers pour l'inflation compte tenu de l'amélioration du marché du travail. Ces propos traduisent un léger biais restrictif, même si elle insiste sur la dépendance aux données et sur un ajustement possible si les prix de l'énergie continuent de baisser ou si des tensions de financement liées à la SI apparaissent.",
+     "depth": "Le score dépasse 50 parce que Bowman a explicitement approuvé la dernière hausse, décrit les progrès sur l'inflation comme à l'arrêt avec un PCE core à 3,4 pour cent, et déclaré se concentrer davantage sur les risques haussiers pour l'inflation. Elle minimise aussi la tension du marché du travail, affirmant que le taux de chômage surestime sa santé et que les coûts du travail ne sont pas à l'origine de l'inflation, ce qui atténue le signal restrictif. La principale tension réside dans son anticipation d'un ralentissement du PCE core l'année prochaine à mesure que les pressions sur les prix liées à l'énergie et à la SI s'atténuent, ainsi que dans son avertissement qu'une position plus restrictive pourrait provoquer des baisses de valorisation dans la SI et un accès réduit au crédit."
+    }
+   },
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "goolsbee-cnbc-2026-12-17",
+   "participantId": "goolsbee",
+   "date": "2026-12-17",
+   "title": "AI-related price pressures must be watched",
+   "titleZh": "与人工智能相关的价格压力必须予以关注",
+   "titleFr": "Les pressions sur les prix liées à l'IA doivent être surveillées",
+   "venue": "television",
+   "outlet": "CNBC · Squawk Box",
+   "sourceKind": "media",
+   "evidence": "report",
+   "sourceUrl": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+   "sourceNote": null,
+   "score": 62,
+   "confidence": "medium",
+   "components": {
+    "inflation": 78,
+    "employment": 45,
+    "policyPath": 55
+   },
+   "quotes": [
+    {
+     "en": "That's much more dangerous historically because once you get overheated demand going, that tends to be far more persistent",
+     "zh": "从历史上看，这要危险得多，因为一旦需求过热启动，这种状况往往要持久得多",
+     "fr": "C'est historiquement bien plus dangereux, car une fois que la demande est en surchauffe, cela tend à être bien plus persistant"
+    },
+    {
+     "en": "I don't think we should be committing ourselves to hikes or holding steady or cutting",
+     "zh": "我认为我们不应该承诺加息、维持不变或降息",
+     "fr": "Je ne pense pas que nous devrions nous engager à relever les taux, à les maintenir ou à les baisser"
+    },
+    {
+     "en": "And right now, it's not on the employment side of the mandate. The whole problem is on the inflation side",
+     "zh": "而目前，问题不在使命的就业方面。整个问题都在通胀方面。",
+     "fr": "Et en ce moment, le problème n'est pas du côté de l'emploi du mandat. Tout le problème est du côté de l'inflation."
+    }
+   ],
+   "analysis": {
+    "en": {
+     "summary": "Goolsbee warned that AI data center buildout is generating overheating, demand-driven inflation that tends to be persistent, and said the problem sits entirely on the inflation side of the mandate rather than employment. He explicitly refused to commit to hikes, holding steady, or cuts, leaving a mild tightening bias without a clear call for more hikes.",
+     "depth": "The score sits above 50 because the inflation assessment is clearly hawkish: he calls AI-driven overheating 'much more dangerous historically' and 'harder to see that going away quickly,' and states 'the whole problem is on the inflation side.' That inflation read is tempered by his explicit refusal to commit to any direction, saying 'I don't think we should be committing ourselves to hikes or holding steady or cutting,' which caps the policy-path component near neutral. A caveat is that he is not a voting member this year and the remarks are drawn from a report with limited direct quotes, so the signal is directional rather than a concrete policy prescription."
+    },
+    "zh": {
+     "summary": "古尔斯比警告称，人工智能数据中心建设正在产生过热的需求驱动型通胀，而这种通胀往往具有持久性，并表示问题完全在使命的通胀方面而非就业方面。他明确拒绝承诺加息、维持不变或降息，因此呈现出温和的紧缩倾向，但没有明确呼吁进一步加息。",
+     "depth": "评分高于50，因为通胀评估明显偏鹰：他称人工智能驱动的过热“从历史上看要危险得多”且“更难看到它迅速消退”，并指出“整个问题都在通胀方面”。这一通胀判断被他明确拒绝承诺任何方向所缓和，他说“我认为我们不应该承诺加息、维持不变或降息”，这使政策路径分项接近中性。一个保留之处是，他今年并非投票委员，且这些言论来自直接引语有限的报道，因此信号是方向性的，而非具体的政策处方。"
+    },
+    "fr": {
+     "summary": "Goolsbee a averti que le déploiement des centres de données d'IA génère une inflation de surchauffe tirée par la demande, qui tend à être persistante, et a déclaré que le problème se situe entièrement du côté de l'inflation du mandat plutôt que de l'emploi. Il a explicitement refusé de s'engager sur une hausse, un statu quo ou une baisse des taux, laissant un léger biais restrictif sans appel clair à de nouvelles hausses.",
+     "depth": "Le score dépasse 50 car l'évaluation de l'inflation est nettement restrictive : il qualifie la surchauffe liée à l'IA de « bien plus dangereuse historiquement » et « plus difficile à voir disparaître rapidement », et affirme que « tout le problème est du côté de l'inflation ». Cette lecture est tempérée par son refus explicite de s'engager sur une direction, déclarant « Je ne pense pas que nous devrions nous engager à relever les taux, à les maintenir ou à les baisser », ce qui maintient la composante de trajectoire de politique près du neutre. Une réserve : il n'est pas membre votant cette année et les propos proviennent d'un reportage aux citations directes limitées, de sorte que le signal est directionnel plutôt qu'une prescription concrète."
+    }
+   },
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "hammack-cnbc-2026-12-17",
+   "participantId": "hammack",
+   "date": "2026-12-17",
+   "title": "LinkedIn post on the 2027 rate path",
+   "titleZh": "关于2027年利率路径的领英帖子",
+   "titleFr": "Publication LinkedIn sur la trajectoire des taux en 2027",
+   "venue": "written-post",
+   "outlet": "CNBC (reporting a LinkedIn post)",
+   "sourceKind": "media",
+   "evidence": "report",
+   "sourceUrl": "https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html",
+   "sourceNote": "Reported direct quotes from a LinkedIn post; the page is a market wrap, not a full transcript.",
+   "score": 72,
+   "confidence": "medium",
+   "components": {
+    "inflation": 60,
+    "employment": 50,
+    "policyPath": 78
+   },
+   "quotes": [
+    {
+     "en": "will need to raise rates a few more times",
+     "zh": "将需要再加息几次",
+     "fr": "devra relever ses taux encore quelques fois"
+    },
+    {
+     "en": "prefer smaller rate increases that are put into place slowly and steadily so that businesses and households can best plan for the future",
+     "zh": "更倾向于以缓慢而稳定的方式实施较小幅度的加息，以便企业和家庭能够最好地为未来做规划。",
+     "fr": "préfère des hausses de taux plus modestes, mises en place lentement et régulièrement, afin que les entreprises et les ménages puissent au mieux planifier l'avenir."
+    }
+   ],
+   "analysis": {
+    "en": {
+     "summary": "Hammack said the Fed will need to raise rates a few more times next year and that she prefers smaller increases implemented slowly and steadily. The remarks carry a clear tightening bias, tempered only by a preference for gradualism.",
+     "depth": "The score is well above 50 because the policy-path language is explicit about further increases rather than mere data dependence, which drives the policy_path component to 78. The inflation component is only moderately hawkish at 60, since the report attributes no direct inflation assessment to her and the elevated inflation data cited comes from the journalist rather than from Hammack. The main tension is that she simultaneously advocates smaller, gradual moves, which softens the urgency of the call for more hikes without reversing its direction."
+    },
+    "zh": {
+     "summary": "哈马克表示，美联储明年将需要再加息几次，并称她更倾向于以缓慢而稳定的方式实施较小幅度的加息。这些言论带有明确的紧缩倾向，仅因偏好渐进主义而有所缓和。",
+     "depth": "评分远高于50，因为政策路径措辞明确指向进一步加息而非单纯依赖数据，这使policy_path分项达到78。通胀分项仅为60，属于温和鹰派，因为报道未将任何直接的通胀评估归于她，文中提到的高通胀数据来自记者而非哈马克本人。主要张力在于她同时主张更小幅度、渐进的行动，这削弱了进一步加息呼吁的紧迫性，但并未改变其方向。"
+    },
+    "fr": {
+     "summary": "Hammack a déclaré que la Fed devra relever ses taux encore quelques fois l'an prochain et qu'elle préfère des hausses plus modestes, mises en place lentement et régulièrement. Ces propos portent un biais clairement restrictif, atténué seulement par une préférence pour le gradualisme.",
+     "depth": "Le score est nettement supérieur à 50 car le langage sur la trajectoire des taux est explicite quant à de nouvelles hausses plutôt qu'à une simple dépendance aux données, ce qui porte la composante policy_path à 78. La composante inflation n'est que modérément restrictive à 60, puisque le reportage n'attribue aucune évaluation directe de l'inflation à Hammack et que les données d'inflation élevées citées proviennent du journaliste. La principale tension est qu'elle plaide simultanément pour des mouvements plus modestes et progressifs, ce qui atténue l'urgence de l'appel à de nouvelles hausses sans en inverser la direction."
+    }
+   },
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "williams-cnbc-2026-12-18",
+   "participantId": "williams",
+   "date": "2026-12-18",
+   "title": "Squawk Box interview on AI-driven inflation",
+   "titleZh": "CNBC《Squawk Box》关于人工智能驱动通胀的采访",
+   "titleFr": "Entretien sur Squawk Box de CNBC au sujet de l'inflation liée à l'IA",
+   "venue": "television",
+   "outlet": "CNBC · Squawk Box",
+   "sourceKind": "media",
+   "evidence": "report",
+   "sourceUrl": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+   "sourceNote": null,
+   "score": 68,
+   "confidence": "medium",
+   "components": {
+    "inflation": 72,
+    "employment": 50,
+    "policyPath": 68
+   },
+   "quotes": [
+    {
+     "en": "We're seeing a pretty significant and more persistent demand shock through the AI-related investments and spending, which is pushing up consumer and business prices quite a bit",
+     "zh": "我们正看到通过人工智能相关投资和支出形成的相当显著且更持久的需​​求冲击，这正在大幅推高消费和企业价格，",
+     "fr": "Nous observons un choc de demande assez important et plus persistant via les investissements et les dépenses liés à l'IA, ce qui pousse assez fortement à la hausse les prix à la consommation et pour les entreprises,"
+    },
+    {
+     "en": "I think that's going to lead to more inflationary pressures over the next couple of years",
+     "zh": "我认为这将在未来几年带来更多的通胀压力。",
+     "fr": "Je pense que cela va entraîner davantage de pressions inflationnistes au cours des deux prochaines années."
+    },
+    {
+     "en": "Given that we're seeing stronger demand, I think it does imply somewhat higher interest rates in order to make sure the demand and supply stay in balance",
+     "zh": "鉴于我们看到需求走强，我认为这确实意味着利率需要有所上升，以确保供需保持平衡，",
+     "fr": "Étant donné que nous constatons une demande plus forte, je pense que cela implique des taux d'intérêt quelque peu plus élevés afin de garantir que l'offre et la demande restent équilibrées,"
+    }
+   ],
+   "analysis": {
+    "en": {
+     "summary": "Williams said AI-related investment and spending are creating a persistent demand shock that is pushing up prices and will add inflationary pressure over the next couple of years, implying somewhat higher interest rates. The remarks carry a clear tightening bias, though he also expects inflation to cool as supply shocks wane.",
+     "depth": "The score is above 50 because Williams explicitly identifies a persistent demand shock pushing up consumer and business prices and says stronger demand implies somewhat higher interest rates to keep demand and supply in balance. That policy-path language, plus his expectation of more inflationary pressures over the next couple of years, drives the hawkish reading. The caveat is that he also expects inflation to cool given more restrictive policy and waning supply shocks, and he did not specify how much further tightening is needed, so the signal is a mild-to-moderate tightening bias rather than an urgent call for aggressive hikes."
+    },
+    "zh": {
+     "summary": "威廉姆斯表示，人工智能相关投资和支出正在形成持续的需求冲击，推高价格，并将在未来几年增加通胀压力，这意味着利率需要有所上升。这些言论带有明确的紧缩倾向，但他同时预计随着供给冲击消退通胀会降温。",
+     "depth": "评分高于50，是因为威廉姆斯明确指出持续的需求冲击正在推高消费和企业价格，并表示需求走强意味着利率需要有所上升以保持供需平衡。这一政策路径表述，加上他对未来几年通胀压力上升的预期，构成了鹰派判断的依据。需要保留的一点是，他也预计在更具限制性的政策和供给冲击消退下通胀会降温，且未说明还需多少紧缩，因此信号是温和至中度的紧缩倾向，而非紧急呼吁大幅加息。"
+    },
+    "fr": {
+     "summary": "Williams a déclaré que les investissements et dépenses liés à l'IA créent un choc de demande persistant qui pousse les prix à la hausse et ajoutera des pressions inflationnistes au cours des deux prochaines années, ce qui implique des taux d'intérêt quelque peu plus élevés. Ces propos portent un biais clairement restrictif, même s'il s'attend aussi à un ralentissement de l'inflation à mesure que les chocs d'offre s'estompent.",
+     "depth": "Le score dépasse 50 parce que Williams identifie explicitement un choc de demande persistant qui pousse à la hausse les prix à la consommation et pour les entreprises, et affirme qu'une demande plus forte implique des taux d'intérêt quelque peu plus élevés pour maintenir l'équilibre entre l'offre et la demande. Ce langage sur la trajectoire des taux, ajouté à son anticipation de pressions inflationnistes accrues au cours des deux prochaines années, justifie la lecture restrictive. La réserve est qu'il s'attend aussi à un ralentissement de l'inflation grâce à une politique plus restrictive et à l'atténuation des chocs d'offre, et qu'il ne précise pas l'ampleur du resserrement encore nécessaire : le signal est donc un biais restrictif léger à modéré plutôt qu'un appel urgent à des hausses agressives."
+    }
+   },
+   "model": "deepseek-flash"
+  }
+ ]
+}

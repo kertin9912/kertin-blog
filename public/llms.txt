@@ -22,6 +22,10 @@ Every static essay has a Markdown mirror at its canonical URL with `.md` appende
 - [About — English](https://kertin-blog.kkertin1214.workers.dev/about)
 - [About — 中文](https://kertin-blog.kkertin1214.workers.dev/zh/about)
 - [About — Français](https://kertin-blog.kkertin1214.workers.dev/fr/about)
+- [Fed Sentiment Agent — English](https://kertin-blog.kkertin1214.workers.dev/fed-sentiment)
+- [Fed Sentiment Agent — 中文](https://kertin-blog.kkertin1214.workers.dev/zh/fed-sentiment)
+- [Fed Sentiment Agent — Français](https://kertin-blog.kkertin1214.workers.dev/fr/fed-sentiment)
+- [Fed Sentiment data (JSON, English)](https://kertin-blog.kkertin1214.workers.dev/api/fed-sentiment?locale=en)
 - [Agent index (JSON)](https://kertin-blog.kkertin1214.workers.dev/agent-index.json)
 - [Synced posts (JSON)](https://kertin-blog.kkertin1214.workers.dev/api/posts)
 - [Full text — English](https://kertin-blog.kkertin1214.workers.dev/llms-full.txt)
@@ -31,6 +35,11 @@ Every static essay has a Markdown mirror at its canonical URL with `.md` appende
 - [Agent Skills install guide](https://kertin-blog.kkertin1214.workers.dev/skills/README.md)
 - [Sitemap](https://kertin-blog.kkertin1214.workers.dev/sitemap.xml)
 - [Source repository](https://github.com/kertin9912/kertin-blog)
+
+## Fed Sentiment Agent
+
+https://kertin-blog.kkertin1214.workers.dev/fed-sentiment is a source-linked 0–100 hawkish-dovish index built from public remarks by all 19 FOMC participants. Each scored appearance carries verbatim quotes, three diagnostic components, and an explanation in English, Chinese and French.
+It is a current-window snapshot (not a complete archive), with official full texts/transcripts and selected media quotes. It is model-assisted editorial research, not official Fed data. JSON for each locale: `/api/fed-sentiment?locale=en|zh|fr`.
 
 ## Archive and filtering
 

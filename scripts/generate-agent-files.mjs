@@ -48,6 +48,7 @@ const defaultLanguageLines = {
 };
 
 const essays = JSON.parse(await readFile(path.join(root, 'content/essays.json'), 'utf8')).sort((a, b) => a.order - b.order);
+const fedSeed = JSON.parse(await readFile(path.join(root, 'src/server/fedSentimentSeed.json'), 'utf8'));
 const newestFirst = [...essays].sort((a, b) => b.date.localeCompare(a.date) || b.order - a.order);
 
 const searchableText = (markdown) => markdown
@@ -85,6 +86,7 @@ const homeUrl = (lang) => (lang === 'en' ? `${siteUrl}/` : `${siteUrl}${locales[
 const marketsUrl = (lang) => `${siteUrl}${locales[lang].prefix}/markets`;
 const chartsUrl = (lang) => `${siteUrl}${locales[lang].prefix}/charts`;
 const aboutUrl = (lang) => `${siteUrl}${locales[lang].prefix}/about`;
+const fedSentimentUrl = (lang) => `${siteUrl}${locales[lang].prefix}/fed-sentiment`;
 const linkText = (text) => text.replace(/([\\[\]])/g, '\\$1');
 const escapeXml = (value) => String(value).replace(/[<>&'"]/g, (char) => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;', "'": '&apos;', '"': '&quot;' })[char]);
 
@@ -142,6 +144,8 @@ const llms = [
 	...localeCodes.map((code) => `- [Markets — ${locales[code].label}](${marketsUrl(code)})`),
 	...localeCodes.map((code) => `- [Charts — ${locales[code].label}](${chartsUrl(code)})`),
 	...localeCodes.map((code) => `- [About — ${locales[code].label}](${aboutUrl(code)})`),
+	...localeCodes.map((code) => `- [Fed Sentiment Agent — ${locales[code].label}](${fedSentimentUrl(code)})`),
+	`- [Fed Sentiment data (JSON, English)](https://kertin-blog.kkertin1214.workers.dev/api/fed-sentiment?locale=en)`,
 	`- [Agent index (JSON)](${siteUrl}/agent-index.json)`,
 	`- [Synced posts (JSON)](${siteUrl}/api/posts)`,
 	...localeCodes.map((code) => `- [Full text — ${locales[code].label}](${siteUrl}/${fullTextFiles[code]})`),
@@ -149,6 +153,11 @@ const llms = [
 	`- [Agent Skills install guide](${siteUrl}/skills/README.md)`,
 	`- [Sitemap](${siteUrl}/sitemap.xml)`,
 	'- [Source repository](https://github.com/kertin9912/kertin-blog)',
+	'',
+	'## Fed Sentiment Agent',
+	'',
+	`${siteUrl}/fed-sentiment is a source-linked 0–100 hawkish-dovish index built from public remarks by all 19 FOMC participants. Each scored appearance carries verbatim quotes, three diagnostic components, and an explanation in English, Chinese and French.`,
+	'It is a current-window snapshot (not a complete archive), with official full texts/transcripts and selected media quotes. It is model-assisted editorial research, not official Fed data. JSON for each locale: `/api/fed-sentiment?locale=en|zh|fr`.',
 	'',
 	'## Archive and filtering',
 	'',
@@ -233,6 +242,7 @@ const agentIndex = {
 		markets: Object.fromEntries(localeCodes.map((code) => [code, marketsUrl(code)])),
 		charts: Object.fromEntries(localeCodes.map((code) => [code, chartsUrl(code)])),
 		about: Object.fromEntries(localeCodes.map((code) => [code, aboutUrl(code)])),
+		fedSentiment: Object.fromEntries(localeCodes.map((code) => [code, fedSentimentUrl(code)])),
 	},
 	author: { '@type': 'Person', name: 'Kertin', url: 'https://github.com/kertin9912' },
 	repository: 'https://github.com/kertin9912/kertin-blog',
@@ -240,6 +250,7 @@ const agentIndex = {
 		llms: `${siteUrl}/llms.txt`,
 		fullText: Object.fromEntries(localeCodes.map((code) => [code, `${siteUrl}/${fullTextFiles[code]}`])),
 		syncedPosts: `${siteUrl}/api/posts`,
+		fedSentiment: `${siteUrl}/api/fed-sentiment`,
 		sitemap: `${siteUrl}/sitemap.xml`,
 		skills: `${siteUrl}/skills/manifest.json`,
 		skillsGuide: `${siteUrl}/skills/README.md`,
@@ -274,8 +285,9 @@ await writeFile(path.join(publicDir, 'agent-index.json'), `${JSON.stringify(agen
 
 // Canonical sitemap: English URLs are unprefixed; other locales use /zh and /fr.
 const latestDate = newestFirst[0].date;
-const alternateLinks = (slug, charts = false, markets = false, about = false) => {
-	const url = (code) => (about ? aboutUrl(code) : markets ? marketsUrl(code) : charts ? chartsUrl(code) : slug ? pageUrl(code, slug) : homeUrl(code));
+const fedLastmod = fedSeed.signals.at(-1)?.date ?? latestDate;
+const alternateLinks = (slug, charts = false, markets = false, about = false, fedSentiment = false) => {
+	const url = (code) => (fedSentiment ? fedSentimentUrl(code) : about ? aboutUrl(code) : markets ? marketsUrl(code) : charts ? chartsUrl(code) : slug ? pageUrl(code, slug) : homeUrl(code));
 	return [
 		...localeCodes.map((code) => `<xhtml:link rel="alternate" hreflang="${locales[code].htmlLang}" href="${escapeXml(url(code))}" />`),
 		`<xhtml:link rel="alternate" hreflang="x-default" href="${escapeXml(url('en'))}" />`,
@@ -287,6 +299,7 @@ for (const locale of localeCodes) {
 	sitemapEntries.push({ loc: marketsUrl(locale), lastmod: latestDate, slug: null, markets: true });
 	sitemapEntries.push({ loc: chartsUrl(locale), lastmod: latestDate, slug: null, charts: true });
 	sitemapEntries.push({ loc: aboutUrl(locale), lastmod: latestDate, slug: null, about: true });
+	sitemapEntries.push({ loc: fedSentimentUrl(locale), lastmod: fedLastmod, slug: null, fedSentiment: true });
 }
 for (const essay of essays) {
 	for (const locale of localeCodes) {
@@ -300,7 +313,7 @@ const sitemap = [
 		'  <url>',
 		`    <loc>${escapeXml(entry.loc)}</loc>`,
 		`    <lastmod>${entry.lastmod}</lastmod>`,
-		...alternateLinks(entry.slug, entry.charts, entry.markets, entry.about).split('\n').map((line) => `    ${line.trim()}`),
+		...alternateLinks(entry.slug, entry.charts, entry.markets, entry.about, entry.fedSentiment).split('\n').map((line) => `    ${line.trim()}`),
 		'  </url>',
 	].join('\n')),
 	'</urlset>',

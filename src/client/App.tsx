@@ -15,6 +15,7 @@ import NotFoundPage from './pages/NotFoundPage';
 
 const MarketsPage = lazy(() => import('./pages/MarketsPage'));
 const AboutPage = lazy(() => import('./pages/AboutPage'));
+const FedSentimentPage = lazy(() => import('./pages/FedSentimentPage'));
 const StudioPage = lazy(() => import('./pages/StudioPage'));
 const loadEssayPage = () => import('./pages/EssayPage');
 const LazyEssayPage = lazy(loadEssayPage);
@@ -163,13 +164,15 @@ export default function App() {
 				? `${c.charts.title} — ${c.brand}`
 			: route.page === 'about'
 				? `${c.about.title} — ${c.brand}`
+			: route.page === 'fed-sentiment'
+				? `${c.fedSentiment.title} — ${c.brand}`
 			: route.page === 'studio'
 				? `Studio — ${c.brand}`
 			: route.page === 'not-found'
 				? `404 — ${c.brand}`
 				: c.brand;
 		const description = essay?.summary[locale]
-			?? (route.page === 'not-found' ? c.notFound.body : route.page === 'markets' ? c.market.title : route.page === 'charts' ? c.charts.description : route.page === 'about' ? c.about.description : route.page === 'studio' ? 'Kertin Blog Studio' : c.archive.description);
+			?? (route.page === 'not-found' ? c.notFound.body : route.page === 'markets' ? c.market.title : route.page === 'charts' ? c.charts.description : route.page === 'about' ? c.about.description : route.page === 'fed-sentiment' ? c.fedSentiment.description : route.page === 'studio' ? 'Kertin Blog Studio' : c.archive.description);
 		setMeta('meta[name="description"]', description);
 		setMeta('meta[property="og:title"]', document.title);
 		setMeta('meta[property="og:description"]', description);
@@ -205,6 +208,8 @@ export default function App() {
 			? <ChartsPage locale={locale} />
 		: route.page === 'about'
 			? <AboutPage locale={locale} />
+		: route.page === 'fed-sentiment'
+			? <FedSentimentPage locale={locale} />
 		: route.page === 'essay' && pendingEssay
 				? (
 					<main id="main" className="archive-page">
@@ -240,7 +245,7 @@ export default function App() {
 					<main id="main" className="archive-page" aria-busy="true">
 						<div className="container">
 							<div className="empty-year">
-								<p className="empty-title">{route.page === 'markets' ? c.markets.title : route.page === 'charts' ? c.charts.title : route.page === 'about' ? c.about.title : c.article.loading}</p>
+								<p className="empty-title">{route.page === 'markets' ? c.markets.title : route.page === 'charts' ? c.charts.title : route.page === 'about' ? c.about.title : route.page === 'fed-sentiment' ? c.fedSentiment.title : c.article.loading}</p>
 							</div>
 						</div>
 					</main>

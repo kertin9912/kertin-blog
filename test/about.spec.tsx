@@ -8,17 +8,17 @@ const localeCopy = {
 	en: {
 		prefix: 'Hi, I’m',
 		words: ['Kertin', 'an AI full-stack engineer', 'an investment researcher', 'a Markets & AI writer'],
-		status: 'Next build',
+		status: 'Live',
 	},
 	zh: {
 		prefix: '你好，我是',
 		words: ['Kertin', '一名 AI 全栈工程师', '一名投资研究者', '一名市场与 AI 写作者'],
-		status: '下一步',
+		status: '已上线',
 	},
 	fr: {
 		prefix: 'Bonjour, je suis',
 		words: ['Kertin', 'un ingénieur full-stack IA', 'un chercheur en investissement', 'un auteur sur les marchés et l’IA'],
-		status: 'À venir',
+		status: 'En ligne',
 	},
 } as const;
 
@@ -80,6 +80,8 @@ describe('About page', () => {
 				expect(html).toContain(agent.status);
 				expect(html).toContain(agent.tags.join(' · '));
 			}
+			expect(html).toContain(`href="${locale === 'en' ? '' : `/${locale}`}/fed-sentiment"`);
+			expect(html).not.toContain(`href="${locale === 'en' ? '' : `/${locale}`}/earnings-flash"`);
 			expect(html).toContain(`>${expected.status}</span>`);
 			for (const skill of c.about.skills) {
 				expect(html).toContain(skill.title);

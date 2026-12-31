@@ -33,6 +33,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/about" />
   </url>
   <url>
+    <loc>https://kertin-blog.kkertin1214.workers.dev/fed-sentiment</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/fed-sentiment" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/fed-sentiment" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/fed-sentiment" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/fed-sentiment" />
+  </url>
+  <url>
     <loc>https://kertin-blog.kkertin1214.workers.dev/zh</loc>
     <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/" />
@@ -65,6 +73,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/about" />
   </url>
   <url>
+    <loc>https://kertin-blog.kkertin1214.workers.dev/zh/fed-sentiment</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/fed-sentiment" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/fed-sentiment" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/fed-sentiment" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/fed-sentiment" />
+  </url>
+  <url>
     <loc>https://kertin-blog.kkertin1214.workers.dev/fr</loc>
     <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/" />
@@ -95,6 +111,14 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/about" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/about" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/about" />
+  </url>
+  <url>
+    <loc>https://kertin-blog.kkertin1214.workers.dev/fr/fed-sentiment</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kertin-blog.kkertin1214.workers.dev/fed-sentiment" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kertin-blog.kkertin1214.workers.dev/zh/fed-sentiment" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kertin-blog.kkertin1214.workers.dev/fr/fed-sentiment" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kertin-blog.kkertin1214.workers.dev/fed-sentiment" />
   </url>
   <url>
     <loc>https://kertin-blog.kkertin1214.workers.dev/essays/before-the-storm</loc>
