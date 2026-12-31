@@ -157,7 +157,52 @@ export const FED_FORMER_PARTICIPANTS = [
 
 export const FED_ALL_PARTICIPANTS: readonly FedParticipant[] = [...FED_PARTICIPANTS, ...FED_FORMER_PARTICIPANTS];
 
-export const FED_SCHEMA = 'kertin.fed-sentiment/v2';
+/**
+ * Institutional influence weights used by the FOMC-speak index. The chair gets
+ * 20 shares, every other voting member 1, and non-voting participants 0.5.
+ * Twenty is deliberately above the largest possible combined weight of the
+ * other 18 participants (18): the chair therefore outweighs everyone else
+ * together on every calendar day. These are editorial institutional weights,
+ * not official Federal Reserve voting rules, market-impact estimates or data
+ * from another vendor.
+ */
+export const FED_WEIGHTS = { chair: 20, otherVoter: 1, nonVoter: 0.5 } as const;
+
+export type FedWeighting = {
+	scheme: 'chair-dominant-role-voting';
+	chair: 20;
+	otherVoter: 1;
+	nonVoter: 0.5;
+	invariant: string;
+};
+
+export const FED_WEIGHTING: FedWeighting = {
+	scheme: 'chair-dominant-role-voting',
+	chair: FED_WEIGHTS.chair,
+	otherVoter: FED_WEIGHTS.otherVoter,
+	nonVoter: FED_WEIGHTS.nonVoter,
+	invariant: 'Chair weight (20) exceeds the maximum combined weight of the other 18 participants (18).',
+};
+
+/**
+ * The four rotating Reserve Bank districts that voted in each FOMC year, in
+ * addition to the permanent New York Fed seat and all seated Board governors.
+ * 2020–2026 are taken from the official FOMC meeting minutes; 2027 is the
+ * rotation published by the St. Louis Fed. The table is deliberately explicit
+ * so annual voting rights never get inferred from the 2026 roster.
+ */
+export const FED_REGIONAL_VOTERS_BY_YEAR: Record<number, readonly FedInstitution[]> = {
+	2020: ['philadelphia', 'dallas', 'minneapolis', 'cleveland'],
+	2021: ['richmond', 'atlanta', 'sanFrancisco', 'chicago'],
+	2022: ['boston', 'stLouis', 'kansasCity', 'cleveland'],
+	2023: ['chicago', 'philadelphia', 'minneapolis', 'dallas'],
+	2024: ['richmond', 'atlanta', 'sanFrancisco', 'cleveland'],
+	2025: ['boston', 'chicago', 'stLouis', 'kansasCity'],
+	2026: ['philadelphia', 'cleveland', 'minneapolis', 'dallas'],
+	2027: ['richmond', 'chicago', 'sanFrancisco', 'atlanta'],
+};
+
+export const FED_SCHEMA = 'kertin.fed-sentiment/v3';
 export const FED_FLOW_WINDOW_DAYS = 30;
 export const FED_STALE_AFTER_DAYS = 30;
 
@@ -261,6 +306,7 @@ export type FedSignalView = {
 
 export type FedPayload = {
 	schema: typeof FED_SCHEMA;
+	weighting: FedWeighting;
 	asOf: string;
 	index: number;
 	dispersion: number;
@@ -318,6 +364,44 @@ export function fedParticipantIsActive(id: string, date: string) {
 	return date >= participant.servedFrom && (participant.servedTo === null || date <= participant.servedTo);
 }
 
+/**
+ * Role held on a specific calendar date. The participant records store the
+ * current/final role, which is not enough for roles that changed while the
+ * person stayed on the Board (Powell chair → governor after 2026-05-22,
+ * Jefferson governor → vice chair, Bowman governor → vice chair for
+ * supervision, Barr vice chair for supervision → governor, Brainard governor →
+ * vice chair, Quarles vice chair for supervision → governor).
+ */
+export function fedParticipantRoleAt(id: string, date: string): FedRole | null {
+	const participant = fedParticipant(id);
+	if (!participant) return null;
+	if (id === 'powell') return date < '2026-05-22' ? 'chair' : 'governor';
+	if (id === 'warsh') return 'chair';
+	if (id === 'jefferson') return date >= '2023-09-13' ? 'viceChair' : 'governor';
+	if (id === 'bowman') return date >= '2025-06-09' ? 'viceChairSupervision' : 'governor';
+	if (id === 'barr') return date >= '2022-07-19' && date <= '2025-02-28' ? 'viceChairSupervision' : 'governor';
+	if (id === 'brainard') return date >= '2022-05-23' ? 'viceChair' : 'governor';
+	if (id === 'quarles') return date <= '2021-10-13' ? 'viceChairSupervision' : 'governor';
+	return participant.role;
+}
+
+/**
+ * Editorial institutional influence weight for one participant on one date.
+ * The chair dominates: 20 shares against one share per other voter and half a
+ * share for non-voters. Interim presidents are treated as non-voters.
+ */
+export function fedParticipantWeight(id: string, date: string): number {
+	const participant = fedParticipant(id);
+	if (!participant || !fedParticipantIsActive(id, date)) return 0;
+	const role = fedParticipantRoleAt(id, date);
+	if (role === 'chair') return FED_WEIGHTS.chair;
+	if (participant.institution === 'board') return FED_WEIGHTS.otherVoter;
+	if (role === 'interimPresident') return FED_WEIGHTS.nonVoter;
+	if (participant.institution === 'newYork') return FED_WEIGHTS.otherVoter;
+	const voters = FED_REGIONAL_VOTERS_BY_YEAR[Number(date.slice(0, 4))];
+	return voters?.includes(participant.institution) ? FED_WEIGHTS.otherVoter : FED_WEIGHTS.nonVoter;
+}
+
 export function fedScoreBand(score: number): FedScoreBand {
 	if (score >= 80) return 'strong-hawkish';
 	if (score >= 60) return 'hawkish';
@@ -334,19 +418,31 @@ export function addFedDays(isoDate: string, days: number) {
 	return new Date(fedDateMs(isoDate) + days * 86_400_000).toISOString().slice(0, 10);
 }
 
-function mean(values: number[]) {
-	return values.reduce((total, value) => total + value, 0) / values.length;
-}
-
 function round2(value: number) {
 	return Math.round(value * 100) / 100;
 }
 
+type WeightedScore = { score: number; weight: number };
+
+function weightedMean(items: WeightedScore[]) {
+	const totalWeight = items.reduce((total, item) => total + item.weight, 0);
+	if (totalWeight <= 0) return Number.NaN;
+	return items.reduce((total, item) => total + item.score * item.weight, 0) / totalWeight;
+}
+
+function weightedDispersion(items: WeightedScore[], average: number) {
+	const totalWeight = items.reduce((total, item) => total + item.weight, 0);
+	if (totalWeight <= 0) return 0;
+	return Math.sqrt(items.reduce((total, item) => total + item.weight * (item.score - average) ** 2, 0) / totalWeight);
+}
+
 /**
- * Our own continuous 0–100 FOMC-speak index. On every calendar day it equally
- * weights each participant's most recent scored appearance. Participants with
- * no reading yet are left out until their first one arrives; the daily series
- * therefore carries the available-panel index forward between appearances.
+ * Our own continuous 0–100 FOMC-speak index. On every calendar day it weights
+ * each participant's most recent scored appearance using the chair-dominant
+ * institutional weights: chair 20, other voters 1, non-voters 0.5. The chair
+ * therefore outweighs every other active participant combined. Participants
+ * with no reading yet are left out until their first one arrives; the daily
+ * series carries the available-panel index forward between appearances.
  */
 export function buildFedTrend(signals: Array<Pick<FedSignalView, 'date' | 'participantId' | 'score'>>, options: {
 	meetings?: readonly string[];
@@ -368,18 +464,22 @@ export function buildFedTrend(signals: Array<Pick<FedSignalView, 'date' | 'parti
 	const asOf = ordered[ordered.length - 1]!.date;
 	for (let date = ordered[0]!.date; date <= asOf; date = addFedDays(date, 1)) {
 		for (const entry of byDate.get(date) ?? []) latest.set(entry.participantId, entry.score);
-		const activeScores = [...latest.entries()]
-			.filter(([id]) => fedParticipantIsActive(id, date))
-			.map(([, score]) => score);
-		if (activeScores.length) series.push({ date, index: round2(mean(activeScores)) });
+		const active = [...latest.entries()]
+			.map(([id, score]) => ({ score, weight: fedParticipantWeight(id, date) }))
+			.filter((entry) => entry.weight > 0);
+		if (active.length) series.push({ date, index: round2(weightedMean(active)) });
 	}
 	const last = series[series.length - 1]!;
-	const scores = [...latest.entries()]
-		.filter(([id]) => fedParticipantIsActive(id, asOf))
-		.map(([, score]) => score);
-	const dispersion = round2(Math.sqrt(mean(scores.map((score) => (score - mean(scores)) ** 2))));
+	const latestAtAsOf = [...latest.entries()]
+		.map(([id, score]) => ({ score, weight: fedParticipantWeight(id, asOf) }))
+		.filter((entry) => entry.weight > 0);
+	const latestMean = weightedMean(latestAtAsOf);
+	const dispersion = round2(weightedDispersion(latestAtAsOf, latestMean));
 	const cutoff = addFedDays(asOf, -((options.flowWindowDays ?? FED_FLOW_WINDOW_DAYS) - 1));
-	const flowScores = ordered.filter((signal) => signal.date >= cutoff && signal.date <= asOf).map((signal) => signal.score);
+	const flowScores = ordered
+		.filter((signal) => signal.date >= cutoff && signal.date <= asOf)
+		.map((signal) => ({ score: signal.score, weight: fedParticipantWeight(signal.participantId, signal.date) }))
+		.filter((entry) => entry.weight > 0);
 	const meetings = options.meetings ?? FOMC_DECISION_DATES;
 	const lastMeeting = [...meetings].reverse().find((date) => date <= asOf);
 	const nextMeeting = meetings.find((date) => date > asOf);
@@ -389,12 +489,12 @@ export function buildFedTrend(signals: Array<Pick<FedSignalView, 'date' | 'parti
 		asOf,
 		index: last.index,
 		dispersion,
-		flow: round2(mean(flowScores)),
+		flow: round2(weightedMean(flowScores)),
 		changeSinceLastMeeting: round2(last.index - atMeeting.index),
 		lastMeeting,
 		nextMeeting,
 		series,
-		participantCount: scores.length,
+		participantCount: latestAtAsOf.length,
 	};
 }
 

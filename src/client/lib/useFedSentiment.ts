@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import type { FedPayload } from '../../shared/fedSentiment';
+import { FED_SCHEMA, type FedPayload } from '../../shared/fedSentiment';
 import type { Locale } from './locale';
 
 export function useFedSentiment(locale: Locale) {
@@ -14,7 +14,7 @@ export function useFedSentiment(locale: Locale) {
 		setLoading(true);
 		setFailed(false);
 		setData(null);
-		fetch(`/api/fed-sentiment?locale=${locale}`, {
+		fetch(`/api/fed-sentiment?locale=${locale}&v=${encodeURIComponent(FED_SCHEMA)}`, {
 			headers: { Accept: 'application/json' },
 			signal: controller.signal,
 		})

@@ -8,11 +8,15 @@ import {
 	FED_FLOW_WINDOW_DAYS,
 	FED_FORMER_PARTICIPANTS,
 	FED_PARTICIPANTS,
+	FED_WEIGHTS,
+	FED_WEIGHTING,
 	FOMC_DECISION_DATES,
 	addFedDays,
 	buildFedTrend,
+	fedParticipantRoleAt,
 	fedScoreBand,
 	fedTrendIsStale,
+	fedParticipantWeight,
 	filterFedRange,
 	type FedParticipantId,
 } from '../src/shared/fedSentiment';
@@ -61,9 +65,9 @@ function fedDatabase() {
 describe('Fed sentiment continuous index math', () => {
 	it('builds a continuous daily 0–100 index with all Aside-style diagnostics', () => {
 		const trend = buildFedTrend([
-			{ participantId: 'powell', date: '2026-01-01', score: 40 },
+			{ participantId: 'jefferson', date: '2026-01-01', score: 40 },
 			{ participantId: 'williams', date: '2026-01-03', score: 60 },
-			{ participantId: 'powell', date: '2026-01-05', score: 80 },
+			{ participantId: 'jefferson', date: '2026-01-05', score: 80 },
 		], { meetings: ['2026-01-02', '2026-01-06'], flowWindowDays: 3 });
 		expect(trend).not.toBeNull();
 		expect(trend!.asOf).toBe('2026-01-05');
@@ -87,9 +91,9 @@ describe('Fed sentiment continuous index math', () => {
 	it('removes former officials from the panel when their term ends', () => {
 		const trend = buildFedTrend([
 			{ participantId: 'brainard', date: '2020-01-01', score: 20 },
-			{ participantId: 'powell', date: '2020-01-01', score: 40 },
+			{ participantId: 'bowman', date: '2020-01-01', score: 40 },
 			{ participantId: 'kugler', date: '2024-01-01', score: 80 },
-			{ participantId: 'powell', date: '2025-09-01', score: 60 },
+			{ participantId: 'bowman', date: '2025-09-01', score: 60 },
 		]);
 		expect(trend).not.toBeNull();
 		const at = (date: string) => trend!.series.find((point) => point.date === date);
@@ -102,6 +106,54 @@ describe('Fed sentiment continuous index math', () => {
 		expect(at('2025-08-09')?.index).toBe(40);
 		expect(at('2025-09-01')?.index).toBe(60);
 		expect(trend!.participantCount).toBe(1);
+	});
+
+	it('gives the sitting chair more weight than every other active participant combined', () => {
+		const trend = buildFedTrend([
+			{ participantId: 'warsh', date: '2026-12-01', score: 80 },
+			{ participantId: 'jefferson', date: '2026-12-01', score: 50 },
+			{ participantId: 'williams', date: '2026-12-01', score: 50 },
+		]);
+		expect(trend).not.toBeNull();
+		expect(trend!.index).toBe(77.27);
+		expect(trend!.flow).toBe(77.27);
+		expect(trend!.participantCount).toBe(3);
+		expect(fedParticipantWeight('warsh', '2026-12-01')).toBe(FED_WEIGHTS.chair);
+		expect(fedParticipantWeight('warsh', '2026-12-01')).toBeGreaterThan(
+			fedParticipantWeight('jefferson', '2026-12-01') + fedParticipantWeight('williams', '2026-12-01'),
+		);
+	});
+
+	it('uses each year’s official regional voting rotation rather than today’s roster', () => {
+		expect(fedParticipantWeight('harker', '2020-06-01')).toBe(1);
+		expect(fedParticipantWeight('evans', '2021-06-01')).toBe(1);
+		expect(fedParticipantWeight('bullard', '2022-08-26')).toBe(1);
+		expect(fedParticipantWeight('goolsbee', '2023-06-01')).toBe(1);
+		expect(fedParticipantWeight('musalem', '2025-06-01')).toBe(1);
+		expect(fedParticipantWeight('paulson', '2026-12-18')).toBe(1);
+		expect(fedParticipantWeight('daly', '2026-12-18')).toBe(0.5);
+		expect(fedParticipantWeight('barkin', '2026-12-18')).toBe(0.5);
+		expect(fedParticipantWeight('venable', '2026-12-18')).toBe(0.5);
+		expect(fedParticipantWeight('montgomery', '2022-03-01')).toBe(0.5);
+		expect(fedParticipantWeight('williams', '2020-06-01')).toBe(1);
+		expect(fedParticipantWeight('powell', '2022-08-26')).toBe(FED_WEIGHTS.chair);
+		expect(fedParticipantWeight('powell', '2026-12-18')).toBe(1);
+		expect(fedParticipantWeight('warsh', '2026-12-18')).toBe(FED_WEIGHTS.chair);
+		expect(fedParticipantRoleAt('powell', '2022-08-26')).toBe('chair');
+		expect(fedParticipantRoleAt('powell', '2026-12-18')).toBe('governor');
+		expect(fedParticipantRoleAt('jefferson', '2023-01-01')).toBe('governor');
+		expect(fedParticipantRoleAt('jefferson', '2024-01-01')).toBe('viceChair');
+	});
+
+	it('makes the chair outweigh the current 19-person panel', () => {
+		const weights = FED_PARTICIPANTS.map((participant) => fedParticipantWeight(participant.id, '2026-12-18'));
+		const chair = fedParticipantWeight('warsh', '2026-12-18');
+		const total = weights.reduce((sum, weight) => sum + weight, 0);
+		expect(FED_WEIGHTS).toEqual({ chair: 20, otherVoter: 1, nonVoter: 0.5 });
+		expect(FED_WEIGHTING.chair).toBe(20);
+		expect(FED_WEIGHTING.invariant).toContain('20');
+		expect(chair).toBe(20);
+		expect(chair).toBeGreaterThan(total - chair);
 	});
 
 	it('uses the configured 30-day flow window and the official FOMC calendar anchors', () => {
@@ -203,19 +255,25 @@ describe('Fed sentiment API', () => {
 		expect(first.status).toBe(200);
 		expect(first.headers.get('cache-control')).toBe('public, max-age=300, stale-while-revalidate=600');
 		const english = await first.json<any>();
-		expect(english.schema).toBe('kertin.fed-sentiment/v2');
+		expect(english.schema).toBe('kertin.fed-sentiment/v3');
+		expect(english.weighting).toMatchObject({
+			scheme: 'chair-dominant-role-voting',
+			chair: 20,
+			otherVoter: 1,
+			nonVoter: 0.5,
+		});
 		expect(english.scale).toEqual({ min: 0, max: 100, neutral: 50 });
 		expect(english.asOf).toBe('2026-12-18');
-		expect(english.index).toBe(67.26);
-		expect(english.dispersion).toBe(8.39);
-		expect(english.flow).toBe(69.6);
-		expect(english.changeSinceLastMeeting).toBe(-1.07);
+		expect(english.index).toBe(71.25);
+		expect(english.dispersion).toBe(6.36);
+		expect(english.flow).toBe(72.19);
+		expect(english.changeSinceLastMeeting).toBe(-0.48);
 		expect(english.lastMeeting).toBe('2026-12-09');
 		expect(english.nextMeeting).toBe('2027-01-27');
 		expect(english.series).toHaveLength(2542);
 		expect(english.series[0]).toEqual({ date: '2020-01-03', index: 40 });
-		expect(english.series.at(-1)).toEqual({ date: '2026-12-18', index: 67.26 });
-		expect(english.series.some((point: any) => point.index === 68.33 && point.date === '2026-12-09')).toBe(true);
+		expect(english.series.at(-1)).toEqual({ date: '2026-12-18', index: 71.25 });
+		expect(english.series.some((point: any) => point.index === 71.73 && point.date === '2026-12-09')).toBe(true);
 		expect(english.fetchedAt).toBe(english.generatedAt);
 		expect(typeof english.stale).toBe('boolean');
 		expect(english.signalCount).toBe(787);
@@ -269,10 +327,10 @@ describe('Fed sentiment API', () => {
 			'asOf', 'changeSinceLastMeeting', 'dispersion', 'fetchedAt', 'flow', 'index',
 			'lastMeeting', 'nextMeeting', 'series', 'stale',
 		]);
-		expect(trend.index).toBe(67.26);
+		expect(trend.index).toBe(71.25);
 		expect(trend.series).toHaveLength(2542);
 		expect(trend.series[0]).toEqual({ date: '2020-01-03', index: 40 });
-		expect(trend.series.at(-1)).toEqual({ date: '2026-12-18', index: 67.26 });
+		expect(trend.series.at(-1)).toEqual({ date: '2026-12-18', index: 71.25 });
 		const full = await (await app.request('/api/fed-sentiment?locale=en', {}, { DB: db } as unknown as Env)).json<any>();
 		expect(trend.index).toBe(full.index);
 		expect(trend.series).toEqual(full.series);

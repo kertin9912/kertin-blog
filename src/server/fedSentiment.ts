@@ -5,6 +5,7 @@ import {
 	FED_SCHEMA,
 	FED_SOURCE_KINDS,
 	FED_VENUES,
+	FED_WEIGHTING,
 	buildFedTrend,
 	fedTrendIsStale,
 	isFedLocale,
@@ -176,6 +177,7 @@ export async function loadFedSentiment(db: D1Database, requestedLocale: string |
 	if (!trend) throw new Error('No Fed sentiment readings are available.');
 	return {
 		schema: FED_SCHEMA,
+		weighting: FED_WEIGHTING,
 		asOf: trend.asOf,
 		index: trend.index,
 		dispersion: trend.dispersion,

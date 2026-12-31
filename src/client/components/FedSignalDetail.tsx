@@ -1,6 +1,6 @@
 import { ArrowUpRight } from 'lucide-react';
 import { useEffect, useRef } from 'react';
-import { FED_COMPONENTS, fedParticipant, fedScoreBand, type FedSignalView } from '../../shared/fedSentiment';
+import { FED_COMPONENTS, fedParticipant, fedParticipantRoleAt, fedScoreBand, type FedSignalView } from '../../shared/fedSentiment';
 import { formatListDate } from '../lib/format';
 import { getCopy } from '../lib/i18n';
 import type { Locale } from '../lib/locale';
@@ -22,6 +22,7 @@ function QuoteBlock({ original, translation, translationLabel }: { original: str
 export default function FedSignalDetail({ locale, signal }: { locale: Locale; signal: FedSignalView }) {
 	const c = getCopy(locale).fedSentiment;
 	const participant = fedParticipant(signal.participantId);
+	const role = participant ? (fedParticipantRoleAt(participant.id, signal.date) ?? participant.role) : null;
 	const band = fedScoreBand(signal.score);
 	const primary = signal.quotes[0];
 	const more = signal.quotes.slice(1);
@@ -51,7 +52,7 @@ export default function FedSignalDetail({ locale, signal }: { locale: Locale; si
 			<div className="fed-read-person">
 				<strong>{participant?.name ?? signal.participantId}</strong>
 				<span>
-					{participant ? `${c.institutions[participant.institution]} · ${c.roles[participant.role][participant.gender]}` : ''}
+					{participant && role ? `${c.institutions[participant.institution]} · ${c.roles[role][participant.gender]}` : ''}
 				</span>
 			</div>
 			<div className="fed-read-chips">

@@ -100,6 +100,20 @@ describe('Fed sentiment page and components', () => {
 		expect(french).toContain('Gouverneure');
 	});
 
+	it('shows the role held at the appearance date, not the current role', () => {
+		const historicalPowell: FedSignalView = {
+			...signal,
+			id: 'sample-powell-2022',
+			participantId: 'powell',
+			date: '2022-08-26',
+			title: 'Speech by Chair Powell on monetary policy and price stability',
+			originalTitle: 'Speech by Chair Powell on monetary policy and price stability',
+		};
+		const html = renderToStaticMarkup(<FedSignalDetail locale="en" signal={historicalPowell} />);
+		expect(html).toContain('Board of Governors · Chair');
+		expect(html).not.toContain('Board of Governors · Governor');
+	});
+
 	it('renders every one of the 19 participants with their 2026 role', () => {
 		const html = renderToStaticMarkup(<FedCommitteeRoster locale="en" signals={[signal]} selected="cook" onSelect={() => undefined} />);
 		expect(html.match(/class="fed-member"/gu)).toHaveLength(19);
@@ -166,7 +180,7 @@ describe('Fed sentiment page and components', () => {
 		expect(html).toContain('class="fed-chart-plot"');
 		expect(html).toContain('class="fed-chart-line"');
 		expect(html.match(/class="fed-chart-dot /gu)).toBeNull();
-		expect(html).toContain('Committee index');
+		expect(html).toContain('Chair-weighted index');
 		expect(html).toContain('Neutral (50)');
 		expect(html).toContain('Appearance score');
 		expect(html).not.toContain('fed-chart-tip');
@@ -186,7 +200,7 @@ describe('Fed sentiment page and components', () => {
 			/>,
 		);
 		expect(noIndex).not.toContain('class="fed-chart-line"');
-		expect(noIndex).not.toContain('Committee index');
+		expect(noIndex).not.toContain('Chair-weighted index');
 		expect(noIndex).toContain('Neutral (50)');
 		expect(noIndex).toContain('Appearance score');
 		expect(noIndex.match(/class="fed-chart-dot /gu)).toHaveLength(1);
@@ -219,7 +233,7 @@ describe('Fed sentiment page and components', () => {
 				visibleSignals={[signal]}
 				series={[
 					{ date: '2020-01-03', index: 40 },
-					{ date: '2026-12-18', index: 67.26 },
+					{ date: '2026-12-18', index: 71.25 },
 				]}
 				showIndex
 				activeSignalId={signal.id}
@@ -236,19 +250,19 @@ describe('Fed sentiment page and components', () => {
 	it('renders the continuous series diagnostics with independent 0–100 values', () => {
 		const data = {
 			participantCount: 19,
-			dispersion: 8.39,
-			flow: 69.6,
-			changeSinceLastMeeting: -1.07,
+			dispersion: 6.36,
+			flow: 72.19,
+			changeSinceLastMeeting: -0.48,
 			lastMeeting: '2026-12-09',
 			nextMeeting: '2027-01-27',
 		} as FedPayload;
 		const html = renderToStaticMarkup(<FedTrendMetrics locale="en" data={data} />);
 		expect(html).toContain('Committee dispersion');
-		expect(html).toContain('8.39');
+		expect(html).toContain('6.36');
 		expect(html).toContain('Recent flow');
-		expect(html).toContain('69.60');
+		expect(html).toContain('72.19');
 		expect(html).toContain('Since last FOMC');
-		expect(html).toContain('−1.07');
+		expect(html).toContain('−0.48');
 		expect(html).toContain('Dec 9 2026');
 		expect(html).toContain('Next FOMC');
 		expect(html).toContain('Jan 27 2027');

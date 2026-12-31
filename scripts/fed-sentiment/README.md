@@ -2,7 +2,7 @@
 
 The public page is `/fed-sentiment`. It reads two D1-backed APIs:
 
-- `GET /api/fed-sentiment?locale=en|zh|fr` — the full payload, including every scored appearance with localized analysis.
+- `GET /api/fed-sentiment?locale=en|zh|fr` — the full payload (`schema: kertin.fed-sentiment/v3`), including every scored appearance with localized analysis and a `weighting` object describing the chair-dominant weights.
 - `GET /api/fed-sentiment/trend` — the compact Aside-style payload: `asOf`, `index`, `dispersion`, `flow`, `changeSinceLastMeeting`, `lastMeeting`, `nextMeeting`, `series`, `fetchedAt`, `stale`.
 
 Scores and translations were generated with DeepSeek. The Worker never calls a model at request time. It serves a checked-in snapshot that is validated and fingerprinted by `scripts/generate-fed-seed.mjs`, then lazily upserted into D1 on the first request after the seed version changes.
@@ -17,7 +17,7 @@ This build covers **2020-01-03 through 2026-12-18**, a continuous daily series o
 - 777 official readings and 10 media readings. The media readings are all in the 2026 live window.
 - 742 full texts/transcripts and 45 readings based on direct quotations from official summary pages or reports. Every report-based reading is capped at medium confidence.
 - Coverage by year: 2020 — 113; 2021 — 99; 2022 — 118; 2023 — 122; 2024 — 108; 2025 — 127; 2026 — 100.
-- At 2026-12-18 the active panel is all 19 current participants. The index is 67.26, dispersion 8.39, trailing-30-day flow 69.60, and the change since the 2026-12-09 FOMC is −1.07 points.
+- At 2026-12-18 the active panel is all 19 current participants. The weighted index is 71.25, weighted dispersion 6.36, weighted trailing-30-day flow 72.19, and the change since the 2026-12-09 FOMC is −0.48 points. The chair carries 20 of the 34.5 total shares in the current panel, or 57.97%.
 
 ## Sources and provenance
 
@@ -48,11 +48,14 @@ Three diagnostic components use the same direction: inflation, employment, and p
 
 Index mechanics, implemented in `src/shared/fedSentiment.ts`:
 
-- Every calendar day, the index is the equal-weight mean of each **active** participant's latest scored appearance.
+- Every calendar day, the index is a weighted mean of each **active** participant's latest scored appearance.
+- The chair carries **20 shares**, every other voting member **1 share**, and every non-voting participant **0.5 shares**. With at most 18 other active participants, the chair's 20 shares always exceed the combined weight of everyone else (at most 18). The current panel has 11 other voters and 7 non-voters, so the other 18 participants total 14.5 shares.
+- Voting rights come from the official annual FOMC regional rotation for 2020–2027, not from the current roster. The New York Fed president is a permanent voter and all seated Board governors vote. Interim presidents are treated as non-voters. The chair is the Board chair: Jerome Powell through 2026-05-22 and Kevin Warsh from 2026-05-22. Powell's weight falls from 20 to 1 when he ceases to be chair; the historical appearance role still displays as Chair.
+- These are editorial institutional weights. They are not official Federal Reserve voting rules, a model of the chair's formal vote, or market-impact estimates. No MacroMargin data, weights or formulas are used.
 - A participant joins after their first retained reading. A former official leaves the panel after their term ends; their last score is not carried into the index after they leave. Tenure start/end dates are stored on the participant records.
 - Participants with no text-verifiable appearance yet do not contribute until one arrives. This produces an available-panel series rather than inventing a neutral score for silence.
-- Dispersion is the population standard deviation of the active panel's latest scores.
-- Flow is the mean score of appearances in the trailing 30 calendar days.
+- Dispersion is the **weighted** population standard deviation of the active panel's latest scores.
+- Flow is the **weighted** mean score of appearances in the trailing 30 calendar days, using the speaker's role and voting weight on the appearance date.
 - `changeSinceLastMeeting` compares the current index with its value on the most recent official FOMC decision date. The meeting calendar in `FOMC_DECISION_DATES` runs from 2020-01-29 through 2027-11-17 and is used only as a date anchor.
 
 Evidence rules:
@@ -65,6 +68,19 @@ Evidence rules:
 - Dates of remarks were reconciled with the delivery date where the archive, URL or PDF date was a placeholder. For example, the 2025 Community Banking Research Conference remarks are dated 2025-10-08, not the archive's 2022-07-19 placeholder.
 
 The LLM is an editorial analyst, not the Federal Reserve. Scores are not official data or investment advice. No MacroMargin data, weights or formulas are used.
+
+The annual regional voter sets were checked against the official FOMC minutes (2020–2026) and the St. Louis Fed's published 2025–2027 rotation table:
+
+- 2020: Philadelphia, Dallas, Minneapolis, Cleveland
+- 2021: Richmond, Atlanta, San Francisco, Chicago
+- 2022: Boston, St. Louis, Kansas City, Cleveland
+- 2023: Chicago, Philadelphia, Minneapolis, Dallas
+- 2024: Richmond, Atlanta, San Francisco, Cleveland
+- 2025: Boston, Chicago, St. Louis, Kansas City
+- 2026: Philadelphia, Cleveland, Minneapolis, Dallas
+- 2027: Richmond, Chicago, San Francisco, Atlanta
+
+The weights are applied on the index date to each participant's latest score. This means a regional president's weight follows their district's annual vote, and a Board member's weight changes when they become or cease to be chair. The chair's weight and the 20 > 18 invariant are covered by tests.
 
 ## Files
 
