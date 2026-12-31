@@ -1,10 +1,9 @@
 import { ArrowDown, ArrowLeft } from 'lucide-react';
 import { useState } from 'react';
 import {
+	FED_FORMER_PARTICIPANTS,
 	FED_PARTICIPANTS,
 	FED_RANGES,
-	computeFedIndex,
-	fedIndexChange,
 	fedParticipant,
 	fedScoreBand,
 	filterFedRange,
@@ -15,6 +14,7 @@ import FedCommitteeRoster from '../components/FedCommitteeRoster';
 import FedMethodology from '../components/FedMethodology';
 import FedSentimentChart from '../components/FedSentimentChart';
 import FedSignalDetail from '../components/FedSignalDetail';
+import FedTrendMetrics from '../components/FedTrendMetrics';
 import { formatListDate } from '../lib/format';
 import { getCopy } from '../lib/i18n';
 import type { Locale } from '../lib/locale';
@@ -29,14 +29,11 @@ export default function FedSentimentPage({ locale }: { locale: Locale }) {
 	const [activeId, setActiveId] = useState<string | null>(null);
 
 	const signals = data?.signals ?? [];
-	const index = computeFedIndex(signals);
 	const latest = signals[signals.length - 1] ?? null;
 	const asOf = data?.asOf ?? null;
 	const windowSignals = asOf ? filterFedRange(signals, range, asOf) : [];
 	const visibleSignals = participantId ? windowSignals.filter((signal) => signal.participantId === participantId) : windowSignals;
 	const active = visibleSignals.find((signal) => signal.id === activeId) ?? visibleSignals[visibleSignals.length - 1] ?? null;
-	const delta = index ? fedIndexChange(index.series, 30) : null;
-	const deltaText = delta === null ? null : c.indexDelta.replace('{change}', `${delta > 0 ? '+' : delta < 0 ? '−' : ''}${Math.abs(delta).toFixed(1)}`);
 	const latestParticipant = latest ? fedParticipant(latest.participantId) : null;
 	const selectedParticipant = participantId ? fedParticipant(participantId) : null;
 	const chooseParticipant = (next: FedParticipantId | null) => {
@@ -69,21 +66,22 @@ export default function FedSentimentPage({ locale }: { locale: Locale }) {
 					<div className="fed-state-card" role="status" aria-busy="true">
 						<p>{c.loading}</p>
 					</div>
-				) : failed || !data || !index || !latest || !asOf ? (
+				) : failed || !data || !latest || !asOf ? (
 					<div className="fed-state-card" role="alert">
 						<p>{c.error}</p>
 						<button type="button" className="fed-retry" onClick={retry}>{c.retry}</button>
 					</div>
 				) : (
 					<>
+						{data.stale ? <p className="fed-stale" role="status">{c.stale}</p> : null}
 						<section className="fed-overview" aria-label={c.indexTitle}>
 							<article className="fed-index-card" aria-labelledby="fed-index-title">
 								<div className="fed-index-head">
 									<h2 id="fed-index-title">{c.indexTitle}</h2>
-									<span className={`fed-stance band-${fedScoreBand(index.value)}`}>{c.bands[fedScoreBand(index.value)]}</span>
+									<span className={`fed-stance band-${fedScoreBand(data.index)}`}>{c.bands[fedScoreBand(data.index)]}</span>
 								</div>
 								<div className="fed-index-value">
-									<strong>{index.value.toFixed(1)}</strong>
+									<strong>{data.index.toFixed(2)}</strong>
 									<span>/100</span>
 								</div>
 								<p className="fed-index-sub">{c.indexSubtitle}</p>
@@ -92,7 +90,7 @@ export default function FedSentimentPage({ locale }: { locale: Locale }) {
 										<span className="fed-scale-zone is-dove" />
 										<span className="fed-scale-zone is-neutral" />
 										<span className="fed-scale-zone is-hawk" />
-										<i style={{ left: `${index.value}%` }} />
+										<i style={{ left: `${data.index}%` }} />
 									</div>
 									<div className="fed-scale-labels">
 										<span>{c.scaleDovish}</span>
@@ -101,8 +99,7 @@ export default function FedSentimentPage({ locale }: { locale: Locale }) {
 									</div>
 								</div>
 								<div className="fed-index-foot">
-									<span>{c.indexAsOf.replace('{date}', formatListDate(index.asOf, locale))}</span>
-									{deltaText ? <span>{deltaText}</span> : null}
+									<span>{c.indexAsOf.replace('{date}', formatListDate(data.asOf, locale))}</span>
 								</div>
 								<div className="fed-index-stats">
 									<div><strong>{data.participantCount}/{FED_PARTICIPANTS.length}</strong><span>{c.stats.participants}</span></div>
@@ -134,6 +131,7 @@ export default function FedSentimentPage({ locale }: { locale: Locale }) {
 								</a>
 							</article>
 						</section>
+						<FedTrendMetrics locale={locale} data={data} />
 
 						<section className="fed-timeline-section" id="fed-timeline" aria-labelledby="fed-chart-title">
 							<div className="fed-section-heading">
@@ -148,10 +146,17 @@ export default function FedSentimentPage({ locale }: { locale: Locale }) {
 											value={participantId ?? ''}
 											onChange={(event) => chooseParticipant((event.target.value || null) as FedParticipantId | null)}
 										>
-											<option value="">{c.rosterAll}</option>
-											{FED_PARTICIPANTS.map((participant) => (
-												<option key={participant.id} value={participant.id}>{participant.name}</option>
-											))}
+											<option value="">{c.clearFilter}</option>
+											<optgroup label={c.rosterTitle}>
+												{FED_PARTICIPANTS.map((participant) => (
+													<option key={participant.id} value={participant.id}>{participant.name}</option>
+												))}
+											</optgroup>
+											<optgroup label={c.formerTitle}>
+												{FED_FORMER_PARTICIPANTS.map((participant) => (
+													<option key={participant.id} value={participant.id}>{participant.name}</option>
+												))}
+											</optgroup>
 										</select>
 									</label>
 									<div className="fed-ranges" role="group" aria-label={c.rangeLabel}>
@@ -175,7 +180,7 @@ export default function FedSentimentPage({ locale }: { locale: Locale }) {
 										locale={locale}
 										windowSignals={windowSignals}
 										visibleSignals={visibleSignals}
-										indexSeries={index.series}
+										series={data.series}
 										showIndex={participantId === null}
 										activeSignalId={active?.id ?? null}
 										asOf={asOf}
@@ -192,6 +197,17 @@ export default function FedSentimentPage({ locale }: { locale: Locale }) {
 						</section>
 
 						<FedCommitteeRoster locale={locale} signals={signals} selected={participantId} onSelect={chooseParticipant} />
+						<FedCommitteeRoster
+							locale={locale}
+							signals={signals}
+							selected={participantId}
+							onSelect={chooseParticipant}
+							participants={FED_FORMER_PARTICIPANTS}
+							title={c.formerTitle}
+							subtitle={c.formerSubtitle}
+							variant="former"
+							showAll={false}
+						/>
 						<FedMethodology locale={locale} />
 					</>
 				)}

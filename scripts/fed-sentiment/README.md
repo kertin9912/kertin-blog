@@ -1,39 +1,59 @@
 # Fed Sentiment Agent data
 
-The public page is `/fed-sentiment`. It reads one D1-backed API:
+The public page is `/fed-sentiment`. It reads two D1-backed APIs:
 
-- `GET /api/fed-sentiment?locale=en|zh|fr`
+- `GET /api/fed-sentiment?locale=en|zh|fr` — the full payload, including every scored appearance with localized analysis.
+- `GET /api/fed-sentiment/trend` — the compact Aside-style payload: `asOf`, `index`, `dispersion`, `flow`, `changeSinceLastMeeting`, `lastMeeting`, `nextMeeting`, `series`, `fetchedAt`, `stale`.
 
 Scores and translations were generated with DeepSeek. The Worker never calls a model at request time. It serves a checked-in snapshot that is validated and fingerprinted by `scripts/generate-fed-seed.mjs`, then lazily upserted into D1 on the first request after the seed version changes.
 
 ## Current build
 
-This is a **current-window snapshot**, not a complete archive and not a 2009 backfill.
+This build covers **2020-01-03 through 2026-12-18**, a continuous daily series of 2,542 calendar dates. 2020-01-01 and 2020-01-02 have no qualifying appearance in the archive, so the first daily index point is 2020-01-03.
 
-- Window: 2026-04-29 – 2026-12-18. Latest verified appearance: 2026-12-18.
-- 40 candidate appearances reviewed; 38 monetary-policy readings retained.
-- All 19 FOMC participants: seven Board governors and twelve Reserve Bank presidents.
-- 28 official appearances, 10 media appearances.
-- 30 full texts/transcripts, 8 report-based readings using direct quotes.
-- Formats: 25 speeches, 7 TV interviews, 2 press conferences, 1 podcast, 1 panel, 1 message, 1 written post.
-- The two excluded candidates were a ceremonial productivity/AI task-force opening (Kevin Warsh, 2026-11-16) and a Treasury market-functioning speech with no inflation, labor or rate-path assessment (Beth Hammack, 2026-11-17).
+- 1,459 candidate appearances reviewed; 787 monetary-policy readings retained; 672 excluded.
+- 787 readings: 749 from the historical backfill and 38 from the live 2026 window.
+- 32 people have at least one text-verifiable reading. 37 people served as FOMC participants or interim presidents during the window: 19 in the current committee and 18 former or interim officials. The five former interim presidents without a verified full-text monetary-policy reading are Kenneth C. Montgomery, Meredith N. Black, Kathleen O'Neill, Kelly Dubbert and Mark S. Meder.
+- 777 official readings and 10 media readings. The media readings are all in the 2026 live window.
+- 742 full texts/transcripts and 45 readings based on direct quotations from official summary pages or reports. Every report-based reading is capped at medium confidence.
+- Coverage by year: 2020 — 113; 2021 — 99; 2022 — 118; 2023 — 122; 2024 — 108; 2025 — 127; 2026 — 100.
+- At 2026-12-18 the active panel is all 19 current participants. The index is 67.26, dispersion 8.39, trailing-30-day flow 69.60, and the change since the 2026-12-09 FOMC is −1.07 points.
 
-Full official sources include Federal Reserve Board speeches, Reserve Bank speech archives, FOMC press-conference transcripts, and regional Bank essays. Media sources include CNBC interviews, a CBS Face the Nation transcript, a Marketplace podcast transcript, an Atlantic Council forum transcript, and a CNBC report of a LinkedIn post. Audio/video without a transcript is excluded rather than inferred from a headline.
+## Sources and provenance
 
-## Files
+The historical window is primarily built from the open **Monetary Policy Transmission Database — Layer 1 Corpus (v1)** by Derek Harmon, released under CC BY 4.0 (DOI: 10.5281/zenodo.21429749). Federal Reserve documents are U.S. government works. The corpus supplies full-text official speeches, congressional testimony and FOMC press-conference transcripts, with a source URL for each document.
 
-- `analysis.json` — the scored output for this build. Every retained appearance has its source URL, evidence type, score, confidence, three dimensions, verbatim quotes and translations, and English/Chinese/French analysis.
-- `scoring-prompt.md` — the rubrics and JSON contract used in the model-assisted scoring pass.
-- `../../scripts/generate-fed-seed.mjs` — validates source URLs, participant IDs, enums, score ranges, translations and analysis completeness; emits a versioned seed.
-- `../../src/server/fedSentimentSeed.json` — generated Worker seed. Do not edit by hand.
-- `../../migrations/0004_fed_sentiment.sql` — D1 tables.
-- `../../src/server/fedSentiment.ts` — seed loader and API payload builder.
+The backfill adds four things beyond the v1 zip:
 
-## Scoring
+1. Missing Dallas Fed (Lorie Logan) and St. Louis Fed (Alberto Musalem) pages whose original HTML still carried full text were fetched from the Reserve Banks and scored. Duplicate archive records were removed.
+2. Federal Reserve Board speeches and testimony after 2026-07-15 were fetched from federalreserve.gov. Three missing FOMC press-conference transcripts (2026-07-29, 2026-09-16, 2026-10-28) were fetched from the Board as PDFs. Their text was extracted and scored.
+3. Regional Reserve Bank speeches from 2026-07 to 2026-11 that were not in the v1 zip were recovered from the newer online layer of the same When the Fed Speaks corpus. Their original Reserve Bank URLs are stored as the source links.
+4. The live-agent snapshot contributes 38 appearances from 2026, including 10 media appearances, and the missing late-2026 Board/regional documents.
 
-0–100, with 50 neutral: 0–19 strongly dovish, 20–39 dovish, 40–59 neutral, 60–79 hawkish, 80–100 strongly hawkish. The model scores the stance in that appearance, not the current fed funds rate or the speaker’s reputation.
+The 38 live-window readings are 28 official and 10 media. Media sources include CNBC interviews, a CBS Face the Nation transcript, a Marketplace podcast transcript, an Atlantic Council forum transcript, and a CNBC report of a LinkedIn post. Audio or video without a transcript is not inferred from a headline.
+
+Historical coverage limits:
+
+- Official speeches, testimony and FOMC press conferences are broadly covered from 2020 through mid-2026. The historical window is **not** a complete inventory of every television, podcast or panel appearance: those transcripts are often not published, and this build does not systematically backfill 2020–2025 media interviews. The 10 media readings are concentrated in the live 2026 window.
+- The Minneapolis Fed publishes many Kashkari Q&A appearances as video without text. Those are excluded under the evidence rule, which leaves Neel Kashkari with one text-verifiable reading in this build. Other Reserve Banks also have occasional video-only events; a few Musalem fireside chats and interviews were skipped for the same reason.
+- After 2026-07-15 some late-2026 regional Bank speeches and broadcast interviews are not captured. The snapshot is not a claim of complete seven-year coverage of every public appearance.
+- The five former interim presidents listed above have no retained monetary-policy reading. They are still listed in the historical roster so the coverage gap is visible rather than hidden.
+- A direct-quote audit removed 23 historical entries whose only available source was a third-person summary with no direct words from the speaker. Thirty-seven surviving entries from summary pages (mostly Bullard and Collins) were reclassified as `report` and capped at medium confidence. They are included only when the page contains a direct quotation that passed the verbatim validator.
+
+## Scoring and index construction
+
+0–100, with 50 neutral: 0–19 strongly dovish, 20–39 dovish, 40–59 neutral, 60–79 hawkish, 80–100 strongly hawkish. The model scores the stance in that appearance, not the current fed funds rate or the speaker's reputation.
 
 Three diagnostic components use the same direction: inflation, employment, and policy path. They explain the overall read; they are not mechanically averaged into it.
+
+Index mechanics, implemented in `src/shared/fedSentiment.ts`:
+
+- Every calendar day, the index is the equal-weight mean of each **active** participant's latest scored appearance.
+- A participant joins after their first retained reading. A former official leaves the panel after their term ends; their last score is not carried into the index after they leave. Tenure start/end dates are stored on the participant records.
+- Participants with no text-verifiable appearance yet do not contribute until one arrives. This produces an available-panel series rather than inventing a neutral score for silence.
+- Dispersion is the population standard deviation of the active panel's latest scores.
+- Flow is the mean score of appearances in the trailing 30 calendar days.
+- `changeSinceLastMeeting` compares the current index with its value on the most recent official FOMC decision date. The meeting calendar in `FOMC_DECISION_DATES` runs from 2020-01-29 through 2027-11-17 and is used only as a date anchor.
 
 Evidence rules:
 
@@ -42,8 +62,18 @@ Evidence rules:
 - Every displayed quote is token-aligned back to a contiguous source passage. A failed match is dropped; the build is not allowed to invent a quote.
 - Quotes are translated; the original English is always preserved.
 - The model ignores interviewers, other speakers, journalist framing and non-monetary passages.
+- Dates of remarks were reconciled with the delivery date where the archive, URL or PDF date was a placeholder. For example, the 2025 Community Banking Research Conference remarks are dated 2025-10-08, not the archive's 2022-07-19 placeholder.
 
-The LLM is an editorial analyst, not the Federal Reserve. Scores are not official data or investment advice.
+The LLM is an editorial analyst, not the Federal Reserve. Scores are not official data or investment advice. No MacroMargin data, weights or formulas are used.
+
+## Files
+
+- `analysis.json` — the scored output. Every retained appearance has its source URL, evidence type, score, confidence, three dimensions, verbatim quotes and translations, and English/Chinese/French analysis.
+- `scoring-prompt.md` — the rubric and JSON contract used in the model-assisted scoring pass.
+- `../../scripts/generate-fed-seed.mjs` — validates source URLs, participant IDs, enums, score ranges, translations and analysis completeness; emits a versioned seed.
+- `../../src/server/fedSentimentSeed.json` — generated Worker seed. Do not edit by hand.
+- `../../migrations/0004_fed_sentiment.sql` and `0005_fed_sentiment_testimony.sql` — D1 tables and the testimony venue constraint.
+- `../../src/server/fedSentiment.ts` — seed loader and API payload builder.
 
 ## Refreshing
 
@@ -51,6 +81,6 @@ The LLM is an editorial analyst, not the Federal Reserve. Scores are not officia
 2. Run the scoring pass described in `scoring-prompt.md` for each appearance. Keep only dated, source-linked, monetary-policy-relevant readings.
 3. Append the validated entries to `scripts/fed-sentiment/analysis.json`, update `generatedAt` and the reviewed/included/excluded counts.
 4. Run `npm run fed:seed`. This validates the entries and rewrites `src/server/fedSentimentSeed.json` with a new version fingerprint.
-5. Apply migration `0004_fed_sentiment.sql` if it is not already present, then deploy. The next API request upserts the new seed.
+5. Apply any pending migration, then deploy. The next API request upserts the new seed.
 
-Discovery and source fetching are part of the build workflow for this release; there is no server-side cron or background crawler. The Worker itself only reads the published snapshot.
+Discovery and source fetching are part of the build workflow; there is no server-side cron or background crawler. The Worker itself only reads the published snapshot.

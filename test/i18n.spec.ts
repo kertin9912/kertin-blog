@@ -26,14 +26,18 @@ describe('multilingual interface copy', () => {
 			expect(Object.keys(copy[locale].fedSentiment.bands)).toEqual(['strong-dovish', 'dovish', 'neutral', 'hawkish', 'strong-hawkish']);
 			expect(Object.keys(copy[locale].fedSentiment.dimensionLabels)).toEqual(['inflation', 'employment', 'policyPath']);
 			expect(Object.keys(copy[locale].fedSentiment.ranges)).toEqual(['all', '90d', '30d']);
-			expect(Object.keys(copy[locale].fedSentiment.voting)).toEqual(['voter', 'alternate', 'participant']);
+			expect(Object.keys(copy[locale].fedSentiment.voting)).toEqual(['voter', 'alternate', 'participant', 'former']);
 			expect(Object.keys(copy[locale].fedSentiment.roles)).toHaveLength(6);
 			for (const role of Object.values(copy[locale].fedSentiment.roles)) expect(Object.keys(role).sort()).toEqual(['f', 'm']);
 			expect(Object.keys(copy[locale].fedSentiment.institutions)).toHaveLength(13);
-			expect(Object.keys(copy[locale].fedSentiment.venue)).toEqual(['speech', 'press-conference', 'television', 'podcast', 'panel', 'message', 'written-post']);
+			expect(Object.keys(copy[locale].fedSentiment.venue)).toEqual(['speech', 'press-conference', 'testimony', 'television', 'podcast', 'panel', 'message', 'written-post']);
 			expect(Object.keys(copy[locale].fedSentiment.evidenceTypes)).toEqual(['full-text', 'report']);
 			expect(Object.keys(copy[locale].fedSentiment.confidenceLevels)).toEqual(['high', 'medium', 'low']);
 			expect(copy[locale].fedSentiment.methodCards).toHaveLength(4);
+			expect(Object.keys(copy[locale].fedSentiment.metrics)).toEqual([
+				'dispersion', 'dispersionSub', 'flow', 'flowSub', 'sinceLastMeeting', 'sinceLastMeetingSub',
+				'nextMeeting', 'nextMeetingSub', 'calendarLink',
+			]);
 			expect(copy[locale].about.skills.map((skill) => skill.title)).toEqual(copy.en.about.skills.map((skill) => skill.title));
 			if (locale !== 'en') expect(copy[locale].about.typewriterWords).not.toEqual(copy.en.about.typewriterWords);
 			expect(Object.keys(copy[locale].archive.tags).sort()).toEqual(['ai', 'fed', 'investment', 'oil', 'trump', 'valuation']);

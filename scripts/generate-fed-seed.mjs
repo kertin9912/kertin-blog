@@ -2,11 +2,11 @@ import { createHash } from 'node:crypto';
 import { readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { FED_PARTICIPANTS, FED_VENUES, FED_EVIDENCE_TYPES, FED_SOURCE_KINDS, FED_CONFIDENCE_LEVELS, fedScoreBand } from '../src/shared/fedSentiment.ts';
+import { FED_ALL_PARTICIPANTS, FED_VENUES, FED_EVIDENCE_TYPES, FED_SOURCE_KINDS, FED_CONFIDENCE_LEVELS, fedScoreBand } from '../src/shared/fedSentiment.ts';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dataset = JSON.parse(await readFile(path.join(root, 'scripts/fed-sentiment/analysis.json'), 'utf8'));
-const participantIds = new Set(FED_PARTICIPANTS.map((person) => person.id));
+const participantIds = new Set(FED_ALL_PARTICIPANTS.map((person) => person.id));
 const venues = new Set(FED_VENUES);
 const evidenceTypes = new Set(FED_EVIDENCE_TYPES);
 const sourceKinds = new Set(FED_SOURCE_KINDS);

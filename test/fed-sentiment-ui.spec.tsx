@@ -3,10 +3,11 @@ import { describe, expect, it } from 'vitest';
 import FedCommitteeRoster from '../src/client/components/FedCommitteeRoster';
 import FedSentimentChart from '../src/client/components/FedSentimentChart';
 import FedSignalDetail from '../src/client/components/FedSignalDetail';
+import FedTrendMetrics from '../src/client/components/FedTrendMetrics';
 import { getCopy } from '../src/client/lib/i18n';
 import { LOCALES } from '../src/client/lib/locale';
 import FedSentimentPage from '../src/client/pages/FedSentimentPage';
-import type { FedIndexPoint, FedSignalView } from '../src/shared/fedSentiment';
+import { FED_FORMER_PARTICIPANTS, type FedPayload, type FedSeriesPoint, type FedSignalView } from '../src/shared/fedSentiment';
 
 const signal: FedSignalView = {
 	id: 'sample-cook',
@@ -57,9 +58,11 @@ const secondSignal: FedSignalView = {
 	},
 };
 
-const coveredIndex: FedIndexPoint[] = [
-	{ date: '2026-11-20', value: 70, participants: 16 },
-	{ date: '2026-12-18', value: 68, participants: 19 },
+const dailySeries: FedSeriesPoint[] = [
+	{ date: '2026-11-20', index: 70 },
+	{ date: '2026-11-21', index: 70 },
+	{ date: '2026-11-22', index: 70 },
+	{ date: '2026-12-18', index: 68 },
 ];
 
 describe('Fed sentiment page and components', () => {
@@ -111,13 +114,48 @@ describe('Fed sentiment page and components', () => {
 		expect(pressed).toHaveLength(1);
 	});
 
+	it('renders the 18 former and interim participants separately', () => {
+		const historicalSignal: FedSignalView = {
+			...signal,
+			id: 'sample-brainard',
+			participantId: 'brainard',
+			date: '2023-02-14',
+			title: 'Financial conditions and the outlook',
+			originalTitle: 'Financial conditions and the outlook',
+			score: 66,
+			quotes: [{ original: 'Inflation remains too high.', translation: null }],
+		};
+		const c = getCopy('en').fedSentiment;
+		const html = renderToStaticMarkup(
+			<FedCommitteeRoster
+				locale="en"
+				signals={[historicalSignal]}
+				selected="brainard"
+				onSelect={() => undefined}
+				participants={FED_FORMER_PARTICIPANTS}
+				title={c.formerTitle}
+				subtitle={c.formerSubtitle}
+				variant="former"
+				showAll={false}
+			/>,
+		);
+		expect(html.match(/class="fed-member"/gu)).toHaveLength(18);
+		expect(html).toContain('Also served since 2020');
+		expect(html).toContain('Lael Brainard');
+		expect(html).toContain('Kathleen O&#x27;Neill');
+		expect(html).toContain('Former official');
+		expect(html).toContain('id="fed-roster-title-former"');
+		expect(html).not.toContain('class="fed-roster-all"');
+		expect(html).toContain('Filter by Lael Brainard. Latest score 66 out of 100, 1 reading.');
+	});
+
 	it('draws the chart with an index line, scored dots and accessible labels', () => {
 		const html = renderToStaticMarkup(
 			<FedSentimentChart
 				locale="en"
 				windowSignals={[signal, secondSignal]}
 				visibleSignals={[signal, secondSignal]}
-				indexSeries={coveredIndex}
+				series={dailySeries}
 				showIndex
 				activeSignalId={secondSignal.id}
 				asOf="2026-12-18"
@@ -137,7 +175,7 @@ describe('Fed sentiment page and components', () => {
 				locale="en"
 				windowSignals={[signal, secondSignal]}
 				visibleSignals={[signal]}
-				indexSeries={coveredIndex}
+				series={dailySeries}
 				showIndex={false}
 				activeSignalId={signal.id}
 				asOf="2026-12-18"
@@ -150,31 +188,13 @@ describe('Fed sentiment page and components', () => {
 		expect(noIndex.match(/class="fed-chart-dot /gu)).toHaveLength(1);
 	});
 
-	it('withholds the committee line until ten participants are covered', () => {
-		const html = renderToStaticMarkup(
-			<FedSentimentChart
-				locale="en"
-				windowSignals={[signal, secondSignal]}
-				visibleSignals={[signal, secondSignal]}
-				indexSeries={coveredIndex.map((point) => ({ ...point, participants: 2 }))}
-				showIndex
-				activeSignalId={signal.id}
-				asOf="2026-12-18"
-				range="all"
-				onSelect={() => undefined}
-			/>,
-		);
-		expect(html).not.toContain('class="fed-chart-line"');
-		expect(html).not.toContain('Committee index');
-	});
-
 	it('shows a translated point label without relying on color alone', () => {
 		const html = renderToStaticMarkup(
 			<FedSentimentChart
 				locale="zh"
 				windowSignals={[signal, secondSignal]}
 				visibleSignals={[signal, secondSignal]}
-				indexSeries={coveredIndex}
+				series={dailySeries}
 				showIndex
 				activeSignalId={signal.id}
 				asOf="2026-12-18"
@@ -185,5 +205,49 @@ describe('Fed sentiment page and components', () => {
 		expect(html).toContain('强烈偏鹰');
 		expect(html).toContain('88/100');
 		expect(html).toContain('美联储情绪指数图');
+	});
+
+	it('labels a multi-year axis with years rather than month and day only', () => {
+		const html = renderToStaticMarkup(
+			<FedSentimentChart
+				locale="en"
+				windowSignals={[signal]}
+				visibleSignals={[signal]}
+				series={[
+					{ date: '2020-01-03', index: 40 },
+					{ date: '2026-12-18', index: 67.26 },
+				]}
+				showIndex
+				activeSignalId={signal.id}
+				asOf="2026-12-18"
+				range="all"
+				onSelect={() => undefined}
+			/>,
+		);
+		expect(html).toContain('Jan 2020');
+		expect(html).toContain('Dec 2026');
+		expect(html).toContain('from Jan 3 2020 to Dec 18 2026');
+	});
+
+	it('renders the continuous series diagnostics with independent 0–100 values', () => {
+		const data = {
+			participantCount: 19,
+			dispersion: 8.39,
+			flow: 69.6,
+			changeSinceLastMeeting: -1.07,
+			lastMeeting: '2026-12-09',
+			nextMeeting: '2027-01-27',
+		} as FedPayload;
+		const html = renderToStaticMarkup(<FedTrendMetrics locale="en" data={data} />);
+		expect(html).toContain('Committee dispersion');
+		expect(html).toContain('8.39');
+		expect(html).toContain('Recent flow');
+		expect(html).toContain('69.60');
+		expect(html).toContain('Since last FOMC');
+		expect(html).toContain('−1.07');
+		expect(html).toContain('Dec 9 2026');
+		expect(html).toContain('Next FOMC');
+		expect(html).toContain('Jan 27 2027');
+		expect(html).toContain('Federal Reserve calendar');
 	});
 });

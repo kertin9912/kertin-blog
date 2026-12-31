@@ -2,8 +2,11 @@ import seedJson from './fedSentimentSeed.json';
 import {
 	FED_CONFIDENCE_LEVELS,
 	FED_EVIDENCE_TYPES,
+	FED_SCHEMA,
 	FED_SOURCE_KINDS,
 	FED_VENUES,
+	buildFedTrend,
+	fedTrendIsStale,
 	isFedLocale,
 	type FedComponent,
 	type FedConfidence,
@@ -169,14 +172,27 @@ export async function loadFedSentiment(db: D1Database, requestedLocale: string |
 			analysis: selected,
 		};
 	});
+	const trend = buildFedTrend(signals);
+	if (!trend) throw new Error('No Fed sentiment readings are available.');
 	return {
+		schema: FED_SCHEMA,
+		asOf: trend.asOf,
+		index: trend.index,
+		dispersion: trend.dispersion,
+		flow: trend.flow,
+		changeSinceLastMeeting: trend.changeSinceLastMeeting,
+		lastMeeting: trend.lastMeeting,
+		nextMeeting: trend.nextMeeting,
+		series: trend.series,
+		fetchedAt: seed.generatedAt,
+		stale: fedTrendIsStale(trend.asOf),
+		scale: { min: 0, max: 100, neutral: 50 },
 		generatedAt: seed.generatedAt,
-		asOf: signals.at(-1)?.date ?? null,
 		coverageStart: signals[0]?.date ?? null,
 		coverageEnd: signals.at(-1)?.date ?? null,
 		reviewed: seed.reviewed,
 		excluded: seed.excluded,
-		participantCount: new Set(signals.map((signal) => signal.participantId)).size,
+		participantCount: trend.participantCount,
 		signalCount: signals.length,
 		officialCount: signals.filter((signal) => signal.sourceKind === 'official').length,
 		mediaCount: signals.filter((signal) => signal.sourceKind === 'media').length,

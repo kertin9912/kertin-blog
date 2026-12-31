@@ -85,3 +85,16 @@ Same direction, 0–100, with 50 = balanced, unaddressed, or neutral.
 ### Post-processing checks
 
 The build verifies that each retained quote's word sequence is a contiguous run in the source; the original source slice is stored. Failed quotes are discarded. Reports cannot have high confidence. Only `relevant: true` entries reach the seed. `policy_path` becomes `policyPath` in the seed.
+
+## Historical backfill (2020–2026)
+
+The historical pass used the same rubric and JSON contract with a few deliberate differences:
+
+- One or two verbatim quotes per appearance were requested instead of two or three, so later transcript-based entries can carry more quotes without changing the scale.
+- Each candidate was a full-text official speech, congressional testimony or FOMC press conference from the MPTD Layer 1 Corpus, or a Reserve Bank/Board page recovered from the original site. The prompt supplied the resolved delivery date, canonical participant name and role, venue, outlet and source URL.
+- The same `relevant` gate applied. Ceremonial, regulatory-only and institutional-administration remarks were excluded even when long.
+- The historical scoring response was cached by document ID. A quote was retained only when its normalized word sequence appeared contiguously in the source; the original punctuation/spacing was stored. Entries with zero surviving quotes were dropped at merge time.
+- One malformed JSON response was reparsed with strict control-character handling; no score was inferred from a failed response.
+- A directness audit of quotes found that some Reserve Bank speech pages were third-person summaries rather than transcripts. For those pages the prompt was rerun to extract only words inside direct quotation marks attributed to the participant, rejecting reported speech such as “he said that…” or “Bullard noted that…”. Quotes under 12 words were rejected. Entries with no surviving direct words were removed; surviving entries from summary pages were labelled `report` and capped at medium confidence.
+
+The live window (2026) and the historical window were merged by source URL, participant and delivery date. Archive duplicates of the same primary-source page were removed, preferring the Board or Reserve Bank page over a FRASER copy. The macro index itself is always recomputed from the retained 0–100 appearance scores by `buildFedTrend`; no score, weight or series is imported from another vendor.

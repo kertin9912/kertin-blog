@@ -29,6 +29,14 @@ export function formatMonthDay(isoDate: string, locale: Locale) {
 	}).format(new Date(`${isoDate}T00:00:00Z`));
 }
 
+export function formatMonthYear(isoDate: string, locale: Locale) {
+	return new Intl.DateTimeFormat(HTML_LANG[locale], {
+		year: 'numeric',
+		month: locale === 'zh' ? 'long' : 'short',
+		timeZone: 'UTC',
+	}).format(new Date(`${isoDate}T00:00:00Z`));
+}
+
 export function formatNumber(value: number, minimumIntegerDigits = 2) {
 	return String(value).padStart(minimumIntegerDigits, '0');
 }

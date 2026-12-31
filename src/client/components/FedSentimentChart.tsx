@@ -1,15 +1,14 @@
 import { useMemo, useRef, useState, type KeyboardEvent, type PointerEvent } from 'react';
 import {
-	FED_INDEX_MIN_COVERAGE,
 	addFedDays,
 	fedDateMs,
 	fedParticipant,
 	fedScoreBand,
-	type FedIndexPoint,
 	type FedRange,
+	type FedSeriesPoint,
 	type FedSignalView,
 } from '../../shared/fedSentiment';
-import { formatListDate, formatMonthDay } from '../lib/format';
+import { formatListDate, formatMonthDay, formatMonthYear } from '../lib/format';
 import { getCopy } from '../lib/i18n';
 import type { Locale } from '../lib/locale';
 
@@ -45,7 +44,7 @@ export default function FedSentimentChart({
 	locale,
 	windowSignals,
 	visibleSignals,
-	indexSeries,
+	series,
 	showIndex,
 	activeSignalId,
 	asOf,
@@ -55,7 +54,7 @@ export default function FedSentimentChart({
 	locale: Locale;
 	windowSignals: FedSignalView[];
 	visibleSignals: FedSignalView[];
-	indexSeries: FedIndexPoint[];
+	series: FedSeriesPoint[];
 	showIndex: boolean;
 	activeSignalId: string | null;
 	asOf: string;
@@ -66,9 +65,9 @@ export default function FedSentimentChart({
 	const plotRef = useRef<HTMLDivElement>(null);
 	const [tipVisible, setTipVisible] = useState(false);
 	const domainStart = useMemo(() => {
-		if (range === 'all') return windowSignals[0]?.date ?? asOf;
+		if (range === 'all') return series[0]?.date ?? windowSignals[0]?.date ?? asOf;
 		return addFedDays(asOf, range === '90d' ? -90 : -30);
-	}, [asOf, range, windowSignals]);
+	}, [asOf, range, series, windowSignals]);
 
 	const geometry = useMemo(() => {
 		const startMs = fedDateMs(domainStart);
@@ -90,16 +89,17 @@ export default function FedSentimentChart({
 			const dx = (rank - (group.length - 1) / 2) * spread;
 			points.push({ signal, x: Math.min(0.995, Math.max(0.005, x(signal.date) + dx)), y: signal.score / 100 });
 		}
-		const clippedSeries = indexSeries.filter((point) => point.participants >= FED_INDEX_MIN_COVERAGE && point.date >= domainStart && point.date <= asOf);
+		const clippedSeries = series.filter((point) => point.date >= domainStart && point.date <= asOf);
 		const line = clippedSeries.length > 1
-			? clippedSeries.map((point, index) => `${index === 0 ? 'M' : 'L'}${(x(point.date) * VIEW_WIDTH).toFixed(2)} ${((1 - point.value / 100) * VIEW_HEIGHT).toFixed(2)}`).join(' ')
+			? clippedSeries.map((point, index) => `${index === 0 ? 'M' : 'L'}${(x(point.date) * VIEW_WIDTH).toFixed(2)} ${((1 - point.index / 100) * VIEW_HEIGHT).toFixed(2)}`).join(' ')
 			: '';
 		return { x, points, ordered, line };
-	}, [asOf, domainStart, indexSeries, visibleSignals]);
+	}, [asOf, domainStart, series, visibleSignals]);
 
 	const active = geometry.points.find((point) => point.signal.id === activeSignalId) ?? geometry.points[geometry.points.length - 1] ?? null;
 	const activeParticipant = active ? fedParticipant(active.signal.participantId) : null;
 	const tickDates = dateTicks(domainStart, asOf);
+	const longSpan = fedDateMs(asOf) - fedDateMs(domainStart) > 400 * 86_400_000;
 
 	const chooseAt = (clientX: number, clientY: number) => {
 		const node = plotRef.current;
@@ -205,7 +205,7 @@ export default function FedSentimentChart({
 				</div>
 				<div className="fed-chart-x-axis" aria-hidden="true">
 					{tickDates.map((date) => (
-						<span key={date}>{formatMonthDay(date, locale)}</span>
+						<span key={date}>{longSpan ? formatMonthYear(date, locale) : formatMonthDay(date, locale)}</span>
 					))}
 				</div>
 			</div>

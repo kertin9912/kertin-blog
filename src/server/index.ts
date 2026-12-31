@@ -87,6 +87,30 @@ app.get('/api/fed-sentiment', async (c) => {
 	}
 });
 
+app.get('/api/fed-sentiment/trend', async (c) => {
+	c.header('Cache-Control', 'public, max-age=300, stale-while-revalidate=600');
+	try {
+		const payload = await loadFedSentiment(c.env.DB, 'en');
+		return c.json({
+			asOf: payload.asOf,
+			index: payload.index,
+			dispersion: payload.dispersion,
+			flow: payload.flow,
+			changeSinceLastMeeting: payload.changeSinceLastMeeting,
+			lastMeeting: payload.lastMeeting,
+			nextMeeting: payload.nextMeeting,
+			series: payload.series,
+			fetchedAt: payload.fetchedAt,
+			stale: payload.stale,
+		});
+	} catch (error) {
+		console.error(JSON.stringify({ event: 'fed_sentiment_trend_failed', error: String(error) }));
+		c.header('Cache-Control', 'no-store');
+		c.header('Retry-After', '120');
+		return c.json({ error: 'Fed sentiment readings are temporarily unavailable.' }, 503);
+	}
+});
+
 app.get('/api/market/chart', async (c) => {
 	const requested = (c.req.query('symbol') ?? 'QQQ').toUpperCase();
 	if (!isMarketSymbol(requested)) return c.json({ error: `Choose one of ${MARKET_SYMBOLS.join(', ')}.` }, 400);

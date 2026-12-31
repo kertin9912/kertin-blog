@@ -2,6 +2,7 @@ import {
 	FED_PARTICIPANTS,
 	fedScoreBand,
 	type FedParticipantId,
+	type FedParticipant,
 	type FedSignalView,
 } from '../../shared/fedSentiment';
 import { getCopy } from '../lib/i18n';
@@ -12,29 +13,42 @@ export default function FedCommitteeRoster({
 	signals,
 	selected,
 	onSelect,
+	participants = FED_PARTICIPANTS,
+	title,
+	subtitle,
+	variant = 'current',
+	showAll = true,
 }: {
 	locale: Locale;
 	signals: FedSignalView[];
 	selected: FedParticipantId | null;
 	onSelect: (id: FedParticipantId | null) => void;
+	participants?: readonly FedParticipant[];
+	title?: string;
+	subtitle?: string;
+	variant?: 'current' | 'former';
+	showAll?: boolean;
 }) {
 	const c = getCopy(locale).fedSentiment;
+	const headingId = `fed-roster-title-${variant}`;
 
 	return (
-		<section className="fed-roster-section" aria-labelledby="fed-roster-title">
+		<section className={`fed-roster-section${variant === 'former' ? ' is-former' : ''}`} aria-labelledby={headingId}>
 			<div className="fed-section-heading">
 				<div>
-					<h2 id="fed-roster-title">{c.rosterTitle}</h2>
-					<p>{c.rosterSubtitle}</p>
+					<h2 id={headingId}>{title ?? c.rosterTitle}</h2>
+					<p>{subtitle ?? c.rosterSubtitle}</p>
 				</div>
-				<div className="fed-roster-controls" role="group" aria-label={c.rosterFilterLabel}>
-					<button type="button" className="fed-roster-all" aria-pressed={selected === null} onClick={() => onSelect(null)}>
-						{c.rosterAll}
-					</button>
-				</div>
+				{showAll ? (
+					<div className="fed-roster-controls" role="group" aria-label={c.rosterFilterLabel}>
+						<button type="button" className="fed-roster-all" aria-pressed={selected === null} onClick={() => onSelect(null)}>
+							{c.rosterAll}
+						</button>
+					</div>
+				) : null}
 			</div>
 			<div className="fed-roster">
-				{FED_PARTICIPANTS.map((participant) => {
+				{participants.map((participant) => {
 					const reads = signals.filter((signal) => signal.participantId === participant.id);
 					const latest = reads[reads.length - 1];
 					const band = latest ? fedScoreBand(latest.score) : 'neutral';
