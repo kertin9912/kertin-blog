@@ -108,14 +108,31 @@ export default function FedSentimentChart({
 		const nx = Math.min(1, Math.max(0, (clientX - rect.left) / rect.width));
 		const ny = Math.min(1, Math.max(0, (clientY - rect.top) / rect.height));
 		let nearest = geometry.points[0]!;
-		let bestDistance = Number.POSITIVE_INFINITY;
-		for (const point of geometry.points) {
-			const dx = (point.x - nx) * rect.width;
-			const dy = ((1 - point.y) - ny) * rect.height;
-			const distance = dx * dx + dy * dy;
-			if (distance < bestDistance) {
-				bestDistance = distance;
-				nearest = point;
+		if (showIndex) {
+			// The clean committee chart is scanned across time: whichever date is
+			// closest to the pointer reveals that appearance. A 2D hit test would
+			// jump between dates because appearance scores sit far from the line.
+			let bestX = Number.POSITIVE_INFINITY;
+			let bestY = Number.POSITIVE_INFINITY;
+			for (const point of geometry.points) {
+				const dx = Math.abs(point.x - nx);
+				const dy = Math.abs(1 - point.y - ny);
+				if (dx < bestX - 0.000001 || (Math.abs(dx - bestX) <= 0.000001 && dy < bestY)) {
+					bestX = dx;
+					bestY = dy;
+					nearest = point;
+				}
+			}
+		} else {
+			let bestDistance = Number.POSITIVE_INFINITY;
+			for (const point of geometry.points) {
+				const dx = (point.x - nx) * rect.width;
+				const dy = ((1 - point.y) - ny) * rect.height;
+				const distance = dx * dx + dy * dy;
+				if (distance < bestDistance) {
+					bestDistance = distance;
+					nearest = point;
+				}
 			}
 		}
 		if (nearest.signal.id !== activeSignalId) onSelect(nearest.signal.id);
@@ -125,7 +142,7 @@ export default function FedSentimentChart({
 		const position = pointerPosition(event);
 		if (!position) return;
 		chooseAt(event.clientX, event.clientY);
-		if (event.pointerType === 'mouse') setTipVisible(true);
+		setTipVisible(true);
 	};
 
 	const onKeyDown = (event: KeyboardEvent<HTMLDivElement>) => {
@@ -169,23 +186,30 @@ export default function FedSentimentChart({
 					onBlur={() => setTipVisible(false)}
 				>
 					<svg className="fed-chart-svg" viewBox={`0 0 ${VIEW_WIDTH} ${VIEW_HEIGHT}`} preserveAspectRatio="none" aria-hidden="true" focusable="false">
-						<rect x="0" y="0" width={VIEW_WIDTH} height={VIEW_HEIGHT * 0.4} className="fed-zone-hawk" />
-						<rect x="0" y={VIEW_HEIGHT * 0.4} width={VIEW_WIDTH} height={VIEW_HEIGHT * 0.2} className="fed-zone-neutral" />
-						<rect x="0" y={VIEW_HEIGHT * 0.6} width={VIEW_WIDTH} height={VIEW_HEIGHT * 0.4} className="fed-zone-dove" />
 						{TICKS.filter((tick) => tick !== 50).map((tick) => (
 							<line key={tick} className="fed-chart-grid" x1="0" x2={VIEW_WIDTH} y1={VIEW_HEIGHT * (1 - tick / 100)} y2={VIEW_HEIGHT * (1 - tick / 100)} vectorEffect="non-scaling-stroke" />
 						))}
 						<line className="fed-chart-midline" x1="0" x2={VIEW_WIDTH} y1={VIEW_HEIGHT / 2} y2={VIEW_HEIGHT / 2} vectorEffect="non-scaling-stroke" />
+						{tipVisible && active ? (
+							<line className="fed-chart-guide" x1={active.x * VIEW_WIDTH} x2={active.x * VIEW_WIDTH} y1="0" y2={VIEW_HEIGHT} vectorEffect="non-scaling-stroke" />
+						) : null}
 						{showIndex && geometry.line ? <path className="fed-chart-line" d={geometry.line} vectorEffect="non-scaling-stroke" /> : null}
 					</svg>
-					{geometry.points.map((point) => (
+					{!showIndex ? geometry.points.map((point) => (
 						<span
 							key={point.signal.id}
 							className={`fed-chart-dot band-${fedScoreBand(point.signal.score)}${point.signal.id === active?.signal.id ? ' is-active' : ''}`}
 							style={{ left: `${point.x * 100}%`, top: `${(1 - point.y) * 100}%` }}
 							aria-hidden="true"
 						/>
-					))}
+					)) : null}
+					{showIndex && tipVisible && active ? (
+						<span
+							className={`fed-chart-dot band-${fedScoreBand(active.signal.score)} is-active`}
+							style={{ left: `${active.x * 100}%`, top: `${(1 - active.y) * 100}%` }}
+							aria-hidden="true"
+						/>
+					) : null}
 					{!geometry.points.length ? <p className="fed-chart-empty">{c.noReadings}</p> : null}
 					{tipVisible && active && activeParticipant ? (
 						<div
@@ -211,7 +235,8 @@ export default function FedSentimentChart({
 			</div>
 			<div className="fed-chart-legend">
 				{showIndex && geometry.line ? <span><i className="fed-legend-line" aria-hidden="true" />{c.legendIndex}</span> : null}
-				<span><i className="fed-legend-dot" aria-hidden="true" />{c.legendDots}</span>
+				<span><i className="fed-legend-midline" aria-hidden="true" />{c.legendNeutral}</span>
+				{!showIndex ? <span><i className="fed-legend-dot" aria-hidden="true" />{c.legendDots}</span> : null}
 				<span className="fed-chart-hint" id="fed-chart-hint">{c.chartHint}</span>
 			</div>
 			<p className="sr-only" aria-live="polite">

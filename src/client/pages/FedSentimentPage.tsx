@@ -137,7 +137,11 @@ export default function FedSentimentPage({ locale }: { locale: Locale }) {
 							<div className="fed-section-heading">
 								<div>
 									<h2 id="fed-chart-title">{c.chartTitle}</h2>
-									<p>{c.chartSubtitle}</p>
+									<p>
+										{selectedParticipant
+											? c.chartSubtitleParticipant.replace('{name}', selectedParticipant.name)
+											: c.chartSubtitle}
+									</p>
 								</div>
 								<div className="fed-timeline-controls">
 									<label className="fed-participant-select">

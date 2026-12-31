@@ -34,6 +34,9 @@ describe('multilingual interface copy', () => {
 			expect(Object.keys(copy[locale].fedSentiment.evidenceTypes)).toEqual(['full-text', 'report']);
 			expect(Object.keys(copy[locale].fedSentiment.confidenceLevels)).toEqual(['high', 'medium', 'low']);
 			expect(copy[locale].fedSentiment.methodCards).toHaveLength(4);
+			expect(copy[locale].fedSentiment.chartSubtitleParticipant).toContain('{name}');
+			expect(copy[locale].fedSentiment.chartHint.length).toBeGreaterThan(20);
+			expect(copy[locale].fedSentiment.legendNeutral.length).toBeGreaterThan(2);
 			expect(Object.keys(copy[locale].fedSentiment.metrics)).toEqual([
 				'dispersion', 'dispersionSub', 'flow', 'flowSub', 'sinceLastMeeting', 'sinceLastMeetingSub',
 				'nextMeeting', 'nextMeetingSub', 'calendarLink',

@@ -149,7 +149,7 @@ describe('Fed sentiment page and components', () => {
 		expect(html).toContain('Filter by Lael Brainard. Latest score 66 out of 100, 1 reading.');
 	});
 
-	it('draws the chart with an index line, scored dots and accessible labels', () => {
+	it('draws a clean index line without the full scatter and reveals dots only for a focused participant', () => {
 		const html = renderToStaticMarkup(
 			<FedSentimentChart
 				locale="en"
@@ -165,10 +165,11 @@ describe('Fed sentiment page and components', () => {
 		);
 		expect(html).toContain('class="fed-chart-plot"');
 		expect(html).toContain('class="fed-chart-line"');
-		expect(html.match(/class="fed-chart-dot /gu)).toHaveLength(2);
+		expect(html.match(/class="fed-chart-dot /gu)).toBeNull();
 		expect(html).toContain('Committee index');
-		expect(html).toContain('Appearance score');
-		expect(html).toContain('Fed sentiment index for 2 appearances from Nov 20 2026 to Dec 18 2026');
+		expect(html).toContain('Neutral (50)');
+		expect(html).not.toContain('Appearance score');
+		expect(html).toContain('Fed sentiment chart for 2 scored appearances from Nov 20 2026 to Dec 18 2026');
 		expect(html).toContain('aria-live="polite"');
 		const noIndex = renderToStaticMarkup(
 			<FedSentimentChart
@@ -185,6 +186,8 @@ describe('Fed sentiment page and components', () => {
 		);
 		expect(noIndex).not.toContain('class="fed-chart-line"');
 		expect(noIndex).not.toContain('Committee index');
+		expect(noIndex).toContain('Neutral (50)');
+		expect(noIndex).toContain('Appearance score');
 		expect(noIndex.match(/class="fed-chart-dot /gu)).toHaveLength(1);
 	});
 
@@ -204,7 +207,7 @@ describe('Fed sentiment page and components', () => {
 		);
 		expect(html).toContain('强烈偏鹰');
 		expect(html).toContain('88/100');
-		expect(html).toContain('美联储情绪指数图');
+		expect(html).toContain('美联储情绪图表');
 	});
 
 	it('labels a multi-year axis with years rather than month and day only', () => {
