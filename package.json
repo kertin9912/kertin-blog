@@ -20,7 +20,7 @@
 		"studio:seed": "node scripts/generate-studio-seed.mjs"
 	},
 	"dependencies": {
-		"@kertin/zeact": "0.4.0",
+		"@kertin/zeact": "https://github.com/Jiupeidun/Zeact/releases/download/v0.4.1/kertin-zeact-0.4.1.tgz",
 		"@stitches/react": "^1.2.8",
 		"hono": "^4.13.2",
 		"katex": "^0.19.4",
