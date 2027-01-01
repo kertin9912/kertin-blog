@@ -5,7 +5,7 @@ import { getCopy } from '../src/client/lib/i18n';
 import { LOCALES } from '../src/client/lib/locale';
 
 describe('Markets page pulse modules', () => {
-	it('places localized market sessions and event countdown cards between prices and Strategy B', () => {
+	it('places localized market sessions and event countdown cards after prices on the Overview page', () => {
 		for (const locale of LOCALES) {
 			const copy = getCopy(locale).marketPulse;
 			const html = renderToStaticMarkup(<MarketsPage locale={locale} />);
@@ -25,11 +25,12 @@ describe('Markets page pulse modules', () => {
 			const priceIndex = html.indexOf('id="market-price-title"');
 			const sessionsIndex = html.indexOf('id="market-sessions-title"');
 			const countdownIndex = html.indexOf('id="market-countdown-title"');
-			const strategyIndex = html.indexOf('id="strategy-b-title"');
 			expect(priceIndex).toBeGreaterThan(-1);
 			expect(priceIndex).toBeLessThan(sessionsIndex);
 			expect(sessionsIndex).toBeLessThan(countdownIndex);
-			expect(countdownIndex).toBeLessThan(strategyIndex);
+			expect(html).not.toContain('class="market-macro"');
+			expect(html).not.toContain('class="macro-card us-macro-dashboard"');
+			expect(html).not.toContain('class="macro-card major-companies-scorecard"');
 		}
 	});
 });

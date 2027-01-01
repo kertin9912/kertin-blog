@@ -355,6 +355,10 @@ describe("Kertin's blog pages", () => {
 			expect(essayHeader).toContain(`aria-current="page">${labels[0]}</a>`);
 			const marketsHeader = renderToStaticMarkup(<SiteHeader locale={locale} route={{ locale, page: 'markets' }} />);
 			expect(marketsHeader).toContain(`aria-current="page">${labels[1]}</a>`);
+			for (const page of ['markets-macro', 'markets-major-companies'] as const) {
+				const marketsSubpageHeader = renderToStaticMarkup(<SiteHeader locale={locale} route={{ locale, page }} />);
+				expect(marketsSubpageHeader).toContain(`aria-current="page">${labels[1]}</a>`);
+			}
 			const chartsHeader = renderToStaticMarkup(<SiteHeader locale={locale} route={{ locale, page: 'charts' }} />);
 			expect(chartsHeader).toContain(`aria-current="page">${labels[2]}</a>`);
 			const aboutHeader = renderToStaticMarkup(<SiteHeader locale={locale} route={{ locale, page: 'about' }} />);

@@ -9,7 +9,7 @@ import {
 	formatUsMacroObservationDate,
 	formatUsMacroValue,
 } from '../src/client/lib/usMacro';
-import MarketsPage from '../src/client/pages/MarketsPage';
+import MacroPage from '../src/client/pages/MacroPage';
 import { US_MACRO_GROUPS, US_MACRO_METRICS, US_MACRO_SUMMARY_IDS } from '../src/shared/usMacro';
 
 describe('U.S. macro formatting and copy', () => {
@@ -48,11 +48,11 @@ describe('U.S. macro formatting and copy', () => {
 	});
 });
 
-describe('U.S. macro dashboard on the Markets page', () => {
+describe('U.S. macro dashboard on the Macro page', () => {
 	it('is integrated after the existing nowcast cards with its own localized loading state and FRED source', () => {
 		for (const locale of LOCALES) {
 			const copy = getCopy(locale).macro.dashboard;
-			const html = renderToStaticMarkup(<MarketsPage locale={locale} />);
+			const html = renderToStaticMarkup(<MacroPage locale={locale} />);
 			expect(html).toContain('class="macro-card us-macro-dashboard"');
 			expect(html).toContain('id="us-macro-title"');
 			expect(html).toContain(copy.title);

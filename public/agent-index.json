@@ -31,6 +31,16 @@
       "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/markets",
       "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/markets"
     },
+    "marketsMacro": {
+      "en": "https://kertin-blog.kkertin1214.workers.dev/markets/macro",
+      "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/markets/macro",
+      "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/markets/macro"
+    },
+    "marketsMajorCompanies": {
+      "en": "https://kertin-blog.kkertin1214.workers.dev/markets/major-companies",
+      "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/markets/major-companies",
+      "fr": "https://kertin-blog.kkertin1214.workers.dev/fr/markets/major-companies"
+    },
     "charts": {
       "en": "https://kertin-blog.kkertin1214.workers.dev/charts",
       "zh": "https://kertin-blog.kkertin1214.workers.dev/zh/charts",

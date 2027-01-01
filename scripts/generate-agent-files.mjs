@@ -84,6 +84,8 @@ const pageUrl = (lang, slug) => `${siteUrl}${locales[lang].prefix}/essays/${slug
 const markdownUrl = (lang, slug) => `${pageUrl(lang, slug)}.md`;
 const homeUrl = (lang) => (lang === 'en' ? `${siteUrl}/` : `${siteUrl}${locales[lang].prefix}`);
 const marketsUrl = (lang) => `${siteUrl}${locales[lang].prefix}/markets`;
+const marketsMacroUrl = (lang) => `${siteUrl}${locales[lang].prefix}/markets/macro`;
+const marketsMajorCompaniesUrl = (lang) => `${siteUrl}${locales[lang].prefix}/markets/major-companies`;
 const chartsUrl = (lang) => `${siteUrl}${locales[lang].prefix}/charts`;
 const aboutUrl = (lang) => `${siteUrl}${locales[lang].prefix}/about`;
 const fedSentimentUrl = (lang) => `${siteUrl}${locales[lang].prefix}/fed-sentiment`;
@@ -141,7 +143,9 @@ const llms = [
 	'## Agent resources',
 	'',
 	...localeCodes.map((code) => `- [Site (${locales[code].label})](${homeUrl(code)})`),
-	...localeCodes.map((code) => `- [Markets — ${locales[code].label}](${marketsUrl(code)})`),
+	...localeCodes.map((code) => `- [Markets Overview — ${locales[code].label}](${marketsUrl(code)})`),
+	...localeCodes.map((code) => `- [Markets Macro — ${locales[code].label}](${marketsMacroUrl(code)})`),
+	...localeCodes.map((code) => `- [Major Companies — ${locales[code].label}](${marketsMajorCompaniesUrl(code)})`),
 	...localeCodes.map((code) => `- [Charts — ${locales[code].label}](${chartsUrl(code)})`),
 	...localeCodes.map((code) => `- [About — ${locales[code].label}](${aboutUrl(code)})`),
 	...localeCodes.map((code) => `- [Fed Sentiment Agent — ${locales[code].label}](${fedSentimentUrl(code)})`),
@@ -240,6 +244,8 @@ const agentIndex = {
 	languages: localeCodes.map((code) => ({ code, htmlLang: locales[code].htmlLang, home: homeUrl(code) })),
 	sections: {
 		markets: Object.fromEntries(localeCodes.map((code) => [code, marketsUrl(code)])),
+		marketsMacro: Object.fromEntries(localeCodes.map((code) => [code, marketsMacroUrl(code)])),
+		marketsMajorCompanies: Object.fromEntries(localeCodes.map((code) => [code, marketsMajorCompaniesUrl(code)])),
 		charts: Object.fromEntries(localeCodes.map((code) => [code, chartsUrl(code)])),
 		about: Object.fromEntries(localeCodes.map((code) => [code, aboutUrl(code)])),
 		fedSentiment: Object.fromEntries(localeCodes.map((code) => [code, fedSentimentUrl(code)])),
@@ -286,8 +292,16 @@ await writeFile(path.join(publicDir, 'agent-index.json'), `${JSON.stringify(agen
 // Canonical sitemap: English URLs are unprefixed; other locales use /zh and /fr.
 const latestDate = newestFirst[0].date;
 const fedLastmod = fedSeed.signals.at(-1)?.date ?? latestDate;
-const alternateLinks = (slug, charts = false, markets = false, about = false, fedSentiment = false) => {
-	const url = (code) => (fedSentiment ? fedSentimentUrl(code) : about ? aboutUrl(code) : markets ? marketsUrl(code) : charts ? chartsUrl(code) : slug ? pageUrl(code, slug) : homeUrl(code));
+const staticPageUrls = {
+	markets: marketsUrl,
+	marketsMacro: marketsMacroUrl,
+	marketsMajorCompanies: marketsMajorCompaniesUrl,
+	charts: chartsUrl,
+	about: aboutUrl,
+	fedSentiment: fedSentimentUrl,
+};
+const alternateLinks = (slug, page) => {
+	const url = (code) => (page ? staticPageUrls[page](code) : slug ? pageUrl(code, slug) : homeUrl(code));
 	return [
 		...localeCodes.map((code) => `<xhtml:link rel="alternate" hreflang="${locales[code].htmlLang}" href="${escapeXml(url(code))}" />`),
 		`<xhtml:link rel="alternate" hreflang="x-default" href="${escapeXml(url('en'))}" />`,
@@ -296,10 +310,12 @@ const alternateLinks = (slug, charts = false, markets = false, about = false, fe
 const sitemapEntries = [];
 for (const locale of localeCodes) {
 	sitemapEntries.push({ loc: homeUrl(locale), lastmod: latestDate, slug: null });
-	sitemapEntries.push({ loc: marketsUrl(locale), lastmod: latestDate, slug: null, markets: true });
-	sitemapEntries.push({ loc: chartsUrl(locale), lastmod: latestDate, slug: null, charts: true });
-	sitemapEntries.push({ loc: aboutUrl(locale), lastmod: latestDate, slug: null, about: true });
-	sitemapEntries.push({ loc: fedSentimentUrl(locale), lastmod: fedLastmod, slug: null, fedSentiment: true });
+	sitemapEntries.push({ loc: marketsUrl(locale), lastmod: latestDate, slug: null, page: 'markets' });
+	sitemapEntries.push({ loc: marketsMacroUrl(locale), lastmod: latestDate, slug: null, page: 'marketsMacro' });
+	sitemapEntries.push({ loc: marketsMajorCompaniesUrl(locale), lastmod: latestDate, slug: null, page: 'marketsMajorCompanies' });
+	sitemapEntries.push({ loc: chartsUrl(locale), lastmod: latestDate, slug: null, page: 'charts' });
+	sitemapEntries.push({ loc: aboutUrl(locale), lastmod: latestDate, slug: null, page: 'about' });
+	sitemapEntries.push({ loc: fedSentimentUrl(locale), lastmod: fedLastmod, slug: null, page: 'fedSentiment' });
 }
 for (const essay of essays) {
 	for (const locale of localeCodes) {
@@ -313,7 +329,7 @@ const sitemap = [
 		'  <url>',
 		`    <loc>${escapeXml(entry.loc)}</loc>`,
 		`    <lastmod>${entry.lastmod}</lastmod>`,
-		...alternateLinks(entry.slug, entry.charts, entry.markets, entry.about, entry.fedSentiment).split('\n').map((line) => `    ${line.trim()}`),
+		...alternateLinks(entry.slug, entry.page).split('\n').map((line) => `    ${line.trim()}`),
 		'  </url>',
 	].join('\n')),
 	'</urlset>',

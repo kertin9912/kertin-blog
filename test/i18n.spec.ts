@@ -44,7 +44,14 @@ describe('multilingual interface copy', () => {
 			expect(copy[locale].about.skills.map((skill) => skill.title)).toEqual(copy.en.about.skills.map((skill) => skill.title));
 			if (locale !== 'en') expect(copy[locale].about.typewriterWords).not.toEqual(copy.en.about.typewriterWords);
 			expect(Object.keys(copy[locale].archive.tags).sort()).toEqual(['ai', 'fed', 'investment', 'oil', 'trump', 'valuation']);
-			expect(Object.keys(copy[locale].markets)).toEqual(['title']);
+			expect(Object.keys(copy[locale].markets)).toEqual(['title', 'description', 'navLabel', 'tabs', 'macro', 'majorCompanies']);
+			expect(Object.keys(copy[locale].markets.tabs)).toEqual(['overview', 'macro', 'majorCompanies']);
+			expect(Object.keys(copy[locale].markets.macro)).toEqual(['title', 'description']);
+			expect(Object.keys(copy[locale].markets.majorCompanies)).toEqual(['title', 'description']);
+			expect(copy[locale].markets.tabs.macro).toBe(copy[locale].markets.macro.title);
+			expect(copy[locale].markets.tabs.majorCompanies).toBe(copy[locale].markets.majorCompanies.title);
+			expect(JSON.stringify(copy[locale])).not.toMatch(/strategy b/iu);
+			expect(Object.keys(copy[locale].majorCompanies)).toEqual(Object.keys(copy.en.majorCompanies));
 			expect(Object.keys(copy[locale].marketPulse)).toEqual(['sessions', 'events']);
 			expect(Object.keys(copy[locale].marketPulse.sessions)).toEqual(Object.keys(copy.en.marketPulse.sessions));
 			expect(Object.keys(copy[locale].marketPulse.events)).toEqual(Object.keys(copy.en.marketPulse.events));

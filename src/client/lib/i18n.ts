@@ -241,7 +241,20 @@ export const copy = {
 			mediaAlt: 'Finance research image from Aside Media, {date}',
 			mediaShowMore: 'Show more ({remaining})',
 		},
-		markets: { title: 'Markets' },
+		markets: {
+			title: 'Markets',
+			description: 'Market prices for QQQ, SPY and NVDA, live clocks for New York, London and Hong Kong, and the next confirmed market events.',
+			navLabel: 'Markets sections',
+			tabs: { overview: 'Overview', macro: 'Macro', majorCompanies: 'Major Companies' },
+			macro: {
+				title: 'Macro',
+				description: 'Inflation nowcasts, the Atlanta Fed GDPNow estimate and 22 released U.S. macro indicators across demand, labor, inflation, policy and households.',
+			},
+			majorCompanies: {
+				title: 'Major Companies',
+				description: 'Base-case target prices, review-date upside, ratings and method for 11 major companies, built from company guidance and forward earnings. Personal research, not investment advice.',
+			},
+		},
 		marketPulse: {
 			sessions: {
 				eyebrow: 'MARKET SESSIONS',
@@ -310,10 +323,10 @@ export const copy = {
 				returnsAria: '{symbol} returns since leadership transitions',
 			},
 		},
-		strategyB: {
-			eyebrow: 'STRATEGY B · APPROVED EQUITIES',
-			title: 'Strategy B targets & ratings',
-			intro: 'My base-case target prices and ratings for the 11 approved companies, built from the latest company guidance and forward earnings. Not sell-side consensus and not investment advice.',
+		majorCompanies: {
+			eyebrow: 'MAJOR COMPANIES · TARGETS & RATINGS',
+			title: 'Major Companies',
+			intro: 'My base-case target prices and ratings for 11 major companies, built from the latest company guidance and forward earnings. Not sell-side consensus and not investment advice.',
 			target: 'Target price',
 			upside: 'Upside at review',
 			targetAria: '{ticker} target price {price}, rating {rating}, {upside} upside at review.',
@@ -716,7 +729,20 @@ export const copy = {
 			mediaAlt: '来自 Aside Media 的金融研究图片，{date}',
 			mediaShowMore: '显示更多（剩余 {remaining} 张）',
 		},
-		markets: { title: '市场' },
+		markets: {
+			title: '市场',
+			description: 'QQQ、SPY 与 NVDA 每日收盘行情，纽约、伦敦和香港市场时钟，以及接下来确认的市场事件。',
+			navLabel: '市场分区',
+			tabs: { overview: '总览', macro: '宏观', majorCompanies: '重点公司' },
+			macro: {
+				title: '宏观',
+				description: '克利夫兰联储通胀预测、亚特兰大联储 GDPNow，以及覆盖需求、就业、通胀、政策和家庭的 22 项已发布美国宏观指标。',
+			},
+			majorCompanies: {
+				title: '重点公司',
+				description: '11 家重点公司的基准情景目标价、评价日上行空间、评级与方法，基于公司指引和前瞻盈利。个人研究，不构成投资建议。',
+			},
+		},
 		marketPulse: {
 			sessions: {
 				eyebrow: 'MARKET SESSIONS',
@@ -785,10 +811,10 @@ export const copy = {
 				returnsAria: '{symbol} 自领导层更替以来的回报',
 			},
 		},
-		strategyB: {
-			eyebrow: 'STRATEGY B · 获批股票',
-			title: 'Strategy B 目标价与评级',
-			intro: '我对 11 家获批公司的基准情景目标价与评级，基于最新财报指引与前瞻盈利计算；不是卖方一致预期，也不构成投资建议。',
+		majorCompanies: {
+			eyebrow: '重点公司 · 目标价与评级',
+			title: '重点公司',
+			intro: '我对 11 家重点公司的基准情景目标价与评级，基于最新财报指引与前瞻盈利计算；不是卖方一致预期，也不构成投资建议。',
 			target: '目标价',
 			upside: '较评价日收盘空间',
 			targetAria: '{ticker} 目标价 {price}，评级 {rating}，较评价日收盘 {upside}。',
@@ -1191,7 +1217,20 @@ export const copy = {
 			mediaAlt: 'Image de recherche financière issue d’Aside Media, {date}',
 			mediaShowMore: 'Afficher plus ({remaining})',
 		},
-		markets: { title: 'Marchés' },
+		markets: {
+			title: 'Marchés',
+			description: 'Cours de QQQ, SPY et NVDA, horloges en direct de New York, Londres et Hong Kong, et prochains événements de marché confirmés.',
+			navLabel: 'Sections des marchés',
+			tabs: { overview: 'Aperçu', macro: 'Macro', majorCompanies: 'Grandes entreprises' },
+			macro: {
+				title: 'Macro',
+				description: 'Prévisions d’inflation, estimation GDPNow de la Fed d’Atlanta et 22 indicateurs macroéconomiques américains publiés, de la demande aux ménages.',
+			},
+			majorCompanies: {
+				title: 'Grandes entreprises',
+				description: 'Objectifs de cours de base, potentiel à la date d’examen, notations et méthode pour 11 grandes entreprises, à partir des prévisions des sociétés et des bénéfices à venir. Recherche personnelle, pas un conseil en investissement.',
+			},
+		},
 		marketPulse: {
 			sessions: {
 				eyebrow: 'MARKET SESSIONS',
@@ -1260,10 +1299,10 @@ export const copy = {
 				returnsAria: '{symbol} performance depuis les transitions de pouvoir',
 			},
 		},
-		strategyB: {
-			eyebrow: 'STRATEGY B · ACTIONS APPROUVÉES',
-			title: 'Objectifs et notations Strategy B',
-			intro: 'Mes objectifs de cours de base et mes notations pour les 11 sociétés approuvées, construits à partir des dernières prévisions de l’entreprise et des bénéfices à venir. Ce n’est pas le consensus des analystes et ce n’est pas un conseil en investissement.',
+		majorCompanies: {
+			eyebrow: 'GRANDES ENTREPRISES · OBJECTIFS ET NOTATIONS',
+			title: 'Grandes entreprises',
+			intro: 'Mes objectifs de cours de base et mes notations pour 11 grandes entreprises, construits à partir des dernières prévisions de l’entreprise et des bénéfices à venir. Ce n’est pas le consensus des analystes et ce n’est pas un conseil en investissement.',
 			target: 'Objectif de cours',
 			upside: 'Potentiel à la date d’examen',
 			targetAria: 'Objectif de cours de {ticker} : {price}, notation {rating}, potentiel {upside} à la date d’examen.',

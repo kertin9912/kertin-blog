@@ -1,6 +1,6 @@
 import { getCopy } from '../lib/i18n';
 import type { Locale } from '../lib/locale';
-import { routePath, type Route } from '../lib/routes';
+import { isMarketsPage, routePath, type Route } from '../lib/routes';
 import LanguageSwitch from './LanguageSwitch';
 import ThemeToggle from './ThemeToggle';
 
@@ -28,7 +28,7 @@ export default function SiteHeader({ locale, route, search = '' }: { locale: Loc
 						<a
 							className="site-nav-link"
 							href={routePath(locale, 'markets')}
-							aria-current={route.page === 'markets' ? 'page' : undefined}
+							aria-current={isMarketsPage(route.page) ? 'page' : undefined}
 						>
 							{c.navigation.markets}
 						</a>

@@ -1,6 +1,6 @@
 import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, expect, it } from 'vitest';
-import MarketsPage from '../src/client/pages/MarketsPage';
+import MacroPage from '../src/client/pages/MacroPage';
 import { getCopy } from '../src/client/lib/i18n';
 import { formatMacroChange, formatMacroPercent, formatNowcastTarget, formatQuarter, inflationMeasureLabel } from '../src/client/lib/macro';
 import { LOCALES } from '../src/client/lib/locale';
@@ -26,11 +26,11 @@ describe('macro card formatting', () => {
 	});
 });
 
-describe('macro cards on the Markets page', () => {
+describe('macro cards on the Macro page', () => {
 	it('renders both localized Fed cards with loading states and official source links', () => {
 		for (const locale of LOCALES) {
 			const copy = getCopy(locale).macro;
-			const html = renderToStaticMarkup(<MarketsPage locale={locale} />);
+			const html = renderToStaticMarkup(<MacroPage locale={locale} />);
 			expect(html).toContain('class="market-macro"');
 			expect(html).toContain('id="inflation-nowcast-title"');
 			expect(html).toContain(copy.inflation.title);

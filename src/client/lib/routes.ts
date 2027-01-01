@@ -1,7 +1,11 @@
 import { HTML_LANG, LOCALE_PREFIX, LOCALES, type Locale } from './locale';
 
 export const DEFAULT_LOCALE: Locale = 'en';
-export type PageName = 'home' | 'essay' | 'markets' | 'charts' | 'about' | 'fed-sentiment' | 'studio' | 'not-found';
+export type PageName = 'home' | 'essay' | 'markets' | 'markets-macro' | 'markets-major-companies' | 'charts' | 'about' | 'fed-sentiment' | 'studio' | 'not-found';
+
+export function isMarketsPage(page: PageName) {
+	return page === 'markets' || page === 'markets-macro' || page === 'markets-major-companies';
+}
 
 export type Route = {
 	locale: Locale;
@@ -21,6 +25,8 @@ export function parseRoute(pathname: string): Route {
 	}
 	if (parts.length === 0) return { locale, page: 'home' };
 	if (parts.length === 1 && parts[0] === 'markets') return { locale, page: 'markets' };
+	if (parts.length === 2 && parts[0] === 'markets' && parts[1] === 'macro') return { locale, page: 'markets-macro' };
+	if (parts.length === 2 && parts[0] === 'markets' && parts[1] === 'major-companies') return { locale, page: 'markets-major-companies' };
 	if (parts.length === 1 && parts[0] === 'charts') return { locale, page: 'charts' };
 	if (parts.length === 1 && parts[0] === 'about') return { locale, page: 'about' };
 	if (parts.length === 1 && parts[0] === 'fed-sentiment') return { locale, page: 'fed-sentiment' };
@@ -41,6 +47,8 @@ export function routePath(locale: Locale, page: PageName, slug?: string): string
 	const prefix = LOCALE_PREFIX[locale];
 	if (page === 'home') return prefix || '/';
 	if (page === 'markets') return `${prefix}/markets`;
+	if (page === 'markets-macro') return `${prefix}/markets/macro`;
+	if (page === 'markets-major-companies') return `${prefix}/markets/major-companies`;
 	if (page === 'charts') return `${prefix}/charts`;
 	if (page === 'about') return `${prefix}/about`;
 	if (page === 'fed-sentiment') return `${prefix}/fed-sentiment`;

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { localizedRoute, parseRoute, routePath } from '../src/client/lib/routes';
+import { isMarketsPage, localizedRoute, parseRoute, routePath } from '../src/client/lib/routes';
 
 describe("Kertin's blog routes", () => {
 	it('defaults to English and supports /zh and /fr prefixes', () => {
@@ -16,6 +16,15 @@ describe("Kertin's blog routes", () => {
 		expect(parseRoute('/markets')).toEqual({ locale: 'en', page: 'markets' });
 		expect(parseRoute('/zh/markets')).toEqual({ locale: 'zh', page: 'markets' });
 		expect(parseRoute('/fr/markets/')).toEqual({ locale: 'fr', page: 'markets' });
+		expect(parseRoute('/markets/macro')).toEqual({ locale: 'en', page: 'markets-macro' });
+		expect(parseRoute('/markets/macro/')).toEqual({ locale: 'en', page: 'markets-macro' });
+		expect(parseRoute('/zh/markets/macro')).toEqual({ locale: 'zh', page: 'markets-macro' });
+		expect(parseRoute('/fr/markets/macro/')).toEqual({ locale: 'fr', page: 'markets-macro' });
+		expect(parseRoute('/markets/major-companies')).toEqual({ locale: 'en', page: 'markets-major-companies' });
+		expect(parseRoute('/markets/major-companies/')).toEqual({ locale: 'en', page: 'markets-major-companies' });
+		expect(parseRoute('/zh/markets/major-companies')).toEqual({ locale: 'zh', page: 'markets-major-companies' });
+		expect(parseRoute('/fr/markets/major-companies/')).toEqual({ locale: 'fr', page: 'markets-major-companies' });
+		expect(parseRoute('/markets/strategy-b')).toEqual({ locale: 'en', page: 'not-found' });
 		expect(parseRoute('/about')).toEqual({ locale: 'en', page: 'about' });
 		expect(parseRoute('/about/')).toEqual({ locale: 'en', page: 'about' });
 		expect(parseRoute('/zh/about')).toEqual({ locale: 'zh', page: 'about' });
@@ -41,6 +50,8 @@ describe("Kertin's blog routes", () => {
 		expect(parseRoute('/en')).toEqual({ locale: 'en', page: 'home' });
 		expect(parseRoute('/en/essays/before-the-storm')).toEqual({ locale: 'en', page: 'essay', slug: 'before-the-storm' });
 		expect(parseRoute('/en/charts')).toEqual({ locale: 'en', page: 'charts' });
+		expect(parseRoute('/en/markets/macro')).toEqual({ locale: 'en', page: 'markets-macro' });
+		expect(parseRoute('/en/markets/major-companies')).toEqual({ locale: 'en', page: 'markets-major-companies' });
 		expect(parseRoute('/en/about')).toEqual({ locale: 'en', page: 'about' });
 		expect(parseRoute('/en/fed-sentiment')).toEqual({ locale: 'en', page: 'fed-sentiment' });
 		expect(parseRoute('/en/whatever')).toEqual({ locale: 'en', page: 'not-found' });
@@ -56,6 +67,12 @@ describe("Kertin's blog routes", () => {
 		expect(routePath('en', 'markets')).toBe('/markets');
 		expect(routePath('zh', 'markets')).toBe('/zh/markets');
 		expect(routePath('fr', 'markets')).toBe('/fr/markets');
+		expect(routePath('en', 'markets-macro')).toBe('/markets/macro');
+		expect(routePath('zh', 'markets-macro')).toBe('/zh/markets/macro');
+		expect(routePath('fr', 'markets-macro')).toBe('/fr/markets/macro');
+		expect(routePath('en', 'markets-major-companies')).toBe('/markets/major-companies');
+		expect(routePath('zh', 'markets-major-companies')).toBe('/zh/markets/major-companies');
+		expect(routePath('fr', 'markets-major-companies')).toBe('/fr/markets/major-companies');
 		expect(routePath('en', 'about')).toBe('/about');
 		expect(routePath('zh', 'about')).toBe('/zh/about');
 		expect(routePath('fr', 'about')).toBe('/fr/about');
@@ -72,7 +89,18 @@ describe("Kertin's blog routes", () => {
 		expect(localizedRoute({ locale: 'fr', page: 'home' }, 'zh')).toBe('/zh');
 		expect(localizedRoute({ locale: 'en', page: 'charts' }, 'fr')).toBe('/fr/charts');
 		expect(localizedRoute({ locale: 'en', page: 'markets' }, 'fr')).toBe('/fr/markets');
+		expect(localizedRoute({ locale: 'en', page: 'markets-macro' }, 'fr')).toBe('/fr/markets/macro');
+		expect(localizedRoute({ locale: 'zh', page: 'markets-major-companies' }, 'en')).toBe('/markets/major-companies');
 		expect(localizedRoute({ locale: 'en', page: 'about' }, 'fr')).toBe('/fr/about');
 		expect(localizedRoute({ locale: 'en', page: 'fed-sentiment' }, 'zh')).toBe('/zh/fed-sentiment');
+	});
+
+	it('treats the three Markets pages as one navigation section', () => {
+		for (const page of ['markets', 'markets-macro', 'markets-major-companies'] as const) {
+			expect(isMarketsPage(page)).toBe(true);
+		}
+		for (const page of ['home', 'charts', 'about', 'not-found'] as const) {
+			expect(isMarketsPage(page)).toBe(false);
+		}
 	});
 });

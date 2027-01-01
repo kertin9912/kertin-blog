@@ -1,18 +1,18 @@
-export const STRATEGY_B_RATINGS = ['strongBuy', 'buy', 'hold', 'reduce', 'sell'] as const;
-export type StrategyBRating = (typeof STRATEGY_B_RATINGS)[number];
+export const MAJOR_COMPANY_RATINGS = ['strongBuy', 'buy', 'hold', 'reduce', 'sell'] as const;
+export type MajorCompanyRating = (typeof MAJOR_COMPANY_RATINGS)[number];
 
-export const STRATEGY_B_REVIEW_DATE = '2026-12-30';
-export const STRATEGY_B_PRICE_DATE = '2026-12-29';
-export const STRATEGY_B_EPS_PERIOD = 'FY2027E';
+export const MAJOR_COMPANIES_REVIEW_DATE = '2026-12-30';
+export const MAJOR_COMPANIES_PRICE_DATE = '2026-12-29';
+export const MAJOR_COMPANIES_EPS_PERIOD = 'FY2027E';
 
-export type StrategyBTarget = {
+export type MajorCompanyTarget = {
 	ticker: string;
 	name: string;
 	eps: number;
 	targetPE: number;
 	targetPrice: number;
 	reviewPrice: number;
-	rating: StrategyBRating;
+	rating: MajorCompanyRating;
 	latestRelease: string;
 };
 
@@ -21,7 +21,7 @@ export type StrategyBTarget = {
  * latest quarter, guidance and forward carry-forward and cross-checked against
  * consensus. The target P/E and the resulting rating are his own.
  */
-export const STRATEGY_B_TARGETS = [
+export const MAJOR_COMPANY_TARGETS = [
 	{ ticker: 'NVDA', name: 'NVIDIA', eps: 9.65, targetPE: 24, targetPrice: 232, reviewPrice: 140.11, rating: 'strongBuy', latestRelease: 'Q3 FY2027' },
 	{ ticker: 'GOOG', name: 'Alphabet', eps: 15.49, targetPE: 24, targetPrice: 372, reviewPrice: 281.75, rating: 'strongBuy', latestRelease: 'Q3 2026' },
 	{ ticker: 'AMZN', name: 'Amazon', eps: 10.93, targetPE: 30, targetPrice: 328, reviewPrice: 273.99, rating: 'buy', latestRelease: 'Q3 2026' },
@@ -33,17 +33,17 @@ export const STRATEGY_B_TARGETS = [
 	{ ticker: 'AVGO', name: 'Broadcom', eps: 30.81, targetPE: 22, targetPrice: 678, reviewPrice: 397.98, rating: 'strongBuy', latestRelease: 'Q4 FY2026' },
 	{ ticker: 'TSM', name: 'TSMC ADR', eps: 23.42, targetPE: 18, targetPrice: 422, reviewPrice: 342.59, rating: 'buy', latestRelease: 'Q3 2026' },
 	{ ticker: 'AMD', name: 'AMD', eps: 17.65, targetPE: 32, targetPrice: 565, reviewPrice: 476.95, rating: 'buy', latestRelease: 'Q3 2026' },
-] as const satisfies readonly StrategyBTarget[];
+] as const satisfies readonly MajorCompanyTarget[];
 
-export function strategyBTargetPrice(eps: number, targetPE: number) {
+export function majorCompanyTargetPrice(eps: number, targetPE: number) {
 	return Math.round(eps * targetPE);
 }
 
-export function strategyBUpside(target: Pick<StrategyBTarget, 'targetPrice' | 'reviewPrice'>) {
+export function majorCompanyUpside(target: Pick<MajorCompanyTarget, 'targetPrice' | 'reviewPrice'>) {
 	return (target.targetPrice / target.reviewPrice - 1) * 100;
 }
 
-export function strategyBRatingFromUpside(upside: number): StrategyBRating {
+export function majorCompanyRatingFromUpside(upside: number): MajorCompanyRating {
 	if (upside >= 30) return 'strongBuy';
 	if (upside >= 15) return 'buy';
 	if (upside >= -10) return 'hold';

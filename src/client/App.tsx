@@ -14,6 +14,8 @@ import HomePage from './pages/HomePage';
 import NotFoundPage from './pages/NotFoundPage';
 
 const MarketsPage = lazy(() => import('./pages/MarketsPage'));
+const MacroPage = lazy(() => import('./pages/MacroPage'));
+const MajorCompaniesPage = lazy(() => import('./pages/MajorCompaniesPage'));
 const AboutPage = lazy(() => import('./pages/AboutPage'));
 const FedSentimentPage = lazy(() => import('./pages/FedSentimentPage'));
 const StudioPage = lazy(() => import('./pages/StudioPage'));
@@ -160,6 +162,10 @@ export default function App() {
 			? `${essay.title[locale]} — ${c.brand}`
 			: route.page === 'markets'
 				? `${c.markets.title} — ${c.brand}`
+			: route.page === 'markets-macro'
+				? `${c.markets.macro.title} — ${c.brand}`
+			: route.page === 'markets-major-companies'
+				? `${c.markets.majorCompanies.title} — ${c.brand}`
 			: route.page === 'charts'
 				? `${c.charts.title} — ${c.brand}`
 			: route.page === 'about'
@@ -172,7 +178,7 @@ export default function App() {
 				? `404 — ${c.brand}`
 				: c.brand;
 		const description = essay?.summary[locale]
-			?? (route.page === 'not-found' ? c.notFound.body : route.page === 'markets' ? c.market.title : route.page === 'charts' ? c.charts.description : route.page === 'about' ? c.about.description : route.page === 'fed-sentiment' ? c.fedSentiment.description : route.page === 'studio' ? 'Kertin Blog Studio' : c.archive.description);
+			?? (route.page === 'not-found' ? c.notFound.body : route.page === 'markets' ? c.markets.description : route.page === 'markets-macro' ? c.markets.macro.description : route.page === 'markets-major-companies' ? c.markets.majorCompanies.description : route.page === 'charts' ? c.charts.description : route.page === 'about' ? c.about.description : route.page === 'fed-sentiment' ? c.fedSentiment.description : route.page === 'studio' ? 'Kertin Blog Studio' : c.archive.description);
 		setMeta('meta[name="description"]', description);
 		setMeta('meta[property="og:title"]', document.title);
 		setMeta('meta[property="og:description"]', description);
@@ -204,6 +210,10 @@ export default function App() {
 		? <HomePage locale={locale} year={archive.year} tag={archive.tag} sort={archive.sort} allEssays={allEssays} query={query} onQueryChange={updateQuery} preloadEssay={preloadEssayRoute} />
 		: route.page === 'markets'
 			? <MarketsPage locale={locale} />
+		: route.page === 'markets-macro'
+			? <MacroPage locale={locale} />
+		: route.page === 'markets-major-companies'
+			? <MajorCompaniesPage locale={locale} />
 		: route.page === 'charts'
 			? <ChartsPage locale={locale} />
 		: route.page === 'about'
@@ -245,7 +255,7 @@ export default function App() {
 					<main id="main" className="archive-page" aria-busy="true">
 						<div className="container">
 							<div className="empty-year">
-								<p className="empty-title">{route.page === 'markets' ? c.markets.title : route.page === 'charts' ? c.charts.title : route.page === 'about' ? c.about.title : route.page === 'fed-sentiment' ? c.fedSentiment.title : c.article.loading}</p>
+								<p className="empty-title">{route.page === 'markets' ? c.markets.title : route.page === 'markets-macro' ? c.markets.macro.title : route.page === 'markets-major-companies' ? c.markets.majorCompanies.title : route.page === 'charts' ? c.charts.title : route.page === 'about' ? c.about.title : route.page === 'fed-sentiment' ? c.fedSentiment.title : c.article.loading}</p>
 							</div>
 						</div>
 					</main>
